@@ -10,7 +10,7 @@ Jogo bíblico em família, para celular e navegador, que percorre a história da
 - **Revisão** no fim de cada capítulo: coloque os fatos em ordem e leia a passagem na Bíblia.
 
 ## Capítulos prontos (versão 0.4.0)
-Era dos patriarcas, 14 capítulos: 1 Ur dos Caldeus · 2 O chamado · 3 Egito · 4 Abrão e Ló · 5 Melquisedeque (Gn 14) · 6 A aliança (Gn 15) · 7 Agar (Gn 16) · 8 O sinal da aliança (Gn 17) · 9 Os visitantes e Sodoma (Gn 18–19) · 10 Isaque nasce (Gn 20–21) · 11 O monte Moriá (Gn 22) · 12 Macpela e Rebeca (Gn 23–25) · 13 Esaú e Jacó (Gn 25–27) · 18 José vendido (Gn 37).
+Era dos patriarcas, 15 capítulos: 1 Ur dos Caldeus · 2 O chamado · 3 Egito · 4 Abrão e Ló · 5 Melquisedeque (Gn 14) · 6 A aliança (Gn 15) · 7 Agar (Gn 16) · 8 O sinal da aliança (Gn 17) · 9 Os visitantes e Sodoma (Gn 18–19) · 10 Isaque nasce (Gn 20–21) · 11 O monte Moriá (Gn 22) · 12 Macpela e Rebeca (Gn 23–25) · 13 Esaú e Jacó (Gn 25–27) · 14 A escada em Betel (Gn 28) · 18 José vendido (Gn 37).
 
 Cada capítulo tem pelo menos 6 decisões sobre o próprio texto, versículo para guardar, a linha da promessa e perguntas para a família, nos modos Criança e Estudo.
 

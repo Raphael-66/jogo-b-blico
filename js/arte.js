@@ -199,6 +199,8 @@ const BG = {
     if(f.gente !== false) s += person({x:120,y:432,kind:'old',robe:'url(#laA)',id:'abrao',nm:'Abraão'}) + person({x:162,y:436,s:.78,beard:false,robe:'url(#laD)',id:'isaque',nm:'Isaque'});
     return s; },
   ceu(f){ let s = sky('#0f1428','#1d2747','#3a3a4a'); const r = rng(4); for(let i=0;i<120;i++) s += `<circle cx="${(r()*400).toFixed(0)}" cy="${(r()*330).toFixed(0)}" r="${(r()*1.4+.4).toFixed(1)}" fill="#fff" opacity="${(.4+r()*.6).toFixed(2)}"/>`;
+    if(f.escada) s += `<defs><linearGradient id="esc" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFE9A8" stop-opacity=".9"/><stop offset="1" stop-color="#FFF6D8" stop-opacity="0"/></linearGradient></defs><g opacity=".9"><path d="M230 380L262 0M282 380L300 0" stroke="url(#esc)" stroke-width="5"/>${Array.from({length:14},(_, i) => { const y = 370 - i * 27, t = (380 - y) / 380; return `<path d="M${230 + 32*t} ${y}H${282 + 18*t}" stroke="url(#esc)" stroke-width="4"/>`; }).join('')}</g>`;
+    if(f.dormindo) return s + `<path d="M0 370Q200 340 400 370V700H0Z" fill="#2a2218"/><g transform="translate(200 410)"><ellipse cx="0" cy="0" rx="46" ry="10" fill="#14100c"/><ellipse cx="-44" cy="-6" rx="12" ry="9" fill="#5a5048"/><circle cx="-36" cy="-12" r="8" fill="#14100c"/></g>`;
     return s + `<path d="M0 370Q200 340 400 370V700H0Z" fill="#2a2218"/>` + `<g transform="translate(200 420)"><path d="M-14 0C-16 -30 -14 -54 -10 -62Q0 -68 10 -62C14 -54 16 -30 14 0Z" fill="#14100c"/><circle cx="0" cy="-72" r="8" fill="#14100c"/></g>`; }
 };
 
