@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 0.6.0 — 06/12/2026
+- Três capítulos novos, completando a história de Jacó: 15 Jacó na casa de Labão (Gn 29–31), 16 Peniel: Jacó vira Israel (Gn 32–33), 17 De volta a Betel (Gn 34–36). Agora são 18 capítulos.
+- Os doze filhos de Jacó e as quatro mães, em dois jogos de classificar.
+- Notas que ligam a história a Cristo pelo próprio NT: Judá e o Leão da tribo de Judá (Ap 5:5), Efrata que é Belém (Mq 5:2; Mt 2:6,18), face a face (Jo 1:18), Israel (Os 12:3-4).
+- Gn 34 (Diná) fica só como nota no modo Estudo.
+- O homem que luta com Jacó em Peniel não é desenhado.
+
 ## 0.5.0 — 06/12/2026 (manhã)
 - Revisão de fidelidade de todas as cenas: cada cena mostra só quem o texto põe nela. Corrigido: Ló aparecia em Gn 13:14-17 (o texto diz que ele já tinha partido); Sara aparecia fora da tenda em Gn 18:1-8; Gn 22:1-5 mostrava uma mulher e não mostrava Isaque nem os moços; Gn 21:22-34 mostrava a família em vez de Abraão e Abimeleque; Jacó não aparecia em Gn 28:16-22; Sarai aparecia em Gn 13:18, 14:13 e 16:15 sem o texto a pôr ali; Rúben aparecia na venda de José (Gn 37:28), quando o texto diz que ele não estava.
 - Isaque carrega a lenha subindo o monte (Gn 22:6).

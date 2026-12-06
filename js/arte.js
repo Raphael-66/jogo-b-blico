@@ -118,6 +118,7 @@ const BG = {
     s += donkey(300,414,.9) + flock(40,410,3,.5);
     if(f.familia !== false) s += person({x:120,y:426,kind:'old',robe:'url(#laD)',id:'tera',nm:'Tera'}) + person({x:170,y:428,robe:'url(#laA)',id:'abrao',nm:'Abrão'}) + person({x:208,y:426,kind:'woman',robe:'url(#laE)',id:'sarai',nm:'Sarai'}) + person({x:246,y:430,s:.92,robe:'url(#laC)',id:'lo',nm:'Ló'});
     if(f.partida) s += person({x:150,y:428,robe:'url(#laA)',id:'abrao',nm:'Abrão'}) + person({x:192,y:426,kind:'woman',robe:'url(#laE)',id:'sarai',nm:'Sarai'}) + person({x:236,y:430,s:.92,robe:'url(#laC)',id:'lo',nm:'Ló'});
+    if(f.gente) s += gente(f);
     if(f.melq) s += person({x:140,y:428,robe:'url(#laA)',id:'abrao',nm:'Abrão'}) + person({x:250,y:426,kind:'old',robe:'url(#laE)',flip:true,id:'melq',nm:'Melquisedeque'});
     return s; },
   hara(f){ let s = sky('#E9D7AE','#DEC08C','#CFA56E');
@@ -134,7 +135,8 @@ const BG = {
     if(f.cananeus) s += person({x:340,y:420,s:.85,robe:'url(#laE)',flip:true,id:'cananeus',nm:'Cananeu'}) + person({x:372,y:416,s:.8,robe:'url(#laD)',flip:true,id:'cananeus',nm:'Cananeu'});
     if(f.gloria) s += gloria();
     if(f.altar) s += altar(110,420,1);
-    s += person({x:150,y:432,robe:'url(#laA)',id:'abrao',nm:f.novos?'Abraão':'Abrão',kind:f.velho?'old':'man'}) + person({x:258,y:432,kind:'woman',robe:'url(#laE)',id:'sarai',nm:f.novos?'Sara':'Sarai',flip:true}) + person({x:296,y:436,s:.92,robe:'url(#laC)',id:'lo',nm:'Ló',flip:true});
+    if(f.gente) s += gente(f);
+    if(f.familia !== false) s += person({x:150,y:432,robe:'url(#laA)',id:'abrao',nm:f.novos?'Abraão':'Abrão',kind:f.velho?'old':'man'}) + person({x:258,y:432,kind:'woman',robe:'url(#laE)',id:'sarai',nm:f.novos?'Sara':'Sarai',flip:true}) + person({x:296,y:436,s:.92,robe:'url(#laC)',id:'lo',nm:'Ló',flip:true});
     return s; },
   betel(f){ let s = sky('#E8D7B2','#D9BD8A','#C9A06A') + hills('#B49660','#A4864F','#9C7F4B');
     s += `<text x="40" y="270" font-size="13" fill="#5a4a2e" font-family="Georgia,serif">← Betel (ocidente)</text><text x="360" y="270" font-size="13" fill="#5a4a2e" font-family="Georgia,serif" text-anchor="end">Ai (oriente) →</text>`;
