@@ -1,0 +1,216 @@
+/* =========================================================
+   ARTE — cenários e figuras em SVG gerados por código.
+   Figuras inspiradas nas pinturas egípcias de grupos semitas
+   da época patriarcal: túnicas de lã com padrões, cabelo e barba.
+   Deus nunca é desenhado: quando o Senhor fala, só aparece luz.
+   ========================================================= */
+"use strict";
+const ARTE = (() => {
+const DEFS = `<defs>
+<pattern id="tunica" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#9E3324"/><rect width="14" height="3" fill="#E9D7AE"/><rect y="7" width="14" height="3" fill="#3F6E9E"/><path d="M0 12l3.5 -2l3.5 2l3.5 -2l3.5 2" stroke="#D99A2B" stroke-width="1.4" fill="none"/></pattern>
+<pattern id="laA" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#E3D3B0"/><path d="M0 9l3 -3l3 3l3 -3l3 3" stroke="#9E3324" stroke-width="1.6" fill="none"/><rect width="12" height="2" fill="#3F6E9E" opacity=".7"/></pattern>
+<pattern id="laB" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#E8DCC2"/><rect width="3" height="10" fill="#8A5A2B" opacity=".75"/></pattern>
+<pattern id="laC" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#C9B48C"/><path d="M0 6h12" stroke="#5E7A3E" stroke-width="2.4"/></pattern>
+<pattern id="laD" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#8E5B3C"/><path d="M0 3h12M0 9h12" stroke="#E3C38A" stroke-width="1.4"/><circle cx="6" cy="6" r="1.4" fill="#3F6E9E"/></pattern>
+<pattern id="laE" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#3F6E9E"/><path d="M0 9l3 -3l3 3l3 -3l3 3" stroke="#E9D7AE" stroke-width="1.4" fill="none"/></pattern>
+<pattern id="tent" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#2f2622"/><rect width="16" height="3" y="7" fill="#4a3b30"/></pattern>
+<pattern id="brick" width="16" height="8" patternUnits="userSpaceOnUse"><rect width="16" height="8" fill="#B98A5A"/><path d="M0 8h16M8 0v4M0 4h16M4 4v4M12 4v4" stroke="#9a6e42" stroke-width="1"/></pattern>
+<radialGradient id="gloria" cx="50%" cy="0%" r="80%"><stop offset="0" stop-color="#FFF6D8" stop-opacity=".95"/><stop offset=".5" stop-color="#FFE7A8" stop-opacity=".35"/><stop offset="1" stop-color="#FFE7A8" stop-opacity="0"/></radialGradient>
+<filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>`;
+const SKIN = '#A0704A';
+const sky = (c1,c2,c3) => `<linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset=".6" stop-color="${c2}"/><stop offset="1" stop-color="${c3}"/></linearGradient><rect width="400" height="700" fill="url(#sk)"/>`;
+const hills = (c1,c2,c3) => `<path d="M0 300Q90 255 180 285T400 275V700H0Z" fill="${c1}"/><path d="M0 345Q110 310 220 335T400 330V700H0Z" fill="${c2}"/><rect y="380" width="400" height="320" fill="${c3}"/>`;
+const gloria = () => `<rect width="400" height="700" fill="url(#gloria)"/>`;
+function rng(seed){ let s = seed>>>0; return () => (s = (s*1664525 + 1013904223)>>>0) / 4294967296; }
+
+// kind: man | jose | jaco | old | woman | trader | egy | farao | mourn
+function person(o){
+  const {x, y, s=1, kind='man', robe='url(#laA)', hair='#1d1410', beard=true, tunic=false, flip=false, veil='#E8DCC2'} = o;
+  let b = '';
+  const hy = (kind==='jaco'||kind==='old') ? -106 : kind==='woman' ? -94 : -98;
+  if(kind==='mourn'){
+    b = `<path d="M-30 0Q-32 -30 -6 -38Q16 -40 26 -16L28 0Z" fill="#5a4a3e"/><path d="M-26 -6h50" stroke="#3a2e26" stroke-width="3"/><circle cx="27" cy="-16" r="10" fill="${SKIN}"/><path d="M18 -18Q18 -30 30 -29Q38 -26 37 -14Q32 -20 22 -16Z" fill="#d8d2c6"/><path d="M22 -10Q30 2 36 -10Z" fill="#d8d2c6"/>`;
+    return `<g transform="translate(${x} ${y}) scale(${flip?-s:s} ${s})">${b}</g>`;
+  }
+  if(kind==='man' || kind==='trader'){
+    b += `<rect x="-11" y="-24" width="7" height="24" fill="${SKIN}"/><rect x="4" y="-24" width="7" height="24" fill="${SKIN}"/><rect x="-13" y="-3" width="11" height="4" rx="2" fill="#5a3a22"/><rect x="2" y="-3" width="11" height="4" rx="2" fill="#5a3a22"/>`;
+    b += `<path d="M-19 -22L-16 -84Q0 -91 16 -84L19 -22Q0 -18 -19 -22Z" fill="${robe}"/><path d="M-16 -84L12 -60" stroke="#0003" stroke-width="3"/>`;
+  } else if(kind==='jose'){
+    b += `<path d="M-20 0C-23 -40 -20 -72 -14 -84Q0 -92 14 -84C20 -72 23 -40 20 0Z" fill="${tunic?'url(#tunica)':'url(#laB)'}"/>`;
+    b += tunic ? `<path d="M-14 -80L-24 -46M14 -80L24 -46" stroke="#9E3324" stroke-width="8" stroke-linecap="round"/>` : `<path d="M-14 -80L-20 -58M14 -80L20 -58" stroke="${SKIN}" stroke-width="6" stroke-linecap="round"/>`;
+  } else if(kind==='jaco' || kind==='old'){
+    b += `<path d="M-20 0L-15 -92Q0 -100 15 -92L20 0Z" fill="${kind==='old'?robe:'url(#laC)'}"/><path d="M27 2L23 -118" stroke="#6b4a2a" stroke-width="4" stroke-linecap="round"/>`;
+  } else if(kind==='woman'){
+    b += `<path d="M-19 0C-21 -40 -17 -70 -12 -80Q0 -88 12 -80C17 -70 21 -40 19 0Z" fill="${robe}"/><path d="M-12 -78L-20 -50M12 -78L20 -50" stroke="${SKIN}" stroke-width="5" stroke-linecap="round"/>`;
+  } else if(kind==='egy' || kind==='farao'){
+    b += `<rect x="-10" y="-30" width="6" height="30" fill="#8a5a3a"/><rect x="4" y="-30" width="6" height="30" fill="#8a5a3a"/><path d="M-15 -30L-14 -84Q0 -90 14 -84L15 -30Z" fill="#8a5a3a"/><path d="M-18 -30L-16 -62H16L18 -30Z" fill="#F4F0E6"/><path d="M-15 -82Q0 -70 15 -82" stroke="${kind==='farao'?'#D99A2B':'#3F6E9E'}" stroke-width="5" fill="none"/>`;
+  }
+  const sk = (kind==='egy'||kind==='farao') ? '#8a5a3a' : SKIN;
+  b += `<circle cx="0" cy="${hy}" r="${kind==='woman'?10:11}" fill="${sk}"/>`;
+  if(kind==='farao') b += `<path d="M-13 ${hy+6}L-12 ${hy-12}Q0 ${hy-18} 12 ${hy-12}L13 ${hy+6}L16 ${hy+20}L9 ${hy+14}L9 ${hy}Q0 ${hy-4} -9 ${hy}L-9 ${hy+14}L-16 ${hy+20}Z" fill="#D99A2B"/><path d="M-12 ${hy-6}h24M-12 ${hy-1}h24" stroke="#3F6E9E" stroke-width="2"/>`;
+  else if(kind==='egy') b += `<path d="M-12 ${hy+4}Q-13 ${hy-14} 0 ${hy-14}Q13 ${hy-14} 12 ${hy+4}L12 ${hy+10}L8 ${hy+10}L8 ${hy}Q0 ${hy-6} -8 ${hy}L-8 ${hy+10}L-12 ${hy+10}Z" fill="#111"/>`;
+  else if(kind==='woman') b += `<path d="M-12 ${hy+2}Q-13 ${hy-14} 0 ${hy-14}Q13 ${hy-14} 12 ${hy+2}L14 ${hy+30}L8 ${hy+26}Q9 ${hy-2} 0 ${hy-5}Q-9 ${hy-2} -8 ${hy+26}L-14 ${hy+30}Z" fill="${veil}"/><path d="M-12 ${hy-6}h24" stroke="#9E3324" stroke-width="2"/>`;
+  else b += `<path d="M-12 ${hy+6}Q-14 ${hy-15} 0 ${hy-15}Q14 ${hy-15} 12 ${hy+6}L11 ${hy+12}Q9 ${hy-2} 0 ${hy-5}Q-9 ${hy-2} -11 ${hy+12}Z" fill="${kind==='old'?'#d8d2c6':hair}"/>`;
+  if(kind==='trader') b += `<path d="M-13 ${hy-6}Q0 ${hy-20} 13 ${hy-6}Q0 ${hy-10} -13 ${hy-6}Z" fill="#F0E6CF"/>`;
+  if(beard && !['woman','egy','farao'].includes(kind)) b += `<path d="M-9 ${hy+3}Q0 ${hy+24} 9 ${hy+3}Q0 ${hy+8} -9 ${hy+3}Z" fill="${(kind==='jaco'||kind==='old')?'#d8d2c6':hair}"/>`;
+  return `<g transform="translate(${x} ${y}) scale(${flip?-s:s} ${s})">${b}</g>`;
+}
+const sheep = (x,y,s=1) => `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="-10" rx="15" ry="9" fill="#eee4d0"/><circle cx="-8" cy="-14" r="6" fill="#eee4d0"/><circle cx="6" cy="-16" r="7" fill="#eee4d0"/><ellipse cx="15" cy="-12" rx="5" ry="4" fill="#3a2c22"/><path d="M-8 -3v5M6 -3v5" stroke="#3a2c22" stroke-width="2"/></g>`;
+const flock = (x,y,n=4,s=.55) => { let r = rng(x+y), o=''; for(let i=0;i<n;i++) o += sheep(x + i*26 + r()*8, y - (i%2)*6, s); return o; };
+const donkey = (x,y,s=1) => `<g transform="translate(${x} ${y}) scale(${s})" fill="#7d7468"><path d="M-18 -26v26M-8 -26v26M10 -26v26M20 -26v26" stroke="#6a6258" stroke-width="4" stroke-linecap="round"/><ellipse cx="0" cy="-34" rx="26" ry="12"/><path d="M20 -38Q30 -46 34 -58" stroke="#7d7468" stroke-width="9" fill="none" stroke-linecap="round"/><ellipse cx="38" cy="-60" rx="9" ry="6"/><path d="M34 -66l-2 -10M40 -66l2 -10" stroke="#7d7468" stroke-width="3"/><rect x="-16" y="-50" width="30" height="12" rx="3" fill="url(#laD)"/></g>`;
+const camel = (x,y,s=1) => `<g transform="translate(${x} ${y}) scale(${s})" fill="#A9794A"><path d="M-26 -36v36M-14 -36v36M16 -36v36M26 -36v36" stroke="#86602f" stroke-width="5" stroke-linecap="round"/><ellipse cx="0" cy="-48" rx="34" ry="17"/><ellipse cx="-3" cy="-62" rx="16" ry="13"/><path d="M26 -54Q40 -60 42 -84" stroke="#A9794A" stroke-width="10" fill="none" stroke-linecap="round"/><ellipse cx="48" cy="-86" rx="10" ry="6"/><rect x="-24" y="-76" width="42" height="18" rx="4" fill="#7a5a3a"/><path d="M-22 -70h38M-22 -64h38" stroke="#c9a96e" stroke-width="2"/></g>`;
+const tent = (x,y,s=1) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M-72 0L-42 -48L36 -54L72 0Z" fill="url(#tent)"/><path d="M-18 0L-10 -32L8 -32L14 0Z" fill="#14100c"/><path d="M-42 -48L-42 0M36 -54L36 0" stroke="#5a4636" stroke-width="2"/></g>`;
+const palm = (x,y,s=1) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0Q-4 -40 4 -80" stroke="#6b4a2a" stroke-width="6" fill="none"/>${[-60,-25,10,45,80].map(a=>`<path d="M4 -80q${Math.cos(a*Math.PI/180)*30} ${-10+Math.sin(a*Math.PI/180)*10} ${Math.cos(a*Math.PI/180)*44} ${16}" stroke="#4E6B32" stroke-width="7" fill="none" stroke-linecap="round"/>`).join('')}</g>`;
+const oak = (x,y,s=1) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-8" y="-54" width="16" height="58" fill="#5a4026"/><ellipse cx="0" cy="-84" rx="54" ry="40" fill="#556332"/><ellipse cx="-30" cy="-66" rx="26" ry="20" fill="#647440"/><ellipse cx="28" cy="-70" rx="28" ry="22" fill="#4b582c"/></g>`;
+const altar = (x,y,s=1) => `<g transform="translate(${x} ${y}) scale(${s})">${[[-24,0],[0,0],[24,0],[-12,-16],[12,-16],[0,-32]].map(([a,b])=>`<ellipse cx="${a}" cy="${b-8}" rx="14" ry="9" fill="#8f8474" stroke="#6d6356" stroke-width="2"/>`).join('')}</g>`;
+
+const BG = {
+  // ---------- José (Gn 37) ----------
+  hebrom(f){ let s = sky('#E9D3A6','#E2BE86','#D6A86A') + hills('#B98E5A','#A07A48','#AE8C58') + oak(80,344,.8) + tent(304,372,1) + flock(150,350,3);
+    if(f.bros !== false) s += person({x:252,y:420,robe:'url(#laB)',flip:true}) + person({x:296,y:426,robe:'url(#laA)',flip:true}) + person({x:338,y:420,robe:'url(#laC)',flip:true});
+    return s + person({x:112,y:422,kind:'jaco'}) + person({x:176,y:426,kind:'jose',beard:false,tunic:!!f.tunic}); },
+  sonho(){ let s = sky('#151c33','#2a3553','#4a4a5a'); const r = rng(9); for(let i=0;i<26;i++) s += `<circle cx="${(r()*400).toFixed(0)}" cy="${(r()*260).toFixed(0)}" r="${(r()*1.3+.5).toFixed(1)}" fill="#fff" opacity=".6"/>`;
+    s += `<path d="M0 360Q200 330 400 360V700H0Z" fill="#6e5a3a"/>`; for(let y=372;y<700;y+=16) s += `<path d="M0 ${y}Q200 ${y-26} 400 ${y}" stroke="#8a7248" stroke-width="3" fill="none" opacity=".6"/>`; return s; },
+  campo(f){ let s = sky('#EFE3C4','#E8D6A8','#DCC28A') + hills('#C9AE74','#B99A5E','#AA8B52') + `<path d="M196 700L188 380Q200 366 212 380Z" fill="#d9c391" opacity=".8"/>`;
+    if(f.jose !== false) s += person({x:200,y:424,s:.9,kind:'jose',beard:false,tunic:true});
+    if(f.man) s += person({x:282,y:418,s:.95,robe:'url(#laC)',flip:true}); return s; },
+  dota(f){ let s = sky('#EAC79A','#DDA874','#C98A5A') + hills('#A8673F','#94583A','#8a5234') + flock(300,330,3,.55) + `<ellipse cx="210" cy="398" rx="50" ry="16" fill="#6e6255"/><ellipse cx="210" cy="396" rx="38" ry="10" fill="#120c08"/>`;
+    if(f.bros !== false) s += person({x:76,y:418,robe:'url(#laB)'}) + person({x:122,y:422,robe:'url(#laA)'}) + person({x:296,y:424,robe:'url(#laC)',flip:true}) + person({x:340,y:418,robe:'url(#laA)',flip:true});
+    if(f.jose) s += person({x:50,y:404,s:.6,kind:'jose',beard:false,tunic:true});
+    if(f.cloth) s += `<path d="M150 432q20 -12 40 0t40 0l-6 16q-20 -8 -34 0t-34 0z" fill="url(#tunica)"/>`; return s; },
+  caravana(f){ let s = sky('#EFDDB8','#E3C696','#D2A86C') + hills('#C7A06A','#B48C58','#AD8653') + `<path d="M0 404Q200 384 400 404" stroke="#d6bc8a" stroke-width="22" fill="none" opacity=".7"/>`;
+    if(f.caravan !== false) s += camel(258,402,.95) + camel(350,398,.8) + person({x:196,y:420,kind:'trader',robe:'url(#laC)',flip:true});
+    if(f.bros !== false) s += person({x:56,y:420,robe:'url(#laB)'}) + person({x:100,y:424,robe:'url(#laA)'});
+    if(f.jose) s += person({x:148,y:422,s:.9,kind:'jose',beard:false});
+    if(f.gone) s += `<path d="M290 386q50 -6 110 -2" stroke="#e9d2a6" stroke-width="10" opacity=".7" fill="none" filter="url(#soft)"/>`; return s; },
+  cisternaVazia(){ return sky('#E6C392','#D9A36C','#C2875A') + hills('#A8673F','#94583A','#8a5234') + `<ellipse cx="200" cy="420" rx="90" ry="28" fill="#6e6255"/><ellipse cx="200" cy="416" rx="70" ry="18" fill="#120c08"/>` + person({x:300,y:420,robe:'url(#laA)',flip:true}); },
+  luto(f){ let s = `<rect width="400" height="700" fill="#5d5650"/>`; for(let x=-20;x<420;x+=40) s += `<rect x="${x}" y="0" width="18" height="420" fill="#4f4842"/>`;
+    s += `<rect y="420" width="400" height="280" fill="#3e3833"/>` + person({x:200,y:432,s:1.15,kind:'mourn'});
+    if(f.cloth) s += `<g transform="translate(140 424)"><path d="M0 0q30 -14 60 0t40 4l-8 18q-30 -8 -56 0t-44 -6z" fill="url(#tunica)"/><path d="M20 4q10 6 22 2t14 6" fill="#3a0e0a" opacity=".6"/></g>`;
+    if(f.bros) s += person({x:330,y:426,robe:'url(#laB)',flip:true}) + person({x:370,y:420,robe:'url(#laC)',flip:true}); return s; },
+  egito(){ let s = sky('#F2DFAE','#E8C98A','#D9B06A') + `<rect x="40" y="200" width="320" height="180" fill="#E6D2A2"/><rect x="40" y="190" width="320" height="16" fill="#cdb27a"/>`;
+    for(const x of [70,130,190,250,310]) s += `<rect x="${x}" y="206" width="22" height="174" fill="#d8c08a"/><rect x="${x-4}" y="206" width="30" height="10" fill="#3F6E9E"/>`;
+    return s + `<rect y="380" width="400" height="320" fill="#c9ab72"/><path d="M0 380h400" stroke="#9E3324" stroke-width="4"/>` + person({x:270,y:428,kind:'egy',beard:false}) + person({x:150,y:426,s:.92,kind:'jose',beard:false}); },
+
+  // ---------- Abraão ----------
+  ur(f){ let s = sky('#F0D9A8','#E7C084','#D9A766');
+    s += `<g transform="translate(250 330)"><rect x="-90" y="-20" width="180" height="24" fill="url(#brick)"/><rect x="-66" y="-48" width="132" height="30" fill="url(#brick)"/><rect x="-40" y="-74" width="80" height="28" fill="url(#brick)"/><rect x="-18" y="-96" width="36" height="24" fill="#a67a4a"/><path d="M-8 4V-74h16V4" fill="#9a6e42"/></g>`;
+    s += `<rect x="40" y="300" width="90" height="34" fill="#c49a66"/><rect x="60" y="286" width="40" height="18" fill="#c49a66"/>`;
+    s += `<rect y="334" width="400" height="40" fill="#C9A56E"/><path d="M0 372Q200 356 400 372V392Q200 380 0 392Z" fill="#7FA6B4"/>` + palm(30,380,.8) + palm(372,384,.9);
+    s += `<rect y="390" width="400" height="310" fill="#BD9963"/>`;
+    if(f.familia !== false){
+      s += person({x:70,y:430,kind:'old',robe:'url(#laD)'}) + person({x:120,y:432,robe:'url(#laA)'}) + person({x:162,y:430,kind:'woman',robe:'url(#laE)'});
+      s += person({x:250,y:432,robe:'url(#laB)',flip:true}) + person({x:292,y:430,kind:'woman',robe:'url(#laD)',flip:true}) + person({x:338,y:434,s:.9,robe:'url(#laC)',flip:true});
+    }
+    return s; },
+  estrada(f){ let s = sky('#EFE0BC','#E4C996','#D6AE72') + hills('#C8A46C','#B8925A','#AE8A55');
+    s += `<path d="M-10 420Q200 392 410 410" stroke="#d9c08c" stroke-width="26" fill="none" opacity=".75"/><path d="M0 352Q200 340 400 350" stroke="#7FA6B4" stroke-width="10" fill="none" opacity=".85"/>`;
+    s += donkey(300,414,.9) + flock(40,410,3,.5);
+    s += person({x:120,y:426,kind:'old',robe:'url(#laD)'}) + person({x:170,y:428,robe:'url(#laA)'}) + person({x:208,y:426,kind:'woman',robe:'url(#laE)'}) + person({x:246,y:430,s:.92,robe:'url(#laC)'});
+    return s; },
+  hara(f){ let s = sky('#E9D7AE','#DEC08C','#CFA56E');
+    s += `<path d="M0 330Q200 320 400 330V392H0Z" fill="#C9A56E"/><path d="M0 352Q200 342 400 352" stroke="#7FA6B4" stroke-width="12" fill="none"/>`;
+    s += `<g fill="#c49a66"><rect x="230" y="286" width="44" height="40"/><rect x="276" y="300" width="34" height="26"/><rect x="312" y="292" width="40" height="34"/><path d="M248 286a14 14 0 0 1 28 0" /></g>`;
+    s += `<rect y="390" width="400" height="310" fill="#BD9963"/>` + tent(80,392,.8);
+    if(f.gloria) s += gloria();
+    if(f.familia !== false) s += person({x:150,y:430,robe:'url(#laA)'}) + person({x:194,y:428,kind:'woman',robe:'url(#laE)'}) + person({x:236,y:432,s:.92,robe:'url(#laC)',flip:true});
+    if(f.tera) s += person({x:300,y:430,kind:'old',robe:'url(#laD)',flip:true});
+    return s; },
+  siquem(f){ let s = sky('#EDDDB4','#E1C38E','#CFA66E');
+    s += `<path d="M0 300Q60 200 140 290Z" fill="#9C8A5C"/><path d="M260 300Q340 210 400 270V300Z" fill="#9C8A5C"/><text x="70" y="244" font-size="12" fill="#5a4a2e" font-family="system-ui" text-anchor="middle">Ebal</text><text x="344" y="252" font-size="12" fill="#5a4a2e" font-family="system-ui" text-anchor="middle">Gerizim</text>`;
+    s += `<path d="M0 300H400V700H0Z" fill="#B49A62"/><rect y="380" width="400" height="320" fill="#A88E58"/>` + oak(200,392,1.15);
+    if(f.cananeus) s += person({x:340,y:420,s:.85,robe:'url(#laE)',flip:true}) + person({x:372,y:416,s:.8,robe:'url(#laD)',flip:true});
+    if(f.gloria) s += gloria();
+    if(f.altar) s += altar(110,420,1);
+    s += person({x:150,y:432,robe:'url(#laA)'}) + person({x:258,y:432,kind:'woman',robe:'url(#laE)',flip:true}) + person({x:296,y:436,s:.92,robe:'url(#laC)',flip:true});
+    return s; },
+  betel(f){ let s = sky('#E8D7B2','#D9BD8A','#C9A06A') + hills('#B49660','#A4864F','#9C7F4B');
+    s += `<text x="40" y="270" font-size="13" fill="#5a4a2e" font-family="Georgia,serif">← Betel (ocidente)</text><text x="360" y="270" font-size="13" fill="#5a4a2e" font-family="Georgia,serif" text-anchor="end">Ai (oriente) →</text>`;
+    s += `<g opacity=".7"><rect x="300" y="286" width="16" height="10" fill="#8f8474"/><rect x="322" y="290" width="22" height="6" fill="#8f8474"/></g>`;
+    s += tent(250,380,.9) + (f.altar !== false ? altar(110,418,1) : '');
+    if(f.gloria) s += gloria();
+    if(f.familia !== false) s += person({x:170,y:432,robe:'url(#laA)'}) + person({x:208,y:430,kind:'woman',robe:'url(#laE)'}) + person({x:300,y:434,s:.92,robe:'url(#laC)',flip:true});
+    if(f.pastores) s += flock(20,380,4,.5) + flock(260,384,4,.5) + person({x:56,y:428,s:.85,robe:'url(#laB)'}) + person({x:352,y:428,s:.85,robe:'url(#laD)',flip:true});
+    return s; },
+  neguebe(f){ let s = sky('#F3E0B4','#EBCB92','#DDB070') + hills('#D2B07A','#C6A26C','#BE9963');
+    s += `<path d="M0 410Q200 396 400 412" stroke="#e8d3a6" stroke-width="22" fill="none" opacity=".7"/>` + donkey(310,412,.85) + flock(30,404,3,.5);
+    s += person({x:150,y:428,robe:'url(#laA)'}) + person({x:192,y:426,kind:'woman',robe:'url(#laE)'}) + person({x:236,y:430,s:.92,robe:'url(#laC)'});
+    return s; },
+  nilo(f){ let s = sky('#F4E2B0','#EAC98A','#DDB06A');
+    s += `<path d="M40 330L90 260L140 330Z" fill="#d9bd84"/><path d="M110 330L150 276L190 330Z" fill="#cfb27a"/>`;
+    s += `<rect y="330" width="400" height="30" fill="#8CA66A"/><path d="M0 360Q200 350 400 360V384Q200 376 0 384Z" fill="#6F9DB0"/><rect y="384" width="400" height="316" fill="#C9AE76"/>` + palm(350,350,.8) + palm(24,352,.7);
+    if(f.palacio) s += `<g><rect x="230" y="250" width="150" height="80" fill="#E6D2A2"/>${[240,270,300,330,360].map(x=>`<rect x="${x}" y="254" width="12" height="76" fill="#d8c08a"/>`).join('')}<rect x="226" y="244" width="158" height="10" fill="#3F6E9E"/></g>`;
+    if(f.farao) s += person({x:300,y:432,kind:'farao'}) + person({x:346,y:430,s:.9,kind:'egy'});
+    if(f.sarai !== false) s += person({x:196,y:430,kind:'woman',robe:'url(#laE)'});
+    if(f.abrao !== false) s += person({x:150,y:432,robe:'url(#laA)'});
+    return s; },
+  campina(f){ let s = sky('#E9D7AE','#DCBF8A','#CDA46C');
+    s += `<path d="M180 300Q300 270 400 290V380H180Z" fill="#7E9B52"/><path d="M200 340Q300 326 400 334" stroke="#7FA6B4" stroke-width="8" fill="none"/>` + palm(330,330,.6) + palm(270,336,.55);
+    s += `<path d="M0 260Q80 230 170 300L190 380H0Z" fill="#B09060"/><rect y="380" width="400" height="320" fill="#9C7F4B"/>`;
+    s += `<text x="300" y="278" font-size="12" fill="#2f3a1e" font-family="Georgia,serif" text-anchor="middle">campina do Jordão</text>`;
+    if(f.gloria) s += gloria();
+    if(f.lo !== false) s += person({x:250,y:430,robe:'url(#laC)',flip:true});
+    s += person({x:140,y:432,robe:'url(#laA)'});
+    return s; },
+  manre(f){ let s = sky('#E9D3A6','#E2BE86','#D6A86A') + hills('#B98E5A','#A07A48','#AE8C58') + oak(90,350,.9) + oak(330,346,.8) + tent(220,376,.9);
+    if(f.altar) s += altar(70,420,1);
+    return s + person({x:170,y:430,robe:'url(#laA)'}) + person({x:210,y:428,kind:'woman',robe:'url(#laE)'}); },
+  ceu(f){ let s = sky('#0f1428','#1d2747','#3a3a4a'); const r = rng(4); for(let i=0;i<120;i++) s += `<circle cx="${(r()*400).toFixed(0)}" cy="${(r()*330).toFixed(0)}" r="${(r()*1.4+.4).toFixed(1)}" fill="#fff" opacity="${(.4+r()*.6).toFixed(2)}"/>`;
+    return s + `<path d="M0 370Q200 340 400 370V700H0Z" fill="#2a2218"/>` + `<g transform="translate(200 420)"><path d="M-14 0C-16 -30 -14 -54 -10 -62Q0 -68 10 -62C14 -54 16 -30 14 0Z" fill="#14100c"/><circle cx="0" cy="-72" r="8" fill="#14100c"/></g>`; }
+};
+
+/* ---------- mapas ---------- */
+const MAPS = {
+  canaa: { proj:(lat,lon)=>[(lon-34.3)*200,(33.0-lat)*230+60], places:{
+      hebrom:{n:'Hebrom', ll:[31.53,35.10]}, siquem:{n:'Siquém', ll:[32.21,35.28]}, dota:{n:'Dotã', ll:[32.42,35.24]},
+      betel:{n:'Betel', ll:[31.93,35.22], side:'l'}, ai:{n:'Ai', ll:[31.92,35.26], minor:true}, jerusalem:{n:'Salém (Jerusalém)', ll:[31.78,35.23], minor:true},
+      neguebe:{n:'Sul (Neguebe)', ll:[31.0,34.85]}, gileade:{n:'Gileade', ll:[32.30,35.78], region:true}, campina:{n:'Jordão', ll:[31.9,35.48]}},
+    draw(P){ let s=''; const coast=[[33.1,35.10],[32.83,35.0],[32.5,34.9],[32.05,34.74],[31.6,34.52],[31.25,34.27],[30.8,34.0]].map(p=>P(...p));
+      s += `<path d="M0 0H${coast[0][0]} ${coast.map(p=>'L'+p[0].toFixed(0)+' '+p[1].toFixed(0)).join(' ')} L0 700Z" fill="#9DB7C4"/><text x="70" y="420" font-size="13" fill="#3e5866" font-family="system-ui" transform="rotate(-68 70 420)">Mar Grande (Mediterrâneo)</text>`;
+      const j=[[32.7,35.57],[32.4,35.56],[32.1,35.53],[31.77,35.55]].map(p=>P(...p)); s += `<path d="${j.map((p,i)=>(i?'L':'M')+p[0].toFixed(0)+' '+p[1].toFixed(0)).join('')}" stroke="#7fa3b6" stroke-width="4" fill="none"/><text x="${j[2][0]+8}" y="${j[2][1]+20}" font-size="12" fill="#3e5866" font-family="system-ui">Jordão</text>`;
+      const [gx,gy]=P(32.8,35.6); s += `<ellipse cx="${gx}" cy="${gy}" rx="12" ry="18" fill="#9DB7C4"/>`;
+      const [dx,dy]=P(31.45,35.48); s += `<ellipse cx="${dx}" cy="${dy}" rx="14" ry="62" fill="#9DB7C4"/><text x="${dx+20}" y="${dy+40}" font-size="12" fill="#3e5866" font-family="system-ui">Mar Salgado</text>`;
+      return s; } },
+  crescente: { proj:(lat,lon)=>[(lon-29.6)*17.5+30,(38.3-lat)*21+70], places:{
+      ur:{n:'Ur', ll:[30.96,46.10]}, hara:{n:'Harã', ll:[36.87,39.03]}, siquem:{n:'Siquém', ll:[32.21,35.28]},
+      damasco:{n:'Damasco', ll:[33.51,36.29], minor:true}, babel:{n:'Babel', ll:[32.54,44.42], minor:true}, egito:{n:'Egito', ll:[30.2,31.2]}, neguebe:{n:'Sul (Neguebe)', ll:[31.0,34.85], minor:true},
+      mesop:{n:'Mesopotâmia', ll:[34.2,42.6], region:true}, canaa:{n:'Canaã', ll:[31.6,35.4], region:true, dy:40}},
+    draw(P){ let s=''; const L = pts => pts.map((p,i)=>{ const [x,y]=P(...p); return (i?'L':'M')+x.toFixed(0)+' '+y.toFixed(0); }).join('');
+      const coast=[[36.6,29.6],[36.2,32.0],[36.1,33.5],[36.6,34.8],[36.8,36.1],[35.5,35.8],[34.0,35.6],[33.0,35.1],[32.0,34.75],[31.3,34.25],[31.1,33.5],[31.4,32.0],[31.3,30.5],[31.0,29.6]];
+      s += `<path d="${L(coast)}Z" fill="#9DB7C4"/>`;
+      s += `<path d="${L([[29.9,32.55],[29.0,32.7],[28.0,33.4]])}" stroke="#9DB7C4" stroke-width="7" fill="none"/>`;
+      s += `<path d="${L([[30.1,48.2],[30.0,49.2],[29.2,50.4],[28.0,51.2],[27.0,50.0],[28.0,48.7],[29.3,47.95]])}Z" fill="#9DB7C4"/>`;
+      s += `<path d="${L([[37.6,38.4],[36.6,38.3],[35.9,39.0],[35.0,40.4],[34.4,40.9],[33.4,43.3],[32.6,44.0],[31.6,45.2],[30.96,46.0],[30.6,47.4]])}" stroke="#6f9db0" stroke-width="3.5" fill="none"/>`;
+      s += `<path d="${L([[37.4,42.4],[36.3,43.1],[35.0,43.5],[33.3,44.4],[32.5,45.8],[31.3,47.2],[30.8,47.5]])}" stroke="#6f9db0" stroke-width="3" fill="none"/>`;
+      s += `<path d="${L([[31.5,31.6],[30.6,31.2],[30.0,31.25],[29.0,31.1]])}" stroke="#6f9db0" stroke-width="3.5" fill="none"/>`;
+      const [ex,ey]=P(35.3,40.2), [tx,ty]=P(34.0,44.9), [nx,ny]=P(29.6,31.4);
+      s += `<text x="${ex}" y="${ey}" font-size="10" fill="#3e5866" font-family="system-ui" transform="rotate(32 ${ex} ${ey})">Eufrates</text><text x="${tx}" y="${ty}" font-size="10" fill="#3e5866" font-family="system-ui" transform="rotate(55 ${tx} ${ty})">Tigre</text><text x="${nx+6}" y="${ny+12}" font-size="10" fill="#3e5866" font-family="system-ui">Nilo</text>`;
+      const [mx,my]=P(34.6,30.6); s += `<text x="${mx}" y="${my}" font-size="11" fill="#3e5866" font-family="system-ui">Mar Grande</text>`;
+      return s; } }
+};
+function mapSVG(key, o){
+  const M = MAPS[key], P = M.proj;
+  let s = `<svg class="full" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"><rect width="400" height="700" fill="#E6D3A6"/>` + M.draw(P);
+  const pt = k => P(...M.places[k].ll);
+  if(o.route && o.route.length > 1) s += `<path d="${o.route.map((k,i)=>(i?'L':'M')+pt(k).map(v=>v.toFixed(0)).join(' ')).join('')}" stroke="#9E3324" stroke-width="4" stroke-dasharray="8 6" fill="none"/>`;
+  for(const k in M.places){
+    const p = M.places[k], [x,y] = pt(k);
+    if(p.region){ s += `<text x="${x}" y="${y+(p.dy||0)}" font-size="14" font-style="italic" fill="#6e5537" font-family="Georgia,serif" text-anchor="middle">${p.n}</text>`; continue; }
+    if(p.minor){ s += `<g pointer-events="none"><circle cx="${x}" cy="${y}" r="4" fill="#6e5537"/><text x="${x+8}" y="${y+4}" font-size="11" fill="#6e5537" font-family="system-ui">${p.n}</text></g>`; continue; }
+    const here = o.at === k, w = p.n.length*8.6+14, left = p.side === 'l' || x + 12 + w > 392;
+    s += `<g class="place-pt" data-p="${k}"><circle cx="${x}" cy="${y}" r="26" fill="transparent"/>${here?'':`<circle class="pr" cx="${x}" cy="${y}" r="14"${o.hint===k?' stroke-width="6"':''}/>`}<circle cx="${x}" cy="${y}" r="8" fill="${here?'#9E3324':'#2A1E17'}"/><rect x="${left?x-12-w:x+12}" y="${y-13}" width="${w}" height="24" rx="12" fill="#F6ECD3"/><text x="${left?x-12-w+7:x+19}" y="${y+4}" font-size="14" font-weight="700" fill="#2A1E17" font-family="system-ui">${p.n}</text></g>`;
+  }
+  s += `<path d="M350 640l10 -16l10 16" stroke="#2A1E17" stroke-width="2" fill="none"/><text x="360" y="656" font-size="12" text-anchor="middle" font-family="system-ui" fill="#2A1E17">N</text>`;
+  return s + `</svg>`;
+}
+function titleArt(){
+  let s = `<linearGradient id="tsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1830"/><stop offset=".5" stop-color="#5a3a4a"/><stop offset="1" stop-color="#c47a4a"/></linearGradient><rect width="400" height="700" fill="url(#tsk)"/>`;
+  const r = rng(15); for(let i=0;i<140;i++) s += `<circle cx="${(r()*400).toFixed(0)}" cy="${(r()*300).toFixed(0)}" r="${(r()*1.4+.4).toFixed(1)}" fill="#fff" opacity="${(.3+r()*.7).toFixed(2)}"/>`;
+  s += `<path d="M0 330Q100 300 200 322T400 306V700H0Z" fill="#5a3a26"/><path d="M0 380Q120 352 240 372T400 366V700H0Z" fill="#3a2618"/>`;
+  s += `<path d="M120 380L150 330L230 324L262 380Z" fill="#1d140e"/><path d="M178 380L186 346L204 346L210 380Z" fill="#0c0806"/>`;
+  s += `<g transform="translate(90 380)"><path d="M-14 0C-16 -30 -14 -54 -10 -62Q0 -68 10 -62C14 -54 16 -30 14 0Z" fill="#1d140e"/><circle cx="0" cy="-72" r="8" fill="#1d140e"/><path d="M8 -50L22 -86" stroke="#1d140e" stroke-width="5" stroke-linecap="round"/></g>`;
+  return s;
+}
+return { DEFS, BG, person, mapSVG, MAPS, titleArt, rng };
+})();
