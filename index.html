@@ -6,6 +6,8 @@
 <meta name="theme-color" content="#2a1e15">
 <title>Da saída de Ur a Belém — jogo bíblico em família</title>
 <link rel="stylesheet" href="css/estilo.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone.svg">
 </head>
 <body>
 <div id="app">
@@ -15,9 +17,10 @@
     <div class="inner">
       <h1 class="serif">Da saída de Ur<br>a Belém</h1>
       <p class="sub serif">A história da redenção, passagem por passagem</p>
-      <p class="note">Texto na Almeida Revista e Corrigida, com a referência de cada versículo. Histórica e teologia separadas do texto bíblico, sempre com a fonte.</p>
+      <p class="note">Texto na Almeida Revista e Corrigida, com a referência de cada versículo. História e teologia separadas do texto bíblico, sempre com a fonte.</p>
       <button class="btn" id="bContinue" hidden>Continuar</button>
       <button class="btn" id="bNew">Começar</button>
+      <button class="btn ghost" id="bModo" style="color:var(--la2);min-height:40px;padding:6px 16px;font-size:15px">Modo: Estudo</button>
       <div class="row" style="justify-content:center;margin:0"><button class="btn ghost" id="bHow" style="color:var(--la2)">Como jogar</button><button class="btn ghost" id="bOpts" style="color:var(--la2)">Opções</button></div>
     </div>
   </section>
@@ -26,7 +29,7 @@
     <div class="wrap">
       <h2 class="serif">Capítulos</h2>
       <div id="eras"></div>
-      <div class="row"><button class="btn ghost" id="bMenuBack" style="color:var(--la2)">Tela inicial</button></div>
+      <div class="row"><button class="btn" id="bVers">Meus versículos</button><button class="btn ghost" id="bMenuBack" style="color:var(--la2)">Tela inicial</button></div>
     </div>
   </section>
 
@@ -64,6 +67,7 @@
         <h3>Registros e teologia <span id="regEnd"></span></h3>
         <div class="reglist" id="regList"></div>
       </div>
+      <div id="endExtra" style="display:flex;flex-direction:column;gap:14px"></div>
       <p class="read" id="endRead"></p>
       <div class="row"><button class="btn" id="bNextCap" hidden></button><button class="btn ghost" id="bAgain" style="color:var(--la2)">Jogar de novo</button><button class="btn ghost" id="bToMenu" style="color:var(--la2)">Capítulos</button></div>
     </div>
@@ -75,6 +79,8 @@
 <script src="js/audio.js"></script>
 <script src="js/dados/eras.js"></script>
 <script src="js/dados/abraao.js"></script>
+<script src="js/dados/abraao2.js"></script>
+<script src="js/dados/jose.js"></script>
 <script src="js/motor.js"></script>
 </body>
 </html>

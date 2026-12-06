@@ -107,7 +107,9 @@ const BG = {
   estrada(f){ let s = sky('#EFE0BC','#E4C996','#D6AE72') + hills('#C8A46C','#B8925A','#AE8A55');
     s += `<path d="M-10 420Q200 392 410 410" stroke="#d9c08c" stroke-width="26" fill="none" opacity=".75"/><path d="M0 352Q200 340 400 350" stroke="#7FA6B4" stroke-width="10" fill="none" opacity=".85"/>`;
     s += donkey(300,414,.9) + flock(40,410,3,.5);
-    s += person({x:120,y:426,kind:'old',robe:'url(#laD)'}) + person({x:170,y:428,robe:'url(#laA)'}) + person({x:208,y:426,kind:'woman',robe:'url(#laE)'}) + person({x:246,y:430,s:.92,robe:'url(#laC)'});
+    if(f.familia !== false) s += person({x:120,y:426,kind:'old',robe:'url(#laD)'}) + person({x:170,y:428,robe:'url(#laA)'}) + person({x:208,y:426,kind:'woman',robe:'url(#laE)'}) + person({x:246,y:430,s:.92,robe:'url(#laC)'});
+    if(f.partida) s += person({x:150,y:428,robe:'url(#laA)'}) + person({x:192,y:426,kind:'woman',robe:'url(#laE)'}) + person({x:236,y:430,s:.92,robe:'url(#laC)'});
+    if(f.melq) s += person({x:140,y:428,robe:'url(#laA)'}) + person({x:250,y:426,kind:'old',robe:'url(#laE)',flip:true});
     return s; },
   hara(f){ let s = sky('#E9D7AE','#DEC08C','#CFA56E');
     s += `<path d="M0 330Q200 320 400 330V392H0Z" fill="#C9A56E"/><path d="M0 352Q200 342 400 352" stroke="#7FA6B4" stroke-width="12" fill="none"/>`;
@@ -151,11 +153,11 @@ const BG = {
     s += `<text x="300" y="278" font-size="12" fill="#2f3a1e" font-family="Georgia,serif" text-anchor="middle">campina do Jordão</text>`;
     if(f.gloria) s += gloria();
     if(f.lo !== false) s += person({x:250,y:430,robe:'url(#laC)',flip:true});
-    s += person({x:140,y:432,robe:'url(#laA)'});
+    if(f.abrao !== false) s += person({x:140,y:432,robe:'url(#laA)'});
     return s; },
   manre(f){ let s = sky('#E9D3A6','#E2BE86','#D6A86A') + hills('#B98E5A','#A07A48','#AE8C58') + oak(90,350,.9) + oak(330,346,.8) + tent(220,376,.9);
     if(f.altar) s += altar(70,420,1);
-    return s + person({x:170,y:430,robe:'url(#laA)'}) + person({x:210,y:428,kind:'woman',robe:'url(#laE)'}); },
+    return s + person({x:170,y:430,robe:'url(#laA)'}) + (f.sarai !== false ? person({x:210,y:428,kind:'woman',robe:'url(#laE)'}) : ''); },
   ceu(f){ let s = sky('#0f1428','#1d2747','#3a3a4a'); const r = rng(4); for(let i=0;i<120;i++) s += `<circle cx="${(r()*400).toFixed(0)}" cy="${(r()*330).toFixed(0)}" r="${(r()*1.4+.4).toFixed(1)}" fill="#fff" opacity="${(.4+r()*.6).toFixed(2)}"/>`;
     return s + `<path d="M0 370Q200 340 400 370V700H0Z" fill="#2a2218"/>` + `<g transform="translate(200 420)"><path d="M-14 0C-16 -30 -14 -54 -10 -62Q0 -68 10 -62C14 -54 16 -30 14 0Z" fill="#14100c"/><circle cx="0" cy="-72" r="8" fill="#14100c"/></g>`; }
 };
@@ -164,7 +166,7 @@ const BG = {
 const MAPS = {
   canaa: { proj:(lat,lon)=>[(lon-34.3)*200,(33.0-lat)*230+60], places:{
       hebrom:{n:'Hebrom', ll:[31.53,35.10]}, siquem:{n:'Siquém', ll:[32.21,35.28]}, dota:{n:'Dotã', ll:[32.42,35.24]},
-      betel:{n:'Betel', ll:[31.93,35.22], side:'l'}, ai:{n:'Ai', ll:[31.92,35.26], minor:true}, jerusalem:{n:'Salém (Jerusalém)', ll:[31.78,35.23], minor:true},
+      betel:{n:'Betel', ll:[31.93,35.22], side:'l'}, ai:{n:'Ai', ll:[31.92,35.26], minor:true}, jerusalem:{n:'Salém', ll:[31.78,35.23]},
       neguebe:{n:'Sul (Neguebe)', ll:[31.0,34.85]}, gileade:{n:'Gileade', ll:[32.30,35.78], region:true}, campina:{n:'Jordão', ll:[31.9,35.48]}},
     draw(P){ let s=''; const coast=[[33.1,35.10],[32.83,35.0],[32.5,34.9],[32.05,34.74],[31.6,34.52],[31.25,34.27],[30.8,34.0]].map(p=>P(...p));
       s += `<path d="M0 0H${coast[0][0]} ${coast.map(p=>'L'+p[0].toFixed(0)+' '+p[1].toFixed(0)).join(' ')} L0 700Z" fill="#9DB7C4"/><text x="70" y="420" font-size="13" fill="#3e5866" font-family="system-ui" transform="rotate(-68 70 420)">Mar Grande (Mediterrâneo)</text>`;
@@ -175,7 +177,7 @@ const MAPS = {
   crescente: { proj:(lat,lon)=>[(lon-29.6)*17.5+30,(38.3-lat)*21+70], places:{
       ur:{n:'Ur', ll:[30.96,46.10]}, hara:{n:'Harã', ll:[36.87,39.03]}, siquem:{n:'Siquém', ll:[32.21,35.28]},
       damasco:{n:'Damasco', ll:[33.51,36.29], minor:true}, babel:{n:'Babel', ll:[32.54,44.42], minor:true}, egito:{n:'Egito', ll:[30.2,31.2]}, neguebe:{n:'Sul (Neguebe)', ll:[31.0,34.85], minor:true},
-      mesop:{n:'Mesopotâmia', ll:[34.2,42.6], region:true}, canaa:{n:'Canaã', ll:[31.6,35.4], region:true, dy:40}},
+      mesop:{n:'Mesopotâmia', ll:[37.7,41.6], region:true}, canaa:{n:'Canaã', ll:[31.6,35.4], region:true, dy:40}},
     draw(P){ let s=''; const L = pts => pts.map((p,i)=>{ const [x,y]=P(...p); return (i?'L':'M')+x.toFixed(0)+' '+y.toFixed(0); }).join('');
       const coast=[[36.6,29.6],[36.2,32.0],[36.1,33.5],[36.6,34.8],[36.8,36.1],[35.5,35.8],[34.0,35.6],[33.0,35.1],[32.0,34.75],[31.3,34.25],[31.1,33.5],[31.4,32.0],[31.3,30.5],[31.0,29.6]];
       s += `<path d="${L(coast)}Z" fill="#9DB7C4"/>`;

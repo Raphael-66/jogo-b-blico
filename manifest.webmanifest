@@ -1,0 +1,11 @@
+{
+  "name": "Da saída de Ur a Belém",
+  "short_name": "Ur a Belém",
+  "description": "A história do povo de Deus segundo a Escritura, para jogar em família.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#2a1e15",
+  "theme_color": "#2a1e15",
+  "icons": [{"src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}

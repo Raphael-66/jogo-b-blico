@@ -7,7 +7,7 @@
 "use strict";
 const $ = s => document.querySelector(s);
 const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2;
-const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false};
+const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo'};
 const S = {v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
 const ERAS = window.ERAS || [];
@@ -15,7 +15,12 @@ const capById = id => CAPS.find(c => c.id === id);
 let CAP = null, SC = null, Q = [], bi = 0, flags = {}, mode = 'idle', typing = null, typingFull = '', gameState = null;
 
 const WHO = {'O Senhor':'#9A6B00','José':'#9E3324','Jacó':'#6B4E2E','Israel':'#6B4E2E','Os irmãos':'#5A4A3A','Rúben':'#3F6E9E','Judá':'#8A5A2B','Um homem':'#5E6B3A',
-  'Abrão':'#7A3B20','Sarai':'#3F6E9E','Ló':'#5E7A3E','Faraó':'#8A6A2A','Estêvão':'#4A4A6A'};
+  'Abrão':'#7A3B20','Sarai':'#3F6E9E','Ló':'#5E7A3E','Faraó':'#8A6A2A','Estêvão':'#4A4A6A',
+  'Melquisedeque':'#6A3F8A','O rei de Sodoma':'#5A4A3A'};
+const kid = () => S.opts.modo === 'crianca';
+const tipN = () => kid() ? 1 : 2;
+const noteOn = k => { const n = CAP && CAP.notes[k]; return !!n && !(kid() && n.estudo); };
+const visNotes = () => Object.keys(CAP.notes).filter(noteOn);
 const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 
 /* ---------- salvamento ---------- */
@@ -42,11 +47,12 @@ function openMenu(){
   for(const era of ERAS){
     const caps = CAPS.filter(c => c.era === era.id);
     h += `<section class="era"><div class="era-h"><h3 class="serif">${esc(era.t)}</h3><span class="refv">${esc(era.ref)}</span></div>${era.intro ? `<p class="era-p">${esc(era.intro)}</p>` : ''}`;
-    caps.forEach(c => {
-      const done = !!S.done[c.id];
-      h += `<button class="capcard${done?' done':''}" data-cap="${c.id}"><span class="num">${done?'✓':c.num}</span><span><b>${esc(c.title)}</b><small>${esc(c.ref)}</small></span></button>`;
+    const lista = [...caps.map(c => ({n:c.num, c})), ...(era.planned||[]).map(p => ({n:p[2] || 999, p}))].sort((x, y) => x.n - y.n);
+    lista.forEach(({c, p}) => {
+      if(c){ const done = !!S.done[c.id];
+        h += `<button class="capcard${done?' done':''}" data-cap="${c.id}"><span class="num">${done?'✓':c.num}</span><span><b>${esc(c.title)}</b><small>${esc(c.ref)}</small></span></button>`; }
+      else h += `<div class="capcard soon"><span class="num">${p[2] || '·'}</span><span><b>${esc(p[0])}</b><small>${esc(p[1])} · em produção</small></span></div>`;
     });
-    (era.planned||[]).forEach(p => h += `<div class="capcard soon"><span class="num">·</span><span><b>${esc(p[0])}</b><small>${esc(p[1])} · em produção</small></span></div>`);
     h += `</section>`;
   }
   cont.innerHTML = h;
@@ -63,7 +69,7 @@ function goScene(i){
   $('#place b').textContent = SC.place; $('#place span').textContent = SC.ref;
   updChip(); render(); runBeat();
 }
-function hotsNow(){ return [...(SC.hot||[]), ...(SC.extraHot||[])].filter(h => !h.when || flags[h.when]); }
+function hotsNow(){ return [...(SC.hot||[]), ...(SC.extraHot||[])].filter(h => (!h.when || flags[h.when]) && noteOn(h.n)); }
 function hotspot(h){
   const note = CAP.notes[h.n], teo = note && note.tipo === 'teo', done = notesOf(CAP.id).includes(h.n);
   const w = h.label.length*8 + 20;
@@ -74,7 +80,7 @@ function render(){
   if(mode === 'explore') hotsNow().forEach(h => s += hotspot(h));
   $('#bg').innerHTML = s;
 }
-function updChip(){ $('#regN').textContent = CAP ? notesOf(CAP.id).length : 0; }
+function updChip(){ $('#regN').textContent = CAP ? notesOf(CAP.id).filter(noteOn).length : 0; }
 
 function runBeat(){
   stopType(); $('#extra').innerHTML = ''; $('#next').style.display = 'none';
@@ -83,8 +89,8 @@ function runBeat(){
   if(b.hotAdd) SC.extraHot.push(...b.hotAdd);
   if(b.game){ render(); return startGame(b); }
   if(b.end) return endChapter();
-  if(b.explore){ mode = 'explore'; render(); return showExplore(b); }
-  mode = 'say'; render(); say(b.who||'', b.nar||b.t, !b.who, b.ref);
+  if(b.explore){ if(!hotsNow().length) return advance(); mode = 'explore'; render(); return showExplore(b); }
+  mode = 'say'; render(); say(b.who||'', (kid() && b.kid) ? b.kid : (b.nar||b.t), !b.who, b.ref);
 }
 function advance(){ bi++; runBeat(); }
 function nextScene(){ if(S.scene + 1 < CAP.scenes.length) goScene(S.scene + 1); else endChapter(); }
@@ -114,12 +120,13 @@ function addNote(k){ const m = notesOf(CAP.id); if(!m.includes(k)){ m.push(k); u
 function tapHot(k){ const isNew = addNote(k); sfx(isNew ? 'mem' : 'tap'); openNote(k, isNew); render(); showExplore(Q[bi]); }
 function noteHTML(m, isNew){
   const teo = m.tipo === 'teo';
-  return `<div class="kick ${teo?'kteo':''}">${isNew?'Novo · ':''}${teo?'Teologia':'Registro histórico'}</div><h2 class="serif">${esc(m.t)}</h2>${m.p.map(x=>`<p>${esc(x)}</p>`).join('')}<div class="src">${esc(m.src)}</div>`;
+  const ps = kid() ? [m.kid || m.p[0]] : m.p;
+  return `<div class="kick ${teo?'kteo':''}">${isNew?'Novo · ':''}${teo?'Teologia':(m.estudo?'Pergunta de estudo':'Registro histórico')}</div><h2 class="serif">${esc(m.t)}</h2>${ps.map(x=>`<p>${esc(x)}</p>`).join('')}<div class="src">${esc(m.src)}</div>`;
 }
-function openNote(k, isNew){ const m = CAP.notes[k]; openModal(noteHTML(m, isNew) + `<div class="row"><button class="btn" data-close>Fechar</button></div>`); speak(m.t + '. ' + m.p.join(' ')); }
+function openNote(k, isNew){ const m = CAP.notes[k]; openModal(noteHTML(m, isNew) + `<div class="row"><button class="btn" data-close>Fechar</button></div>`); speak(m.t + '. ' + (kid() ? (m.kid || m.p[0]) : m.p.join(' '))); }
 function openNoteList(){
-  const ks = Object.keys(CAP.notes), mine = notesOf(CAP.id);
-  openModal(`<div class="kick">${mine.length} de ${ks.length}</div><h2 class="serif">Registros e teologia</h2>${ks.map(k => mine.includes(k) ? `<p><b>${CAP.notes[k].tipo==='teo'?'Teologia':'História'} · ${esc(CAP.notes[k].t)}.</b> ${esc(CAP.notes[k].p.join(' '))}<br><span class="hint">${esc(CAP.notes[k].src)}</span></p>` : `<p class="hint">Ainda não encontrado.</p>`).join('')}<div class="row"><button class="btn" data-close>Fechar</button></div>`);
+  const ks = visNotes(), mine = notesOf(CAP.id);
+  openModal(`<div class="kick">${mine.length} de ${ks.length}</div><h2 class="serif">Registros e teologia</h2>${ks.map(k => mine.includes(k) ? `<p><b>${CAP.notes[k].tipo==='teo'?'Teologia':'História'} · ${esc(CAP.notes[k].t)}.</b> ${esc(kid() ? (CAP.notes[k].kid || CAP.notes[k].p[0]) : CAP.notes[k].p.join(' '))}<br><span class="hint">${esc(CAP.notes[k].src)}</span></p>` : `<p class="hint">Ainda não encontrado.</p>`).join('')}<div class="row"><button class="btn" data-close>Fechar</button></div>`);
 }
 $('#scene').addEventListener('click', e => {
   if(e.target.closest('#topbar') || e.target.closest('button')) return;
@@ -133,12 +140,13 @@ $('#regChip').onclick = e => { e.stopPropagation(); if(CAP) openNoteList(); };
    MINIJOGOS — cada um reproduz o que o versículo descreve
    ========================================================= */
 const G = $('#game');
+const later = (f, ms) => { const g = gameState; setTimeout(() => { if(gameState && gameState === g) f(); }, ms); };
 function startGame(b){ mode = 'game'; gameState = {kind:b.game, err:0, n:0, b}; $('#who').textContent = ''; $('#txt').className = 'nar'; G.classList.add('on'); GAMES[b.game](b); }
 function endGame(){ G.classList.remove('on'); G.innerHTML = ''; gameState = null; mode = 'say'; advance(); }
 function setTxt(t, ref){ $('#txt').innerHTML = esc(t) + (ref ? ` <span class="refv">${esc(ref)}</span>` : ''); speak(t); }
 const svgOpen = `<svg class="full" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice">`;
 function doneBtn(label='Continuar'){ $('#extra').innerHTML = `<div class="row"><button class="btn dark" id="bOn">${label}</button></div>`; $('#bOn').onclick = e => { e.stopPropagation(); endGame(); }; }
-function helpLine(){ if(gameState.err >= 2 && gameState.tip) $('#extra').innerHTML = `<div class="hint">Dica: ${esc(gameState.tip)}</div>`; }
+function helpLine(){ if(gameState.err >= tipN() && gameState.tip) $('#extra').innerHTML = `<div class="hint">Dica: ${esc(gameState.tip)}</div>`; }
 
 const GAMES = {
   /* Gn 37:7 */
@@ -171,7 +179,7 @@ const GAMES = {
   map(b){
     gameState.tip = b.tip || '';
     const draw = () => {
-      G.innerHTML = ARTE.mapSVG(b.map, {at:b.at, route:b.route||[b.at], hint: gameState.err >= 2 ? b.to : null});
+      G.innerHTML = ARTE.mapSVG(b.map, {at:b.at, route:b.route||[b.at], hint: gameState.err >= tipN() ? b.to : null});
       G.querySelectorAll('.place-pt').forEach(el => el.addEventListener('click', e => { e.stopPropagation(); pick(el.dataset.p); }));
     };
     const pick = k => {
@@ -204,7 +212,7 @@ const GAMES = {
       $('#txt').innerHTML = esc(n.q) + ` <span class="refv">${esc(n.ref)}</span>`; speak(n.q);
       $('#extra').innerHTML = `<div class="chips">${n.ops.map(o=>`<button class="chipbtn" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div>` + (gameState.err>=2?`<div class="hint">Dica: ${esc(n.tip)}</div>`:'');
       $('#extra').querySelectorAll('.chipbtn').forEach(c => c.onclick = e => { e.stopPropagation();
-        if(c.dataset.o === n.ans){ sfx('choice'); gameState.n++; gameState.err = 0; ask(); } else { sfx('wrong'); gameState.err++; c.classList.add('shake'); setTimeout(ask, 380); } });
+        if(c.dataset.o === n.ans){ sfx('choice'); gameState.n++; gameState.err = 0; ask(); } else { sfx('wrong'); gameState.err++; c.classList.add('shake'); later(ask, 380); } });
     };
     ask();
   },
@@ -217,12 +225,81 @@ const GAMES = {
       $('#txt').innerHTML = `“${esc(it.t)}” <span class="refv">${esc(it.ref)}</span><br><span class="hint">${esc(b.prompt)}</span>`; speak(it.t);
       $('#extra').innerHTML = `<div class="chips">${b.cats.map(c=>`<button class="chipbtn" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div>` + (gameState.err>=2?`<div class="hint">Dica: ${esc(it.tip)}</div>`:'');
       $('#extra').querySelectorAll('.chipbtn').forEach(c => c.onclick = e => { e.stopPropagation();
-        if(c.dataset.c === it.c){ sfx('choice'); placed[it.c].push(it.t); gameState.n++; gameState.err = 0; ask(); } else { sfx('wrong'); gameState.err++; c.classList.add('shake'); setTimeout(ask, 380); } });
+        if(c.dataset.c === it.c){ sfx('choice'); placed[it.c].push(it.t); gameState.n++; gameState.err = 0; ask(); } else { sfx('wrong'); gameState.err++; c.classList.add('shake'); later(ask, 380); } });
     };
     const drawBoard = () => {
       G.innerHTML = `<div class="board">${b.cats.map(c=>`<div class="col"><h4>${esc(c)}</h4>${placed[c].map(t=>`<p>“${esc(t)}”</p>`).join('')}</div>`).join('')}</div>`;
     };
     ask();
+  },
+  /* "O que o texto diz?": ops[0] é a frase do versículo; as outras o texto não diz */
+  texto(b){
+    const R = ARTE.rng(b.q.length * 7 + 3), base = kid() ? b.ops.slice(0, 3) : b.ops.slice();
+    const ops = base.map((t, i) => ({t, ok: i === 0, k: R()})).sort((x, y) => x.k - y.k);
+    G.innerHTML = '';
+    const ask = () => {
+      $('#txt').innerHTML = `<b>${esc(b.q)}</b>`; $('#txt').className = '';
+      $('#extra').innerHTML = `<div class="opts">${ops.map((o, i) => `<button class="opbtn" data-i="${i}">${esc(o.t)}</button>`).join('')}</div>` + (gameState.err >= tipN() ? `<div class="hint">Dica: releia ${esc(b.ref)}. ${esc(b.tip || '')}</div>` : '');
+      $('#extra').querySelectorAll('.opbtn').forEach(c => c.onclick = e => { e.stopPropagation(); const o = ops[+c.dataset.i];
+        if(o.ok){ sfx('choice'); gameState.n = 1; $('#txt').innerHTML = `Isso mesmo: “${esc(o.t)}” <span class="refv">${esc(b.ref)}</span>`; speak(o.t); doneBtn(); }
+        else { sfx('wrong'); gameState.err++; c.classList.add('shake','no'); later(ask, 450); } });
+    };
+    speak(b.q); ask();
+  },
+  /* Quem disse? cada fala ligada a quem o texto diz que falou */
+  quem(b){
+    G.innerHTML = '';
+    const ask = () => {
+      if(gameState.n >= b.items.length){ setTxt(b.done || 'Você ligou cada fala a quem a disse.', b.ref); doneBtn(); return; }
+      const it = b.items[gameState.n];
+      $('#txt').className = ''; $('#txt').innerHTML = `<b>Quem disse?</b><br>“${esc(it.t)}” <span class="refv">${esc(it.ref)}</span>`;
+      $('#extra').innerHTML = `<div class="chips">${b.ops.map(o => `<button class="chipbtn" data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div>` + (gameState.err >= tipN() ? `<div class="hint">Dica: releia ${esc(it.ref)}.</div>` : '');
+      $('#extra').querySelectorAll('.chipbtn').forEach(c => c.onclick = e => { e.stopPropagation();
+        if(c.dataset.o === it.who){ sfx('choice'); gameState.n++; gameState.err = 0; ask(); } else { sfx('wrong'); gameState.err++; c.classList.add('shake'); later(ask, 400); } });
+    };
+    speak('Quem disse?'); ask();
+  },
+  /* versículo para guardar: tocar as palavras na ordem */
+  versiculo(b){
+    const words = b.v.split(' '), R = ARTE.rng(b.v.length);
+    let pos = kid() ? Math.floor(words.length / 3) : 0;
+    const pool = words.map((w, i) => ({w, i, k: R(), used: i < pos})).sort((x, y) => x.k - y.k);
+    G.innerHTML = '';
+    const draw = () => {
+      $('#txt').className = '';
+      if(pos >= words.length){ $('#txt').innerHTML = `<b>Versículo para guardar</b><div class="vline">${esc(b.v)}</div><span class="refv">${esc(b.ref)} (ARC)</span>`; speak(b.v); doneBtn(); return; }
+      $('#txt').innerHTML = `<b>Versículo para guardar</b> <span class="refv">${esc(b.ref)}</span><div class="vline">${words.slice(0, pos).map(esc).join(' ')}<span class="caret">▌</span></div>`;
+      $('#extra').innerHTML = `<div class="chips">${pool.map((o, j) => o.used ? '' : `<button class="chipbtn${gameState.err >= tipN() && o.w === words[pos] ? ' hintb' : ''}" data-j="${j}">${esc(o.w)}</button>`).join('')}</div>`;
+      $('#extra').querySelectorAll('.chipbtn').forEach(c => c.onclick = e => { e.stopPropagation(); const o = pool[+c.dataset.j];
+        if(o.w === words[pos]){ sfx('tap', null, .8); o.used = true; pos++; gameState.err = 0; draw(); }
+        else { sfx('wrong'); gameState.err++; c.classList.add('shake'); later(draw, 350); } });
+    };
+    draw();
+  },
+  /* separar o que o texto cita */
+  objetos(b){
+    const R = ARTE.rng(b.items.length * 13), items = b.items.map((o, i) => ({...o, i, k: R(), on: false})).sort((x, y) => x.k - y.k);
+    G.innerHTML = '';
+    const draw = msg => {
+      $('#txt').className = ''; $('#txt').innerHTML = `<b>${esc(b.prompt)}</b> <span class="refv">${esc(b.ref)}</span>` + (msg ? `<div class="hint">${esc(msg)}</div>` : '');
+      $('#extra').innerHTML = `<div class="chips">${items.map((o, j) => `<button class="chipbtn${o.on ? ' sel' : ''}" data-j="${j}" aria-pressed="${o.on}">${esc(o.t)}</button>`).join('')}</div><div class="row"><button class="btn" id="bChk">Pronto</button></div>`;
+      $('#extra').querySelectorAll('.chipbtn').forEach(c => c.onclick = e => { e.stopPropagation(); const o = items[+c.dataset.j]; o.on = !o.on; sfx('tap', null, .6); draw(); });
+      $('#bChk').onclick = e => { e.stopPropagation();
+        const falta = items.filter(o => o.ok && !o.on).length, sobra = items.filter(o => !o.ok && o.on).length;
+        if(!falta && !sobra){ sfx('choice'); gameState.n = 1; setTxt(b.done, b.ref); doneBtn(); return; }
+        sfx('wrong'); gameState.err++;
+        draw(gameState.err >= tipN() ? `Releia ${b.ref}: ${falta ? 'falta(m) ' + falta : ''}${falta && sobra ? ' e ' : ''}${sobra ? sobra + ' não está(ão) no texto' : ''}.` : 'Ainda não é o que o texto cita. Confira de novo.'); };
+    };
+    draw();
+  },
+  /* contar as estrelas (Gn 15:5): ninguém consegue */
+  estrelas(b){
+    const R = ARTE.rng(15); let s = svgOpen + `<rect width="400" height="700" fill="#0c1026"/>`;
+    for(let i = 0; i < 260; i++){ const x = R()*400, y = R()*520, r = R()*1.6 + .4; s += `<circle class="st" cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(r+5).toFixed(1)}" fill="transparent"/><circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(1)}" fill="#fff" opacity="${(.4+R()*.6).toFixed(2)}" pointer-events="none"/>`; }
+    G.innerHTML = s + `</svg>`; setTxt(b.prompt, b.ref);
+    G.querySelectorAll('.st').forEach(el => el.addEventListener('click', e => { e.stopPropagation(); if(el.dataset.d) return; el.dataset.d = 1; el.setAttribute('fill', '#F3DDA8'); gameState.n++; sfx('star', null, gameState.n % 12);
+      if(gameState.n < 12) $('#txt').textContent = `Estrelas contadas: ${gameState.n}… e ainda há centenas.`;
+      else if(gameState.n === 12){ setTxt(b.done, b.ref); doneBtn(); } }));
   },
   /* edificar o altar: tocar nas pedras */
   altar(b){
@@ -267,14 +344,21 @@ function endChapter(){
     const i = +b.dataset.e; if(b.classList.contains('ok')) return;
     if(i === tlN){ b.classList.add('ok'); b.classList.remove('hint'); b.querySelector('.n').textContent = ++tlN; sfx('choice');
       $('#tlMsg').textContent = tlN < ev.length ? `${tlN} de ${ev.length} em ordem.` : `Muito bem! Essa é a ordem de ${CAP.ref}.`;
+      if(tlN === ev.length) [...$('#tl').children].sort((a, b) => a.dataset.e - b.dataset.e).forEach(x => $('#tl').appendChild(x));
     } else { tlErr++; sfx('wrong'); b.classList.add('shake'); setTimeout(() => b.classList.remove('shake'), 400); if(tlErr >= 2){ const nx = $(`#tl [data-e="${tlN}"]`); if(nx) nx.classList.add('hint'); } }
   });
   $('#ntTitle').textContent = CAP.nt.t; $('#ntBody').innerHTML = CAP.nt.p.map(x => `<p>${esc(x[0])} <span class="refv">${esc(x[1])}</span></p>`).join('');
-  const ks = Object.keys(CAP.notes), mine = notesOf(CAP.id);
+  const ks = visNotes(), mine = notesOf(CAP.id);
   $('#regEnd').textContent = `· ${mine.length} de ${ks.length}`;
   $('#regList').innerHTML = ks.map(k => mine.includes(k) ? `<button data-r="${k}">${CAP.notes[k].tipo==='teo'?'Teologia':'História'} · ${esc(CAP.notes[k].t)}</button>` : `<div class="off">Ainda não encontrado</div>`).join('');
   $('#regList').querySelectorAll('[data-r]').forEach(b => b.onclick = () => openNote(b.dataset.r, false));
   $('#endRead').textContent = CAP.read;
+  const idx = CAPS.indexOf(CAP), proms = CAPS.slice(0, idx + 1).filter(c => c.promessa && (S.done[c.id] || c === CAP));
+  let h = '';
+  if(CAP.versiculo) h += `<div class="box"><h3>Versículo para guardar</h3><p class="serif vbig">${esc(CAP.versiculo.v)}</p><span class="refv">${esc(CAP.versiculo.ref)} (ARC)</span></div>`;
+  if(proms.length) h += `<div class="box"><h3>A linha da promessa</h3><ol class="prom">${proms.map(c => `<li class="${c === CAP ? 'now' : ''}">${esc(c.promessa.t)} <span class="refv">${esc(c.promessa.ref)}</span></li>`).join('')}<li class="fut">…até Belém, onde nasce o Salvador <span class="refv">Lc 2:11</span></li></ol></div>`;
+  if(CAP.conversa) h += `<div class="box"><h3>Para conversar em família</h3><ol class="conv">${CAP.conversa.map(q => `<li>${esc(q)}</li>`).join('')}</ol></div>`;
+  $('#endExtra').innerHTML = h;
   const nx = CAPS[CAPS.indexOf(CAP) + 1];
   $('#bNextCap').hidden = !nx; if(nx){ $('#bNextCap').textContent = `Próximo: ${nx.title}`; $('#bNextCap').onclick = () => goCap(nx.id, 0); }
 }
@@ -290,17 +374,19 @@ $('#modal').addEventListener('click', e => { if(e.target.id === 'modal' || e.tar
 function openOptions(inGame){
   const o = S.opts, tg = (k,v) => `<button class="toggle" data-t="${k}" aria-pressed="${v}" aria-label="${k}"></button>`;
   openModal(`<div class="kick">${inGame?'Pausa':'Opções'}</div><h2 class="serif">${inGame?'Menu':'Opções'}</h2>
+  <div class="opt"><span>Modo</span><span class="seg"><button class="segb" data-m="crianca" aria-pressed="${o.modo==='crianca'}">Criança</button><button class="segb" data-m="estudo" aria-pressed="${o.modo==='estudo'}">Estudo</button></span></div>
   <div class="opt"><label for="oTxt">Tamanho do texto</label><input id="oTxt" type="range" min="16" max="22" step="1" value="${o.txt}"></div>
   ${'speechSynthesis' in window ? `<div class="opt"><span>Narrar em voz alta</span>${tg('tts',o.tts)}</div>` : ''}
   <div class="opt"><label for="oMus">Música</label><input id="oMus" type="range" min="0" max="1" step=".1" value="${o.music}"></div>
   <div class="opt"><label for="oSfx">Efeitos</label><input id="oSfx" type="range" min="0" max="1" step=".1" value="${o.sfx}"></div>
   <div class="opt"><span>Reduzir movimento</span>${tg('calm',o.calm)}</div>
-  <p class="hint">Texto baseado na Almeida Revista e Corrigida (ARC). Linhas entre aspas e marcadas “ARC” são citação exata; as demais seguem a ARC de perto. Confira cada referência na sua Bíblia.</p>
+  <p class="hint">Versão 0.3.0. Texto baseado na Almeida Revista e Corrigida (ARC). Linhas entre aspas e marcadas “ARC” são citação exata; as demais seguem a ARC de perto. Confira cada referência na sua Bíblia.</p>
   <div class="row">${inGame?'<button class="btn" data-close>Voltar ao jogo</button><button class="btn ghost" id="oCaps">Capítulos</button>':'<button class="btn" data-close>Pronto</button>'}</div>`);
   $('#oTxt').oninput = e => { S.opts.txt = +e.target.value; applyOpts(); saveOpts(); };
   $('#oMus').oninput = e => { S.opts.music = +e.target.value; applyVol(); saveOpts(); };
   $('#oSfx').oninput = e => { S.opts.sfx = +e.target.value; applyVol(); saveOpts(); sfx('tap'); };
   $('#mcard').querySelectorAll('.toggle').forEach(t => t.onclick = () => { const k = t.dataset.t; S.opts[k] = !S.opts[k]; t.setAttribute('aria-pressed', S.opts[k]); if(k==='tts' && !S.opts.tts) try{speechSynthesis.cancel()}catch(e){} applyOpts(); saveOpts(); });
+  $('#mcard').querySelectorAll('.segb').forEach(b => b.onclick = () => { S.opts.modo = b.dataset.m; $('#mcard').querySelectorAll('.segb').forEach(x => x.setAttribute('aria-pressed', x === b)); saveOpts(); refreshTitle(); if(CAP && mode !== 'idle') { updChip(); render(); } });
   const oc = $('#oCaps'); if(oc) oc.onclick = () => { closeModal(); openMenu(); };
 }
 function applyOpts(){
@@ -310,12 +396,13 @@ function applyOpts(){
 }
 function openHow(){
   openModal(`<div class="kick">Como jogar</div><h2 class="serif">Da saída de Ur a Belém</h2>
-  <p><b>Para que serve:</b> percorrer a história da redenção do jeito que a Bíblia conta, de Abraão até o nascimento de Cristo, aprendendo a história e a teologia de cada passagem. No fim de cada capítulo, abram a Bíblia juntos.</p>
-  <p><b>Ler:</b> toque na tela para passar cada fala. A referência aparece no fim de cada linha.</p>
-  <p><b>Pontos claros</b> na cena são <b>registros históricos</b>. <b>Pontos azuis</b> são <b>notas de teologia</b>: mostram como o próprio Novo Testamento lê a passagem e como ela aponta para Cristo. O botão no canto de cima guarda tudo.</p>
-  <p><b>Minijogos:</b> fazem o que o texto descreve: seguir o caminho no mapa, montar a árvore da família, edificar o altar. Não há derrota.</p>
-  <p><b>No fim:</b> coloque os fatos em ordem e leia a passagem na Bíblia.</p>
-  <p class="hint">Dica: um adulto lê em voz alta, ou ligue “Narrar em voz alta” nas Opções.</p>
+  <p><b>Para que serve:</b> percorrer a história do povo de Deus como a Escritura a conta, de Abraão até o nascimento de Cristo. A Bíblia é a medida: cada fala e narração traz o seu versículo.</p>
+  <p><b>Ler:</b> toque na tela para passar cada fala.</p>
+  <p><b>Decidir:</b> o jogo pergunta sobre o próprio texto: o que o versículo diz, quem disse cada fala, para onde a família foi no mapa, o que o texto cita. Errar não tem castigo: o jogo devolve o versículo para você conferir.</p>
+  <p><b>Pontos claros</b> na cena são registros históricos. <b>Pontos azuis</b> são notas de teologia: como o próprio Novo Testamento lê a passagem.</p>
+  <p><b>No fim de cada capítulo:</b> ponha os fatos em ordem, monte o versículo para guardar, veja a linha da promessa crescer até Belém e conversem em família com as três perguntas.</p>
+  <p><b>Modos:</b> Criança (frases mais curtas, menos opções, dica mais cedo) e Estudo (notas completas e perguntas de estudo). Troque na tela inicial ou nas Opções.</p>
+  <p class="hint">Funciona sem internet depois da primeira visita. Pode ser instalado na tela do celular.</p>
   <div class="row"><button class="btn" data-close>Entendi</button></div>`);
 }
 $('#bMenu').onclick = e => { e.stopPropagation(); openOptions(true); };
@@ -324,8 +411,14 @@ $('#bHow').onclick = () => openHow();
 $('#bNew').onclick = () => { initAudio(); openMenu(); };
 $('#bContinue').onclick = () => { initAudio(); if(S.cap && capById(S.cap) && !S.done[S.cap]) goCap(S.cap, S.scene); else openMenu(); };
 $('#bMenuBack').onclick = () => toTitle();
+$('#bModo').onclick = () => { S.opts.modo = kid() ? 'estudo' : 'crianca'; saveOpts(); refreshTitle(); sfx('tap'); };
+$('#bVers').onclick = () => {
+  const vs = CAPS.filter(c => S.done[c.id] && c.versiculo);
+  openModal(`<div class="kick">${vs.length} guardados</div><h2 class="serif">Meus versículos</h2>${vs.length ? vs.map(c => `<p><b>${esc(c.versiculo.v)}</b><br><span class="hint">${esc(c.versiculo.ref)} (ARC) · ${esc(c.title)}</span></p>`).join('') : '<p class="hint">Termine um capítulo para guardar o primeiro versículo.</p>'}<div class="row"><button class="btn" data-close>Fechar</button></div>`);
+};
 function toTitle(){ stopType(); try{speechSynthesis.cancel()}catch(e){} setCue('titulo'); show('title'); refreshTitle(); }
 function refreshTitle(){
+  $('#bModo').textContent = 'Modo: ' + (kid() ? 'Criança' : 'Estudo');
   let has = false; try{ const d = JSON.parse(localStorage.getItem(SAVE_KEY)||'null'); has = !!(d && d.started && d.cap); }catch(e){}
   $('#bContinue').hidden = !has; $('#bNew').textContent = has ? 'Capítulos' : 'Começar';
   $('#bNew').className = has ? 'btn ghost' : 'btn'; $('#bNew').style.color = has ? 'var(--la2)' : '';
@@ -341,4 +434,7 @@ function speak(text){
 
 /* ---------- início ---------- */
 load(); applyOpts(); $('#titleArt').innerHTML = ARTE.titleArt(); refreshTitle(); cueName = 'titulo';
-window.__T = { S, CAPS, get CAP(){return CAP}, get mode(){return mode}, get bi(){return bi}, get flags(){return flags}, get game(){return gameState}, goCap, openMenu };
+function decisoes(c){ let n = 0; for(const sc of c.scenes) for(const b of sc.beats){ const g = b.game; if(!g) continue;
+  if(['texto','versiculo','objetos','map'].includes(g)) n++; else if(g === 'quem' || g === 'classificar') n += b.items.length; else if(g === 'arvore') n += b.nodes.filter(x => !x.fixed).length; } return n; }
+if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+window.__T = { S, CAPS, decisoes, get CAP(){return CAP}, get mode(){return mode}, get bi(){return bi}, get flags(){return flags}, get game(){return gameState}, goCap, openMenu };

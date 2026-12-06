@@ -112,3 +112,19 @@ svg.full{position:absolute;inset:0;width:100%;height:100%;display:block}
 .board h4{margin:0 0 6px;font-size:14px;color:#F3DDA8}
 .board p{margin:0 0 6px}
 .read{font-size:15px;color:#d9c49a}
+.opts{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.opbtn{text-align:left;min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid #6e5537;background:#fff8e6;color:var(--noz);font:500 16px system-ui,sans-serif;cursor:pointer;line-height:1.35}
+.opbtn.no{opacity:.5;text-decoration:line-through}
+.chipbtn.sel{background:#5E7A3E;color:#fff;border-color:#5E7A3E}
+.chipbtn.hintb{border-color:#9E3324;box-shadow:0 0 0 3px #9E332455}
+.vline{font-family:"Palatino Linotype",Palatino,Georgia,serif;font-size:1.05em;margin:6px 0;min-height:1.4em}
+.caret{color:#9E3324;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.calm .caret{animation:none}
+.vbig{font-size:19px;color:#F3DDA8;margin:0 0 4px}
+.prom,.conv{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.4}
+.prom li.now{color:#F3DDA8;font-weight:600}
+.prom li.fut{color:#9c8b70;font-style:italic}
+.seg{display:inline-flex;border:1.5px solid #6e5537;border-radius:20px;overflow:hidden}
+.segb{border:none;background:transparent;padding:8px 14px;font:600 14px system-ui,sans-serif;cursor:pointer;color:var(--noz);min-height:40px}
+.segb[aria-pressed=true]{background:#5E7A3E;color:#fff}
