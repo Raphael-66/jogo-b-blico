@@ -1,5 +1,15 @@
 # Histórico de versões
 
+## 0.4.0 — 06/12/2026 (madrugada)
+- Sete capítulos novos, de Gn 16 a Gn 27: Agar (Gn 16), Novos nomes e o sinal da aliança (Gn 17), Os visitantes e Sodoma (Gn 18–19), Isaque nasce (Gn 20–21), O monte Moriá (Gn 22), Macpela e Rebeca (Gn 23:1 – 25:11), Esaú e Jacó (Gn 25:19 – 27:45). Agora são 14 capítulos.
+- Modo Criança de verdade: todas as falas longas e todas as notas têm versão curta e fiel (antes eram só 3 de 112 falas).
+- Quem fala aparece destacado na cena, com o nome sobre a cabeça.
+- Mecânica nova "Achar na cena" (o poço de Agar, Gn 21:19; o carneiro, Gn 22:13).
+- Cenários novos: fonte no deserto, Sodoma (com o fogo), o monte Moriá, tendas e campo com as pessoas que cada cena pede.
+- Deus e o Anjo do Senhor nunca são desenhados; os três visitantes de Gn 18 também não.
+- Gn 19:30-38 fica só no modo Estudo, como nota, sem cena.
+- Testes novos: toda fala longa e toda nota precisam de versão infantil; nenhuma nota pode ficar inalcançável.
+
 ## 0.3.0 — 06/12/2026
 - José (Gênesis 37) de volta ao menu, no novo formato, com duas notas de teologia (Gn 50:20; At 7:9-10).
 - Dois capítulos novos: a guerra dos reis e Melquisedeque (Gn 14) e a aliança entre as metades (Gn 15).

@@ -7,7 +7,7 @@ out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
 shots = (sys.argv[3] != '0') if len(sys.argv) > 3 else True
 html = (root / 'index.html').as_uri()
 errors = []
-FALANTES = ['Deus','O Anjo do Senhor','O Anjo de Deus','Agar','Abraão','Sara','Isaque','Os anjos','O Senhor','Abrão','Sarai','Ló','Faraó','José','Jacó','Israel','Os irmãos','Rúben','Judá','Um homem','Melquisedeque','O rei de Sodoma']
+FALANTES = ['Rebeca','Esaú','O servo','Labão e Betuel','Deus','O Anjo do Senhor','O Anjo de Deus','Agar','Abraão','Sara','Isaque','Os anjos','O Senhor','Abrão','Sarai','Ló','Faraó','José','Jacó','Israel','Os irmãos','Rúben','Judá','Um homem','Melquisedeque','O rei de Sodoma']
 
 AUDIT = """(ok) => { const bad=[]; const okS=new Set(ok); const refRe=/^(\\d?[A-ZÊa-zçãõé]+) \\d+:\\d+/;
   for(const c of __T.CAPS){ for(const sc of c.scenes){ for(const b of sc.beats){
@@ -50,6 +50,10 @@ def play_game(pg, cid):
         pg.wait_for_timeout(1400); return
     elif g == 'estrelas':
         pg.eval_on_selector_all('.st', 'els => els.slice(0, 12).forEach(e => e.dispatchEvent(new MouseEvent("click", {bubbles: true})))')
+    elif g == 'achar':
+        pg.mouse.click(30, 120); pg.wait_for_timeout(30)
+        assert pg.evaluate("__T.game.err") == 1
+        pg.eval_on_selector('.alvo', 'e => e.dispatchEvent(new MouseEvent("click", {bubbles: true}))')
     elif g == 'texto':
         right = gb['ops'][0]
         btns = pg.eval_on_selector_all('.opbtn', 'els => els.map(e => e.textContent)')
@@ -92,7 +96,7 @@ def play_game(pg, cid):
         pg.click('#bChk')
     else:
         raise AssertionError('minijogo desconhecido ' + g)
-    if shots and g in ('texto','quem','versiculo','objetos','estrelas','classificar','arvore'):
+    if shots and g in ('achar','texto','quem','versiculo','objetos','estrelas','classificar','arvore'):
         p = out / f'jogo_{g}.png'
         if not p.exists(): pg.screenshot(path=str(p))
     pg.click('#bOn')

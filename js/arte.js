@@ -166,11 +166,20 @@ const BG = {
   manre(f){ let s = sky('#E9D3A6','#E2BE86','#D6A86A') + hills('#B98E5A','#A07A48','#AE8C58') + oak(90,350,.9) + oak(330,346,.8) + tent(220,376,.9);
     if(f.altar) s += altar(70,420,1);
     return s + person({x:170,y:430,robe:'url(#laA)',id:'abrao',nm:'Abrão'}) + (f.sarai !== false ? person({x:210,y:428,kind:'woman',robe:'url(#laE)',id:'sarai',nm:'Sarai'}) : '') + (f.agar ? person({x:290,y:430,kind:'woman',robe:'url(#laB)',flip:true,id:'agar',nm:'Agar'}) : '') + (f.visitantes ? person({x:300,y:432,robe:'url(#laD)',flip:true}) + person({x:338,y:434,robe:'url(#laB)',flip:true}) + person({x:262,y:430,robe:'url(#laC)',flip:true}) : ''); },
+  /* tendas genéricas: cada cena diz quem está nela (f.gente) */
+  tendas(f){ let s = sky('#E9D3A6','#E2BE86','#D6A86A') + hills('#B98E5A','#A07A48','#AE8C58') + oak(70,350,.85) + oak(345,346,.75) + tent(250,376,.95);
+    if(f.ovelhas) s += flock(40,410,4);
+    return s + gente(f); },
+  /* campo aberto para caça e pastoreio */
+  campoAberto(f){ let s = sky('#EFE3C4','#E8D6A8','#DCC28A') + hills('#C9AE74','#B99A5E','#AA8B52') + oak(320,360,.7);
+    return s + gente(f); },
   /* fonte no deserto (Gn 16:7; 21:19) */
   deserto(f){ let s = sky('#F6E6BE','#EED29C','#E2B97A') + hills('#DDBA80','#D2AC72','#C9A46A');
-    s += `<rect y="380" width="400" height="320" fill="#D8B678"/><ellipse cx="250" cy="420" rx="46" ry="12" fill="#6F9DB0"/><ellipse cx="250" cy="416" rx="40" ry="8" fill="#8DB7C6"/>` + palm(300,392,.7) + palm(210,396,.6);
+    s += `<rect y="380" width="400" height="320" fill="#D8B678"/>` + (f.poco !== false ? `<ellipse cx="250" cy="420" rx="46" ry="12" fill="#6F9DB0"/><ellipse cx="250" cy="416" rx="40" ry="8" fill="#8DB7C6"/>` : '') + palm(300,392,.7) + palm(210,396,.6);
     if(f.agar !== false) s += person({x:150,y:432,kind:'woman',robe:'url(#laB)',id:'agar',nm:'Agar'});
     if(f.menino) s += person({x:196,y:436,s:.7,beard:false,robe:'url(#laD)',id:'ismael',nm:'Ismael'});
+    if(f.gente) s += gente(f);
+    if(f.camelos) s += camel(330,430,.8) + camel(370,436,.7);
     return s; },
   /* Sodoma, na campina (Gn 19) */
   sodoma(f){ let s = f.fogo ? sky('#5a1b10','#a8411c','#e08a3a') : sky('#E9D7AE','#DCBF8A','#CDA46C');
@@ -193,6 +202,9 @@ const BG = {
     return s + `<path d="M0 370Q200 340 400 370V700H0Z" fill="#2a2218"/>` + `<g transform="translate(200 420)"><path d="M-14 0C-16 -30 -14 -54 -10 -62Q0 -68 10 -62C14 -54 16 -30 14 0Z" fill="#14100c"/><circle cx="0" cy="-72" r="8" fill="#14100c"/></g>`; }
 };
 
+function gente(f){ const g = f.gente || [], n = g.length, x0 = 200 - (n - 1) * 26; let o = '';
+  g.forEach((p, i) => { o += person({x: p.x || x0 + i * 52, y: 430 + (i % 2) * 4, s: p.s || 1, kind: p.k || 'man', robe: `url(#${p.r || 'laA'})`, beard: p.b !== false, flip: !!p.flip, id: p.id, nm: p.nm}); });
+  return o; }
 /* ---------- mapas ---------- */
 const MAPS = {
   canaa: { proj:(lat,lon)=>[(lon-34.3)*200,(33.0-lat)*230+60], places:{

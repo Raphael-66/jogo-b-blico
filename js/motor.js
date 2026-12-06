@@ -16,7 +16,7 @@ let CAP = null, SC = null, Q = [], bi = 0, flags = {}, mode = 'idle', typing = n
 
 const WHO = {'O Senhor':'#9A6B00','José':'#9E3324','Jacó':'#6B4E2E','Israel':'#6B4E2E','Os irmãos':'#5A4A3A','Rúben':'#3F6E9E','Judá':'#8A5A2B','Um homem':'#5E6B3A',
   'Abrão':'#7A3B20','Sarai':'#3F6E9E','Ló':'#5E7A3E','Faraó':'#8A6A2A','Estêvão':'#4A4A6A',
-  'Melquisedeque':'#6A3F8A','O rei de Sodoma':'#5A4A3A','Agar':'#7A5A2E','O Anjo do Senhor':'#9A6B00','Sarai ':'#3F6E9E','Sara':'#3F6E9E','Abraão':'#7A3B20','Isaque':'#4A6A3A','Os homens de Sodoma':'#5A4A3A','Os anjos':'#4A4A6A','Deus':'#9A6B00','O Anjo de Deus':'#9A6B00'};
+  'Melquisedeque':'#6A3F8A','O rei de Sodoma':'#5A4A3A','Agar':'#7A5A2E','O Anjo do Senhor':'#9A6B00','Sarai ':'#3F6E9E','Sara':'#3F6E9E','Abraão':'#7A3B20','Isaque':'#4A6A3A','Os homens de Sodoma':'#5A4A3A','Os anjos':'#4A4A6A','Deus':'#9A6B00','O Anjo de Deus':'#9A6B00','Rebeca':'#3F6E9E','Esaú':'#8A3B20','O servo':'#5E6B3A','Labão e Betuel':'#5A4A3A'};
 const kid = () => S.opts.modo === 'crianca';
 const tipN = () => kid() ? 1 : 2;
 const noteOn = k => { const n = CAP && CAP.notes[k]; return !!n && !(kid() && n.estudo); };
@@ -82,7 +82,7 @@ function render(){
   const b = Q[bi], id = b && mode === 'say' && b.who && PID[b.who];
   if(id){ const g = $(`#bg [data-pp="${id}"]`); if(g) g.classList.add('fala'); }
 }
-const PID = {'Abrão':'abrao','Abraão':'abrao','Sarai':'sarai','Sara':'sarai','Ló':'lo','Faraó':'farao','Melquisedeque':'melq','José':'jose','Jacó':'jaco','Israel':'jaco','Agar':'agar','Isaque':'isaque','Abraão ':'abrao'};
+const PID = {'Abrão':'abrao','Abraão':'abrao','Sarai':'sarai','Sara':'sarai','Ló':'lo','Faraó':'farao','Melquisedeque':'melq','José':'jose','Jacó':'jaco','Israel':'jaco','Agar':'agar','Isaque':'isaque','Rebeca':'rebeca','Esaú':'esau','O servo':'servo'};
 function updChip(){ $('#regN').textContent = CAP ? notesOf(CAP.id).filter(noteOn).length : 0; }
 
 function runBeat(){
@@ -392,7 +392,7 @@ function openOptions(inGame){
   <div class="opt"><label for="oMus">Música</label><input id="oMus" type="range" min="0" max="1" step=".1" value="${o.music}"></div>
   <div class="opt"><label for="oSfx">Efeitos</label><input id="oSfx" type="range" min="0" max="1" step=".1" value="${o.sfx}"></div>
   <div class="opt"><span>Reduzir movimento</span>${tg('calm',o.calm)}</div>
-  <p class="hint">Versão 0.3.0. Texto baseado na Almeida Revista e Corrigida (ARC). Linhas entre aspas e marcadas “ARC” são citação exata; as demais seguem a ARC de perto. Confira cada referência na sua Bíblia.</p>
+  <p class="hint">Versão 0.4.0. Texto baseado na Almeida Revista e Corrigida (ARC). Linhas entre aspas e marcadas “ARC” são citação exata; as demais seguem a ARC de perto. Confira cada referência na sua Bíblia.</p>
   <div class="row">${inGame?'<button class="btn" data-close>Voltar ao jogo</button><button class="btn ghost" id="oCaps">Capítulos</button>':'<button class="btn" data-close>Pronto</button>'}</div>`);
   $('#oTxt').oninput = e => { S.opts.txt = +e.target.value; applyOpts(); saveOpts(); };
   $('#oMus').oninput = e => { S.opts.music = +e.target.value; applyVol(); saveOpts(); };
