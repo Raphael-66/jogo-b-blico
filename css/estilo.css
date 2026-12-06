@@ -128,3 +128,6 @@ svg.full{position:absolute;inset:0;width:100%;height:100%;display:block}
 .seg{display:inline-flex;border:1.5px solid #6e5537;border-radius:20px;overflow:hidden}
 .segb{border:none;background:transparent;padding:8px 14px;font:600 14px system-ui,sans-serif;cursor:pointer;color:var(--noz);min-height:40px}
 .segb[aria-pressed=true]{background:#5E7A3E;color:#fff}
+.pp .ptag{display:none}
+.pp.fala .ptag{display:inline}
+.pp.fala > g:first-child{filter:drop-shadow(0 0 5px #fff6cc) drop-shadow(0 0 2px #fff6cc)}

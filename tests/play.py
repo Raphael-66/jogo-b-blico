@@ -7,7 +7,7 @@ out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
 shots = (sys.argv[3] != '0') if len(sys.argv) > 3 else True
 html = (root / 'index.html').as_uri()
 errors = []
-FALANTES = ['O Senhor','Abrão','Sarai','Ló','Faraó','José','Jacó','Israel','Os irmãos','Rúben','Judá','Um homem','Melquisedeque','O rei de Sodoma']
+FALANTES = ['Deus','O Anjo do Senhor','O Anjo de Deus','Agar','Abraão','Sara','Isaque','Os anjos','O Senhor','Abrão','Sarai','Ló','Faraó','José','Jacó','Israel','Os irmãos','Rúben','Judá','Um homem','Melquisedeque','O rei de Sodoma']
 
 AUDIT = """(ok) => { const bad=[]; const okS=new Set(ok); const refRe=/^(\\d?[A-ZÊa-zçãõé]+) \\d+:\\d+/;
   for(const c of __T.CAPS){ for(const sc of c.scenes){ for(const b of sc.beats){
@@ -15,12 +15,14 @@ AUDIT = """(ok) => { const bad=[]; const okS=new Set(ok); const refRe=/^(\\d?[A-
       if(b.who && !okS.has(b.who)) bad.push(c.id+': falante '+b.who);
       if(b.game==='map' && b.note && !c.notes[b.note]) bad.push(c.id+': nota do mapa '+b.note);
       if(b.game==='texto' && b.ops.length<3) bad.push(c.id+': texto com poucas opções');
+      if((b.nar||b.t) && (b.nar||b.t).length>110 && !b.kid) bad.push(c.id+': linha longa sem versão infantil '+b.ref);
       if(b.game==='versiculo' && b.v.split(' ').length>18) bad.push(c.id+': versículo longo demais para citação');
     }
     if((sc.hot||[]).length && !sc.beats.some(b=>b.explore)) bad.push(c.id+': cena com pontos e sem exploração');
     for(const h of sc.hot||[]){ if(!c.notes[h.n]) bad.push(c.id+': registro faltando '+h.n); if(h.y<190||h.y>330||h.x<60||h.x>340) bad.push(c.id+': ponto fora da faixa '+h.n); }
   }
-  for(const k in c.notes){ const n=c.notes[k]; if(!n.src||!n.p.length||!['hist','teo'].includes(n.tipo)) bad.push(c.id+': nota incompleta '+k);
+  for(const k in c.notes){ const n=c.notes[k]; if(!n.estudo && !n.kid) bad.push(c.id+': nota sem versão infantil '+k);
+    if(!c.scenes.some(sc=>(sc.hot||[]).some(h=>h.n===k)) && !c.scenes.some(sc=>sc.beats.some(b=>b.note===k||(b.hotAdd||[]).some(h=>h.n===k)))) bad.push(c.id+': nota inalcançável '+k); if(!n.src||!n.p.length||!['hist','teo'].includes(n.tipo)) bad.push(c.id+': nota incompleta '+k);
     if(/Institutas|app de teologia/.test(n.src)) bad.push(c.id+': fonte sem página '+k); }
   if(c.events.length<5) bad.push(c.id+': linha do tempo curta');
   if(__T.decisoes(c) < 5) bad.push(c.id+': só '+__T.decisoes(c)+' decisões');

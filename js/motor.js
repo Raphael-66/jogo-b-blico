@@ -16,7 +16,7 @@ let CAP = null, SC = null, Q = [], bi = 0, flags = {}, mode = 'idle', typing = n
 
 const WHO = {'O Senhor':'#9A6B00','José':'#9E3324','Jacó':'#6B4E2E','Israel':'#6B4E2E','Os irmãos':'#5A4A3A','Rúben':'#3F6E9E','Judá':'#8A5A2B','Um homem':'#5E6B3A',
   'Abrão':'#7A3B20','Sarai':'#3F6E9E','Ló':'#5E7A3E','Faraó':'#8A6A2A','Estêvão':'#4A4A6A',
-  'Melquisedeque':'#6A3F8A','O rei de Sodoma':'#5A4A3A'};
+  'Melquisedeque':'#6A3F8A','O rei de Sodoma':'#5A4A3A','Agar':'#7A5A2E','O Anjo do Senhor':'#9A6B00','Sarai ':'#3F6E9E','Sara':'#3F6E9E','Abraão':'#7A3B20','Isaque':'#4A6A3A','Os homens de Sodoma':'#5A4A3A','Os anjos':'#4A4A6A','Deus':'#9A6B00','O Anjo de Deus':'#9A6B00'};
 const kid = () => S.opts.modo === 'crianca';
 const tipN = () => kid() ? 1 : 2;
 const noteOn = k => { const n = CAP && CAP.notes[k]; return !!n && !(kid() && n.estudo); };
@@ -79,7 +79,10 @@ function render(){
   let s = ARTE.DEFS + ARTE.BG[SC.bg](flags);
   if(mode === 'explore') hotsNow().forEach(h => s += hotspot(h));
   $('#bg').innerHTML = s;
+  const b = Q[bi], id = b && mode === 'say' && b.who && PID[b.who];
+  if(id){ const g = $(`#bg [data-pp="${id}"]`); if(g) g.classList.add('fala'); }
 }
+const PID = {'Abrão':'abrao','Abraão':'abrao','Sarai':'sarai','Sara':'sarai','Ló':'lo','Faraó':'farao','Melquisedeque':'melq','José':'jose','Jacó':'jaco','Israel':'jaco','Agar':'agar','Isaque':'isaque','Abraão ':'abrao'};
 function updChip(){ $('#regN').textContent = CAP ? notesOf(CAP.id).filter(noteOn).length : 0; }
 
 function runBeat(){
@@ -97,7 +100,7 @@ function nextScene(){ if(S.scene + 1 < CAP.scenes.length) goScene(S.scene + 1); 
 
 function say(who, text, nar, ref){
   const w = $('#who'); w.textContent = who; w.style.background = WHO[who] || '#6b4e2e';
-  const el = $('#txt'); el.className = nar ? 'nar' : (who === 'O Senhor' ? 'deus' : '');
+  const el = $('#txt'); el.className = nar ? 'nar' : (/^(O Senhor|Deus|O Anjo)/.test(who) ? 'deus' : '');
   const full = esc(text) + (ref ? ` <span class="refv">${esc(ref)}</span>` : '');
   speak((who ? who + '. ' : '') + text);
   if(S.opts._calm){ el.innerHTML = full; $('#next').style.display = 'block'; return; }
@@ -301,6 +304,15 @@ const GAMES = {
       if(gameState.n < 12) $('#txt').textContent = `Estrelas contadas: ${gameState.n}… e ainda há centenas.`;
       else if(gameState.n === 12){ setTxt(b.done, b.ref); doneBtn(); } }));
   },
+  /* achar na cena o detalhe que o versículo cita */
+  achar(b){
+    const draw = () => {
+      G.innerHTML = svgOpen + `<rect class="miss" width="400" height="700" fill="transparent"/>` + (gameState.err >= tipN() ? `<circle cx="${b.x}" cy="${b.y}" r="${b.r + 10}" fill="none" stroke="#FFF1C2" stroke-width="4" stroke-dasharray="6 6"/>` : '') + `<circle class="alvo" cx="${b.x}" cy="${b.y}" r="${b.r}" fill="transparent"/></svg>`;
+      G.querySelector('.miss').addEventListener('click', e => { e.stopPropagation(); if(gameState.n) return; sfx('wrong'); gameState.err++; $('#txt').innerHTML = esc(gameState.err >= tipN() ? 'Olhe onde o círculo aponta.' : 'Ainda não. Releia o versículo e procure de novo.') + ` <span class="refv">${esc(b.ref)}</span>`; draw(); });
+      G.querySelector('.alvo').addEventListener('click', e => { e.stopPropagation(); if(gameState.n) return; gameState.n = 1; sfx('choice'); setTxt(b.done, b.ref); doneBtn(); });
+    };
+    setTxt(b.prompt, b.ref); draw();
+  },
   /* edificar o altar: tocar nas pedras */
   altar(b){
     const spots = [[-48,0],[0,0],[48,0],[-24,-30],[24,-30],[0,-60]], loose = [[60,520],[330,500],[110,470],[290,540],[200,500],[40,450]];
@@ -435,6 +447,6 @@ function speak(text){
 /* ---------- início ---------- */
 load(); applyOpts(); $('#titleArt').innerHTML = ARTE.titleArt(); refreshTitle(); cueName = 'titulo';
 function decisoes(c){ let n = 0; for(const sc of c.scenes) for(const b of sc.beats){ const g = b.game; if(!g) continue;
-  if(['texto','versiculo','objetos','map'].includes(g)) n++; else if(g === 'quem' || g === 'classificar') n += b.items.length; else if(g === 'arvore') n += b.nodes.filter(x => !x.fixed).length; } return n; }
+  if(['texto','versiculo','objetos','map','achar'].includes(g)) n++; else if(g === 'quem' || g === 'classificar') n += b.items.length; else if(g === 'arvore') n += b.nodes.filter(x => !x.fixed).length; } return n; }
 if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
 window.__T = { S, CAPS, decisoes, get CAP(){return CAP}, get mode(){return mode}, get bi(){return bi}, get flags(){return flags}, get game(){return gameState}, goCap, openMenu };
