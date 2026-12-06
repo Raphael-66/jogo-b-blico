@@ -186,7 +186,7 @@ CAPS.push({..._EP, id:'lo', num:4, title:'Abrão e Ló', ref:'Gn 13:5-18',
      prompt:'Ló levantou os olhos e viu uma terra bem regada. Para onde ele partiu?', tip:'É a planície do rio Jordão, a leste, não os montes.',
      ok:'Ló escolheu toda a campina do Jordão e partiu para o oriente.', wrong:'Não era para lá: o texto diz que Ló escolheu a campina do Jordão.', ref:'Gn 13:11'}
   ]},
-  {place:'Olhar para os quatro lados', ref:'Gn 13:14-17', bg:'campina', cue:'sonho', flags:{pastores:false, gloria:true}, hot:[{n:'para-sempre', x:200, y:250, label:'Para sempre', tipo:'teo'}], beats:[
+  {place:'Olhar para os quatro lados', ref:'Gn 13:14-17', bg:'campina', cue:'sonho', flags:{pastores:false, gloria:true, lo:false}, hot:[{n:'para-sempre', x:200, y:250, label:'Para sempre', tipo:'teo'}], beats:[
     {nar:'Depois que Ló se apartou dele, o Senhor disse a Abrão:', ref:'Gn 13:14'},
     {who:'O Senhor', t:'Levanta os teus olhos e olha, desde o lugar onde estás, para o norte, para o sul, para o oriente e para o ocidente.', kid:'Olhe para o norte, para o sul, para o leste e para o oeste.', ref:'Gn 13:14'},
     {game:'direcoes', prompt:'Olhe, como o Senhor mandou, para o norte, o sul, o oriente e o ocidente.', done:'Abrão olhou para os quatro lados.', ref:'Gn 13:14'},
@@ -199,7 +199,7 @@ CAPS.push({..._EP, id:'lo', num:4, title:'Abrão e Ló', ref:'Gn 13:5-18',
       {t:'Farei a tua semente como o pó da terra', c:'O que o Senhor disse', ref:'Gn 13:16', tip:'Fala de descendência.'},
       {t:'Percorre essa terra no seu comprimento e na sua largura', c:'O que o Senhor disse', ref:'Gn 13:17', tip:'É uma ordem.'}]}
   ]},
-  {place:'Manre, junto a Hebrom', ref:'Gn 13:18', bg:'manre', cue:'hebrom', flags:{altar:true, lo:false}, hot:[], beats:[
+  {place:'Manre, junto a Hebrom', ref:'Gn 13:18', bg:'manre', cue:'hebrom', flags:{altar:true, lo:false, sarai:false}, hot:[], beats:[
     {nar:'Então Abrão armou as suas tendas e foi habitar nos carvalhais de Manre, que ficam junto a Hebrom. Ali edificou um altar ao Senhor.', kid:'Abrão foi morar perto de Hebrom e ali fez um altar ao Senhor.', ref:'Gn 13:18'},
     {game:'map', map:'canaa', at:'betel', to:'hebrom', route:['betel'], note:'manre',
      prompt:'Abrão foi habitar nos carvalhais de Manre. Que cidade fica ali perto?', tip:'Fica ao sul de Jerusalém, nos montes de Judá.',

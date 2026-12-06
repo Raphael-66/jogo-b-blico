@@ -1,5 +1,16 @@
 # Histórico de versões
 
+## 0.5.0 — 06/12/2026 (manhã)
+- Revisão de fidelidade de todas as cenas: cada cena mostra só quem o texto põe nela. Corrigido: Ló aparecia em Gn 13:14-17 (o texto diz que ele já tinha partido); Sara aparecia fora da tenda em Gn 18:1-8; Gn 22:1-5 mostrava uma mulher e não mostrava Isaque nem os moços; Gn 21:22-34 mostrava a família em vez de Abraão e Abimeleque; Jacó não aparecia em Gn 28:16-22; Sarai aparecia em Gn 13:18, 14:13 e 16:15 sem o texto a pôr ali; Rúben aparecia na venda de José (Gn 37:28), quando o texto diz que ele não estava.
+- Isaque carrega a lenha subindo o monte (Gn 22:6).
+- Todas as pessoas têm nome (exceto o mercador e os egípcios que o texto não nomeia). Abrão vira Abraão e Sarai vira Sara a partir de Gn 17:5,15, e Abraão aparece idoso desde então.
+- Personagens 22% maiores.
+- Menu com barra de progresso e o próximo capítulo em destaque.
+- Fim de capítulo mais enxuto: versículo, linha da promessa e perguntas primeiro; Novo Testamento e registros num bloco "Para estudar mais".
+- Transição suave entre cenas (desligada no modo calmo).
+- Acessibilidade: pontos da cena funcionam pelo teclado; mapa com lista de lugares como alternativa.
+- Teste novo: nenhuma pessoa sem nome em nenhuma cena.
+
 ## 0.4.0 — 06/12/2026 (madrugada)
 - Sete capítulos novos, de Gn 16 a Gn 27: Agar (Gn 16), Novos nomes e o sinal da aliança (Gn 17), Os visitantes e Sodoma (Gn 18–19), Isaque nasce (Gn 20–21), O monte Moriá (Gn 22), Macpela e Rebeca (Gn 23:1 – 25:11), Esaú e Jacó (Gn 25:19 – 27:45), A escada em Betel (Gn 28). Agora são 15 capítulos.
 - Modo Criança de verdade: todas as falas longas e todas as notas têm versão curta e fiel (antes eram só 3 de 112 falas).

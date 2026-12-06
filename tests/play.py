@@ -25,6 +25,9 @@ AUDIT = """(ok) => { const bad=[]; const okS=new Set(ok); const refRe=/^(\\d?[A-
     if(!c.scenes.some(sc=>(sc.hot||[]).some(h=>h.n===k)) && !c.scenes.some(sc=>sc.beats.some(b=>b.note===k||(b.hotAdd||[]).some(h=>h.n===k)))) bad.push(c.id+': nota inalcançável '+k); if(!n.src||!n.p.length||!['hist','teo'].includes(n.tipo)) bad.push(c.id+': nota incompleta '+k);
     if(/Institutas|app de teologia/.test(n.src)) bad.push(c.id+': fonte sem página '+k); }
   if(c.events.length<5) bad.push(c.id+': linha do tempo curta');
+  for(const sc of c.scenes){ if(!sc.place) continue; let f={...(sc.flags||{})}; const chk=()=>{ const h=ARTE.BG[sc.bg](f);
+      for(const m of h.matchAll(/data-pp="anon-([a-z]+)"/g)) if(!['trader','egy'].includes(m[1])) bad.push(c.id+': pessoa sem nome em '+sc.ref+' ('+m[1]+')'); };
+    chk(); for(const b of sc.beats) if(b.set){ Object.assign(f,b.set); chk(); } }
   if(__T.decisoes(c) < 5) bad.push(c.id+': só '+__T.decisoes(c)+' decisões');
   if(!c.versiculo || !c.promessa || !c.conversa || c.conversa.length<3) bad.push(c.id+': falta versículo, promessa ou conversa');
   } return bad; }"""

@@ -44,18 +44,22 @@ function show(id){ document.querySelectorAll('.screen').forEach(e => e.classList
 function openMenu(){
   stopType(); setCue('titulo'); show('menu');
   const cont = $('#eras'); let h = '';
+  const total = CAPS.length + ERAS.reduce((n, e) => n + (e.planned || []).length, 0), feitos = CAPS.filter(c => S.done[c.id]).length;
+  const prox = CAPS.find(c => !S.done[c.id]);
+  h += `<div class="prog"><div class="prog-t"><b>${feitos} de ${CAPS.length}</b> capítulos concluídos · ${CAPS.length} de ${total} já disponíveis</div><div class="bar"><i style="width:${(feitos / total * 100).toFixed(1)}%"></i><i class="disp" style="width:${((CAPS.length - feitos) / total * 100).toFixed(1)}%"></i></div></div>`;
   for(const era of ERAS){
     const caps = CAPS.filter(c => c.era === era.id);
     h += `<section class="era"><div class="era-h"><h3 class="serif">${esc(era.t)}</h3><span class="refv">${esc(era.ref)}</span></div>${era.intro ? `<p class="era-p">${esc(era.intro)}</p>` : ''}`;
     const lista = [...caps.map(c => ({n:c.num, c})), ...(era.planned||[]).map(p => ({n:p[2] || 999, p}))].sort((x, y) => x.n - y.n);
     lista.forEach(({c, p}) => {
       if(c){ const done = !!S.done[c.id];
-        h += `<button class="capcard${done?' done':''}" data-cap="${c.id}"><span class="num">${done?'✓':c.num}</span><span><b>${esc(c.title)}</b><small>${esc(c.ref)}</small></span></button>`; }
+        h += `<button class="capcard${done?' done':''}${c === prox ? ' prox' : ''}" data-cap="${c.id}"><span class="num">${done?'✓':c.num}</span><span><b>${esc(c.title)}</b><small>${esc(c.ref)}${c === prox ? ' · próximo' : ''}</small></span></button>`; }
       else h += `<div class="capcard soon"><span class="num">${p[2] || '·'}</span><span><b>${esc(p[0])}</b><small>${esc(p[1])} · em produção</small></span></div>`;
     });
     h += `</section>`;
   }
   cont.innerHTML = h;
+  setTimeout(() => { const p = cont.querySelector('.prox'); if(p && feitos) p.scrollIntoView({block:'center'}); }, 30);
   cont.querySelectorAll('[data-cap]').forEach(b => b.onclick = () => { initAudio(); goCap(b.dataset.cap, 0); });
 }
 
@@ -66,6 +70,7 @@ function goCap(id, sceneIdx=0){
 function goScene(i){
   S.scene = i; SC = CAP.scenes[i]; flags = {...(SC.flags||{})}; Q = SC.beats.slice(); bi = 0; SC.extraHot = [];
   save(); show('scene'); setCue(SC.cue === undefined ? null : SC.cue);
+  const sc = $('#scene'); sc.classList.remove('entra'); void sc.offsetWidth; sc.classList.add('entra');
   $('#place b').textContent = SC.place; $('#place span').textContent = SC.ref;
   updChip(); render(); runBeat();
 }
@@ -73,16 +78,16 @@ function hotsNow(){ return [...(SC.hot||[]), ...(SC.extraHot||[])].filter(h => (
 function hotspot(h){
   const note = CAP.notes[h.n], teo = note && note.tipo === 'teo', done = notesOf(CAP.id).includes(h.n);
   const w = h.label.length*8 + 20;
-  return `<g class="hot${teo?' teo':''}${done?' done':''}" data-hot="${h.n}" role="button" aria-label="${esc(h.label)}"><circle cx="${h.x}" cy="${h.y}" r="30" fill="transparent"/><circle class="ring" cx="${h.x}" cy="${h.y}" r="17"/><circle class="dot" cx="${h.x}" cy="${h.y}" r="8"/><rect x="${h.x-w/2}" y="${h.y-48}" width="${w}" height="24" rx="12" class="lab"/><text x="${h.x}" y="${h.y-31}" text-anchor="middle">${esc(h.label)}</text></g>`;
+  return `<g class="hot${teo?' teo':''}${done?' done':''}" data-hot="${h.n}" role="button" tabindex="0" aria-label="${esc(h.label)}"><circle cx="${h.x}" cy="${h.y}" r="30" fill="transparent"/><circle class="ring" cx="${h.x}" cy="${h.y}" r="17"/><circle class="dot" cx="${h.x}" cy="${h.y}" r="8"/><rect x="${h.x-w/2}" y="${h.y-48}" width="${w}" height="24" rx="12" class="lab"/><text x="${h.x}" y="${h.y-31}" text-anchor="middle">${esc(h.label)}</text></g>`;
 }
 function render(){
   let s = ARTE.DEFS + ARTE.BG[SC.bg](flags);
   if(mode === 'explore') hotsNow().forEach(h => s += hotspot(h));
   $('#bg').innerHTML = s;
   const b = Q[bi], id = b && mode === 'say' && b.who && PID[b.who];
-  if(id){ const g = $(`#bg [data-pp="${id}"]`); if(g) g.classList.add('fala'); }
+  if(id) document.querySelectorAll(`#bg [data-pp="${id}"]`).forEach((g, i) => { g.classList.add('fala'); if(i) g.classList.add('semnome'); });
 }
-const PID = {'Abrão':'abrao','Abraão':'abrao','Sarai':'sarai','Sara':'sarai','Ló':'lo','Faraó':'farao','Melquisedeque':'melq','José':'jose','Jacó':'jaco','Israel':'jaco','Agar':'agar','Isaque':'isaque','Rebeca':'rebeca','Esaú':'esau','O servo':'servo'};
+const PID = {'Abrão':'abrao','Abraão':'abrao','Sarai':'sarai','Sara':'sarai','Ló':'lo','Faraó':'farao','Melquisedeque':'melq','José':'jose','Jacó':'jaco','Israel':'jaco','Agar':'agar','Isaque':'isaque','Rebeca':'rebeca','Esaú':'esau','O servo':'servo','Rúben':'ruben','Judá':'juda','Os irmãos':'irmaos','Um homem':'homem'};
 function updChip(){ $('#regN').textContent = CAP ? notesOf(CAP.id).filter(noteOn).length : 0; }
 
 function runBeat(){
@@ -137,6 +142,7 @@ $('#scene').addEventListener('click', e => {
   if(mode === 'explore'){ if(hot) tapHot(hot.dataset.hot); return; }
   if(mode === 'say'){ if(!finishType()){ sfx('tap', null, .35); advance(); } }
 });
+$('#scene').addEventListener('keydown', e => { const hot = e.target.closest && e.target.closest('[data-hot]'); if(hot && mode === 'explore' && (e.key === 'Enter' || e.key === ' ')){ e.preventDefault(); tapHot(hot.dataset.hot); } });
 $('#regChip').onclick = e => { e.stopPropagation(); if(CAP) openNoteList(); };
 
 /* =========================================================
@@ -198,6 +204,9 @@ const GAMES = {
       } else if(k !== b.at){ sfx('wrong'); gameState.err++; $('#txt').innerHTML = esc(b.wrong) + ` <span class="refv">${esc(b.ref)}</span>`; draw(); }
     };
     setTxt(b.prompt, b.ref); draw();
+    const P = ARTE.MAPS[b.map].places, ks = Object.keys(P).filter(k => !P[k].minor && !P[k].region && k !== b.at);
+    $('#extra').innerHTML = `<details class="lista"><summary>Prefere escolher numa lista?</summary><div class="chips">${ks.map(k => `<button class="chipbtn" data-p="${k}">${esc(P[k].n)}</button>`).join('')}</div></details>`;
+    $('#extra').querySelectorAll('[data-p]').forEach(c => c.onclick = e => { e.stopPropagation(); pick(c.dataset.p); });
   },
   /* árvore de família: responder slot por slot */
   arvore(b){
@@ -392,7 +401,7 @@ function openOptions(inGame){
   <div class="opt"><label for="oMus">Música</label><input id="oMus" type="range" min="0" max="1" step=".1" value="${o.music}"></div>
   <div class="opt"><label for="oSfx">Efeitos</label><input id="oSfx" type="range" min="0" max="1" step=".1" value="${o.sfx}"></div>
   <div class="opt"><span>Reduzir movimento</span>${tg('calm',o.calm)}</div>
-  <p class="hint">Versão 0.4.0. Texto baseado na Almeida Revista e Corrigida (ARC). Linhas entre aspas e marcadas “ARC” são citação exata; as demais seguem a ARC de perto. Confira cada referência na sua Bíblia.</p>
+  <p class="hint">Versão 0.5.0. Texto baseado na Almeida Revista e Corrigida (ARC). Linhas entre aspas e marcadas “ARC” são citação exata; as demais seguem a ARC de perto. Confira cada referência na sua Bíblia.</p>
   <div class="row">${inGame?'<button class="btn" data-close>Voltar ao jogo</button><button class="btn ghost" id="oCaps">Capítulos</button>':'<button class="btn" data-close>Pronto</button>'}</div>`);
   $('#oTxt').oninput = e => { S.opts.txt = +e.target.value; applyOpts(); saveOpts(); };
   $('#oMus').oninput = e => { S.opts.music = +e.target.value; applyVol(); saveOpts(); };

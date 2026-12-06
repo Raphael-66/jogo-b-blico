@@ -12,7 +12,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'melquisedeque', num:5,
     {nar:'Os vencedores tomaram todos os bens e mantimentos de Sodoma e de Gomorra e se foram. Levaram também Ló, filho do irmão de Abrão, que morava em Sodoma, com os seus bens.', kid:'Os inimigos levaram tudo de Sodoma, e levaram Ló preso também.', ref:'Gn 14:11-12'},
     {explore:'Toque nos pontos para ler os registros.', minHot:2}
   ]},
-  {place:'Os carvalhais de Manre', ref:'Gn 14:13-16', bg:'manre', cue:'dota', flags:{altar:true, lo:false}, hot:[{n:'hebreu', x:200, y:250, label:'Abrão, o hebreu'}, {n:'servos', x:300, y:300, label:'Os 318'}], beats:[
+  {place:'Os carvalhais de Manre', ref:'Gn 14:13-16', bg:'manre', cue:'dota', flags:{altar:true, lo:false, sarai:false}, hot:[{n:'hebreu', x:200, y:250, label:'Abrão, o hebreu'}, {n:'servos', x:300, y:300, label:'Os 318'}], beats:[
     {nar:'Um que escapou veio e contou tudo a Abrão, o hebreu, que habitava nos carvalhais de Manre, o amorreu, irmão de Escol e de Aner; estes eram aliados de Abrão.', kid:'Um homem que escapou correu e contou tudo a Abrão.', ref:'Gn 14:13'},
     {nar:'Ouvindo Abrão que seu irmão estava preso, armou os seus criados, nascidos em sua casa, trezentos e dezoito, e os perseguiu até Dã.', kid:'Abrão ouviu que Ló estava preso. Ele armou os homens da sua casa e foi atrás dos reis.', ref:'Gn 14:14'},
     {game:'texto', q:'Quantos criados, nascidos em sua casa, Abrão armou?', ops:['Trezentos e dezoito','Doze','Quatro mil','Setenta e cinco'], ref:'Gn 14:14', tip:'É um número com centenas.'},

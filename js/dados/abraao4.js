@@ -4,7 +4,7 @@ window.CAPS = window.CAPS || [];
 /* ============ 9. Os visitantes e Sodoma ============ */
 CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'sodoma', num:9, title:'Os visitantes e Sodoma', ref:'Gn 18–19',
  scenes:[
-  {place:'Os carvalhais de Manre', ref:'Gn 18:1-8', bg:'manre', cue:'abraao', hot:[{n:'hospitalidade', x:290, y:300, label:'Receber hóspedes'}], beats:[
+  {place:'Os carvalhais de Manre', ref:'Gn 18:1-8', bg:'manre', cue:'abraao', flags:{sarai:false, novos:true, velho:true}, hot:[{n:'hospitalidade', x:290, y:300, label:'Receber hóspedes'}], beats:[
     {nar:'O Senhor apareceu a Abraão nos carvalhais de Manre, quando ele estava assentado à porta da tenda, no calor do dia.', kid:'O Senhor apareceu a Abraão perto da sua tenda, num dia quente.', ref:'Gn 18:1'},
     {nar:'Levantou os olhos e viu três homens em pé diante dele. Correu ao encontro deles e inclinou-se até a terra.', ref:'Gn 18:2'},
     {who:'Abraão', t:'Meu Senhor, se achei graça aos teus olhos, não passes do teu servo. Traga-se um pouco de água, lavai os vossos pés e descansai debaixo desta árvore; trarei um bocado de pão.', kid:'Meu Senhor, fiquem um pouco. Vou trazer água para os seus pés e um pouco de pão.', ref:'Gn 18:3-5'},
@@ -12,7 +12,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'sodoma', num:9, title:
     {game:'objetos', prompt:'O que Abraão serviu aos visitantes? Marque só o que o texto cita.', ref:'Gn 18:6-8', done:'Bolos de flor de farinha, um bezerro tenro, manteiga e leite.', items:[{t:'Bolos de flor de farinha', ok:true},{t:'Bezerro tenro', ok:true},{t:'Manteiga', ok:true},{t:'Leite', ok:true},{t:'Vinho', ok:false},{t:'Peixe', ok:false},{t:'Mel', ok:false}]},
     {explore:'Toque no ponto para ler o registro.', minHot:1}
   ]},
-  {place:'À porta da tenda', ref:'Gn 18:9-15', bg:'manre', cue:'abraao', hot:[{n:'nada-dificil', x:200, y:220, label:'Nada é difícil', tipo:'teo'}], beats:[
+  {place:'À porta da tenda', ref:'Gn 18:9-15', bg:'manre', cue:'abraao', flags:{novos:true, velho:true}, hot:[{n:'nada-dificil', x:200, y:220, label:'Nada é difícil', tipo:'teo'}], beats:[
     {nar:'Eles perguntaram: Onde está Sara, tua mulher? Ele respondeu: Ela está na tenda.', ref:'Gn 18:9'},
     {nar:'E um deles disse: Certamente voltarei a ti daqui a um ano, e Sara, tua mulher, terá um filho. Sara escutava à porta da tenda, atrás dele.', kid:'O visitante disse: daqui a um ano, Sara terá um filho. Sara estava escutando atrás da porta.', ref:'Gn 18:10'},
     {nar:'Abraão e Sara eram velhos, de idade avançada. Sara riu-se consigo mesma, pensando: Depois de velha terei ainda esse prazer, sendo também o meu senhor já velho?', kid:'Sara riu sozinha e pensou: eu e Abraão já somos velhinhos!', ref:'Gn 18:11-12'},
@@ -22,7 +22,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'sodoma', num:9, title:
     {game:'texto', q:'Que pergunta o Senhor fez sobre o riso de Sara?', ops:['Haveria coisa alguma difícil ao Senhor?','Por que tens medo de mim?','Onde está o cordeiro?','Quem te disse isso?'], ref:'Gn 18:14', tip:'É uma pergunta sobre o poder de Deus.'},
     {explore:'Toque no ponto para ler a nota.', minHot:1}
   ]},
-  {place:'Diante do Senhor', ref:'Gn 18:16-33', bg:'campina', cue:'luto', flags:{lo:false}, hot:[{n:'clamor', x:290, y:240, label:'O clamor de Sodoma'}, {n:'juiz', x:200, y:300, label:'O Juiz de toda a terra', tipo:'teo'}, {n:'intercessao', x:110, y:250, label:'Interceder', tipo:'teo'}], beats:[
+  {place:'Diante do Senhor', ref:'Gn 18:16-33', bg:'campina', cue:'luto', flags:{lo:false, novos:true, velho:true}, hot:[{n:'clamor', x:290, y:240, label:'O clamor de Sodoma'}, {n:'juiz', x:200, y:300, label:'O Juiz de toda a terra', tipo:'teo'}, {n:'intercessao', x:110, y:250, label:'Interceder', tipo:'teo'}], beats:[
     {who:'O Senhor', t:'O clamor de Sodoma e Gomorra se tem multiplicado, e o pecado delas se agravou muito. Descerei agora e verei.', ref:'Gn 18:20-21'},
     {nar:'Os homens partiram dali e foram para Sodoma; mas Abraão ficou ainda em pé diante do Senhor.', ref:'Gn 18:22'},
     {who:'Abraão', t:'Destruirás também o justo com o ímpio? Se houver cinquenta justos na cidade, não pouparás o lugar por amor deles? Não faria justiça o Juiz de toda a terra?', kid:'Vais destruir os justos junto com os maus? Se houver cinquenta justos, não vais poupar a cidade? O Juiz de toda a terra faz o que é justo!', ref:'Gn 18:23-25'},
@@ -82,7 +82,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'sodoma', num:9, title:
 /* ============ 10. Isaque nasce ============ */
 CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'isaque', num:10, title:'Isaque nasce', ref:'Gn 20–21',
  scenes:[
-  {place:'O tempo determinado', ref:'Gn 21:1-7', bg:'manre', cue:'abraao', hot:[{n:'gerar', x:290, y:250, label:'Antes: Gerar'}, {n:'cem-anos', x:120, y:300, label:'Cem anos'}], beats:[
+  {place:'O tempo determinado', ref:'Gn 21:1-7', bg:'manre', cue:'abraao', flags:{novos:true, velho:true}, hot:[{n:'gerar', x:290, y:250, label:'Antes: Gerar'}, {n:'cem-anos', x:120, y:300, label:'Cem anos'}], beats:[
     {nar:'O Senhor visitou Sara, como tinha dito, e fez a Sara como tinha prometido.', ref:'Gn 21:1'},
     {nar:'Sara concebeu e deu a Abraão um filho na sua velhice, no tempo determinado que Deus lhe tinha dito.', ref:'Gn 21:2'},
     {nar:'Abraão chamou o nome do filho que Sara lhe deu Isaque, e o circuncidou ao oitavo dia, como Deus lhe tinha ordenado.', kid:'Abraão deu ao menino o nome de Isaque, como Deus tinha mandado.', ref:'Gn 21:3-4'},
@@ -91,7 +91,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'isaque', num:10, title
     {game:'texto', q:'Quantos anos Abraão tinha quando Isaque nasceu?', ops:['Cem anos','Setenta e cinco anos','Oitenta e seis anos','Noventa anos'], ref:'Gn 21:5', tip:'É um número redondo.'},
     {explore:'Toque nos pontos para ler os registros.', minHot:2}
   ]},
-  {place:'O dia do banquete', ref:'Gn 21:8-13', bg:'manre', cue:'luto', flags:{agar:true}, hot:[{n:'em-isaque', x:200, y:220, label:'Em Isaque', tipo:'teo'}], beats:[
+  {place:'O dia do banquete', ref:'Gn 21:8-13', bg:'manre', cue:'luto', flags:{agar:true, novos:true, velho:true}, hot:[{n:'em-isaque', x:200, y:220, label:'Em Isaque', tipo:'teo'}], beats:[
     {nar:'O menino cresceu e foi desmamado, e Abraão fez um grande banquete no dia em que Isaque foi desmamado.', ref:'Gn 21:8'},
     {nar:'Sara viu que o filho de Agar, a egípcia, zombava.', ref:'Gn 21:9'},
     {who:'Sara', t:'Deita fora esta serva e o seu filho, porque o filho desta serva não herdará com Isaque, meu filho.', ref:'Gn 21:10'},
@@ -112,7 +112,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'isaque', num:10, title
     {nar:'Deus era com o menino, que cresceu, habitou no deserto e foi flecheiro. Habitou no deserto de Parã, e sua mãe lhe tomou mulher da terra do Egito.', kid:'Deus estava com Ismael. Ele cresceu no deserto e virou um bom flecheiro.', ref:'Gn 21:20-21'},
     {explore:'Toque nos pontos para ler a nota e o registro.', minHot:2}
   ]},
-  {place:'Berseba', ref:'Gn 21:22-34', bg:'neguebe', cue:'abraao', hot:[{n:'berseba', x:200, y:250, label:'Berseba'}], beats:[
+  {place:'Berseba', ref:'Gn 21:22-34', bg:'neguebe', cue:'abraao', flags:{familia:false, gente:[{id:'abrao', nm:'Abraão', k:'old', r:'laA'}, {id:'abimeleque', nm:'Abimeleque', r:'laE', flip:true}]}, hot:[{n:'berseba', x:200, y:250, label:'Berseba'}], beats:[
     {nar:'Abimeleque, rei de Gerar, fez aliança com Abraão em Berseba, junto a um poço que os servos de Abraão tinham cavado.', kid:'O rei Abimeleque fez um acordo com Abraão perto de um poço em Berseba.', ref:'Gn 21:22-32'},
     {nar:'Abraão plantou um bosque em Berseba e invocou ali o nome do Senhor, Deus eterno. E peregrinou muitos dias na terra dos filisteus.', kid:'Abraão plantou árvores em Berseba e orou ao Senhor, o Deus eterno.', ref:'Gn 21:33-34'},
     {explore:'Toque no ponto para ler o registro.', minHot:1},
@@ -123,7 +123,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'isaque', num:10, title
       {t:'Não temas, porque Deus ouviu a voz do menino.', who:'O Anjo de Deus', ref:'Gn 21:17'}]},
     {game:'versiculo', v:'Mas nós, irmãos, somos filhos da promessa, como Isaque', ref:'Gl 4:28'}
   ]},
-  {place:'', ref:'', bg:'neguebe', cue:'tapete', hot:[], beats:[{end:true}]}
+  {place:'', ref:'', bg:'neguebe', cue:'tapete', flags:{familia:false, gente:[{id:'abrao', nm:'Abraão', k:'old', r:'laA'}]}, hot:[], beats:[{end:true}]}
  ],
  notes:{
   gerar:{tipo:'hist', t:'Antes: Abraão em Gerar', p:['Gênesis 20 conta que, em Gerar, Abraão repetiu o que tinha feito no Egito: disse que Sara era sua irmã, e o rei Abimeleque a tomou. Deus apareceu ao rei em sonho e o impediu de tocar nela (Gn 20:2-7).','De novo, quem guarda Sara, mãe do filho prometido, é Deus, logo antes do nascimento de Isaque.'], kid:'Pouco antes de Isaque nascer, Abraão errou de novo, e Deus protegeu Sara mais uma vez (Gn 20).', src:'Gn 20:1-18; 12:10-20.'},
@@ -145,7 +145,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'isaque', num:10, title
 /* ============ 11. O monte Moriá ============ */
 CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'moria', num:11, title:'O monte Moriá', ref:'Gn 22',
  scenes:[
-  {place:'Berseba, de madrugada', ref:'Gn 22:1-5', bg:'neguebe', cue:'alianca', hot:[{n:'terceiro-dia', x:290, y:250, label:'Ao terceiro dia'}], beats:[
+  {place:'Berseba, de madrugada', ref:'Gn 22:1-5', bg:'neguebe', cue:'alianca', flags:{familia:false, gente:[{id:'moco1', nm:'Um moço', r:'laB', s:.9}, {id:'abrao', nm:'Abraão', k:'old', r:'laA'}, {id:'isaque', nm:'Isaque', r:'laD', b:false, s:.82}, {id:'moco2', nm:'Um moço', r:'laC', s:.9}]}, hot:[{n:'terceiro-dia', x:290, y:250, label:'Ao terceiro dia'}], beats:[
     {nar:'Depois destas coisas, Deus provou a Abraão e lhe disse: Abraão! E ele respondeu: Eis-me aqui.', ref:'Gn 22:1'},
     {who:'Deus', t:'Toma agora o teu filho, o teu único filho, Isaque, a quem amas, e vai-te à terra de Moriá, e oferece-o ali em holocausto sobre um dos montes que eu te disser.', kid:'Pegue o seu filho, o seu único filho, Isaque, que você ama, e vá ao monte Moriá oferecê-lo a mim.', ref:'Gn 22:2'},
     {nar:'Abraão levantou-se de madrugada, preparou o jumento, tomou dois dos seus moços e Isaque, seu filho; rachou lenha para o holocausto e partiu para o lugar que Deus lhe tinha dito.', kid:'Abraão obedeceu logo cedo: preparou a lenha e partiu com Isaque e dois servos.', ref:'Gn 22:3'},
@@ -154,7 +154,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'moria', num:11, title:
     {game:'texto', q:'O que Abraão disse aos moços que ele e Isaque fariam?', ops:['Havendo adorado, voltaremos a vós','Esperai, que eu voltarei sozinho','Ide embora para Berseba','Trazei o cordeiro depois'], ref:'Gn 22:5', tip:'Ele falou no plural: nós voltaremos.'},
     {explore:'Toque no ponto para ler o registro.', minHot:1}
   ]},
-  {place:'Subindo o monte', ref:'Gn 22:6-8', bg:'moria', cue:'alianca', flags:{lenha:false}, hot:[{n:'cordeiro', x:200, y:220, label:'O cordeiro', tipo:'teo'}], beats:[
+  {place:'Subindo o monte', ref:'Gn 22:6-8', bg:'moria', cue:'alianca', flags:{lenha:false, lenhaIsaque:true}, hot:[{n:'cordeiro', x:200, y:220, label:'O cordeiro', tipo:'teo'}], beats:[
     {nar:'Abraão tomou a lenha do holocausto e a pôs sobre Isaque, seu filho; e tomou na mão o fogo e o cutelo. E foram ambos juntos.', kid:'Isaque carregou a lenha, e Abraão levou o fogo e a faca. Os dois subiram juntos.', ref:'Gn 22:6'},
     {game:'objetos', prompt:'O que eles levaram monte acima? Marque só o que o texto cita.', ref:'Gn 22:6-7', done:'A lenha, o fogo e o cutelo. O cordeiro não estava com eles.', items:[{t:'A lenha', ok:true},{t:'O fogo', ok:true},{t:'O cutelo', ok:true},{t:'Um cordeiro', ok:false},{t:'Um odre de água', ok:false}]},
     {who:'Isaque', t:'Meu pai!', ref:'Gn 22:7'},

@@ -29,7 +29,7 @@ CAPS.push({...PAT, id:'agar', num:7, title:'Agar e o Deus que vê', ref:'Gn 16',
     {game:'texto', q:'Que nome o Anjo mandou dar ao menino, e por quê?', ops:['Ismael, porque o Senhor ouviu a aflição de Agar','Isaque, porque Sarai riu','Eliézer, porque seria o herdeiro','Ló, porque iria para Sodoma'], ref:'Gn 16:11', tip:'O nome do menino tem a ver com ouvir.'},
     {explore:'Toque nos pontos para ler o registro e as notas.', minHot:3}
   ]},
-  {place:'As tendas de Abrão', ref:'Gn 16:15-16', bg:'manre', cue:'abraao', flags:{agar:true}, hot:[{n:'galatas', x:200, y:250, label:'Gálatas 4', tipo:'teo'}], beats:[
+  {place:'As tendas de Abrão', ref:'Gn 16:15-16', bg:'manre', cue:'abraao', flags:{agar:true, sarai:false}, hot:[{n:'galatas', x:200, y:250, label:'Gálatas 4', tipo:'teo'}], beats:[
     {nar:'Agar deu à luz um filho a Abrão, e Abrão chamou o nome do filho que Agar lhe deu Ismael.', ref:'Gn 16:15'},
     {nar:'Abrão tinha oitenta e seis anos quando Agar lhe deu Ismael.', ref:'Gn 16:16'},
     {explore:'Para o estudo: toque no ponto para ler como Paulo usa esta história.', minHot:0},
@@ -71,13 +71,13 @@ CAPS.push({...PAT, id:'circuncisao', num:8, title:'Novos nomes e o sinal da alia
     {game:'texto', q:'Por que Deus mudou o nome de Abrão para Abraão?', ops:['Porque o fez pai de uma multidão de nações','Porque Abrão pediu um nome novo','Porque ele saiu de Ur','Porque venceu os quatro reis'], ref:'Gn 17:5', tip:'O próprio versículo explica o nome.'},
     {explore:'Toque nos pontos para ler o registro e a nota.', minHot:2}
   ]},
-  {place:'O sinal da aliança', ref:'Gn 17:9-14', bg:'manre', cue:'abraao', flags:{sarai:false}, hot:[{n:'oito-dias', x:290, y:300, label:'Oito dias'}, {n:'selo', x:120, y:260, label:'Selo da justiça', tipo:'teo'}], beats:[
+  {place:'O sinal da aliança', ref:'Gn 17:9-14', bg:'manre', cue:'abraao', flags:{sarai:false, novos:true, velho:true}, hot:[{n:'oito-dias', x:290, y:300, label:'Oito dias'}, {n:'selo', x:120, y:260, label:'Selo da justiça', tipo:'teo'}], beats:[
     {who:'Deus', t:'Guardarás a minha aliança, tu e a tua descendência. Todo macho entre vós será circuncidado; isso será o sinal da aliança entre mim e vós.', kid:'O sinal da minha aliança será a circuncisão, em todos os meninos.', ref:'Gn 17:9-11'},
     {who:'Deus', t:'Com oito dias será circuncidado todo macho nas vossas gerações, o nascido em casa e o comprado. O incircunciso será cortado do seu povo: quebrou a minha aliança.', kid:'Os meninos receberão o sinal com oito dias de vida.', ref:'Gn 17:12-14'},
     {game:'texto', q:'Com quantos dias o menino devia receber o sinal da aliança?', ops:['Oito dias','Um ano','Trinta dias','Doze anos'], ref:'Gn 17:12', tip:'É o mesmo dia em que Jesus recebeu o nome (Lc 2:21).'},
     {explore:'Toque nos pontos para ler o registro e a nota.', minHot:2}
   ]},
-  {place:'Sara e Isaque', ref:'Gn 17:15-22', bg:'manre', cue:'abraao', flags:{sarai:false}, hot:[{n:'riso', x:290, y:300, label:'O riso'}], beats:[
+  {place:'Sara e Isaque', ref:'Gn 17:15-22', bg:'manre', cue:'abraao', flags:{sarai:false, novos:true, velho:true}, hot:[{n:'riso', x:290, y:300, label:'O riso'}], beats:[
     {who:'Deus', t:'Quanto a Sarai, tua mulher, não lhe chamarás mais Sarai, mas Sara será o seu nome. Eu a abençoarei e te darei dela um filho; ela será mãe de nações, e reis de povos sairão dela.', kid:'Sarai agora se chamará Sara. Eu vou dar a você um filho dela.', ref:'Gn 17:15-16'},
     {nar:'Então Abraão caiu sobre o seu rosto e riu-se, e disse no seu coração: A um homem de cem anos há de nascer um filho? E Sara, de noventa anos, dará à luz?', kid:'Abraão riu e pensou: vou ter um filho com cem anos? E Sara, com noventa?', ref:'Gn 17:17'},
     {who:'Abraão', t:'Tomara que Ismael viva diante de ti!', ref:'Gn 17:18'},
@@ -89,7 +89,7 @@ CAPS.push({...PAT, id:'circuncisao', num:8, title:'Novos nomes e o sinal da alia
       {t:'Tomara que Ismael viva diante de ti!', who:'Abraão', ref:'Gn 17:18'},
       {t:'Chamarás o seu nome Isaque.', who:'Deus', ref:'Gn 17:19'}]}
   ]},
-  {place:'Naquele mesmo dia', ref:'Gn 17:23-27', bg:'manre', cue:'abraao', flags:{sarai:false, agar:false}, hot:[], beats:[
+  {place:'Naquele mesmo dia', ref:'Gn 17:23-27', bg:'manre', cue:'abraao', flags:{sarai:false, agar:false, novos:true, velho:true}, hot:[], beats:[
     {nar:'Naquele mesmo dia, Abraão tomou seu filho Ismael e todos os nascidos e comprados da sua casa e os circuncidou, como Deus lhe tinha dito.', kid:'No mesmo dia, Abraão obedeceu: deu o sinal a Ismael e a todos os homens da casa.', ref:'Gn 17:23'},
     {nar:'Abraão tinha noventa e nove anos, e Ismael, treze.', ref:'Gn 17:24-25'},
     {game:'classificar', prompt:'O que Deus prometeu na aliança: descendência, terra, ou ser o seu Deus?', cats:['Descendência','Terra','Ser o seu Deus'], ref:'Gn 17:4-8', done:'Descendência, terra e, acima de tudo, o próprio Deus.', items:[

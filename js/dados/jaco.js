@@ -19,7 +19,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'betel', num:14, title:
     {who:'O Senhor', t:'E eis que estou contigo, e te guardarei por onde quer que fores, e te farei voltar a esta terra; porque não te deixarei, até que te haja feito o que te tenho dito.', kid:'Eu estou com você e vou protegê-lo aonde você for. Não vou abandonar você.', ref:'Gn 28:15'},
     {explore:'Toque nos pontos para ler as notas.', minHot:2}
   ]},
-  {place:'Betel, de manhã', ref:'Gn 28:16-22', bg:'betel', cue:'abraao', flags:{familia:false, altar:false}, hot:[{n:'coluna', x:120, y:300, label:'A coluna'}, {n:'luz', x:290, y:250, label:'Luz'}], beats:[
+  {place:'Betel, de manhã', ref:'Gn 28:16-22', bg:'betel', cue:'abraao', flags:{familia:false, altar:false, gente:[{id:'jaco', nm:'Jacó', r:'laE', b:false}]}, hot:[{n:'coluna', x:120, y:300, label:'A coluna'}, {n:'luz', x:290, y:250, label:'Luz'}], beats:[
     {nar:'Jacó acordou do seu sono e disse:', ref:'Gn 28:16'},
     {who:'Jacó', t:'Na verdade o Senhor está neste lugar, e eu não o sabia. Quão temível é este lugar! Este não é outro lugar senão a casa de Deus, e esta é a porta dos céus.', kid:'O Senhor está neste lugar, e eu não sabia! Aqui é a casa de Deus e a porta do céu.', ref:'Gn 28:16-17'},
     {nar:'Jacó levantou-se de madrugada, tomou a pedra que tinha posto por cabeceira, levantou-a como coluna e derramou azeite sobre ela. E chamou o nome daquele lugar Betel; antes, a cidade se chamava Luz.', kid:'Jacó levantou a pedra como um monumento, derramou azeite sobre ela e chamou o lugar de Betel, casa de Deus.', ref:'Gn 28:18-19'},
