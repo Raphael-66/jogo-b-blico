@@ -2,8 +2,8 @@
    Cada capítulo novo é produzido era por era; "planned" mostra o que vem. */
 window.ERAS = [
  {id:'patriarcas', t:'Os patriarcas', ref:'Gn 11:27 – Gn 50',
-  intro:'Deus chama Abrão em Ur e faz com ele a aliança que corre por toda a Bíblia: uma descendência, uma terra e uma bênção para todas as famílias da terra.',
-  planned:[['José no Egito','Gn 39–41',19],['Os irmãos','Gn 42–45',20],['Israel no Egito','Gn 46–50',21]]},
+  intro:'Completa: de Ur até o caixão de José no Egito. Deus chama Abrão e faz com ele a aliança que corre por toda a Bíblia: uma descendência, uma terra e uma bênção para todas as famílias da terra.',
+  planned:[]},
  {id:'egito-deserto', t:'Do Egito ao Jordão', ref:'Êxodo – Deuteronômio', intro:'Em produção: Moisés, as pragas, a Páscoa, o Sinai, o tabernáculo e o deserto.', planned:[['Moisés','Êx 1–4',1],['As pragas','Êx 5–11',2],['Páscoa e o mar','Êx 12–15',3],['Maná e rocha','Êx 16–18',4],['Sinai','Êx 19–24',5],['O tabernáculo','Êx 25–40',6],['O Dia da Expiação','Lv 16',7],['Rebelião e serpente','Nm 13–14; 21',8],['A aliança renovada','Dt 29–34',9]]},
  {id:'terra', t:'A terra e os juízes', ref:'Josué – Rute', intro:'Em produção.', planned:[['Raabe e Jericó','Js 2–6',1],['A terra repartida','Js 13–24',2],['O ciclo dos juízes','Jz 2–8',3],['Sansão','Jz 13–16',4],['Rute e Boaz','Rt 1–4',5]]},
  {id:'reino', t:'O reino', ref:'1 Samuel – 1 Reis', intro:'Em produção.', planned:[['Samuel','1Sm 1–3',1],['Saul','1Sm 8–15',2],['Davi e Golias','1Sm 16–17',3],['A aliança com Davi','2Sm 7',4],['Salomão e o templo','1Rs 3–8',5],['O reino dividido','1Rs 11–12',6]]},

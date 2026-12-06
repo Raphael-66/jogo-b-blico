@@ -1,5 +1,14 @@
 # Histórico de versões
 
+## 0.7.0 — 06/12/2026
+- Gênesis completo: 19 José no Egito (Gn 39–41), 20 José e seus irmãos (Gn 42–45), 21 Israel no Egito (Gn 46–50). A era dos patriarcas tem 21 capítulos.
+- Os irmãos se curvam diante de José (Gn 42:6), cumprindo o sonho de Gn 37:7; Jacó se curva diante de Esaú (Gn 33:3) e depois os dois se abraçam.
+- Notas que ligam ao NT: Judá, o fiador (Hb 7:22), o cetro de Judá e o Leão da tribo de Judá (Gn 49:10; Ap 5:5), da cova ao trono (Fp 2:8-9, marcado como paralelo de padrão), os ossos de José (Hb 11:22).
+- Treino de versículos com revisão espaçada: cada versículo volta em 1, 2, 4, 8 dias.
+- Temas musicais novos de Isaque, Jacó e José, variações do tema da promessa.
+- Cenários novos: o cárcere e o Egito com sacos de trigo e o copo de prata.
+- Testes novos: treino de versículos e todos os 14 temas de música tocando sem erro.
+
 ## 0.6.0 — 06/12/2026
 - Três capítulos novos, completando a história de Jacó: 15 Jacó na casa de Labão (Gn 29–31), 16 Peniel: Jacó vira Israel (Gn 32–33), 17 De volta a Betel (Gn 34–36). Agora são 18 capítulos.
 - Os doze filhos de Jacó e as quatro mães, em dois jogos de classificar.

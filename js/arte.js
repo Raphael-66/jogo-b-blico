@@ -63,7 +63,8 @@ function person0(o){
   else b += `<path d="M-12 ${hy+6}Q-14 ${hy-15} 0 ${hy-15}Q14 ${hy-15} 12 ${hy+6}L11 ${hy+12}Q9 ${hy-2} 0 ${hy-5}Q-9 ${hy-2} -11 ${hy+12}Z" fill="${kind==='old'?'#d8d2c6':hair}"/>`;
   if(kind==='trader') b += `<path d="M-13 ${hy-6}Q0 ${hy-20} 13 ${hy-6}Q0 ${hy-10} -13 ${hy-6}Z" fill="#F0E6CF"/>`;
   if(beard && !['woman','egy','farao'].includes(kind)) b += `<path d="M-9 ${hy+3}Q0 ${hy+24} 9 ${hy+3}Q0 ${hy+8} -9 ${hy+3}Z" fill="${(kind==='jaco'||kind==='old')?'#d8d2c6':hair}"/>`;
-  return `<g transform="translate(${x} ${y}) scale(${flip?-s:s} ${s})">${b}</g>`;
+  const bow = o.bow ? ` rotate(${flip ? -o.bow : o.bow})` : '';
+  return `<g transform="translate(${x} ${y})${bow} scale(${flip?-s:s} ${s})">${b}</g>`;
 }
 const sheep = (x,y,s=1) => `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="-10" rx="15" ry="9" fill="#eee4d0"/><circle cx="-8" cy="-14" r="6" fill="#eee4d0"/><circle cx="6" cy="-16" r="7" fill="#eee4d0"/><ellipse cx="15" cy="-12" rx="5" ry="4" fill="#3a2c22"/><path d="M-8 -3v5M6 -3v5" stroke="#3a2c22" stroke-width="2"/></g>`;
 const flock = (x,y,n=4,s=.55) => { let r = rng(x+y), o=''; for(let i=0;i<n;i++) o += sheep(x + i*26 + r()*8, y - (i%2)*6, s); return o; };
@@ -98,9 +99,17 @@ const BG = {
     s += `<rect y="420" width="400" height="280" fill="#3e3833"/>` + person({x:200,y:432,s:1.15,kind:'mourn',id:'jaco',nm:'Jacó'});
     if(f.cloth) s += `<g transform="translate(140 424)"><path d="M0 0q30 -14 60 0t40 4l-8 18q-30 -8 -56 0t-44 -6z" fill="url(#tunica)"/><path d="M20 4q10 6 22 2t14 6" fill="#3a0e0a" opacity=".6"/></g>`;
     if(f.bros) s += person({x:330,y:426,robe:'url(#laB)',flip:true,id:'irmaos',nm:'Irmão'}) + person({x:370,y:420,robe:'url(#laC)',flip:true,id:'irmaos',nm:'Irmão'}); return s; },
-  egito(){ let s = sky('#F2DFAE','#E8C98A','#D9B06A') + `<rect x="40" y="200" width="320" height="180" fill="#E6D2A2"/><rect x="40" y="190" width="320" height="16" fill="#cdb27a"/>`;
+  egito(f){ let s = sky('#F2DFAE','#E8C98A','#D9B06A') + `<rect x="40" y="200" width="320" height="180" fill="#E6D2A2"/><rect x="40" y="190" width="320" height="16" fill="#cdb27a"/>`;
     for(const x of [70,130,190,250,310]) s += `<rect x="${x}" y="206" width="22" height="174" fill="#d8c08a"/><rect x="${x-4}" y="206" width="30" height="10" fill="#3F6E9E"/>`;
-    return s + `<rect y="380" width="400" height="320" fill="#c9ab72"/><path d="M0 380h400" stroke="#9E3324" stroke-width="4"/>` + person({x:270,y:428,kind:'egy',beard:false}) + person({x:150,y:426,s:.92,kind:'jose',beard:false}); },
+    s += `<rect y="380" width="400" height="320" fill="#c9ab72"/><path d="M0 380h400" stroke="#9E3324" stroke-width="4"/>`;
+    if(f.sacos) s += [60,96,132].map(x => `<g transform="translate(${x} 440)"><path d="M-14 0Q-18 -30 -8 -40H8Q18 -30 14 0Z" fill="#cdb48a" stroke="#8a6d44" stroke-width="2"/><path d="M-8 -40Q0 -48 8 -40" stroke="#6b4a2a" stroke-width="3" fill="none"/></g>`).join('');
+    if(f.copo) s += `<g transform="translate(132 412)"><path d="M-7 -6h14l-3 10h-8z" fill="#d9dde4" stroke="#8b93a0" stroke-width="1.5"/><rect x="-2" y="4" width="4" height="6" fill="#b8bec8"/></g>`;
+    if(f.gente) return s + gente(f);
+    return s + person({x:270,y:428,kind:'egy',beard:false,id:'potifar',nm:'Potifar'}) + person({x:150,y:426,s:.92,kind:'jose',beard:false}); },
+  /* o cárcere (Gn 39:20 – 41:14) */
+  prisao(f){ let s = `<rect width="400" height="700" fill="#3a2f26"/>` + [0,1,2,3,4,5,6].map(r => [0,1,2,3,4].map(c => `<rect x="${c*84 + (r%2)*42 - 20}" y="${r*58 + 20}" width="80" height="54" rx="4" fill="#4a3d31" stroke="#2c241d" stroke-width="3"/>`).join('')).join('');
+    s += `<rect x="160" y="70" width="80" height="60" fill="#d9c08a"/>` + [176,196,216].map(x => `<rect x="${x}" y="70" width="6" height="60" fill="#2c241d"/>`).join('') + `<path d="M160 130L120 420H280L240 130Z" fill="#d9c08a" opacity=".12"/><rect y="420" width="400" height="280" fill="#2e251e"/>`;
+    return s + gente(f); },
 
   // ---------- Abraão ----------
   ur(f){ let s = sky('#F0D9A8','#E7C084','#D9A766');
@@ -156,6 +165,7 @@ const BG = {
     s += `<path d="M40 330L90 260L140 330Z" fill="#d9bd84"/><path d="M110 330L150 276L190 330Z" fill="#cfb27a"/>`;
     s += `<rect y="330" width="400" height="30" fill="#8CA66A"/><path d="M0 360Q200 350 400 360V384Q200 376 0 384Z" fill="#6F9DB0"/><rect y="384" width="400" height="316" fill="#C9AE76"/>` + palm(350,350,.8) + palm(24,352,.7);
     if(f.palacio) s += `<g><rect x="230" y="250" width="150" height="80" fill="#E6D2A2"/>${[240,270,300,330,360].map(x=>`<rect x="${x}" y="254" width="12" height="76" fill="#d8c08a"/>`).join('')}<rect x="226" y="244" width="158" height="10" fill="#3F6E9E"/></g>`;
+    if(f.gente) s += gente(f);
     if(f.farao) s += person({x:300,y:432,kind:'farao'}) + person({x:346,y:430,s:.9,kind:'egy'});
     if(f.sarai !== false) s += person({x:196,y:430,kind:'woman',robe:'url(#laE)',id:'sarai',nm:f.novos?'Sara':'Sarai'});
     if(f.abrao !== false) s += person({x:150,y:432,robe:'url(#laA)',id:'abrao',nm:f.novos?'Abraão':'Abrão',kind:f.velho?'old':'man'});
@@ -211,7 +221,7 @@ const BG = {
 };
 
 function gente(f){ const g = f.gente || [], n = g.length, x0 = 200 - (n - 1) * 26; let o = '';
-  g.forEach((p, i) => { o += person({x: p.x || x0 + i * 52, y: 430 + (i % 2) * 4, s: p.s || 1, kind: p.k || 'man', robe: `url(#${p.r || 'laA'})`, beard: p.b !== false, flip: !!p.flip, id: p.id, nm: p.nm}); });
+  g.forEach((p, i) => { o += person({x: p.x || x0 + i * 52, y: 430 + (i % 2) * 4, s: p.s || 1, kind: p.k || 'man', robe: `url(#${p.r || 'laA'})`, beard: p.b !== false, flip: !!p.flip, bow: p.bow, id: p.id, nm: p.nm}); });
   return o; }
 /* ---------- mapas ---------- */
 const MAPS = {

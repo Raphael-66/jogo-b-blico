@@ -8,7 +8,7 @@
 const $ = s => document.querySelector(s);
 const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2;
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo'};
-const S = {v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, opts:{...DEF_OPTS}};
+const S = {v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
 const ERAS = window.ERAS || [];
 const capById = id => CAPS.find(c => c.id === id);
@@ -16,7 +16,7 @@ let CAP = null, SC = null, Q = [], bi = 0, flags = {}, mode = 'idle', typing = n
 
 const WHO = {'O Senhor':'#9A6B00','José':'#9E3324','Jacó':'#6B4E2E','Israel':'#6B4E2E','Os irmãos':'#5A4A3A','Rúben':'#3F6E9E','Judá':'#8A5A2B','Um homem':'#5E6B3A',
   'Abrão':'#7A3B20','Sarai':'#3F6E9E','Ló':'#5E7A3E','Faraó':'#8A6A2A','Estêvão':'#4A4A6A',
-  'Melquisedeque':'#6A3F8A','O rei de Sodoma':'#5A4A3A','Agar':'#7A5A2E','O Anjo do Senhor':'#9A6B00','Sara':'#3F6E9E','Abraão':'#7A3B20','Isaque':'#4A6A3A','Os homens de Sodoma':'#5A4A3A','Os anjos':'#4A4A6A','Deus':'#9A6B00','O Anjo de Deus':'#9A6B00','Rebeca':'#3F6E9E','Esaú':'#8A3B20','O servo':'#5E6B3A','Labão e Betuel':'#5A4A3A','Labão':'#5A6B3A','Lia':'#6A4A7A','O homem':'#4A4A6A'};
+  'Melquisedeque':'#6A3F8A','O rei de Sodoma':'#5A4A3A','Agar':'#7A5A2E','O Anjo do Senhor':'#9A6B00','Sara':'#3F6E9E','Abraão':'#7A3B20','Isaque':'#4A6A3A','Os homens de Sodoma':'#5A4A3A','Os anjos':'#4A4A6A','Deus':'#9A6B00','O Anjo de Deus':'#9A6B00','Rebeca':'#3F6E9E','Esaú':'#8A3B20','O servo':'#5E6B3A','Labão e Betuel':'#5A4A3A','Labão':'#5A6B3A','Lia':'#6A4A7A','O homem':'#4A4A6A','O copeiro':'#5E6B3A'};
 const kid = () => S.opts.modo === 'crianca';
 const tipN = () => kid() ? 1 : 2;
 const noteOn = k => { const n = CAP && CAP.notes[k]; return !!n && !(kid() && n.estudo); };
@@ -31,6 +31,7 @@ function load(){
     S.scene = Number.isInteger(d.scene) && d.scene >= 0 ? d.scene : 0;
     S.done = d.done && typeof d.done==='object' ? d.done : {};
     S.notes = d.notes && typeof d.notes==='object' ? d.notes : {};
+    S.rev = d.rev && typeof d.rev==='object' ? d.rev : {};
     S.opts = {...DEF_OPTS, ...(d.opts||{})};
   }catch(e){}
 }
@@ -58,7 +59,7 @@ function openMenu(){
     });
     h += `</section>`;
   }
-  cont.innerHTML = h;
+  cont.innerHTML = h; treinoBtn();
   setTimeout(() => { const p = cont.querySelector('.prox'); if(p && feitos) p.scrollIntoView({block:'center'}); }, 30);
   cont.querySelectorAll('[data-cap]').forEach(b => b.onclick = () => { initAudio(); goCap(b.dataset.cap, 0); });
 }
@@ -87,7 +88,7 @@ function render(){
   const b = Q[bi], id = b && mode === 'say' && b.who && PID[b.who];
   if(id) document.querySelectorAll(`#bg [data-pp="${id}"]`).forEach((g, i) => { g.classList.add('fala'); if(i) g.classList.add('semnome'); });
 }
-const PID = {'Abrão':'abrao','Abraão':'abrao','Sarai':'sarai','Sara':'sarai','Ló':'lo','Faraó':'farao','Melquisedeque':'melq','José':'jose','Jacó':'jaco','Israel':'jaco','Agar':'agar','Isaque':'isaque','Rebeca':'rebeca','Esaú':'esau','O servo':'servo','Rúben':'ruben','Judá':'juda','Os irmãos':'irmaos','Um homem':'homem','Labão':'labao','Lia':'lia','Raquel':'raquel'};
+const PID = {'Abrão':'abrao','Abraão':'abrao','Sarai':'sarai','Sara':'sarai','Ló':'lo','Faraó':'farao','Melquisedeque':'melq','José':'jose','Jacó':'jaco','Israel':'jaco','Agar':'agar','Isaque':'isaque','Rebeca':'rebeca','Esaú':'esau','O servo':'servo','Rúben':'ruben','Judá':'juda','Os irmãos':'irmaos','Um homem':'homem','Labão':'labao','O copeiro':'copeiro','Lia':'lia','Raquel':'raquel'};
 function updChip(){ $('#regN').textContent = CAP ? notesOf(CAP.id).filter(noteOn).length : 0; }
 
 function runBeat(){
@@ -401,7 +402,7 @@ function openOptions(inGame){
   <div class="opt"><label for="oMus">Música</label><input id="oMus" type="range" min="0" max="1" step=".1" value="${o.music}"></div>
   <div class="opt"><label for="oSfx">Efeitos</label><input id="oSfx" type="range" min="0" max="1" step=".1" value="${o.sfx}"></div>
   <div class="opt"><span>Reduzir movimento</span>${tg('calm',o.calm)}</div>
-  <p class="hint">Versão 0.6.1. Texto baseado na Almeida Revista e Corrigida (ARC). Linhas entre aspas e marcadas “ARC” são citação exata; as demais seguem a ARC de perto. Confira cada referência na sua Bíblia.</p>
+  <p class="hint">Versão 0.7.0. Texto baseado na Almeida Revista e Corrigida (ARC). Linhas entre aspas e marcadas “ARC” são citação exata; as demais seguem a ARC de perto. Confira cada referência na sua Bíblia.</p>
   <div class="row">${inGame?'<button class="btn" data-close>Voltar ao jogo</button><button class="btn ghost" id="oCaps">Capítulos</button>':'<button class="btn" data-close>Pronto</button>'}</div>`);
   $('#oTxt').oninput = e => { S.opts.txt = +e.target.value; applyOpts(); saveOpts(); };
   $('#oMus').oninput = e => { S.opts.music = +e.target.value; applyVol(); saveOpts(); };
@@ -433,9 +434,27 @@ $('#bNew').onclick = () => { initAudio(); openMenu(); };
 $('#bContinue').onclick = () => { initAudio(); if(S.cap && capById(S.cap) && !S.done[S.cap]) goCap(S.cap, S.scene); else openMenu(); };
 $('#bMenuBack').onclick = () => toTitle();
 $('#bModo').onclick = () => { S.opts.modo = kid() ? 'estudo' : 'crianca'; saveOpts(); refreshTitle(); sfx('tap'); };
+const DIA = 864e5;
+const versDue = () => CAPS.filter(c => S.done[c.id] && c.versiculo).filter(c => { const r = S.rev[c.id]; return !r || Date.now() - r.t >= Math.pow(2, r.n) * DIA; });
+function treinoBtn(){ const n = versDue().length; $('#bVers').textContent = n ? `Treinar versículos (${n})` : 'Meus versículos'; }
+function treinar(fila){
+  const c = fila[0]; if(!c){ openModal(`<div class="kick">Treino</div><h2 class="serif">Tudo revisado</h2><p>Os versículos voltam a aparecer em 1, 2, 4, 8 dias, e assim por diante, para ficarem guardados no coração.</p><div class="row"><button class="btn" data-close>Fechar</button></div>`); treinoBtn(); return; }
+  const words = c.versiculo.v.split(' '), R = ARTE.rng(Date.now() % 997), pool = words.map((w, i) => ({w, k: R(), used: false})).sort((a, b) => a.k - b.k);
+  let pos = kid() ? Math.floor(words.length / 3) : 0, err = 0;
+  const draw = () => {
+    if(pos >= words.length){ const r = S.rev[c.id] || {n: 0}; S.rev[c.id] = {n: err < 2 ? Math.min(r.n + 1, 6) : 0, t: Date.now()}; save(); sfx('choice');
+      openModal(`<div class="kick">${esc(c.title)}</div><h2 class="serif">Muito bem!</h2><p class="serif vbig" style="color:var(--noz)">${esc(c.versiculo.v)}</p><p class="hint">${esc(c.versiculo.ref)} (ARC) · volta em ${Math.pow(2, S.rev[c.id].n)} dia(s)</p><div class="row"><button class="btn" id="tNext">${fila.length > 1 ? 'Próximo' : 'Concluir'}</button></div>`);
+      $('#tNext').onclick = () => treinar(fila.slice(1)); return; }
+    openModal(`<div class="kick">Treino · ${fila.length} para revisar</div><h2 class="serif">${esc(c.versiculo.ref)}</h2><div class="vline">${words.slice(0, pos).map(esc).join(' ')}<span class="caret">▌</span></div><div class="chips">${pool.map((o, j) => o.used ? '' : `<button class="chipbtn${err >= tipN() && o.w === words[pos] ? ' hintb' : ''}" data-j="${j}">${esc(o.w)}</button>`).join('')}</div><div class="row"><button class="btn ghost" data-close>Parar</button></div>`);
+    $('#mcard').querySelectorAll('[data-j]').forEach(b => b.onclick = () => { const o = pool[+b.dataset.j];
+      if(o.w === words[pos]){ o.used = true; pos++; sfx('tap', null, .8); draw(); } else { err++; sfx('wrong'); b.classList.add('shake'); setTimeout(draw, 350); } });
+  };
+  draw();
+}
 $('#bVers').onclick = () => {
-  const vs = CAPS.filter(c => S.done[c.id] && c.versiculo);
-  openModal(`<div class="kick">${vs.length} guardados</div><h2 class="serif">Meus versículos</h2>${vs.length ? vs.map(c => `<p><b>${esc(c.versiculo.v)}</b><br><span class="hint">${esc(c.versiculo.ref)} (ARC) · ${esc(c.title)}</span></p>`).join('') : '<p class="hint">Termine um capítulo para guardar o primeiro versículo.</p>'}<div class="row"><button class="btn" data-close>Fechar</button></div>`);
+  const due = versDue(), vs = CAPS.filter(c => S.done[c.id] && c.versiculo);
+  openModal(`<div class="kick">${vs.length} guardados · ${due.length} para revisar</div><h2 class="serif">Meus versículos</h2>${due.length ? `<div class="row" style="justify-content:flex-start"><button class="btn" id="bTreino">Treinar agora (${due.length})</button></div>` : ''}${vs.length ? vs.map(c => `<p><b>${esc(c.versiculo.v)}</b><br><span class="hint">${esc(c.versiculo.ref)} (ARC) · ${esc(c.title)}</span></p>`).join('') : '<p class="hint">Termine um capítulo para guardar o primeiro versículo.</p>'}<div class="row"><button class="btn" data-close>Fechar</button></div>`);
+  const t = $('#bTreino'); if(t) t.onclick = () => treinar(due.slice(0, 5));
 };
 function toTitle(){ stopType(); try{speechSynthesis.cancel()}catch(e){} setCue('titulo'); show('title'); refreshTitle(); }
 function refreshTitle(){
@@ -458,4 +477,4 @@ load(); applyOpts(); $('#titleArt').innerHTML = ARTE.titleArt(); refreshTitle();
 function decisoes(c){ let n = 0; for(const sc of c.scenes) for(const b of sc.beats){ const g = b.game; if(!g) continue;
   if(['texto','versiculo','objetos','map','achar'].includes(g)) n++; else if(g === 'quem' || g === 'classificar') n += b.items.length; else if(g === 'arvore') n += b.nodes.filter(x => !x.fixed).length; } return n; }
 if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
-window.__T = { S, CAPS, decisoes, get CAP(){return CAP}, get mode(){return mode}, get bi(){return bi}, get flags(){return flags}, get game(){return gameState}, goCap, openMenu };
+window.__T = { S, CAPS, decisoes, versDue, treinar, get CAP(){return CAP}, get mode(){return mode}, get bi(){return bi}, get flags(){return flags}, get game(){return gameState}, goCap, openMenu };

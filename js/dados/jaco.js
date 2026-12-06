@@ -4,7 +4,7 @@ window.CAPS = window.CAPS || [];
 /* ============ 14. Betel ============ */
 CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'betel', num:14, title:'A escada em Betel', ref:'Gn 28',
  scenes:[
-  {place:'Berseba', ref:'Gn 28:1-9', bg:'tendas', cue:'abraao', flags:{gente:[{id:'isaque', nm:'Isaque', k:'old', r:'laD'}, {id:'jaco', nm:'Jacó', r:'laE', b:false}]}, hot:[{n:'padan', x:290, y:250, label:'Padã-Arã'}, {n:'bencao-abraao', x:120, y:300, label:'A bênção de Abraão', tipo:'teo'}], beats:[
+  {place:'Berseba', ref:'Gn 28:1-9', bg:'tendas', cue:'jaco', flags:{gente:[{id:'isaque', nm:'Isaque', k:'old', r:'laD'}, {id:'jaco', nm:'Jacó', r:'laE', b:false}]}, hot:[{n:'padan', x:290, y:250, label:'Padã-Arã'}, {n:'bencao-abraao', x:120, y:300, label:'A bênção de Abraão', tipo:'teo'}], beats:[
     {nar:'Isaque chamou Jacó, abençoou-o e ordenou-lhe:', ref:'Gn 28:1'},
     {who:'Isaque', t:'Não tomes mulher das filhas de Canaã. Levanta-te, vai a Padã-Arã, à casa de Betuel, pai de tua mãe, e toma de lá uma mulher das filhas de Labão. O Deus Todo-Poderoso te abençoe e te dê a bênção de Abraão, a ti e à tua descendência.', kid:'Vá a Padã-Arã e case com uma das filhas de Labão. Que Deus dê a você a bênção de Abraão.', ref:'Gn 28:1-4'},
     {nar:'Assim Isaque enviou Jacó, e ele foi a Padã-Arã, a Labão, irmão de Rebeca, mãe de Jacó e de Esaú.', ref:'Gn 28:5'},
@@ -19,7 +19,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'betel', num:14, title:
     {who:'O Senhor', t:'E eis que estou contigo, e te guardarei por onde quer que fores, e te farei voltar a esta terra; porque não te deixarei, até que te haja feito o que te tenho dito.', kid:'Eu estou com você e vou protegê-lo aonde você for. Não vou abandonar você.', ref:'Gn 28:15'},
     {explore:'Toque nos pontos para ler as notas.', minHot:2}
   ]},
-  {place:'Betel, de manhã', ref:'Gn 28:16-22', bg:'betel', cue:'abraao', flags:{familia:false, altar:false, gente:[{id:'jaco', nm:'Jacó', r:'laE', b:false}]}, hot:[{n:'coluna', x:120, y:300, label:'A coluna'}, {n:'luz', x:290, y:250, label:'Luz'}], beats:[
+  {place:'Betel, de manhã', ref:'Gn 28:16-22', bg:'betel', cue:'jaco', flags:{familia:false, altar:false, gente:[{id:'jaco', nm:'Jacó', r:'laE', b:false}]}, hot:[{n:'coluna', x:120, y:300, label:'A coluna'}, {n:'luz', x:290, y:250, label:'Luz'}], beats:[
     {nar:'Jacó acordou do seu sono e disse:', ref:'Gn 28:16'},
     {who:'Jacó', t:'Na verdade o Senhor está neste lugar, e eu não o sabia. Quão temível é este lugar! Este não é outro lugar senão a casa de Deus, e esta é a porta dos céus.', kid:'O Senhor está neste lugar, e eu não sabia! Aqui é a casa de Deus e a porta do céu.', ref:'Gn 28:16-17'},
     {nar:'Jacó levantou-se de madrugada, tomou a pedra que tinha posto por cabeceira, levantou-a como coluna e derramou azeite sobre ela. E chamou o nome daquele lugar Betel; antes, a cidade se chamava Luz.', kid:'Jacó levantou a pedra como um monumento, derramou azeite sobre ela e chamou o lugar de Betel, casa de Deus.', ref:'Gn 28:18-19'},
@@ -59,14 +59,14 @@ const J_JACO = {id:'jaco', nm:'Jacó', r:'laE'}, J_RAQ = {id:'raquel', nm:'Raque
 /* ============ 15. Labão ============ */
 CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'labao', num:15, title:'Jacó na casa de Labão', ref:'Gn 29–31',
  scenes:[
-  {place:'O poço no campo', ref:'Gn 29:1-14', bg:'deserto', cue:'campo', flags:{agar:false, gente:[J_JACO]}, hot:[{n:'pedra', x:290, y:300, label:'A pedra do poço'}], beats:[
+  {place:'O poço no campo', ref:'Gn 29:1-14', bg:'deserto', cue:'jaco', flags:{agar:false, gente:[J_JACO]}, hot:[{n:'pedra', x:290, y:300, label:'A pedra do poço'}], beats:[
     {nar:'Jacó seguiu o seu caminho e chegou à terra dos filhos do oriente. Viu no campo um poço, e junto dele três rebanhos de ovelhas; uma grande pedra estava sobre a boca do poço.', kid:'Jacó chegou a um poço no campo, tampado com uma pedra grande, onde os pastores davam água às ovelhas.', ref:'Gn 29:1-3'},
     {set:{gente:[J_JACO, J_RAQ]}, nar:'Enquanto falava com os pastores, chegou Raquel com as ovelhas de seu pai, porque ela era pastora.', ref:'Gn 29:9'},
     {nar:'Quando Jacó viu Raquel, filha de Labão, irmão de sua mãe, chegou-se, revolveu a pedra da boca do poço e deu de beber às ovelhas de Labão. E Jacó beijou Raquel, levantou a voz e chorou.', kid:'Jacó tirou a pedra do poço, deu água às ovelhas de Raquel, e chorou de alegria por encontrar a família.', ref:'Gn 29:10-11'},
     {set:{gente:[J_JACO, J_RAQ, J_LABAO]}, nar:'Quando Labão ouviu as novas de Jacó, filho de sua irmã, correu ao seu encontro, abraçou-o, beijou-o e o levou à sua casa.', kid:'Labão correu, abraçou Jacó e o levou para casa.', ref:'Gn 29:13'},
     {explore:'Toque no ponto para ler o registro.', minHot:1}
   ]},
-  {place:'Sete anos e mais sete', ref:'Gn 29:15-30', bg:'tendas', cue:'abraao', flags:{gente:[J_LABAO, J_JACO]}, hot:[{n:'sete-anos', x:120, y:300, label:'Sete anos'}, {n:'primogenita', x:290, y:250, label:'A mais velha'}], beats:[
+  {place:'Sete anos e mais sete', ref:'Gn 29:15-30', bg:'tendas', cue:'jaco', flags:{gente:[J_LABAO, J_JACO]}, hot:[{n:'sete-anos', x:120, y:300, label:'Sete anos'}, {n:'primogenita', x:290, y:250, label:'A mais velha'}], beats:[
     {nar:'Labão tinha duas filhas: a mais velha se chamava Lia, e a mais moça, Raquel. Lia tinha olhos tenros, e Raquel era formosa de semblante e de bela aparência.', kid:'Labão tinha duas filhas: Lia, a mais velha, e Raquel, a mais nova e muito bonita.', ref:'Gn 29:16-17'},
     {who:'Jacó', t:'Sete anos te servirei por Raquel, tua filha mais moça.', ref:'Gn 29:18'},
     {nar:'Assim serviu Jacó sete anos por Raquel, e lhe pareceram como poucos dias, pelo muito que a amava.', ref:'Gn 29:20'},
@@ -77,7 +77,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'labao', num:15, title:
     {nar:'Jacó assim fez, e Labão lhe deu também Raquel por mulher. E Jacó amou mais a Raquel do que a Lia, e serviu a Labão outros sete anos.', kid:'Jacó casou também com Raquel e trabalhou mais sete anos.', ref:'Gn 29:28-30'},
     {explore:'Toque nos pontos para ler os registros.', minHot:2}
   ]},
-  {place:'Os filhos de Jacó', ref:'Gn 29:31 – 30:24', bg:'tendas', cue:'abraao', flags:{gente:[J_LIA, J_JACO, J_RAQ]}, hot:[{n:'lia-juda', x:120, y:250, label:'Lia e Judá', tipo:'teo'}, {n:'doze', x:290, y:300, label:'Os filhos'}], beats:[
+  {place:'Os filhos de Jacó', ref:'Gn 29:31 – 30:24', bg:'tendas', cue:'jaco', flags:{gente:[J_LIA, J_JACO, J_RAQ]}, hot:[{n:'lia-juda', x:120, y:250, label:'Lia e Judá', tipo:'teo'}, {n:'doze', x:290, y:300, label:'Os filhos'}], beats:[
     {nar:'Vendo o Senhor que Lia era desprezada, abriu a sua madre; Raquel, porém, era estéril.', ref:'Gn 29:31'},
     {nar:'Lia teve quatro filhos: Rúben, Simeão, Levi e Judá. Quando nasceu Judá, ela disse:', ref:'Gn 29:32-35'},
     {who:'Lia', t:'Esta vez louvarei ao Senhor.', ref:'Gn 29:35'},
@@ -90,7 +90,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'labao', num:15, title:
       {t:'José', c:'Raquel', ref:'Gn 30:22-24', tip:'Deus se lembrou da mãe dele.'}]},
     {explore:'Toque nos pontos para ler a nota e o registro.', minHot:2}
   ]},
-  {place:'A volta para Canaã', ref:'Gn 31', bg:'campoAberto', cue:'campo', flags:{gente:[J_JACO, J_LABAO]}, hot:[{n:'idolos-labao', x:110, y:250, label:'Os ídolos'}, {n:'mispa', x:300, y:300, label:'Mispá'}, {n:'vinte-anos', x:200, y:210, label:'Deus foi comigo', tipo:'teo'}], beats:[
+  {place:'A volta para Canaã', ref:'Gn 31', bg:'campoAberto', cue:'jaco', flags:{gente:[J_JACO, J_LABAO]}, hot:[{n:'idolos-labao', x:110, y:250, label:'Os ídolos'}, {n:'mispa', x:300, y:300, label:'Mispá'}, {n:'vinte-anos', x:200, y:210, label:'Deus foi comigo', tipo:'teo'}], beats:[
     {who:'O Senhor', t:'Torna à terra de teus pais e à tua parentela, e eu serei contigo.', ref:'Gn 31:3'},
     {nar:'Jacó levantou-se, pôs os filhos e as mulheres sobre os camelos e partiu para a terra de Canaã. Raquel furtou os ídolos do pai. Labão os perseguiu e os alcançou nos montes de Gileade.', kid:'Jacó partiu com a família para Canaã. Labão foi atrás deles.', ref:'Gn 31:17-23'},
     {nar:'Mas Deus veio a Labão em sonho de noite e lhe disse: Guarda-te, que não fales a Jacó nem bem nem mal.', ref:'Gn 31:24'},
@@ -138,7 +138,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'peniel', num:16, title
     {game:'texto', q:'Na oração, Jacó se lembra de quê?', ops:['Do que Deus tinha prometido','Do quanto ele tinha trabalhado','De como enganou Esaú','Dos ídolos de Labão'], ref:'Gn 32:12', tip:'Ele termina com: e tu disseste...'},
     {explore:'Toque nos pontos para ler o registro e a nota.', minHot:2}
   ]},
-  {place:'O presente para Esaú', ref:'Gn 32:13-23', bg:'campoAberto', cue:'campo', flags:{gente:[J_JACO]}, hot:[{n:'jaboque', x:290, y:250, label:'O vau de Jaboque'}], beats:[
+  {place:'O presente para Esaú', ref:'Gn 32:13-23', bg:'campoAberto', cue:'jaco', flags:{gente:[J_JACO]}, hot:[{n:'jaboque', x:290, y:250, label:'O vau de Jaboque'}], beats:[
     {nar:'Jacó separou um presente para Esaú: duzentas cabras e vinte bodes, duzentas ovelhas e vinte carneiros, trinta camelas com as suas crias, quarenta vacas e dez touros, vinte jumentas e dez jumentinhos.', kid:'Jacó separou muitos animais de presente para Esaú: cabras, ovelhas, camelas, vacas e jumentas.', ref:'Gn 32:13-15'},
     {game:'objetos', prompt:'Que animais Jacó mandou de presente a Esaú? Marque só os que o texto cita.', ref:'Gn 32:14-15', done:'Cabras e bodes, ovelhas e carneiros, camelas, vacas e touros, jumentas e jumentinhos.', items:[{t:'Cabras', ok:true},{t:'Ovelhas', ok:true},{t:'Camelas', ok:true},{t:'Vacas', ok:true},{t:'Jumentas', ok:true},{t:'Cavalos', ok:false},{t:'Porcos', ok:false}]},
     {nar:'Naquela noite, Jacó tomou as suas duas mulheres, as duas servas e os seus onze filhos, e passou o vau de Jaboque; fez passar também tudo o que tinha.', kid:'De noite, Jacó atravessou o rio Jaboque com toda a família e tudo o que tinha.', ref:'Gn 32:22-23'},
@@ -156,9 +156,9 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'peniel', num:16, title
     {game:'texto', q:'Que nome novo Jacó recebeu?', ops:['Israel','Abraão','Edom','Betel'], ref:'Gn 32:28', tip:'É o nome que o povo inteiro vai levar.'},
     {explore:'Toque nos pontos para ler as notas e o registro.', minHot:3}
   ]},
-  {place:'O encontro com Esaú', ref:'Gn 33', bg:'campoAberto', cue:'abraao', flags:{gente:[J_JACO, J_ESAU]}, hot:[{n:'el-elohe', x:290, y:250, label:'O altar em Siquém'}], beats:[
+  {place:'O encontro com Esaú', ref:'Gn 33', bg:'campoAberto', cue:'jaco', flags:{gente:[{...J_JACO, bow:20}, J_ESAU]}, hot:[{n:'el-elohe', x:290, y:250, label:'O altar em Siquém'}], beats:[
     {nar:'Jacó levantou os olhos e viu Esaú vindo com quatrocentos homens. Passou adiante deles e inclinou-se à terra sete vezes, até chegar ao seu irmão.', kid:'Esaú chegou, e Jacó se curvou até o chão sete vezes diante dele.', ref:'Gn 33:1-3'},
-    {nar:'Então Esaú correu ao seu encontro, abraçou-o, lançou-se sobre o seu pescoço e beijou-o; e choraram.', ref:'Gn 33:4'},
+    {set:{gente:[{...J_JACO, x:180}, {...J_ESAU, x:214, flip:true}]}, nar:'Então Esaú correu ao seu encontro, abraçou-o, lançou-se sobre o seu pescoço e beijou-o; e choraram.', ref:'Gn 33:4'},
     {game:'texto', q:'O que Esaú fez ao ver Jacó?', ops:['Correu, abraçou-o e beijou-o, e choraram','Atacou com os quatrocentos homens','Pediu de volta a bênção','Foi embora sem falar nada'], ref:'Gn 33:4', tip:'Jacó esperava o pior, mas aconteceu o contrário.'},
     {who:'Esaú', t:'Eu tenho bastante, meu irmão; seja para ti o que tens.', ref:'Gn 33:9'},
     {who:'Jacó', t:'Não, se agora tenho achado graça aos teus olhos, toma o meu presente da minha mão, porque vi o teu rosto como se tivesse visto o rosto de Deus, e tomaste contentamento em mim.', kid:'Por favor, aceite o meu presente. Ver o seu rosto de paz foi como ver o rosto de Deus.', ref:'Gn 33:10'},
@@ -201,7 +201,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'betel2', num:17, title
     {nar:'Deram a Jacó todos os deuses estranhos que tinham nas mãos e os pendentes das orelhas, e Jacó os escondeu debaixo do carvalho que está junto a Siquém.', kid:'Eles entregaram os ídolos, e Jacó os enterrou debaixo de uma árvore.', ref:'Gn 35:4'},
     {explore:'Toque nos pontos para ler os registros.', minHot:2}
   ]},
-  {place:'Betel', ref:'Gn 35:5-15', bg:'betel', cue:'abraao', flags:{familia:false, altar:true, gente:[J_JACO]}, hot:[{n:'nome-israel', x:200, y:220, label:'O nome confirmado', tipo:'teo'}], beats:[
+  {place:'Betel', ref:'Gn 35:5-15', bg:'betel', cue:'jaco', flags:{familia:false, altar:true, gente:[J_JACO]}, hot:[{n:'nome-israel', x:200, y:220, label:'O nome confirmado', tipo:'teo'}], beats:[
     {nar:'Jacó chegou a Betel, ele e todo o povo que estava com ele, e edificou ali um altar, e chamou ao lugar El-Betel, porque ali Deus se lhe tinha revelado quando fugia de seu irmão.', kid:'Jacó chegou a Betel e fez um altar ao Deus que tinha aparecido a ele ali.', ref:'Gn 35:6-7'},
     {who:'Deus', t:'O teu nome é Jacó; não te chamarás mais Jacó, mas Israel será o teu nome. Eu sou o Deus Todo-Poderoso: frutifica e multiplica-te; uma nação e multidão de nações sairão de ti, e reis procederão dos teus lombos. E a terra que dei a Abraão e a Isaque a darei a ti e à tua descendência.', kid:'Seu nome é Israel. Eu sou o Deus Todo-Poderoso. De você sairão nações e reis, e esta terra será sua.', ref:'Gn 35:10-12'},
     {nar:'Jacó levantou uma coluna de pedra no lugar onde Deus tinha falado com ele, derramou sobre ela uma libação e azeite, e chamou ao lugar Betel.', kid:'Jacó levantou uma pedra como monumento no lugar onde Deus falou com ele.', ref:'Gn 35:14-15'},

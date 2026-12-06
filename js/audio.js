@@ -89,6 +89,12 @@ const CUES = {
   tapete:{bpm:64, len:96, drone:[38,45], ev:[...arp([D,D,GM,D,A,D,D,GM,A,D,GM,D],'pluck',[[0,0],[2,1],[4,2],[6,3]],.3), ...mel(0,[[62,2],[69,2],[67,2],[66,2],[64,2],[66,2],[67,2],[69,2],[67,2],[66,2],[62,8],[null,8],[74,2],[81,2],[79,2],[78,2],[76,2],[78,2],[79,2],[81,2],[79,2],[78,2],[74,12],[null,28]],'flute',.7)]},
   /* Abraão: tema da promessa (ré dórico), quatro notas que voltam em toda era */
   abraao:{bpm:66, len:64, drone:[38,45], ev:[...arp([Dm,C,Dm,GM,Dm,C,Am,Dm],'pluck',[[0,0],[2,2],[4,1],[6,3]],.28), ...mel(0,[[62,2],[65,2],[67,2],[69,6],[null,4],[71,2],[69,2],[67,4],[65,2],[64,2],[62,8],[null,8],[62,2],[65,2],[67,2],[69,4],[72,2],[71,2],[69,8],[null,12]],'flute',.62)]},
+  /* Isaque: o tema da promessa, calmo e pastoral (sinos e bordão) */
+  isaque:{bpm:60, len:64, drone:[38,45], ev:[...arp([Dm,GM,Dm,C],'pluck',[[0,0],[4,2]],.2), ...mel(0,[[62,4],[65,4],[67,4],[69,8],[null,12],[69,4],[67,4],[65,8],[62,16]],'bell',.45)]},
+  /* Jacó: inquieto, o tema da promessa em movimento */
+  jaco:{bpm:88, len:64, drone:[38,45], ev:[...arp([Dm,C,Am,Dm,GM,C,Dm,Dm],'pluck',[[0,0],[1,2],[2,1],[3,2],[4,0],[5,2],[6,1],[7,3]],.24), ...mel(8,[[62,1],[65,1],[67,1],[69,3],[null,2],[67,1],[65,1],[64,2],[62,4],[null,8],[69,1],[72,1],[71,1],[69,3],[67,2],[65,2],[62,6]],'flute',.55)]},
+  /* José: lamento que vira esperança, o tema da promessa com a segunda frase em maior */
+  jose:{bpm:70, len:64, drone:[38,45], ev:[...arp([Dm,Am,GM,Dm,C,GM,C,Dm],'pluck',[[0,0],[2,1],[4,2],[6,1]],.24), ...mel(0,[[62,2],[65,2],[67,2],[69,6],[null,4],[67,2],[65,2],[64,4],[62,8],[null,4],[67,2],[69,2],[71,2],[72,6],[71,2],[69,2],[67,4],[66,4],[67,8]],'flute',.58)]},
   alianca:{bpm:44, len:64, drone:[38,45], ev:[...mel(8,[[62,8],[69,8],[null,16],[67,4],[65,4],[62,16]],'bell',.5)]}
 };
 for(const k in CUES){ const c = CUES[k]; c.by = {}; c.ev.forEach(e => (c.by[e[0] % c.len] ||= []).push(e)); }

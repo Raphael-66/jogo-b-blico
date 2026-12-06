@@ -76,7 +76,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'jose-37', num:18, titl
      {t:'Vamos vendê-lo aos ismaelitas.', who:'Judá', ref:'Gn 37:27'},
      {t:'É a túnica de meu filho! Uma besta-fera o comeu.', who:'Jacó', ref:'Gn 37:33'}]}
  ]},
- {place:'Egito', ref:'Gn 37:36', bg:'egito', cue:'egito', hot:[{n:'potifar', x:270, y:290, label:'Potifar'},{n:'proposito', x:140, y:250, label:'Deus o enviou'},{n:'deus-com-ele', x:200, y:200, label:'Deus era com ele'}], beats:[
+ {place:'Egito', ref:'Gn 37:36', bg:'egito', cue:'jose', hot:[{n:'potifar', x:270, y:290, label:'Potifar'},{n:'proposito', x:140, y:250, label:'Deus o enviou'},{n:'deus-com-ele', x:200, y:200, label:'Deus era com ele'}], beats:[
    {nar:'“E os midianitas venderam-no no Egito a Potifar, eunuco de Faraó, capitão da guarda.” (ARC)', ref:'Gn 37:36'},
    {explore:'Toque nos pontos para ler o registro e as notas de teologia.', minHot:3},
    {game:'versiculo', v:'Vós bem intentastes mal contra mim, porém Deus o tornou em bem', ref:'Gn 50:20'}

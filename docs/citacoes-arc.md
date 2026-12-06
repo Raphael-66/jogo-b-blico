@@ -22,6 +22,9 @@ O jogo segue a Almeida Revista e Corrigida de perto, mas só estas linhas preten
 - [ ] Gn 32:26 — “Não te deixarei ir, se me não abençoares” (capítulo 16, Peniel: Jacó vira Israel)
 - [ ] Gn 35:3 — “ao Deus que me respondeu no dia da minha angústia” (capítulo 17, De volta a Betel)
 - [ ] Gn 50:20 — “Vós bem intentastes mal contra mim, porém Deus o tornou em bem” (capítulo 18, José vendido por seus irmãos)
+- [ ] Gn 39:2 — “E o Senhor estava com José, e foi varão próspero” (capítulo 19, José no Egito)
+- [ ] Gn 45:8 — “Assim, não fostes vós que me enviastes para cá, senão Deus” (capítulo 20, José e seus irmãos)
+- [ ] Gn 49:10 — “O cetro não se arredará de Judá” (capítulo 21, Israel no Egito)
 
 ## Linhas marcadas “(ARC)” nas cenas
 

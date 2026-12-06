@@ -15,7 +15,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'rebeca', num:12, title
     {game:'texto', q:'Quanto Abraão pagou pelo campo de Macpela?', ops:['Quatrocentos siclos de prata','Vinte moedas de prata','Nada: Efrom deu de presente','Dez camelos'], ref:'Gn 23:16', tip:'Abraão fez questão de pesar a prata diante de todos.'},
     {explore:'Toque nos pontos para ler o registro e a nota.', minHot:2}
   ]},
-  {place:'O juramento do servo', ref:'Gn 24:1-9', bg:'tendas', cue:'abraao', flags:{gente:[ABR, SERVO]}, hot:[{n:'coxa', x:290, y:250, label:'O juramento'}], beats:[
+  {place:'O juramento do servo', ref:'Gn 24:1-9', bg:'tendas', cue:'isaque', flags:{gente:[ABR, SERVO]}, hot:[{n:'coxa', x:290, y:250, label:'O juramento'}], beats:[
     {nar:'Abraão era velho, e o Senhor o tinha abençoado em tudo. Ele disse ao seu servo, o mais velho da casa, que governava tudo o que tinha:', kid:'Abraão estava velho. Ele chamou o seu servo mais antigo e disse:', ref:'Gn 24:1-2'},
     {who:'Abraão', t:'Jura pelo Senhor, Deus dos céus e Deus da terra, que não tomarás mulher para meu filho das filhas dos cananeus, mas irás à minha terra e à minha parentela e dali tomarás mulher para Isaque.', kid:'Prometa que não vai buscar esposa para Isaque aqui em Canaã, mas lá na minha terra, na minha família.', ref:'Gn 24:3-4'},
     {who:'Abraão', t:'Guarda-te, não faças voltar para lá o meu filho. O Senhor, Deus dos céus, enviará o seu anjo adiante de ti.', ref:'Gn 24:6-7'},
@@ -32,7 +32,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'rebeca', num:12, title
     {who:'O servo', t:'Bendito seja o Senhor, Deus de meu senhor Abraão, que não retirou a sua benignidade e a sua verdade de meu senhor. O Senhor me guiou no caminho.', kid:'Bendito seja o Senhor! Ele me guiou até a família do meu senhor.', ref:'Gn 24:27'},
     {explore:'Toque nos pontos para ler o registro e a nota.', minHot:2}
   ]},
-  {place:'A casa de Betuel', ref:'Gn 24:28-61', bg:'tendas', cue:'abraao', flags:{gente:[SERVO, REB, {id:'labao', nm:'Labão', r:'laE'}]}, hot:[], beats:[
+  {place:'A casa de Betuel', ref:'Gn 24:28-61', bg:'tendas', cue:'isaque', flags:{gente:[SERVO, REB, {id:'labao', nm:'Labão', r:'laE'}]}, hot:[], beats:[
     {nar:'Rebeca correu e contou tudo em casa. Labão, seu irmão, correu ao homem, junto ao poço, e o trouxe para casa. O servo contou toda a história.', kid:'Labão, irmão de Rebeca, levou o servo para casa, e o servo contou tudo.', ref:'Gn 24:28-49'},
     {who:'Labão e Betuel', t:'Do Senhor procedeu este negócio; não podemos falar-te mal ou bem. Eis Rebeca diante de ti: toma-a e vai-te.', kid:'Isso veio do Senhor! Leve Rebeca para ser esposa de Isaque.', ref:'Gn 24:50-51'},
     {nar:'Chamaram Rebeca e lhe perguntaram: Irás tu com este homem? Ela respondeu: Irei.', ref:'Gn 24:57-58'},
@@ -44,7 +44,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'rebeca', num:12, title
       {id:'rebeca', x:210, y:310, ans:'Rebeca', q:'Qual é a filha de Betuel?', ref:'Gn 24:15', ops:['Raquel','Rebeca','Lia'], tip:'É a moça do cântaro.'},
       {id:'labao', x:310, y:310, ans:'Labão', q:'Quem é o irmão de Rebeca que correu ao poço?', ref:'Gn 24:29', ops:['Labão','Esaú','Naor'], tip:'Ele vai aparecer de novo na história de Jacó.'}]}
   ]},
-  {place:'O campo, ao entardecer', ref:'Gn 24:62 – 25:11', bg:'tendas', cue:'abraao', flags:{gente:[ISA, REB]}, hot:[{n:'boa-velhice', x:150, y:250, label:'Em boa velhice'}], beats:[
+  {place:'O campo, ao entardecer', ref:'Gn 24:62 – 25:11', bg:'tendas', cue:'isaque', flags:{gente:[ISA, REB]}, hot:[{n:'boa-velhice', x:150, y:250, label:'Em boa velhice'}], beats:[
     {nar:'Isaque tinha saído a meditar no campo, ao cair da tarde. Levantou os olhos e viu que vinham camelos. Rebeca também levantou os olhos, viu Isaque e desceu do camelo, e tomou o véu e se cobriu.', kid:'À tarde, Isaque estava no campo e viu os camelos chegando. Rebeca o viu e cobriu o rosto com o véu.', ref:'Gn 24:63-65'},
     {nar:'Isaque a levou para a tenda de Sara, sua mãe, e tomou Rebeca por mulher, e amou-a. Assim Isaque foi consolado depois da morte de sua mãe.', kid:'Isaque se casou com Rebeca e a amou, e foi consolado depois da morte da mãe.', ref:'Gn 24:67'},
     {nar:'Abraão viveu cento e setenta e cinco anos. Morreu em boa velhice, idoso e farto de dias, e foi congregado ao seu povo. Isaque e Ismael, seus filhos, o sepultaram na cova de Macpela.', kid:'Abraão morreu velhinho, com 175 anos. Isaque e Ismael o sepultaram na caverna de Macpela.', ref:'Gn 25:7-9'},
@@ -98,7 +98,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'esau-jaco', num:13, ti
     {game:'texto', q:'Por que Esaú trocou a primogenitura?', ops:['Por pão e um guisado de lentilhas','Por dez ovelhas','Por um arco de caça','Por um poço em Berseba'], ref:'Gn 25:34', tip:'Ele estava com fome.'},
     {explore:'Toque nos pontos para ler os registros.', minHot:2}
   ]},
-  {place:'Gerar', ref:'Gn 26', bg:'tendas', cue:'abraao', flags:{gente:[ISA, REB], ovelhas:true}, hot:[{n:'gerar-isaque', x:290, y:250, label:'Os poços'}], beats:[
+  {place:'Gerar', ref:'Gn 26', bg:'tendas', cue:'isaque', flags:{gente:[ISA, REB], ovelhas:true}, hot:[{n:'gerar-isaque', x:290, y:250, label:'Os poços'}], beats:[
     {nar:'Houve fome na terra, e Isaque foi a Gerar. O Senhor lhe apareceu e confirmou a ele o juramento que tinha feito a Abraão: a terra, a descendência como as estrelas, e a bênção para todas as nações da terra.', kid:'Deus apareceu a Isaque e repetiu para ele as promessas que tinha feito a Abraão.', ref:'Gn 26:1-5'},
     {who:'O Senhor', t:'Eu sou o Deus de Abraão, teu pai. Não temas, porque eu sou contigo; abençoar-te-ei e multiplicarei a tua descendência por amor de Abraão, meu servo.', kid:'Eu sou o Deus de Abraão. Não tenha medo, eu estou com você.', ref:'Gn 26:24'},
     {explore:'Toque no ponto para ler o registro.', minHot:1}

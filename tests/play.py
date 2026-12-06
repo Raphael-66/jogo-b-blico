@@ -7,7 +7,7 @@ out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
 shots = (sys.argv[3] != '0') if len(sys.argv) > 3 else True
 html = (root / 'index.html').as_uri()
 errors = []
-FALANTES = ['Labão','Lia','O homem','Rebeca','Esaú','O servo','Labão e Betuel','Deus','O Anjo do Senhor','O Anjo de Deus','Agar','Abraão','Sara','Isaque','Os anjos','O Senhor','Abrão','Sarai','Ló','Faraó','José','Jacó','Israel','Os irmãos','Rúben','Judá','Um homem','Melquisedeque','O rei de Sodoma']
+FALANTES = ['O copeiro','Labão','Lia','O homem','Rebeca','Esaú','O servo','Labão e Betuel','Deus','O Anjo do Senhor','O Anjo de Deus','Agar','Abraão','Sara','Isaque','Os anjos','O Senhor','Abrão','Sarai','Ló','Faraó','José','Jacó','Israel','Os irmãos','Rúben','Judá','Um homem','Melquisedeque','O rei de Sodoma']
 
 AUDIT = """(ok) => { const bad=[]; const okS=new Set(ok); const refRe=/^(\\d?[A-ZÊa-zçãõé]+) \\d+:\\d+/;
   for(const c of __T.CAPS){ for(const sc of c.scenes){ for(const b of sc.beats){
@@ -163,7 +163,22 @@ with sync_playwright() as p:
     if shots: pg.screenshot(path=str(out / '00_menu.png'), full_page=True)
     pg.click('#bVers'); assert pg.locator('#mcard p').count() == pg.evaluate("__T.CAPS.length"); 
     if shots: pg.screenshot(path=str(out / '00_versiculos.png'))
-    pg.click('#modal [data-close]')
+    # treino de versículos (revisão espaçada)
+    pg.evaluate("__T.S.rev = {}")
+    pg.click('#modal [data-close]'); pg.click('#bVers'); pg.click('#bTreino')
+    cap = pg.evaluate("__T.versDue()[0]"); words = cap['versiculo']['v'].split(' '); pos = len(words)//3 if pg.evaluate("__T.S.opts.modo")=='crianca' else 0
+    while pos < len(words):
+        chips = pg.eval_on_selector_all('#mcard [data-j]', 'els => els.map(e => [e.dataset.j, e.textContent])')
+        j = [j for j, t in chips if t == words[pos]][0]; pg.click(f'#mcard [data-j="{j}"]'); pos += 1
+    assert pg.evaluate(f"__T.S.rev['{cap['id']}'].n") == 1, 'revisão não registrada'
+    if shots: pg.screenshot(path=str(out / '00_treino.png'))
+    pg.click('#modal [data-close]') if pg.is_visible('#modal [data-close]') else None
+    # som: todos os temas tocam sem erro
+    bad = pg.evaluate("""() => { const out = []; try { initAudio(); } catch(e) { return ['init: ' + e.message]; }
+      for(const k of Object.keys(CUES)) { try { setCue(k); for(let i = 0; i < 40; i++) tick(); } catch(e) { out.push(k + ': ' + e.message); } }
+      setCue(null); return out; }""")
+    assert not bad, bad
+    print('temas de música:', pg.evaluate("Object.keys(CUES).length"), 'sem erro')
     # salvar / continuar / save corrompido
     pg.evaluate("__T.S.done={}; __T.goCap('chamado',1)"); pg.reload()
     assert pg.is_visible('#bContinue'); pg.click('#bContinue')
