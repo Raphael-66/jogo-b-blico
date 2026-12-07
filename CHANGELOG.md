@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## 0.8.0 — 07/12/2026 (revisão pela skill mobile)
+- Barra de Qualidade de 15 itens aplicada (ver relatório na conversa); os três maiores problemas corrigidos.
+- Game feel: botões afundam ao toque; brilho e vibração leve ao acertar (desligáveis no modo calmo e nas opções); vibração curta no erro; o indicador "toque" pula a cada fala; personagens respiram; celebração no fim do capítulo.
+- Primeira sessão: na primeira vez, "Começar" abre direto o capítulo 1 (1 toque até jogar), com dica de toque que some no primeiro toque.
+- Voltar amanhã, sem culpa: versículo do dia na tela inicial; "dias com a Palavra" (perder um dia não zera a contagem); fim de capítulo com "Leitura atenta" (decisões acertadas de primeira, sem pontuação para competir) e "Amanhã" (próximo capítulo e versículos para treinar).
+- Telas de 5,5": o título cabe inteiro; botão de registros com 44 px.
+- docs/publicar-na-play.md: decisões, caminho técnico (TWA) e ficha honesta da loja. Recomendação: sem anúncios e sem compras.
+
 ## 0.7.0 — 06/12/2026
 - Gênesis completo: 19 José no Egito (Gn 39–41), 20 José e seus irmãos (Gn 42–45), 21 Israel no Egito (Gn 46–50). A era dos patriarcas tem 21 capítulos.
 - Os irmãos se curvam diante de José (Gn 42:6), cumprindo o sonho de Gn 37:7; Jacó se curva diante de Esaú (Gn 33:3) e depois os dois se abraçam.

@@ -142,6 +142,8 @@ def play_all(pg, modo, prints):
         allk = pg.evaluate("Object.keys(__T.CAP.notes).filter(k => !(__T.S.opts.modo==='crianca' && __T.CAP.notes[k].estudo)).length")
         assert found == allk, (cid, modo, found, allk)
         assert pg.is_visible('#endExtra .prom') and pg.is_visible('#endExtra .conv')
+        assert pg.is_visible('#endExtra .atenta') and pg.is_visible('#endExtra .gancho'), 'fim sem leitura atenta ou gancho'
+        st = pg.evaluate("__T.S.stats[__T.CAP.id]"); assert st['tot'] == pg.evaluate("__T.decisoes(__T.CAP)") and 0 <= st['ok'] <= st['tot'], st
         if prints: pg.screenshot(path=str(out / f'{cid}_fim.png'))
         print(modo, cid, 'ok', found, 'notas,', pg.evaluate(f"__T.decisoes(__T.CAPS.find(c=>c.id==='{cid}'))"), 'decisões')
 
@@ -155,6 +157,12 @@ with sync_playwright() as p:
     assert not pg.is_visible('#bContinue')
     if shots: pg.screenshot(path=str(out / '00_titulo.png'))
     audit = pg.evaluate(AUDIT, FALANTES); assert not audit, audit
+    # primeira vez: 1 toque até jogar, com dica de toque; versículo do dia na tela inicial
+    assert pg.inner_text('#vDia').strip(), 'sem versículo do dia'
+    pg.click('#bNew'); pg.wait_for_timeout(150)
+    assert pg.evaluate("__T.CAP && __T.CAP.id") == 'ur' and pg.is_visible('#dicaToque'), 'primeira vez não abriu o capítulo 1'
+    pg.click('#dlg'); assert not pg.is_visible('#dicaToque')
+    pg.evaluate("localStorage.clear()"); pg.reload()
     pg.evaluate("__T.S.opts.calm = true; __T.S.opts._calm = true; document.querySelector('#app').classList.add('calm')")
     play_all(pg, 'estudo', shots)
     play_all(pg, 'crianca', False)

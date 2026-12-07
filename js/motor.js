@@ -7,8 +7,8 @@
 "use strict";
 const $ = s => document.querySelector(s);
 const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2;
-const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo'};
-const S = {v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, opts:{...DEF_OPTS}};
+const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true};
+const S = {v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
 const ERAS = window.ERAS || [];
 const capById = id => CAPS.find(c => c.id === id);
@@ -32,6 +32,8 @@ function load(){
     S.done = d.done && typeof d.done==='object' ? d.done : {};
     S.notes = d.notes && typeof d.notes==='object' ? d.notes : {};
     S.rev = d.rev && typeof d.rev==='object' ? d.rev : {};
+    S.stats = d.stats && typeof d.stats==='object' ? d.stats : {};
+    S.dias = d.dias && typeof d.dias==='object' && Number.isInteger(d.dias.seq) ? d.dias : {ultimo:'', seq:0};
     S.opts = {...DEF_OPTS, ...(d.opts||{})};
   }catch(e){}
 }
@@ -65,6 +67,7 @@ function openMenu(){
 }
 
 function goCap(id, sceneIdx=0){
+  if(sceneIdx === 0) corrida = {ok: 0, tot: 0};
   CAP = capById(id); if(!CAP) return openMenu();
   S.cap = id; goScene(Math.min(sceneIdx, CAP.scenes.length-1));
 }
@@ -141,7 +144,7 @@ $('#scene').addEventListener('click', e => {
   if(e.target.closest('#topbar') || e.target.closest('button')) return;
   const hot = e.target.closest('[data-hot]');
   if(mode === 'explore'){ if(hot) tapHot(hot.dataset.hot); return; }
-  if(mode === 'say'){ if(!finishType()){ sfx('tap', null, .35); advance(); } }
+  if(mode === 'say'){ $('#scene').classList.remove('primeira'); const nx = $('#next'); nx.classList.remove('pula'); void nx.offsetWidth; nx.classList.add('pula'); if(!finishType()){ sfx('tap', null, .35); advance(); } }
 });
 $('#scene').addEventListener('keydown', e => { const hot = e.target.closest && e.target.closest('[data-hot]'); if(hot && mode === 'explore' && (e.key === 'Enter' || e.key === ' ')){ e.preventDefault(); tapHot(hot.dataset.hot); } });
 $('#regChip').onclick = e => { e.stopPropagation(); if(CAP) openNoteList(); };
@@ -152,7 +155,7 @@ $('#regChip').onclick = e => { e.stopPropagation(); if(CAP) openNoteList(); };
 const G = $('#game');
 const later = (f, ms) => { const g = gameState; setTimeout(() => { if(gameState && gameState === g) f(); }, ms); };
 function startGame(b){ mode = 'game'; gameState = {kind:b.game, err:0, n:0, b}; $('#who').textContent = ''; $('#txt').className = 'nar'; G.classList.add('on'); GAMES[b.game](b); }
-function endGame(){ G.classList.remove('on'); G.innerHTML = ''; gameState = null; mode = 'say'; advance(); }
+function endGame(){ if(gameState) contaDecisao(gameState.b, gameState.erros || 0); G.classList.remove('on'); G.innerHTML = ''; gameState = null; mode = 'say'; marcaDia(); advance(); }
 function setTxt(t, ref){ $('#txt').innerHTML = esc(t) + (ref ? ` <span class="refv">${esc(ref)}</span>` : ''); speak(t); }
 const svgOpen = `<svg class="full" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice">`;
 function doneBtn(label='Continuar'){ $('#extra').innerHTML = `<div class="row"><button class="btn dark" id="bOn">${label}</button></div>`; $('#bOn').onclick = e => { e.stopPropagation(); endGame(); }; }
@@ -355,7 +358,8 @@ const GAMES = {
    ========================================================= */
 let tlN = 0, tlErr = 0;
 function endChapter(){
-  S.done[CAP.id] = true; save(); mode = 'idle'; setCue('tapete'); show('end');
+  S.done[CAP.id] = true; if(corrida.tot) S.stats[CAP.id] = {ok: corrida.ok, tot: corrida.tot}; marcaDia(); save(); mode = 'idle'; setCue('tapete'); show('end');
+  setTimeout(() => { brilho(innerWidth / 2, 120, 24); sfx('star', null, 7); vib(25); }, 250);
   $('#endKick').textContent = `${CAP.eraName} · Capítulo ${CAP.num} concluído`;
   $('#endTitle').textContent = CAP.endTitle; $('#endText').textContent = CAP.endText;
   const ev = CAP.events, order = ev.map((e,i)=>i).sort((a,b)=> ((a*7+3)%ev.length) - ((b*7+3)%ev.length));
@@ -377,10 +381,15 @@ function endChapter(){
   $('#endRead').textContent = CAP.read;
   const idx = CAPS.indexOf(CAP), proms = CAPS.slice(0, idx + 1).filter(c => c.promessa && (S.done[c.id] || c === CAP));
   let h = '';
+  const st = S.stats[CAP.id];
+  if(st) h += `<div class="box atenta"><h3>Leitura atenta</h3><p><b class="rola" data-n="${st.ok}">0</b> de ${st.tot} decisões acertadas de primeira, sem dica.</p><p class="hint">${st.ok === st.tot ? 'Você leu o texto com muita atenção.' : 'Errar faz parte: cada erro devolveu o versículo para você conferir.'}</p></div>`;
+  const due = typeof versDue === 'function' ? versDue().length : 0, prox = CAPS[CAPS.indexOf(CAP) + 1];
+  h += `<div class="box gancho"><h3>Amanhã</h3><p>${prox ? `Próximo capítulo: <b>${esc(prox.title)}</b> (${esc(prox.ref)}).` : 'Revise os versículos desta era.'} ${due ? `E ${due} versículo(s) para treinar.` : 'O versículo de hoje volta para revisão em um dia.'}</p></div>`;
   if(CAP.versiculo) h += `<div class="box"><h3>Versículo para guardar</h3><p class="serif vbig">${esc(CAP.versiculo.v)}</p><span class="refv">${esc(CAP.versiculo.ref)} (ARC)</span></div>`;
   if(proms.length) h += `<div class="box"><h3>A linha da promessa</h3><ol class="prom">${proms.map(c => `<li class="${c === CAP ? 'now' : ''}">${esc(c.promessa.t)} <span class="refv">${esc(c.promessa.ref)}</span></li>`).join('')}<li class="fut">…até Belém, onde nasce o Salvador <span class="refv">Lc 2:11</span></li></ol></div>`;
   if(CAP.conversa) h += `<div class="box"><h3>Para conversar em família</h3><ol class="conv">${CAP.conversa.map(q => `<li>${esc(q)}</li>`).join('')}</ol></div>`;
   $('#endExtra').innerHTML = h;
+  const r = $('#endExtra .rola'); if(r){ const alvo = +r.dataset.n, t0 = performance.now(); const passo = t => { const k = Math.min(1, (t - t0) / 700); r.textContent = Math.round(alvo * (1 - Math.pow(1 - k, 3))); if(k < 1) requestAnimationFrame(passo); }; requestAnimationFrame(passo); }
   const nx = CAPS[CAPS.indexOf(CAP) + 1];
   $('#bNextCap').hidden = !nx; if(nx){ $('#bNextCap').textContent = `Próximo: ${nx.title}`; $('#bNextCap').onclick = () => goCap(nx.id, 0); }
 }
@@ -402,7 +411,8 @@ function openOptions(inGame){
   <div class="opt"><label for="oMus">Música</label><input id="oMus" type="range" min="0" max="1" step=".1" value="${o.music}"></div>
   <div class="opt"><label for="oSfx">Efeitos</label><input id="oSfx" type="range" min="0" max="1" step=".1" value="${o.sfx}"></div>
   <div class="opt"><span>Reduzir movimento</span>${tg('calm',o.calm)}</div>
-  <p class="hint">Versão 0.7.0. Texto baseado na Almeida Revista e Corrigida (ARC). Linhas entre aspas e marcadas “ARC” são citação exata; as demais seguem a ARC de perto. Confira cada referência na sua Bíblia.</p>
+  ${'vibrate' in navigator ? `<div class="opt"><span>Vibrar ao acertar</span>${tg('vib',o.vib)}</div>` : ''}
+  <p class="hint">Versão 0.8.0. Texto baseado na Almeida Revista e Corrigida (ARC). Linhas entre aspas e marcadas “ARC” são citação exata; as demais seguem a ARC de perto. Confira cada referência na sua Bíblia.</p>
   <div class="row">${inGame?'<button class="btn" data-close>Voltar ao jogo</button><button class="btn ghost" id="oCaps">Capítulos</button>':'<button class="btn" data-close>Pronto</button>'}</div>`);
   $('#oTxt').oninput = e => { S.opts.txt = +e.target.value; applyOpts(); saveOpts(); };
   $('#oMus').oninput = e => { S.opts.music = +e.target.value; applyVol(); saveOpts(); };
@@ -430,7 +440,9 @@ function openHow(){
 $('#bMenu').onclick = e => { e.stopPropagation(); openOptions(true); };
 $('#bOpts').onclick = () => { initAudio(); openOptions(false); };
 $('#bHow').onclick = () => openHow();
-$('#bNew').onclick = () => { initAudio(); openMenu(); };
+$('#bNew').onclick = () => { initAudio(); let ja = false; try { ja = !!JSON.parse(localStorage.getItem(SAVE_KEY) || 'null')?.cap; } catch(e){}
+  if(ja || Object.keys(S.done).length) return openMenu();
+  goCap(CAPS[0].id, 0); $('#scene').classList.add('primeira'); };
 $('#bContinue').onclick = () => { initAudio(); if(S.cap && capById(S.cap) && !S.done[S.cap]) goCap(S.cap, S.scene); else openMenu(); };
 $('#bMenuBack').onclick = () => toTitle();
 $('#bModo').onclick = () => { S.opts.modo = kid() ? 'estudo' : 'crianca'; saveOpts(); refreshTitle(); sfx('tap'); };
@@ -458,6 +470,8 @@ $('#bVers').onclick = () => {
 };
 function toTitle(){ stopType(); try{speechSynthesis.cancel()}catch(e){} setCue('titulo'); show('title'); refreshTitle(); }
 function refreshTitle(){
+  const vd = versDoDia(), vt = $('#vDia');
+  if(vt && vd) vt.innerHTML = `<span class="kick">Versículo do dia</span><span class="serif">“${esc(vd.versiculo.v)}”</span><span class="refv">${esc(vd.versiculo.ref)}</span>${S.dias.seq > 1 ? `<span class="dias">${S.dias.seq} dias com a Palavra</span>` : ''}`;
   $('#bModo').textContent = 'Modo: ' + (kid() ? 'Criança' : 'Estudo');
   let has = false; try{ const d = JSON.parse(localStorage.getItem(SAVE_KEY)||'null'); has = !!(d && d.started && d.cap); }catch(e){}
   $('#bContinue').hidden = !has; $('#bNew').textContent = has ? 'Capítulos' : 'Começar';
@@ -473,8 +487,35 @@ function speak(text){
 }
 
 /* ---------- início ---------- */
-load(); applyOpts(); $('#titleArt').innerHTML = ARTE.titleArt(); refreshTitle(); cueName = 'titulo';
 function decisoes(c){ let n = 0; for(const sc of c.scenes) for(const b of sc.beats){ const g = b.game; if(!g) continue;
   if(['texto','versiculo','objetos','map','achar'].includes(g)) n++; else if(g === 'quem' || g === 'classificar') n += b.items.length; else if(g === 'arvore') n += b.nodes.filter(x => !x.fixed).length; } return n; }
 if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
-window.__T = { S, CAPS, decisoes, versDue, treinar, get CAP(){return CAP}, get mode(){return mode}, get bi(){return bi}, get flags(){return flags}, get game(){return gameState}, goCap, openMenu };
+/* ---------- juice: o retorno de cada toque (calmo desliga partículas e vibração) ---------- */
+let lastPt = {x: innerWidth / 2, y: innerHeight * .7};
+document.addEventListener('pointerdown', e => { lastPt = {x: e.clientX, y: e.clientY}; }, true);
+const vib = ms => { if(S.opts.vib && !S.opts._calm && navigator.vibrate) try { navigator.vibrate(ms); } catch(e){} };
+function brilho(x, y, n = 14, cor = '#F3C969'){
+  if(S.opts._calm) return;
+  const box = document.createElement('div'); box.className = 'brilho'; box.style.left = x + 'px'; box.style.top = y + 'px';
+  for(let i = 0; i < n; i++){ const a = (i / n) * Math.PI * 2 + Math.random() * .4, d = 34 + Math.random() * 40, sp = document.createElement('i');
+    sp.style.setProperty('--dx', (Math.cos(a) * d).toFixed(0) + 'px'); sp.style.setProperty('--dy', (Math.sin(a) * d - 12).toFixed(0) + 'px'); sp.style.background = cor; box.appendChild(sp); }
+  document.body.appendChild(box); setTimeout(() => box.remove(), 800);
+}
+const _sfx = sfx;
+sfx = function(kind, ...r){
+  _sfx(kind, ...r);
+  if(kind === 'choice'){ brilho(lastPt.x, lastPt.y); vib(15); }
+  else if(kind === 'wrong'){ vib(40); if(gameState) gameState.erros = (gameState.erros || 0) + 1; }
+  else if(kind === 'mem'){ brilho(lastPt.x, lastPt.y, 10, '#8EC0F0'); vib(10); }
+};
+/* leitura atenta: decisões acertadas de primeira (mede o capítulo; não é pontuação para competir) */
+let corrida = {ok: 0, tot: 0};
+function contaDecisao(b, erros){ const d = decisoes({scenes:[{beats:[b]}]}); if(!d) return; corrida.tot += d; corrida.ok += Math.max(0, d - erros); }
+/* ---------- hábito com graça: dias com a Palavra (falhar um dia não zera) ---------- */
+const hoje = () => new Date().toISOString().slice(0, 10);
+function marcaDia(){ const h = hoje(), u = S.dias.ultimo; if(u === h) return;
+  const gap = u ? Math.round((Date.parse(h) - Date.parse(u)) / 864e5) : 99;
+  S.dias = {ultimo: h, seq: gap <= 2 ? S.dias.seq + 1 : 1}; save(); refreshTitle(); }
+function versDoDia(){ const pool = CAPS.filter(c => c.versiculo && (S.done[c.id] || CAPS.indexOf(c) < 3)); const n = Math.floor(Date.parse(hoje()) / 864e5); return pool[n % pool.length]; }
+window.__T = { S, CAPS, decisoes, marcaDia, versDoDia, get corrida(){return corrida}, versDue, treinar, get CAP(){return CAP}, get mode(){return mode}, get bi(){return bi}, get flags(){return flags}, get game(){return gameState}, goCap, openMenu };
+load(); applyOpts(); $('#titleArt').innerHTML = ARTE.titleArt(); refreshTitle(); cueName = 'titulo';

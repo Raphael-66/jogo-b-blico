@@ -148,3 +148,40 @@ details.estudo summary,details.lista summary{cursor:pointer;font-weight:600;colo
 details.lista summary{color:var(--noz);font-size:15px}
 details.estudo .sub{margin-top:12px}
 details.estudo .sub h3{font-size:17px}
+/* juice: botões afundam, brilho no acerto, indicador pula */
+.btn,.chipbtn,.opbtn,.capcard,.segb,.iconbtn,.chip{transition:transform .08s ease-out}
+.btn:active,.chipbtn:active,.opbtn:active,.capcard:active,.segb:active,.iconbtn:active,.chip:active{transform:scale(.95)}
+.brilho{position:fixed;width:0;height:0;pointer-events:none;z-index:99}
+.brilho i{position:absolute;left:-4px;top:-4px;width:8px;height:8px;border-radius:50%;animation:brilho .7s cubic-bezier(.2,.8,.3,1) forwards}
+@keyframes brilho{0%{transform:translate(0,0) scale(1.2);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0}}
+#next.pula{animation:pula .25s ease-out}
+@keyframes pula{0%{transform:translateY(0)}40%{transform:translateY(-5px)}100%{transform:translateY(0)}}
+.calm .brilho,.calm #next.pula{animation:none}
+/* personagens respiram (tela parada parece morta) */
+.pp{transform-box:fill-box;transform-origin:50% 100%;animation:respira 4.5s ease-in-out infinite}
+.pp:nth-child(2n){animation-delay:-1.6s}.pp:nth-child(3n){animation-delay:-3s}
+@keyframes respira{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.012)}}
+.calm .pp{animation:none}
+/* primeira vez: dica de toque */
+#dicaToque{display:none}
+#scene.primeira #dicaToque{display:flex;align-items:center;gap:10px;justify-content:center;margin-top:8px;font:600 15px system-ui,sans-serif;color:var(--noz)}
+.dedo{width:22px;height:22px;border-radius:50%;background:#D99A2B;box-shadow:0 0 0 0 #D99A2B88;animation:dedo 1.2s ease-out infinite}
+@keyframes dedo{0%{box-shadow:0 0 0 0 #D99A2B99}100%{box-shadow:0 0 0 14px #D99A2B00}}
+/* versículo do dia na tela inicial */
+.vdia{display:flex;flex-direction:column;gap:4px;align-items:center;text-align:center;margin:0 0 10px;padding:10px 14px;border-radius:14px;background:#0004;color:#F3DDA8;font-size:16px;line-height:1.4}
+.vdia:empty{display:none}
+.vdia .kick{color:#c9a96e!important;margin:0}
+.vdia .dias{font:600 13px system-ui,sans-serif;color:#9fc28a}
+/* fim do capítulo */
+.box.atenta b.rola{font-size:26px;color:#F3DDA8;font-variant-numeric:tabular-nums}
+.box.gancho{border:1px solid #D99A2B66}
+/* alvo de toque mínimo de 44 px */
+.chip{min-height:44px}
+/* telas baixas (5,5" e menores): o título cabe inteiro */
+@media (max-height:740px){
+  #title h1{font-size:38px;line-height:1.05;margin-bottom:4px}
+  #title .note{display:none}
+  #title .sub{margin:0 0 8px}
+  .vdia{font-size:15px;padding:8px 12px}
+}
+.box.atenta .hint{color:#d9c49a}
