@@ -42,7 +42,18 @@ function saveOpts(){ try{ const d = JSON.parse(localStorage.getItem(SAVE_KEY)||'
 const notesOf = id => (S.notes[id] ||= []);
 
 /* ---------- telas ---------- */
-function show(id){ document.querySelectorAll('.screen').forEach(e => e.classList.toggle('on', e.id===id)); window.scrollTo(0,0); }
+function show(id){ document.querySelectorAll('.screen').forEach(e => e.classList.toggle('on', e.id===id)); window.scrollTo(0,0);
+  if(id !== 'title' && !(history.state && history.state.dentro)) try { history.pushState({dentro:true}, ''); } catch(e){} }
+/* gesto de voltar do Android e tecla Esc: fecha a janela aberta, sai da cena para o menu, do menu para o início */
+function voltar(){
+  if($('#modal').classList.contains('on')){ closeModal(); return true; }
+  const on = document.querySelector('.screen.on'), id = on && on.id;
+  if(id === 'scene' || id === 'end'){ stopType(); openMenu(); return true; }
+  if(id === 'menu'){ toTitle(); return false; }
+  return false;
+}
+addEventListener('popstate', () => { if(voltar()) try { history.pushState({dentro:true}, ''); } catch(e){} });
+addEventListener('keydown', e => { if(e.key === 'Escape'){ e.preventDefault(); if(voltar() === false && document.querySelector('#menu.on')) toTitle(); } });
 
 function openMenu(){
   stopType(); setCue('titulo'); show('menu');
@@ -72,7 +83,7 @@ function goCap(id, sceneIdx=0){
   S.cap = id; goScene(Math.min(sceneIdx, CAP.scenes.length-1));
 }
 function goScene(i){
-  S.scene = i; SC = CAP.scenes[i]; flags = {...(SC.flags||{})}; Q = SC.beats.slice(); bi = 0; SC.extraHot = [];
+  S.scene = i; SC = CAP.scenes[i]; ppVistos = new Set(); flags = {...(SC.flags||{})}; Q = SC.beats.slice(); bi = 0; SC.extraHot = [];
   save(); show('scene'); setCue(SC.cue === undefined ? null : SC.cue);
   const sc = $('#scene'); sc.classList.remove('entra'); void sc.offsetWidth; sc.classList.add('entra');
   $('#place b').textContent = SC.place; $('#place span').textContent = SC.ref;
@@ -84,10 +95,12 @@ function hotspot(h){
   const w = h.label.length*8 + 20;
   return `<g class="hot${teo?' teo':''}${done?' done':''}" data-hot="${h.n}" role="button" tabindex="0" aria-label="${esc(h.label)}"><circle cx="${h.x}" cy="${h.y}" r="30" fill="transparent"/><circle class="ring" cx="${h.x}" cy="${h.y}" r="17"/><circle class="dot" cx="${h.x}" cy="${h.y}" r="8"/><rect x="${h.x-w/2}" y="${h.y-48}" width="${w}" height="24" rx="12" class="lab"/><text x="${h.x}" y="${h.y-31}" text-anchor="middle">${esc(h.label)}</text></g>`;
 }
+let ppVistos = new Set();
 function render(){
   let s = ARTE.DEFS + ARTE.BG[SC.bg](flags);
   if(mode === 'explore') hotsNow().forEach(h => s += hotspot(h));
   $('#bg').innerHTML = s;
+  document.querySelectorAll('#bg .pp').forEach(g => { const k = g.dataset.pp; if(!ppVistos.has(k)){ ppVistos.add(k); g.classList.add('chega'); } });
   const b = Q[bi], id = b && mode === 'say' && b.who && PID[b.who];
   if(id) document.querySelectorAll(`#bg [data-pp="${id}"]`).forEach((g, i) => { g.classList.add('fala'); if(i) g.classList.add('semnome'); });
 }
@@ -104,7 +117,7 @@ function runBeat(){
   if(b.explore){ if(!hotsNow().length) return advance(); mode = 'explore'; render(); return showExplore(b); }
   mode = 'say'; render(); say(b.who||'', (kid() && b.kid) ? b.kid : (b.nar||b.t), !b.who, b.ref);
 }
-function advance(){ bi++; runBeat(); }
+function advance(){ if(mode === 'say') sfx('pagina'); bi++; runBeat(); }
 function nextScene(){ if(S.scene + 1 < CAP.scenes.length) goScene(S.scene + 1); else endChapter(); }
 
 function say(who, text, nar, ref){
@@ -350,8 +363,68 @@ const GAMES = {
         if(seen.size === 4){ setTxt(b.done, b.ref); doneBtn(); } else $('#txt').textContent = `Direções: ${seen.size} de 4.`; }));
     };
     setTxt(b.prompt, b.ref); draw();
+  },
+  /* completar a palavra que falta na fala que acabou de ser lida */
+  lacuna(b){
+    const src = fonteLacuna(Q, bi, b.w, kid());
+    const R = ARTE.rng(b.w.length * 11 + 5), ops = [b.w, ...b.ops].map((t, i) => ({t, ok: i === 0, k: R()})).sort((x, y) => x.k - y.k);
+    const quem = src.who ? `Complete a fala de ${src.who}:` : 'Complete o que o texto diz:';
+    const frase = (fill, cls) => esc(src.t.slice(0, src.i)) + `<span class="lac ${cls}">${fill}</span>` + esc(src.t.slice(src.i + src.m.length));
+    G.innerHTML = '';
+    const ask = () => {
+      $('#txt').className = ''; $('#txt').innerHTML = `<b>${esc(quem)}</b><div class="vline">“${frase('&nbsp;?&nbsp;', '')}”</div><span class="refv">${esc(src.ref)}</span>`;
+      $('#extra').innerHTML = `<div class="chips">${ops.map((o, i) => `<button class="chipbtn${gameState.err >= tipN() && o.ok ? ' hintb' : ''}" data-i="${i}">${esc(o.t)}</button>`).join('')}</div>`;
+      $('#extra').querySelectorAll('.chipbtn').forEach(c => c.onclick = e => { e.stopPropagation(); const o = ops[+c.dataset.i];
+        if(o.ok){ sfx('encaixa'); gameState.n = 1; $('#txt').innerHTML = `<b>Isso mesmo.</b><div class="vline">“${frase(esc(src.m), 'ok')}”</div><span class="refv">${esc(src.ref)}</span>`; speak(src.t); doneBtn(); }
+        else { sfx('wrong'); gameState.err++; c.classList.add('shake','no'); later(ask, 420); } });
+    };
+    speak(quem); ask();
+  },
+  /* pôr os fatos da cena em ordem */
+  ordem(b){
+    const R = ARTE.rng(b.items.join('').length), pool = b.items.map((t, i) => ({t, i, k: R()})).sort((x, y) => x.k - y.k);
+    if(pool.every((o, j) => o.i === j)) pool.push(pool.shift());
+    let pos = 0;
+    const draw = () => {
+      G.innerHTML = `<div class="board ordem"><ol>${b.items.map((t, i) => i < pos ? `<li class="ok">${esc(t)}</li>` : `<li class="vaga">${i === pos ? '?' : ''}</li>`).join('')}</ol></div>`;
+      if(pos >= b.items.length){ setTxt(b.done, b.ref); doneBtn(); return; }
+      $('#txt').className = ''; $('#txt').innerHTML = `<b>${esc(b.prompt || 'Toque nos fatos na ordem em que aconteceram.')}</b> <span class="refv">${esc(b.ref)}</span>`;
+      $('#extra').innerHTML = `<div class="opts">${pool.map((o, j) => o.i < pos ? '' : `<button class="opbtn${gameState.err >= tipN() && o.i === pos ? ' hintb' : ''}" data-j="${j}">${esc(o.t)}</button>`).join('')}</div>`;
+      $('#extra').querySelectorAll('.opbtn').forEach(c => c.onclick = e => { e.stopPropagation(); const o = pool[+c.dataset.j];
+        if(o.i === pos){ sfx('passo', null, pos); pos++; gameState.err = 0; draw(); }
+        else { sfx('wrong'); gameState.err++; c.classList.add('shake','no'); later(draw, 420); } });
+    };
+    speak(b.prompt || 'Toque nos fatos na ordem em que aconteceram.'); draw();
+  },
+  /* traçar a viagem inteira no mapa, parada por parada */
+  rota(b){
+    const route = [b.at], P = ARTE.MAPS[b.map].places; let pos = 0;
+    const draw = () => {
+      G.innerHTML = ARTE.mapSVG(b.map, {at: route[route.length - 1], route, hint: pos < b.stops.length && gameState.err >= tipN() ? b.stops[pos] : null});
+      if(pos < b.stops.length) G.querySelectorAll('.place-pt').forEach(el => el.addEventListener('click', e => { e.stopPropagation(); pick(el.dataset.p); }));
+    };
+    const pick = k => {
+      if(pos >= b.stops.length) return;
+      if(k === b.stops[pos]){ route.push(k); pos++; gameState.err = 0; sfx('rota', null, pos); draw();
+        if(pos >= b.stops.length){ setTxt(b.done, b.ref); doneBtn(); }
+        else { $('#txt').innerHTML = `${esc(P[k].n)}: ${esc(b.legs[pos - 1])} <span class="refv">${esc(b.refs[pos - 1])}</span><br><b>E depois?</b>`; lista(); } }
+      else if(k !== route[route.length - 1]){ sfx('wrong'); gameState.err++; $('#txt').innerHTML = `Ainda não. ${esc(b.tips[pos])} <span class="refv">${esc(b.refs[pos])}</span>`; draw(); lista(); }
+    };
+    const lista = () => { const ks = Object.keys(P).filter(k => !P[k].minor && !P[k].region && !route.includes(k));
+      $('#extra').innerHTML = `<details class="lista"><summary>Prefere escolher numa lista?</summary><div class="chips">${ks.map(k => `<button class="chipbtn" data-p="${k}">${esc(P[k].n)}</button>`).join('')}</div></details>`;
+      $('#extra').querySelectorAll('[data-p]').forEach(c => c.onclick = e => { e.stopPropagation(); pick(c.dataset.p); }); };
+    setTxt(b.prompt, b.ref); draw(); lista();
   }
 };
+
+/* acha, na última fala da cena, a palavra que a lacuna esconde */
+function fonteLacuna(Q, bi, w, kidMode){
+  const rx = new RegExp('(^|[^\\p{L}])(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')(?=[^\\p{L}]|$)', 'iu');
+  for(let i = bi - 1; i >= 0; i--){ const q = Q[i], t = q.nar || q.t; if(!t) continue;
+    for(const cand of (kidMode && q.kid ? [q.kid, t] : [t])){ const m = rx.exec(cand); if(m) return {t: cand, i: m.index + m[1].length, m: m[2], ref: q.ref, who: q.who || ''}; }
+    return null; }
+  return null;
+}
 
 /* =========================================================
    FIM DO CAPÍTULO
@@ -412,7 +485,7 @@ function openOptions(inGame){
   <div class="opt"><label for="oSfx">Efeitos</label><input id="oSfx" type="range" min="0" max="1" step=".1" value="${o.sfx}"></div>
   <div class="opt"><span>Reduzir movimento</span>${tg('calm',o.calm)}</div>
   ${'vibrate' in navigator ? `<div class="opt"><span>Vibrar ao acertar</span>${tg('vib',o.vib)}</div>` : ''}
-  <p class="hint">Versão 0.8.0. Texto baseado na Almeida Revista e Corrigida (ARC). Linhas entre aspas e marcadas “ARC” são citação exata; as demais seguem a ARC de perto. Confira cada referência na sua Bíblia.</p>
+  <p class="hint">Versão 0.9.0. Texto baseado na Almeida Revista e Corrigida (ARC). Linhas entre aspas e marcadas “ARC” são citação exata; as demais seguem a ARC de perto. Confira cada referência na sua Bíblia.</p>
   <div class="row">${inGame?'<button class="btn" data-close>Voltar ao jogo</button><button class="btn ghost" id="oCaps">Capítulos</button>':'<button class="btn" data-close>Pronto</button>'}</div>`);
   $('#oTxt').oninput = e => { S.opts.txt = +e.target.value; applyOpts(); saveOpts(); };
   $('#oMus').oninput = e => { S.opts.music = +e.target.value; applyVol(); saveOpts(); };
@@ -488,7 +561,7 @@ function speak(text){
 
 /* ---------- início ---------- */
 function decisoes(c){ let n = 0; for(const sc of c.scenes) for(const b of sc.beats){ const g = b.game; if(!g) continue;
-  if(['texto','versiculo','objetos','map','achar'].includes(g)) n++; else if(g === 'quem' || g === 'classificar') n += b.items.length; else if(g === 'arvore') n += b.nodes.filter(x => !x.fixed).length; } return n; }
+  if(['texto','versiculo','objetos','map','achar','lacuna'].includes(g)) n++; else if(g === 'quem' || g === 'classificar') n += b.items.length; else if(g === 'ordem') n += b.items.length - 1; else if(g === 'rota') n += b.stops.length; else if(g === 'arvore') n += b.nodes.filter(x => !x.fixed).length; } return n; }
 if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
 /* ---------- juice: o retorno de cada toque (calmo desliga partículas e vibração) ---------- */
 let lastPt = {x: innerWidth / 2, y: innerHeight * .7};
@@ -504,7 +577,7 @@ function brilho(x, y, n = 14, cor = '#F3C969'){
 const _sfx = sfx;
 sfx = function(kind, ...r){
   _sfx(kind, ...r);
-  if(kind === 'choice'){ brilho(lastPt.x, lastPt.y); vib(15); }
+  if(['choice','encaixa','passo','rota'].includes(kind)){ brilho(lastPt.x, lastPt.y); vib(15); }
   else if(kind === 'wrong'){ vib(40); if(gameState) gameState.erros = (gameState.erros || 0) + 1; }
   else if(kind === 'mem'){ brilho(lastPt.x, lastPt.y, 10, '#8EC0F0'); vib(10); }
 };
@@ -517,5 +590,5 @@ function marcaDia(){ const h = hoje(), u = S.dias.ultimo; if(u === h) return;
   const gap = u ? Math.round((Date.parse(h) - Date.parse(u)) / 864e5) : 99;
   S.dias = {ultimo: h, seq: gap <= 2 ? S.dias.seq + 1 : 1}; save(); refreshTitle(); }
 function versDoDia(){ const pool = CAPS.filter(c => c.versiculo && (S.done[c.id] || CAPS.indexOf(c) < 3)); const n = Math.floor(Date.parse(hoje()) / 864e5); return pool[n % pool.length]; }
-window.__T = { S, CAPS, decisoes, marcaDia, versDoDia, get corrida(){return corrida}, versDue, treinar, get CAP(){return CAP}, get mode(){return mode}, get bi(){return bi}, get flags(){return flags}, get game(){return gameState}, goCap, openMenu };
+window.__T = { fonteLacuna, voltar, S, CAPS, decisoes, marcaDia, versDoDia, get corrida(){return corrida}, versDue, treinar, get CAP(){return CAP}, get mode(){return mode}, get bi(){return bi}, get flags(){return flags}, get game(){return gameState}, goCap, openMenu };
 load(); applyOpts(); $('#titleArt').innerHTML = ARTE.titleArt(); refreshTitle(); cueName = 'titulo';

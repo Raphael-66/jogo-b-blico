@@ -22,7 +22,7 @@ CAPS.push({..._EP, id:'ur', num:1, title:'Ur dos Caldeus', ref:'Gn 11:27-32',
       {id:'hara', x:300, y:210, ans:'Harã', q:'E o terceiro filho, que morreu ainda em Ur?', ref:'Gn 11:27-28', ops:['Eliézer','Esaú','Harã'], tip:'Tem o mesmo som do nome da cidade onde Tera vai morar.'},
       {id:'lo', x:195, y:300, ans:'Ló', q:'Harã gerou um filho que acompanhará Abrão. Quem?', ref:'Gn 11:27', ops:['Ló','Naor','Jacó'], tip:'Ele vai escolher a campina do Jordão.'},
       {id:'milca', x:300, y:300, ans:'Milca', q:'Naor se casou com uma filha de Harã. Como ela se chamava?', ref:'Gn 11:29', ops:['Rebeca','Milca','Sarai'], tip:'Sarai é a mulher de Abrão.'}]},
-    {game:'texto', q:'O que o texto diz sobre Sarai?', ops:['Era estéril e não tinha filho','Tinha um filho pequeno em Ur','Era filha de Naor','Não quis sair de Ur'], ref:'Gn 11:30', tip:'O versículo é curto: fala de filhos.'}
+    {game:'lacuna', w:'estéril', ops:['rica', 'jovem']}
    ]},
   {place:'A estrada para Harã', ref:'Gn 11:31', bg:'estrada', cue:'campo', hot:[], beats:[
     {nar:'Tera tomou a Abrão, seu filho, e a Ló, filho de Harã, seu neto, e a Sarai, sua nora, mulher de Abrão, e saiu com eles de Ur dos caldeus, para ir à terra de Canaã.', kid:'Tera saiu de Ur com Abrão, Sarai e Ló, para ir à terra de Canaã.', ref:'Gn 11:31'},
@@ -65,7 +65,7 @@ CAPS.push({..._EP, id:'chamado', num:2, title:'O chamado de Abrão', ref:'Gn 12:
    ]},
   {place:'A saída de Harã', ref:'Gn 12:4-5', bg:'estrada', cue:'campo', flags:{familia:false, partida:true}, hot:[{n:'setentacinco', x:200, y:270, label:'Setenta e cinco anos'}], beats:[
     {nar:'Abrão partiu, como o Senhor lhe dissera, e Ló foi com ele. Abrão tinha setenta e cinco anos quando saiu de Harã.', kid:'Abrão partiu, como o Senhor mandou. Ló foi com ele. Abrão tinha 75 anos.', ref:'Gn 12:4'},
-    {game:'texto', q:'Deus mandou sair. Como Abrão partiu?', ops:['Como o Senhor lhe dissera','Depois de receber a bênção de Tera','Quando a fome chegou a Harã','Porque Ló insistiu com ele'], ref:'Gn 12:4', tip:'O versículo liga a partida à palavra de Deus.'},
+    {game:'lacuna', w:'Senhor', ops:['Tera', 'Ló']},
     {nar:'Levou Sarai, sua mulher, e Ló, filho de seu irmão, com todos os bens que haviam ajuntado e as almas que lhes acresceram em Harã; saíram para ir à terra de Canaã, e chegaram a ela.', kid:'Abrão levou Sarai, Ló e tudo o que tinham, e chegaram à terra de Canaã.', ref:'Gn 12:5'},
     {explore:'Toque no ponto para ler sobre a idade de Abrão.', minHot:1},
     {game:'map', map:'crescente', at:'hara', to:'siquem', route:['hara'], note:'siquem',
@@ -121,7 +121,8 @@ CAPS.push({..._EP, id:'egito-abrao', num:3, title:'Abrão no Egito', ref:'Gn 12:
   ]},
   {place:'Perto do Egito', ref:'Gn 12:11-13', bg:'nilo', cue:'egito', flags:{palacio:false, farao:false}, hot:[], beats:[
     {nar:'Quando estava para entrar no Egito, Abrão disse a Sarai, sua mulher, que ela era formosa à vista, e que os egípcios, ao vê-la, diriam: esta é a mulher dele, e o matariam, deixando-a viva.', kid:'Abrão teve medo: Sarai era muito bonita, e ele achou que os egípcios o matariam para ficar com ela.', ref:'Gn 12:11-12'},
-    {who:'Abrão', t:'Peço-te que digas que és minha irmã, para que me vá bem por tua causa, e que a minha alma viva por amor de ti.', ref:'Gn 12:13'}
+    {who:'Abrão', t:'Peço-te que digas que és minha irmã, para que me vá bem por tua causa, e que a minha alma viva por amor de ti.', ref:'Gn 12:13'},
+    {game:'lacuna', w:'irmã', ops:['serva', 'filha']},
   ]},
   {place:'A casa de Faraó', ref:'Gn 12:14-16', bg:'nilo', cue:'egito', flags:{palacio:true, farao:false}, hot:[], beats:[
     {nar:'Quando Abrão entrou no Egito, os egípcios viram que a mulher era muito formosa. Os príncipes de Faraó a viram e a louvaram diante dele, e a mulher foi levada à casa de Faraó.', kid:'Os egípcios viram que Sarai era muito bonita, e ela foi levada para a casa de Faraó.', ref:'Gn 12:14-15'},
@@ -173,7 +174,8 @@ CAPS.push({..._EP, id:'lo', num:4, title:'Abrão e Ló', ref:'Gn 13:5-18',
     {explore:'Toque no ponto para ler sobre os rebanhos e a terra.', minHot:1}
   ]},
   {place:'A conversa', ref:'Gn 13:8-9', bg:'campina', cue:'hebrom', flags:{pastores:false}, hot:[], beats:[
-    {who:'Abrão', t:'Não haja contenda entre mim e ti, nem entre os meus pastores e os teus, porque somos irmãos. Não está toda a terra diante de ti? Peço-te que te apartes de mim: se fores para a esquerda, eu irei para a direita; se fores para a direita, eu irei para a esquerda.', kid:'Não vamos brigar, porque somos família. Escolha um lado da terra, e eu fico com o outro.', ref:'Gn 13:8-9'}
+    {who:'Abrão', t:'Não haja contenda entre mim e ti, nem entre os meus pastores e os teus, porque somos irmãos. Não está toda a terra diante de ti? Peço-te que te apartes de mim: se fores para a esquerda, eu irei para a direita; se fores para a direita, eu irei para a esquerda.', kid:'Não vamos brigar, porque somos família. Escolha um lado da terra, e eu fico com o outro.', ref:'Gn 13:8-9'},
+    {game:'lacuna', w:'contenda', ops:['guerra', 'festa']},
   ]},
   {place:'A campina do Jordão', ref:'Gn 13:10-13', bg:'campina', cue:'luto', flags:{pastores:false}, hot:[{n:'campina-jordao', x:300, y:260, label:'A campina'}, {n:'sodoma', x:120, y:300, label:'Sodoma'}], beats:[
     {nar:'Ló levantou os olhos e viu toda a campina do Jordão, que era toda bem regada, antes de o Senhor destruir Sodoma e Gomorra, como o jardim do Senhor, como a terra do Egito.', kid:'Ló olhou e viu a campina do Jordão, cheia de água, como um jardim.', ref:'Gn 13:10'},
@@ -181,7 +183,7 @@ CAPS.push({..._EP, id:'lo', num:4, title:'Abrão e Ló', ref:'Gn 13:5-18',
     {nar:'Abrão habitou na terra de Canaã; Ló habitou nas cidades da campina e armou as suas tendas até Sodoma.', ref:'Gn 13:12'},
     {nar:'Mas os homens de Sodoma eram maus e grandes pecadores contra o Senhor.', ref:'Gn 13:13'},
     {explore:'Toque nos pontos: o que Ló viu, e o que o texto diz sobre Sodoma?', minHot:2},
-    {game:'texto', q:'O que o texto diz dos homens de Sodoma?', ops:['Eram maus e grandes pecadores contra o Senhor','Eram pastores pacíficos','Eram parentes de Abrão','Eram mercadores do Egito'], ref:'Gn 13:13', tip:'O narrador avisa o leitor antes de Ló chegar lá.'},
+    {game:'lacuna', w:'maus', ops:['ricos', 'pastores']},
     {game:'map', map:'canaa', at:'betel', to:'campina', route:['betel'], note:'campina',
      prompt:'Ló levantou os olhos e viu uma terra bem regada. Para onde ele partiu?', tip:'É a planície do rio Jordão, a leste, não os montes.',
      ok:'Ló escolheu toda a campina do Jordão e partiu para o oriente.', wrong:'Não era para lá: o texto diz que Ló escolheu a campina do Jordão.', ref:'Gn 13:11'}

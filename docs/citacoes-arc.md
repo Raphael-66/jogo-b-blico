@@ -25,6 +25,8 @@ O jogo segue a Almeida Revista e Corrigida de perto, mas só estas linhas preten
 - [ ] Gn 39:2 — “E o Senhor estava com José, e foi varão próspero” (capítulo 19, José no Egito)
 - [ ] Gn 45:8 — “Assim, não fostes vós que me enviastes para cá, senão Deus” (capítulo 20, José e seus irmãos)
 - [ ] Gn 49:10 — “O cetro não se arredará de Judá” (capítulo 21, Israel no Egito)
+- [ ] Gn 22:18 — “E em tua semente serão benditas todas as nações da terra” (capítulo 22, Revisão: a promessa a caminho)
+
 
 ## Linhas marcadas “(ARC)” nas cenas
 

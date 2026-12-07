@@ -85,7 +85,7 @@ const CUES = {
   campo:{bpm:70, len:64, drone:[50], ev:[...mel(0,[[62,2],[69,6],[null,8],[67,2],[65,6],[null,8],[64,2],[62,2],[60,4],[null,8],[62,8],[null,8]],'flute',.6)]},
   dota:{bpm:72, len:32, drone:[38,45], ev:[...[0,3,4,8,11,12,16,19,20,24,27,28].map((s,i)=>[s,'drum',0,1,i%3?.35:.6,'h']), ...mel(16,[[50,4],[53,4],[52,8]],'pluck',.45,'h')]},
   venda:{bpm:60, len:64, drone:[38,45], ev:[...mel(0,[[69,2],[67,2],[65,4],[null,8],[67,2],[65,2],[64,4],[null,8],[65,2],[64,2],[62,8],[null,20]],'pluck',.55)]},
-  luto:{bpm:40, len:32, drone:null, ev:[...mel(0,[[62,6],[null,10],[65,2],[64,2],[62,8],[null,4]],'flute',.45)]},
+  luto:{bpm:40, len:32, drone:[38,45], ev:[...mel(0,[[62,6],[null,10],[65,2],[64,2],[62,8],[null,4]],'flute',.45)]},
   tapete:{bpm:64, len:96, drone:[38,45], ev:[...arp([D,D,GM,D,A,D,D,GM,A,D,GM,D],'pluck',[[0,0],[2,1],[4,2],[6,3]],.3), ...mel(0,[[62,2],[69,2],[67,2],[66,2],[64,2],[66,2],[67,2],[69,2],[67,2],[66,2],[62,8],[null,8],[74,2],[81,2],[79,2],[78,2],[76,2],[78,2],[79,2],[81,2],[79,2],[78,2],[74,12],[null,28]],'flute',.7)]},
   /* Abraão: tema da promessa (ré dórico), quatro notas que voltam em toda era */
   abraao:{bpm:66, len:64, drone:[38,45], ev:[...arp([Dm,C,Dm,GM,Dm,C,Am,Dm],'pluck',[[0,0],[2,2],[4,1],[6,3]],.28), ...mel(0,[[62,2],[65,2],[67,2],[69,6],[null,4],[71,2],[69,2],[67,4],[65,2],[64,2],[62,8],[null,8],[62,2],[65,2],[67,2],[69,4],[72,2],[71,2],[69,8],[null,12]],'flute',.62)]},
@@ -97,7 +97,9 @@ const CUES = {
   jose:{bpm:70, len:64, drone:[38,45], ev:[...arp([Dm,Am,GM,Dm,C,GM,C,Dm],'pluck',[[0,0],[2,1],[4,2],[6,1]],.24), ...mel(0,[[62,2],[65,2],[67,2],[69,6],[null,4],[67,2],[65,2],[64,4],[62,8],[null,4],[67,2],[69,2],[71,2],[72,6],[71,2],[69,2],[67,4],[66,4],[67,8]],'flute',.58)]},
   alianca:{bpm:44, len:64, drone:[38,45], ev:[...mel(8,[[62,8],[69,8],[null,16],[67,4],[65,4],[62,16]],'bell',.5)]}
 };
-for(const k in CUES){ const c = CUES[k]; c.by = {}; c.ev.forEach(e => (c.by[e[0] % c.len] ||= []).push(e)); }
+/* volume de cada tema, medido em render (tests: medir.py) para ficarem a ±2 dB um do outro */
+const VOL = {titulo: 0.75, egito: 1.78, hebrom: 0.6, sonho: 2.4, campo: 1.03, dota: 1.51, venda: 2.5, luto: 1.2, tapete: 0.68, abraao: 0.71, isaque: 2.7, jaco: 0.9, jose: 0.73, alianca: 3.4};
+for(const k in CUES){ const c = CUES[k]; c.vol = VOL[k] || 1; c.by = {}; c.ev.forEach(e => (c.by[e[0] % c.len] ||= []).push(e)); }
 function setCue(name){
   if(name === undefined) name = null;
   if(!AC){ cueName = name; return; }
@@ -112,7 +114,7 @@ function tick(){
   while(nextT < AC.currentTime + .3){
     (cue.by[step] || []).forEach(([,inst,m,d,vel,role]) => {
       if(role === 'm' && loopN % 3 === 2) return;               // volta de respiro: só harmonia
-      const v = vel * (role === 'h' && loopN % 3 === 1 ? 1.15 : 1);
+      const v = vel * (cue.vol || 1) * (role === 'h' && loopN % 3 === 1 ? 1.15 : 1);
       if(inst === 'pluck') pluck(nextT, m, v);
       else if(inst === 'flute') flute(nextT, m, d*spb, v);
       else if(inst === 'bell') bell(nextT, m, v);
@@ -132,6 +134,10 @@ function sfx(kind, c, n){
     case 'bow': noise(t, .35, .25, 1800, sfxBus); pluck(t + .05, [62,64,65,67,69,71,72,74,76,77,79][Math.min(10,(n||1)-1)], .5, sfxBus); break;
     case 'star': bell(t, STAR_NOTES[n||0] + 12, .8, sfxBus); break;
     case 'wrong': pluck(t, 50, .5, sfxBus); break;
+    case 'pagina': noise(t, .09, .045, 2600, sfxBus, 'highpass'); break;
+    case 'encaixa': pluck(t, 69, .6, sfxBus); bell(t + .12, 81, .45, sfxBus); break;
+    case 'passo': pluck(t, [62,64,65,67,69,71,72][Math.min(6, n||0)], .65, sfxBus); pluck(t + .08, [69,71,72,74,76,78,79][Math.min(6, n||0)], .4, sfxBus); break;
+    case 'rota': [62,69].forEach((m,i)=> pluck(t + i*.1, m + (n||0)*2, .6, sfxBus)); break;
     case 'flip': noise(t, 1.2, .18, 600, sfxBus, 'lowpass'); [62,66,69,74].forEach((m,i)=> bell(t + .5 + i*.16, m, .5, sfxBus)); break;
   }
 }

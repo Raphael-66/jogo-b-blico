@@ -10,12 +10,13 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'melquisedeque', num:5,
     {nar:'Doze anos os reis da campina serviram a Quedorlaomer, e no décimo terceiro ano se rebelaram.', ref:'Gn 14:4'},
     {nar:'O vale de Sidim estava cheio de poços de betume. Os reis de Sodoma e de Gomorra fugiram e caíram ali, e os que restaram fugiram para o monte.', kid:'Os reis de Sodoma e de Gomorra perderam a guerra e fugiram.', ref:'Gn 14:10'},
     {nar:'Os vencedores tomaram todos os bens e mantimentos de Sodoma e de Gomorra e se foram. Levaram também Ló, filho do irmão de Abrão, que morava em Sodoma, com os seus bens.', kid:'Os inimigos levaram tudo de Sodoma, e levaram Ló preso também.', ref:'Gn 14:11-12'},
+    {game:'ordem', prompt:'Ponha em ordem o que aconteceu antes de Abrão saber.', items:['Os reis da campina servem a Quedorlaomer por doze anos','No décimo terceiro ano eles se rebelam','A batalha no vale de Sidim','Os vencedores levam os bens e também Ló'], ref:'Gn 14:4-12', done:'Assim Ló, que morava em Sodoma, foi levado com os bens da cidade.'},
     {explore:'Toque nos pontos para ler os registros.', minHot:2}
   ]},
   {place:'Os carvalhais de Manre', ref:'Gn 14:13-16', bg:'manre', cue:'dota', flags:{altar:true, lo:false, sarai:false}, hot:[{n:'hebreu', x:200, y:250, label:'Abrão, o hebreu'}, {n:'servos', x:300, y:300, label:'Os 318'}], beats:[
     {nar:'Um que escapou veio e contou tudo a Abrão, o hebreu, que habitava nos carvalhais de Manre, o amorreu, irmão de Escol e de Aner; estes eram aliados de Abrão.', kid:'Um homem que escapou correu e contou tudo a Abrão.', ref:'Gn 14:13'},
     {nar:'Ouvindo Abrão que seu irmão estava preso, armou os seus criados, nascidos em sua casa, trezentos e dezoito, e os perseguiu até Dã.', kid:'Abrão ouviu que Ló estava preso. Ele armou os homens da sua casa e foi atrás dos reis.', ref:'Gn 14:14'},
-    {game:'texto', q:'Quantos criados, nascidos em sua casa, Abrão armou?', ops:['Trezentos e dezoito','Doze','Quatro mil','Setenta e cinco'], ref:'Gn 14:14', tip:'É um número com centenas.'},
+    {game:'lacuna', w:'trezentos e dezoito', ops:['setenta e cinco', 'quatro mil']},
     {explore:'Toque nos pontos para ler os registros.', minHot:2}
   ]},
   {place:'De noite, até Hobá', ref:'Gn 14:15-16', bg:'ceu', cue:'dota', hot:[], beats:[
@@ -72,7 +73,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'alianca', num:6, title
     {who:'O Senhor', t:'Olha agora para os céus e conta as estrelas, se as podes contar. Assim será a tua descendência.', ref:'Gn 15:5'},
     {game:'estrelas', prompt:'Toque nas estrelas para contá-las, como o Senhor disse.', done:'Ninguém consegue contar. Assim será a descendência de Abrão.', ref:'Gn 15:5'},
     {nar:'E Abrão creu no Senhor, e isso lhe foi imputado como justiça.', ref:'Gn 15:6'},
-    {game:'texto', q:'Diante da promessa, o que o texto diz que Abrão fez?', ops:['Creu no Senhor','Contou todas as estrelas','Ofereceu um sacrifício para merecer a promessa','Pediu que Eliézer fosse o herdeiro'], ref:'Gn 15:6', tip:'O versículo tem só duas partes: o que Abrão fez e o que Deus considerou.'},
+    {game:'lacuna', w:'creu', ops:['riu', 'duvidou']},
     {explore:'Toque nos pontos para ler as notas.', minHot:3}
   ]},
   {place:'Os animais partidos', ref:'Gn 15:7-11', bg:'manre', cue:'alianca', flags:{altar:false, lo:false, sarai:false}, hot:[{n:'metades', x:200, y:270, label:'Entre as metades', tipo:'teo'}], beats:[
@@ -87,9 +88,10 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'alianca', num:6, title
   {place:'O pôr do sol', ref:'Gn 15:12-21', bg:'ceu', cue:'alianca', hot:[{n:'quatrocentos', x:120, y:300, label:'Quatrocentos anos'}, {n:'amorreus', x:290, y:300, label:'Os amorreus'}, {n:'fronteiras', x:200, y:220, label:'Do Egito ao Eufrates'}], beats:[
     {nar:'Ao pôr do sol, um profundo sono caiu sobre Abrão; e eis que grande espanto e grande escuridão caíram sobre ele.', kid:'Quando o sol se pôs, Abrão caiu num sono profundo, e veio uma grande escuridão.', ref:'Gn 15:12'},
     {who:'O Senhor', t:'Sabe com certeza que a tua descendência será peregrina em terra que não é sua; ali será posta em servidão e afligida por quatrocentos anos. Mas também eu julgarei a nação a quem servirem, e depois sairão com grandes riquezas.', kid:'Seus descendentes serão escravos numa terra que não é deles, por 400 anos. Mas eu vou julgar aquela nação, e eles sairão com muitas riquezas.', ref:'Gn 15:13-14'},
+    {game:'lacuna', w:'peregrina', ops:['rainha', 'pequena']},
     {who:'O Senhor', t:'Tu irás a teus pais em paz e serás sepultado em boa velhice. Na quarta geração tornarão para cá, porque a medida da injustiça dos amorreus ainda não está cheia.', kid:'Você vai morrer em paz, bem velhinho. Seus descendentes voltarão para esta terra.', ref:'Gn 15:15-16'},
     {nar:'Quando o sol se pôs e houve escuridão, eis que um forno fumegante e uma tocha de fogo passaram por entre aquelas metades.', kid:'Então um fogo passou sozinho entre as metades dos animais.', ref:'Gn 15:17'},
-    {game:'texto', q:'O que passou por entre as metades dos animais?', ops:['Um forno fumegante e uma tocha de fogo','Abrão e o Senhor, lado a lado','Abrão sozinho','As aves de rapina'], ref:'Gn 15:17', tip:'Abrão estava em profundo sono (Gn 15:12).'},
+    {game:'lacuna', w:'tocha', ops:['espada', 'nuvem']},
     {nar:'Naquele mesmo dia o Senhor fez uma aliança com Abrão, dizendo: À tua descendência dei esta terra, desde o rio do Egito até o grande rio, o rio Eufrates.', kid:'Naquele dia, o Senhor fez uma aliança com Abrão: eu dei esta terra aos seus descendentes.', ref:'Gn 15:18'},
     {explore:'Toque nos pontos para ler os registros.', minHot:3},
     {game:'quem', ref:'Gn 15:2-16', ops:['O Senhor','Abrão','Eliézer','Sarai'], done:'Abrão pergunta e o Senhor promete. Eliézer e Sarai não falam neste capítulo.', items:[

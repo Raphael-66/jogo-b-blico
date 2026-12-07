@@ -5,8 +5,10 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'jose-37', num:18, titl
  {place:'Hebrom, terra de Canaã', ref:'Gn 37:1-4', bg:'hebrom', cue:'hebrom', flags:{tunic:false}, hot:[{n:'hebrom', x:80, y:262, label:'Hebrom'},{n:'periodo', x:300, y:292, label:'A época'},{n:'tunica', x:176, y:320, label:'A túnica', when:'tunic'}], beats:[
    {nar:'Jacó morava na terra de Canaã, onde seu pai, Isaque, tinha vivido como estrangeiro.', ref:'Gn 37:1'},
    {nar:'José tinha dezessete anos. Ele cuidava do rebanho com seus irmãos, os filhos de Bila e de Zilpa, mulheres de seu pai. E José levava ao pai más notícias sobre eles.', kid:'José tinha 17 anos e cuidava das ovelhas com os irmãos. Ele contava ao pai as coisas erradas que eles faziam.', ref:'Gn 37:2'},
+   {game:'lacuna', w:'dezessete', ops:['doze', 'trinta']},
    {explore:'Toque nos pontos para ler os registros históricos.', minHot:2},
    {set:{tunic:true}, nar:'Israel amava José mais do que a todos os outros filhos, porque ele era o filho da sua velhice. E fez para ele uma túnica de várias cores.', kid:'Israel amava José mais do que os outros filhos e fez para ele uma túnica de várias cores.', ref:'Gn 37:3'},
+   {game:'lacuna', w:'túnica', ops:['espada', 'casa']},
    {explore:'Toque na túnica para ler o registro.'},
    {nar:'Os irmãos viram que o pai o amava mais do que a todos eles. Por isso o odiavam e não podiam falar com ele pacificamente.', kid:'Os irmãos viram isso e passaram a odiar José.', ref:'Gn 37:4'}
  ]},
@@ -15,6 +17,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'jose-37', num:18, titl
    {who:'José', t:'Ouçam o sonho que eu tive: estávamos amarrando feixes no campo. O meu feixe se levantou e ficou em pé, e os feixes de vocês ficaram ao redor e se curvaram diante do meu.', kid:'Sonhei que os feixes de trigo de vocês se curvavam diante do meu feixe.', ref:'Gn 37:6-7'},
    {game:'sheaves'},
    {who:'Os irmãos', t:'Você vai reinar sobre nós? Vai nos governar?', ref:'Gn 37:8'},
+   {game:'lacuna', w:'reinar', ops:['morar', 'trabalhar']},
    {nar:'E o odiaram ainda mais, por causa dos seus sonhos e das suas palavras.', ref:'Gn 37:8'}
  ]},
  {place:'O segundo sonho', ref:'Gn 37:9-11', bg:'sonho', cue:'sonho', beats:[
@@ -23,7 +26,8 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'jose-37', num:18, titl
    {game:'stars'},
    {nar:'Quando ele contou o sonho também ao pai, o pai o repreendeu:', ref:'Gn 37:10'},
    {who:'Jacó', t:'Que sonho é esse que você teve? Será que eu, sua mãe e seus irmãos viremos a nos curvar até o chão diante de você?', kid:'Que sonho é esse? Eu, sua mãe e seus irmãos vamos nos curvar diante de você?', ref:'Gn 37:10'},
-   {nar:'Os irmãos tinham inveja dele. O pai, porém, guardava o assunto no coração.', ref:'Gn 37:11'}
+   {nar:'Os irmãos tinham inveja dele. O pai, porém, guardava o assunto no coração.', ref:'Gn 37:11'},
+   {game:'quem', ops:['José','Os irmãos','Jacó','Rúben'], items:[{t:'Você vai reinar sobre nós? Vai nos governar?', who:'Os irmãos', ref:'Gn 37:8'},{t:'Tive outro sonho: o sol, a lua e onze estrelas se curvavam diante de mim.', who:'José', ref:'Gn 37:9'},{t:'Que sonho é esse que você teve?', who:'Jacó', ref:'Gn 37:10'}], ref:'Gn 37:8-10', done:'Você ligou cada fala a quem a disse. O pai, porém, guardava o assunto no coração.'},
  ]},
  {place:'De Hebrom a Dotã', ref:'Gn 37:12-17', bg:'campo', cue:'campo', beats:[
    {nar:'Os irmãos de José foram apascentar o rebanho do pai em Siquém.', ref:'Gn 37:12'},
@@ -42,10 +46,11 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'jose-37', num:18, titl
    {who:'Os irmãos', t:'Eis lá vem o sonhador-mor! Vamos matá-lo e lançá-lo numa destas covas, e diremos que uma besta-fera o comeu. E veremos o que será dos seus sonhos.', kid:'Lá vem o sonhador! Vamos matá-lo e dizer que um animal o comeu.', ref:'Gn 37:19-20'},
    {nar:'Quando Rúben ouviu isso, tentou livrá-lo das mãos deles:', ref:'Gn 37:21'},
    {who:'Rúben', t:'Não vamos tirar a vida dele. Não derramem sangue. Lancem-no nesta cova que está no deserto, e não lancem mão nele.', kid:'Não matem o rapaz. Joguem-no nesta cova, mas não toquem nele.', ref:'Gn 37:21-22'},
+   {game:'lacuna', w:'sangue', ops:['lágrimas', 'água']},
    {nar:'Rúben disse isso para livrá-lo deles e devolvê-lo ao pai.', ref:'Gn 37:22'},
    {set:{jose:false, cloth:true}, nar:'Quando José chegou, tiraram dele a túnica de várias cores que ele vestia, o tomaram e o lançaram na cova. A cova estava vazia; não havia água nela.', kid:'Tiraram a túnica de José e o jogaram numa cova vazia, sem água.', ref:'Gn 37:23-24'},
    {explore:'Toque na cova para ler o registro.'},
-   {game:'texto', q:'Como estava a cova onde lançaram José?', ops:['Vazia, sem água','Cheia de água','Cheia de cobras','Fechada com uma pedra'], ref:'Gn 37:24', tip:'O versículo repete a mesma ideia duas vezes.'}
+   {game:'lacuna', w:'vazia', ops:['cheia', 'fechada']}
  ]},
  {place:'Dotã, junto à estrada', ref:'Gn 37:25-28', bg:'caravana', cue:'venda', flags:{jose:false, caravan:true}, hot:[{n:'dota', x:60, y:290, label:'Dotã', when:'caravan'},{n:'caravana', x:258, y:318, label:'A carga', when:'caravan'},{n:'ismaelitas', x:196, y:282, label:'Os mercadores', when:'caravan'}], beats:[
    {nar:'Depois, sentaram-se para comer. Olhando, viram uma caravana de ismaelitas que vinha de Gileade. Seus camelos levavam especiarias, bálsamo e mirra para o Egito.', kid:'Os irmãos viram uma caravana de mercadores indo para o Egito.', ref:'Gn 37:25'},
@@ -53,7 +58,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'jose-37', num:18, titl
    {who:'Judá', t:'Que vantagem teremos em matar o nosso irmão e esconder o sangue dele? Vamos vendê-lo aos ismaelitas e não levantar a mão contra ele, pois ele é nosso irmão, nossa própria carne.', kid:'Não vamos matar o nosso irmão. Vamos vendê-lo aos mercadores.', ref:'Gn 37:26-27'},
    {nar:'E os irmãos concordaram.', ref:'Gn 37:27'},
    {set:{jose:true}, nar:'Quando os mercadores midianitas passaram, José foi tirado da cova e vendido aos ismaelitas por vinte moedas de prata. E eles levaram José ao Egito.', kid:'Venderam José por vinte moedas de prata, e ele foi levado para o Egito.', ref:'Gn 37:28'},
-   {game:'texto', q:'Por quanto José foi vendido?', ops:['Vinte moedas de prata','Trinta moedas de prata','Dez camelos','Um saco de mirra'], ref:'Gn 37:28', tip:'Trinta é outra história, muito depois.'},
+   {game:'lacuna', w:'vinte', ops:['trinta', 'dez']},
    {set:{jose:false, bros:false, caravan:false, gone:true}, hotAdd:[{n:'siclos', x:120, y:300, label:'Vinte moedas'},{n:'vendeu', x:280, y:300, label:'Quem vendeu?'}], explore:'Toque nos pontos para ler os registros.', minHot:1}
  ]},
  {place:'A cova vazia', ref:'Gn 37:29-30', bg:'cisternaVazia', cue:'luto', beats:[
@@ -66,8 +71,9 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'jose-37', num:18, titl
    {nar:'Mandaram levar a túnica de várias cores ao pai, com este recado:', ref:'Gn 37:32'},
    {who:'Os irmãos', t:'“Temos achado esta túnica; conhece agora se esta será ou não a túnica de teu filho.” (ARC)', ref:'Gn 37:32'},
    {who:'Jacó', t:'É a túnica de meu filho! Uma besta-fera o comeu; certamente José foi despedaçado.', ref:'Gn 37:33'},
+   {game:'lacuna', w:'besta-fera', ops:['leão', 'ladrão']},
    {explore:'Toque no ponto para ler o registro.'},
-   {nar:'Jacó rasgou as suas roupas, vestiu pano de saco e chorou por seu filho durante muitos dias. Todos os seus filhos e filhas vieram consolá-lo, mas ele recusou ser consolado.', kid:'Jacó chorou muitos dias pelo filho e não quis ser consolado.', ref:'Gn 37:34-35'},
+   {set:{ex:{jaco:'chora'}}, nar:'Jacó rasgou as suas roupas, vestiu pano de saco e chorou por seu filho durante muitos dias. Todos os seus filhos e filhas vieram consolá-lo, mas ele recusou ser consolado.', kid:'Jacó chorou muitos dias pelo filho e não quis ser consolado.', ref:'Gn 37:34-35'},
    {who:'Jacó', t:'Com choro hei de descer ao meu filho até à sepultura.', ref:'Gn 37:35'},
    {nar:'E o pai de José chorava por ele.', ref:'Gn 37:35'},
    {game:'quem', ref:'Gn 37:19-33', ops:['Rúben','Judá','Jacó','Os irmãos'], done:'Rúben quis devolver José ao pai, Judá propôs vendê-lo, e Jacó chorou o filho.', items:[

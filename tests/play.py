@@ -28,6 +28,12 @@ AUDIT = """(ok) => { const bad=[]; const okS=new Set(ok); const refRe=/^(\\d?[A-
   for(const sc of c.scenes){ if(!sc.place) continue; let f={...(sc.flags||{})}; const chk=()=>{ const h=ARTE.BG[sc.bg](f);
       for(const m of h.matchAll(/data-pp="anon-([a-z]+)"/g)) if(!['trader','egy'].includes(m[1])) bad.push(c.id+': pessoa sem nome em '+sc.ref+' ('+m[1]+')'); };
     chk(); for(const b of sc.beats) if(b.set){ Object.assign(f,b.set); chk(); } }
+  for(const sc of c.scenes) sc.beats.forEach((b,i)=>{ if(b.game==='lacuna'){ for(const k of [false,true]) if(!__T.fonteLacuna(sc.beats,i,b.w,k)) bad.push(c.id+': lacuna sem fonte '+b.w); if(b.ops.length<2) bad.push(c.id+': lacuna com poucas opções'); }
+    if(b.game==='rota' && (b.refs.length!==b.stops.length || b.tips.length!==b.stops.length || b.legs.length!==b.stops.length-1)) bad.push(c.id+': rota incompleta'); });
+  { let w=0, run=0, maxRun=0; const W=t=>t.trim().split(/\\s+/).length;
+    for(const sc of c.scenes) for(const b of sc.beats){ const t=b.nar||b.t; if(t){ w+=W(t); run+=W(t); maxRun=Math.max(maxRun,run); } if(b.game && __T.decisoes({scenes:[{beats:[b]}]})) run=0; }
+    if(w/__T.decisoes(c) > 40) bad.push(c.id+': ritmo '+(w/__T.decisoes(c)).toFixed(1)+' palavras por decisão (máx. 40)');
+    if(maxRun > 150) bad.push(c.id+': '+maxRun+' palavras sem decisão (máx. 150)'); }
   if(__T.decisoes(c) < 5) bad.push(c.id+': só '+__T.decisoes(c)+' decisões');
   if(!c.versiculo || !c.promessa || !c.conversa || c.conversa.length<3) bad.push(c.id+': falta versículo, promessa ou conversa');
   } return bad; }"""
@@ -97,9 +103,34 @@ def play_game(pg, cid):
         for j, t in chips:
             if t in oks: pg.click(f'#extra .chipbtn[data-j="{j}"]'); pg.wait_for_timeout(10)
         pg.click('#bChk')
+    elif g == 'lacuna':
+        chips = pg.eval_on_selector_all('#extra .chipbtn', 'els => els.map(e => [e.dataset.i, e.textContent])')
+        assert len(chips) == 1 + len(gb['ops']), chips
+        w = [i for i, t in chips if t != gb['w']][0]
+        pg.click(f'#extra .chipbtn[data-i="{w}"]'); pg.wait_for_timeout(470)
+        assert pg.evaluate("__T.game.err") == 1
+        r = [i for i, t in chips if t == gb['w']][0]
+        pg.click(f'#extra .chipbtn[data-i="{r}"]')
+        assert pg.evaluate("document.querySelectorAll('#txt .lac.ok').length") == 1
+    elif g == 'ordem':
+        for k, item in enumerate(gb['items']):
+            btns = pg.eval_on_selector_all('#extra .opbtn', 'els => els.map(e => [e.dataset.j, e.textContent])')
+            if k == 0:
+                w = [j for j, t in btns if t != item][0]
+                pg.click(f'#extra .opbtn[data-j="{w}"]'); pg.wait_for_timeout(470)
+                assert pg.evaluate("__T.game.err") == 1
+                btns = pg.eval_on_selector_all('#extra .opbtn', 'els => els.map(e => [e.dataset.j, e.textContent])')
+            j = [j for j, t in btns if t == item][0]
+            pg.click(f'#extra .opbtn[data-j="{j}"]'); pg.wait_for_timeout(15)
+        assert pg.evaluate("document.querySelectorAll('.board.ordem li.ok').length") == len(gb['items'])
+    elif g == 'rota':
+        pg.click(f'.place-pt[data-p="{gb["stops"][1]}"] circle >> nth=-1', force=True); pg.wait_for_timeout(30)
+        assert pg.evaluate("__T.game.err") == 1
+        for st in gb['stops']:
+            pg.click(f'.place-pt[data-p="{st}"] circle >> nth=-1', force=True); pg.wait_for_timeout(30)
     else:
         raise AssertionError('minijogo desconhecido ' + g)
-    if shots and g in ('achar','texto','quem','versiculo','objetos','estrelas','classificar','arvore'):
+    if shots and g in ('lacuna','ordem','rota','achar','texto','quem','versiculo','objetos','estrelas','classificar','arvore'):
         p = out / f'jogo_{g}.png'
         if not p.exists(): pg.screenshot(path=str(p))
     pg.click('#bOn')

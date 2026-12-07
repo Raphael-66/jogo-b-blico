@@ -1,5 +1,16 @@
 # Histórico de versões
 
+## 0.9.0 — 07/12/2026 (três rodadas da Barra de Qualidade)
+- Ritmo: nenhum capítulo passa de 40 palavras lidas por decisão nem de 150 palavras seguidas sem decidir nada. Um teste automático barra o que passar disso.
+- Desafios novos com gesto próprio: completar a palavra que falta na fala que acabou de ser lida (62 vezes, 20 delas no lugar de perguntas "O que o texto diz?"), pôr os fatos da cena em ordem (4) e traçar a viagem parada por parada no mapa.
+- Capítulo 22, Revisão: a promessa a caminho. A rota de Abrão, a promessa em três partes (descendência, terra, bênção), quem disse cada palavra, a ordem de Gênesis e a semente que é Cristo (Gn 22:18; Gl 3:16).
+- Rostos só onde o texto diz o sentimento: Agar chora (Gn 21:16), Jacó chora (Gn 29:11; 37:35), Jacó teme (Gn 32:7), Jacó e Esaú choram (Gn 33:4), José chora (Gn 45:2), Abraão ri (Gn 17:17).
+- Personagens chegam à cena com uma animação curta; quem fala dá um passo à frente.
+- Áudio medido em render: os 14 temas agora ficam a 2,4 dB um do outro (antes, 7,8 dB); o tema do luto tinha 24 s de silêncio total a cada três voltas e ganhou um bordão. Sons novos: virar a página, encaixar a palavra, cada passo da ordem e da rota.
+- Gesto de voltar do Android e tecla Esc: fecham a janela, saem da cena para o menu e do menu para o início.
+- Ícones em PNG (192 e 512 px) para instalar no celular.
+- Testes novos: tests/aparelho.py (celular lento emulado, contraste AA em 247 textos, gesto de voltar) e tests/audio.py (volume, pico e silêncio de cada tema).
+
 ## 0.8.0 — 07/12/2026 (revisão pela skill mobile)
 - Barra de Qualidade de 15 itens aplicada (ver relatório na conversa); os três maiores problemas corrigidos.
 - Game feel: botões afundam ao toque; brilho e vibração leve ao acertar (desligáveis no modo calmo e nas opções); vibração curta no erro; o indicador "toque" pula a cada fala; personagens respiram; celebração no fim do capítulo.

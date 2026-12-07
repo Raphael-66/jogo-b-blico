@@ -185,3 +185,24 @@ details.estudo .sub h3{font-size:17px}
   .vdia{font-size:15px;padding:8px 12px}
 }
 .box.atenta .hint{color:#d9c49a}
+
+/* lacuna, ordem */
+.lac{display:inline-block;min-width:3.2em;border-bottom:2.5px solid #9E3324;text-align:center;font-weight:700;color:#9E3324}
+.lac.ok{min-width:0;padding:0 2px;border-color:#5E7A3E;color:#3f5a26;animation:pousa .35s ease-out}
+@keyframes pousa{0%{transform:translateY(-14px) scale(1.25);opacity:.2}100%{transform:none;opacity:1}}
+.board.ordem{display:block;padding:76px 18px 0}
+.board.ordem ol{margin:0;padding-left:26px;color:var(--la2);font-size:15px;line-height:1.35}
+.board.ordem li{margin:0 0 10px;min-height:1.6em;padding:6px 10px;border-radius:10px;background:#4a3726}
+.board.ordem li.ok{background:#5E7A3E;color:#fff;animation:pousa .3s ease-out}
+.board.ordem li.vaga{border:1.5px dashed #F3DDA8aa;background:transparent;color:#F3DDA8}
+.opbtn.hintb{border-color:#9E3324;box-shadow:0 0 0 3px #9E332455}
+.calm .lac.ok,.calm .board.ordem li.ok{animation:none}
+
+/* personagens chegam à cena; quem fala dá um passo à frente */
+.pp.chega{animation:chega .5s ease-out both}
+.pp.chega:nth-child(2n){animation-delay:.08s}.pp.chega:nth-child(3n){animation-delay:.16s}
+@keyframes chega{from{opacity:0;translate:0 10px}to{opacity:1;translate:0 0}}
+.pp.fala{translate:0 -5px}
+.lagrima{animation:lagrima 2.2s ease-in infinite}
+@keyframes lagrima{0%{opacity:0;transform:translateY(-2px)}30%{opacity:1}100%{opacity:0;transform:translateY(6px)}}
+.calm .pp.chega,.calm .lagrima{animation:none}

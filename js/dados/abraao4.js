@@ -7,6 +7,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'sodoma', num:9, title:
   {place:'Os carvalhais de Manre', ref:'Gn 18:1-8', bg:'manre', cue:'abraao', flags:{sarai:false, novos:true, velho:true}, hot:[{n:'hospitalidade', x:290, y:300, label:'Receber hóspedes'}], beats:[
     {nar:'O Senhor apareceu a Abraão nos carvalhais de Manre, quando ele estava assentado à porta da tenda, no calor do dia.', kid:'O Senhor apareceu a Abraão perto da sua tenda, num dia quente.', ref:'Gn 18:1'},
     {nar:'Levantou os olhos e viu três homens em pé diante dele. Correu ao encontro deles e inclinou-se até a terra.', ref:'Gn 18:2'},
+    {game:'lacuna', w:'três', ops:['dois', 'doze']},
     {who:'Abraão', t:'Meu Senhor, se achei graça aos teus olhos, não passes do teu servo. Traga-se um pouco de água, lavai os vossos pés e descansai debaixo desta árvore; trarei um bocado de pão.', kid:'Meu Senhor, fiquem um pouco. Vou trazer água para os seus pés e um pouco de pão.', ref:'Gn 18:3-5'},
     {nar:'Abraão apressou-se: pediu a Sara bolos de flor de farinha, correu às vacas e tomou um bezerro tenro e bom, e trouxe manteiga e leite. Ele ficou em pé junto deles, debaixo da árvore, e eles comeram.', kid:'Abraão correu e preparou pão, carne de bezerro, manteiga e leite, e serviu os visitantes.', ref:'Gn 18:6-8'},
     {game:'objetos', prompt:'O que Abraão serviu aos visitantes? Marque só o que o texto cita.', ref:'Gn 18:6-8', done:'Bolos de flor de farinha, um bezerro tenro, manteiga e leite.', items:[{t:'Bolos de flor de farinha', ok:true},{t:'Bezerro tenro', ok:true},{t:'Manteiga', ok:true},{t:'Leite', ok:true},{t:'Vinho', ok:false},{t:'Peixe', ok:false},{t:'Mel', ok:false}]},
@@ -15,6 +16,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'sodoma', num:9, title:
   {place:'À porta da tenda', ref:'Gn 18:9-15', bg:'manre', cue:'abraao', flags:{novos:true, velho:true}, hot:[{n:'nada-dificil', x:200, y:220, label:'Nada é difícil', tipo:'teo'}], beats:[
     {nar:'Eles perguntaram: Onde está Sara, tua mulher? Ele respondeu: Ela está na tenda.', ref:'Gn 18:9'},
     {nar:'E um deles disse: Certamente voltarei a ti daqui a um ano, e Sara, tua mulher, terá um filho. Sara escutava à porta da tenda, atrás dele.', kid:'O visitante disse: daqui a um ano, Sara terá um filho. Sara estava escutando atrás da porta.', ref:'Gn 18:10'},
+    {game:'lacuna', w:'Sara', ops:['Agar', 'Rebeca']},
     {nar:'Abraão e Sara eram velhos, de idade avançada. Sara riu-se consigo mesma, pensando: Depois de velha terei ainda esse prazer, sendo também o meu senhor já velho?', kid:'Sara riu sozinha e pensou: eu e Abraão já somos velhinhos!', ref:'Gn 18:11-12'},
     {who:'O Senhor', t:'Por que se riu Sara? Haveria coisa alguma difícil ao Senhor? No tempo determinado voltarei a ti, e Sara terá um filho.', kid:'Por que Sara riu? Existe alguma coisa difícil demais para o Senhor? Sara terá um filho.', ref:'Gn 18:13-14'},
     {who:'Sara', t:'Não me ri.', ref:'Gn 18:15'},
@@ -26,18 +28,21 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'sodoma', num:9, title:
     {who:'O Senhor', t:'O clamor de Sodoma e Gomorra se tem multiplicado, e o pecado delas se agravou muito. Descerei agora e verei.', ref:'Gn 18:20-21'},
     {nar:'Os homens partiram dali e foram para Sodoma; mas Abraão ficou ainda em pé diante do Senhor.', ref:'Gn 18:22'},
     {who:'Abraão', t:'Destruirás também o justo com o ímpio? Se houver cinquenta justos na cidade, não pouparás o lugar por amor deles? Não faria justiça o Juiz de toda a terra?', kid:'Vais destruir os justos junto com os maus? Se houver cinquenta justos, não vais poupar a cidade? O Juiz de toda a terra faz o que é justo!', ref:'Gn 18:23-25'},
+    {game:'lacuna', w:'cinquenta', ops:['cem', 'sete']},
     {nar:'Abraão continuou pedindo: quarenta e cinco, quarenta, trinta, vinte. E o Senhor respondia que pouparia a cidade.', kid:'Abraão continuou pedindo, por menos e menos justos, e o Senhor sempre respondia que pouparia a cidade.', ref:'Gn 18:26-31'},
     {who:'Abraão', t:'Não se ire o Senhor, que só mais esta vez falarei: se se acharem ali dez?', ref:'Gn 18:32'},
     {who:'O Senhor', t:'Não a destruirei por amor dos dez.', ref:'Gn 18:32'},
-    {game:'texto', q:'Até quantos justos Abraão pediu ao Senhor?', ops:['Dez','Cinquenta','Um','Cem'], ref:'Gn 18:32', tip:'Ele começou com cinquenta e foi descendo.'},
+    {game:'lacuna', w:'dez', ops:['cinquenta', 'cem']},
     {explore:'Toque nos pontos para ler o registro e as notas.', minHot:3}
   ]},
   {place:'Sodoma', ref:'Gn 19:1-16', bg:'sodoma', cue:'dota', flags:{lo:true}, hot:[{n:'zoar', x:110, y:250, label:'Zoar'}], beats:[
     {nar:'Os dois anjos chegaram a Sodoma à tarde, e Ló estava assentado à porta de Sodoma. Ló insistiu com eles, e eles entraram em sua casa.', kid:'Dois anjos chegaram a Sodoma à tarde, e Ló os levou para a sua casa.', ref:'Gn 19:1-3'},
+    {game:'lacuna', w:'porta', ops:['janela', 'fonte']},
     {nar:'Antes que se deitassem, os homens da cidade, desde o moço até o velho, cercaram a casa e exigiram que os hóspedes saíssem para fazerem mal a eles.', kid:'À noite, os homens maus de Sodoma cercaram a casa de Ló e quiseram fazer mal aos visitantes.', ref:'Gn 19:4-5'},
     {nar:'Os visitantes puxaram Ló para dentro, fecharam a porta e feriram de cegueira os homens que estavam à porta.', ref:'Gn 19:10-11'},
     {who:'Os anjos', t:'Tira deste lugar os teus, porque nós vamos destruir este lugar; o clamor deles tem crescido diante do Senhor.', ref:'Gn 19:12-13'},
     {nar:'Ló avisou os seus genros, mas eles acharam que ele estava brincando.', ref:'Gn 19:14'},
+    {game:'lacuna', w:'brincando', ops:['mentindo', 'sonhando']},
     {nar:'Ao amanhecer, os anjos apressaram Ló. Como ele se demorava, pegaram pela mão a ele, à sua mulher e às suas duas filhas, sendo o Senhor misericordioso para com ele, e o tiraram para fora da cidade.', kid:'De manhã, Ló demorou. Os anjos pegaram Ló e a família pela mão e os tiraram da cidade, porque o Senhor teve misericórdia dele.', ref:'Gn 19:15-16'},
     {explore:'Toque no ponto para ler o registro.', minHot:1}
   ]},
@@ -45,7 +50,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'sodoma', num:9, title:
     {who:'Os anjos', t:'Escapa-te por tua vida; não olhes para trás, nem pares em toda esta campina.', ref:'Gn 19:17'},
     {nar:'Então o Senhor fez chover enxofre e fogo, da parte do Senhor, desde os céus, sobre Sodoma e Gomorra, e destruiu aquelas cidades e toda a campina.', kid:'O Senhor fez cair fogo do céu sobre Sodoma e Gomorra.', ref:'Gn 19:24-25'},
     {nar:'E a mulher de Ló olhou para trás e ficou convertida numa estátua de sal.', ref:'Gn 19:26'},
-    {game:'texto', q:'O que aconteceu com a mulher de Ló?', ops:['Olhou para trás e ficou convertida numa estátua de sal','Voltou para buscar as filhas','Ficou em Sodoma com os genros','Chegou a Zoar antes de Ló'], ref:'Gn 19:26', tip:'Os anjos tinham dito: não olhes para trás.'},
+    {game:'lacuna', w:'sal', ops:['pedra', 'cinza']},
     {nar:'Abraão levantou-se de madrugada e foi ao lugar onde tinha estado diante do Senhor. Olhou para Sodoma e Gomorra e viu subir da terra fumaça, como a fumaça de uma fornalha.', kid:'De manhã, Abraão olhou de longe e viu a fumaça subindo da campina.', ref:'Gn 19:27-28'},
     {nar:'Assim, quando Deus destruiu as cidades da campina, Deus se lembrou de Abraão e tirou Ló do meio da destruição.', ref:'Gn 19:29'},
     {game:'map', map:'canaa', at:'hebrom', to:'campina', route:['hebrom'], note:'clamor', prompt:'De onde estava, para qual região Abraão olhou e viu a fumaça?', tip:'É a planície do Jordão, onde Ló tinha armado as tendas.', ok:'Abraão olhou para a campina, onde ficavam Sodoma e Gomorra.', wrong:'Não é ali: o texto diz que ele olhou para Sodoma e Gomorra, na campina.', ref:'Gn 19:28'},
@@ -97,6 +102,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'isaque', num:10, title
     {who:'Sara', t:'Deita fora esta serva e o seu filho, porque o filho desta serva não herdará com Isaque, meu filho.', ref:'Gn 21:10'},
     {nar:'Essa palavra pareceu muito má aos olhos de Abraão, por causa do seu filho.', ref:'Gn 21:11'},
     {who:'Deus', t:'Não te pareça mal por causa do moço e da tua serva. Em tudo o que Sara te disser, ouve a sua voz; porque em Isaque será chamada a tua descendência. Mas também do filho desta serva farei uma nação, porque é da tua descendência.', kid:'Não fique triste. A promessa vai continuar por meio de Isaque. Mas eu também vou cuidar de Ismael.', ref:'Gn 21:12-13'},
+    {game:'lacuna', w:'Isaque', ops:['Ismael', 'Eliézer']},
     {explore:'Toque no ponto para ler a nota.', minHot:1}
   ]},
   {place:'O deserto de Berseba', ref:'Gn 21:14-21', bg:'deserto', cue:'alianca', flags:{menino:true, poco:false}, hot:[{n:'ouviu', x:200, y:220, label:'Deus ouviu', tipo:'teo'}, {n:'para', x:290, y:300, label:'Parã'}], beats:[
@@ -104,16 +110,18 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'isaque', num:10, title
     {game:'objetos', prompt:'O que Abraão deu a Agar para a viagem? Marque só o que o texto cita.', ref:'Gn 21:14', done:'Pão e um odre de água.', items:[{t:'Pão', ok:true},{t:'Um odre de água', ok:true},{t:'Um camelo', ok:false},{t:'Moedas de prata', ok:false},{t:'Ovelhas', ok:false}]},
     {set:{menino:false}, nar:'Quando a água do odre acabou, ela pôs o menino debaixo de um arbusto e foi assentar-se longe, a um tiro de arco, porque dizia:', kid:'A água acabou. Agar deixou o menino debaixo de um arbusto e se sentou longe, dizendo:', ref:'Gn 21:15-16'},
     {who:'Agar', t:'Que eu não veja morrer o menino.', ref:'Gn 21:16'},
-    {nar:'E levantou a voz e chorou.', ref:'Gn 21:16'},
+    {set:{ex:{agar:'chora'}}, nar:'E levantou a voz e chorou.', ref:'Gn 21:16'},
     {nar:'Deus ouviu a voz do menino, e o Anjo de Deus chamou Agar desde os céus:', ref:'Gn 21:17'},
     {who:'O Anjo de Deus', t:'Que tens, Agar? Não temas, porque Deus ouviu a voz do menino desde o lugar onde está. Levanta-te, ergue o menino e pega-lhe pela mão, porque dele farei uma grande nação.', kid:'Não tenha medo, Agar. Deus ouviu a voz do menino. Levante-se e pegue o menino pela mão.', ref:'Gn 21:17-18'},
-    {set:{menino:true, poco:true}, nar:'Deus abriu os olhos de Agar, e ela viu um poço de água. Encheu o odre e deu de beber ao menino.', ref:'Gn 21:19'},
+    {game:'lacuna', w:'ouviu', ops:['viu', 'esqueceu']},
+    {set:{ex:{}, menino:true, poco:true}, nar:'Deus abriu os olhos de Agar, e ela viu um poço de água. Encheu o odre e deu de beber ao menino.', ref:'Gn 21:19'},
     {game:'achar', x:250, y:418, r:44, prompt:'Deus abriu os olhos de Agar, e ela viu algo. Toque nele.', done:'Um poço de água: Deus abriu os olhos dela.', ref:'Gn 21:19'},
     {nar:'Deus era com o menino, que cresceu, habitou no deserto e foi flecheiro. Habitou no deserto de Parã, e sua mãe lhe tomou mulher da terra do Egito.', kid:'Deus estava com Ismael. Ele cresceu no deserto e virou um bom flecheiro.', ref:'Gn 21:20-21'},
     {explore:'Toque nos pontos para ler a nota e o registro.', minHot:2}
   ]},
   {place:'Berseba', ref:'Gn 21:22-34', bg:'neguebe', cue:'abraao', flags:{familia:false, gente:[{id:'abrao', nm:'Abraão', k:'old', r:'laA'}, {id:'abimeleque', nm:'Abimeleque', r:'laE', flip:true}]}, hot:[{n:'berseba', x:200, y:250, label:'Berseba'}], beats:[
     {nar:'Abimeleque, rei de Gerar, fez aliança com Abraão em Berseba, junto a um poço que os servos de Abraão tinham cavado.', kid:'O rei Abimeleque fez um acordo com Abraão perto de um poço em Berseba.', ref:'Gn 21:22-32'},
+    {game:'lacuna', w:'Berseba', ops:['Sodoma', 'Harã']},
     {nar:'Abraão plantou um bosque em Berseba e invocou ali o nome do Senhor, Deus eterno. E peregrinou muitos dias na terra dos filisteus.', kid:'Abraão plantou árvores em Berseba e orou ao Senhor, o Deus eterno.', ref:'Gn 21:33-34'},
     {explore:'Toque no ponto para ler o registro.', minHot:1},
     {game:'quem', ref:'Gn 21:6-17', ops:['Sara','Deus','Agar','O Anjo de Deus'], done:'Sara se alegra e depois pede; Deus confirma Isaque; Agar chora; e o Anjo de Deus consola.', items:[
@@ -151,7 +159,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'moria', num:11, title:
     {nar:'Abraão levantou-se de madrugada, preparou o jumento, tomou dois dos seus moços e Isaque, seu filho; rachou lenha para o holocausto e partiu para o lugar que Deus lhe tinha dito.', kid:'Abraão obedeceu logo cedo: preparou a lenha e partiu com Isaque e dois servos.', ref:'Gn 22:3'},
     {nar:'Ao terceiro dia, Abraão levantou os olhos e viu o lugar de longe.', ref:'Gn 22:4'},
     {who:'Abraão', t:'Ficai-vos aqui com o jumento, e eu e o moço iremos até ali; e, havendo adorado, voltaremos a vós.', kid:'Fiquem aqui. Eu e o menino vamos adorar e depois voltamos.', ref:'Gn 22:5'},
-    {game:'texto', q:'O que Abraão disse aos moços que ele e Isaque fariam?', ops:['Havendo adorado, voltaremos a vós','Esperai, que eu voltarei sozinho','Ide embora para Berseba','Trazei o cordeiro depois'], ref:'Gn 22:5', tip:'Ele falou no plural: nós voltaremos.'},
+    {game:'lacuna', w:'voltaremos', ops:['voltarei', 'ficaremos']},
     {explore:'Toque no ponto para ler o registro.', minHot:1}
   ]},
   {place:'Subindo o monte', ref:'Gn 22:6-8', bg:'moria', cue:'alianca', flags:{lenha:false, lenhaIsaque:true}, hot:[{n:'cordeiro', x:200, y:220, label:'O cordeiro', tipo:'teo'}], beats:[
@@ -179,6 +187,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'moria', num:11, title:
   {place:'O juramento', ref:'Gn 22:15-19', bg:'moria', cue:'abraao', flags:{altar:true}, hot:[{n:'moria-lugar', x:200, y:250, label:'Moriá'}], beats:[
     {nar:'O Anjo do Senhor bradou a Abraão pela segunda vez desde os céus:', ref:'Gn 22:15'},
     {who:'O Anjo do Senhor', t:'Por mim mesmo jurei, diz o Senhor: porque fizeste isto e não me negaste o teu filho, o teu único, deveras te abençoarei e multiplicarei a tua descendência como as estrelas dos céus e como a areia da praia do mar.', kid:'Jurei por mim mesmo: vou abençoar você e dar a você tantos descendentes como as estrelas do céu.', ref:'Gn 22:16-17'},
+    {game:'lacuna', w:'estrelas', ops:['montes', 'rios']},
     {who:'O Anjo do Senhor', t:'E em tua descendência serão benditas todas as nações da terra, porquanto obedeceste à minha voz.', ref:'Gn 22:18'},
     {nar:'Então Abraão voltou aos seus moços, e foram juntos a Berseba; e Abraão habitou em Berseba.', ref:'Gn 22:19'},
     {game:'map', map:'canaa', at:'neguebe', to:'jerusalem', route:['neguebe'], note:'moria-lugar', prompt:'Segundo 2 Crônicas 3:1, o monte Moriá fica em qual cidade?', tip:'É a cidade de Melquisedeque, nos montes de Judá.', ok:'Salomão edificou o templo em Jerusalém, no monte Moriá.', wrong:'Não é ali: 2 Crônicas 3:1 diz que Moriá fica em Jerusalém.', ref:'2Cr 3:1'},

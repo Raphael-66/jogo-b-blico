@@ -25,10 +25,19 @@ const gloria = () => `<rect width="400" height="700" fill="url(#gloria)"/>`;
 function rng(seed){ let s = seed>>>0; return () => (s = (s*1664525 + 1013904223)>>>0) / 4294967296; }
 
 // kind: man | jose | jaco | old | woman | trader | egy | farao | mourn
+let EXPR = {};
+/* expressões só onde o texto diz o sentimento: chora, teme, ri */
+function rosto(ex, hy, beard){
+  if(ex === 'chora') return `<path d="M-7 ${hy-1}q2.5 2 5 0M2 ${hy-1}q2.5 2 5 0" stroke="#2a1d16" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M-5 ${hy+2}q-1.6 3 0 4.4q1.6 -1.4 0 -4.4ZM5 ${hy+2}q-1.6 3 0 4.4q1.6 -1.4 0 -4.4Z" fill="#9fd3f0" class="lagrima"/>` + (beard ? '' : `<path d="M-3.5 ${hy+7}q3.5 -2.5 7 0" stroke="#2a1d16" stroke-width="1.4" fill="none"/>`);
+  if(ex === 'teme') return `<circle cx="-4" cy="${hy-1}" r="2.2" fill="#fff"/><circle cx="4" cy="${hy-1}" r="2.2" fill="#fff"/><circle cx="-4" cy="${hy-1}" r="1.1" fill="#2a1d16"/><circle cx="4" cy="${hy-1}" r="1.1" fill="#2a1d16"/><path d="M-7 ${hy-5}l5 -1.5M7 ${hy-5}l-5 -1.5" stroke="#2a1d16" stroke-width="1.3"/>` + (beard ? '' : `<ellipse cx="0" cy="${hy+6}" rx="1.6" ry="2" fill="#2a1d16"/>`);
+  if(ex === 'ri') return `<path d="M-7 ${hy}q2.5 -2.5 5 0M2 ${hy}q2.5 -2.5 5 0" stroke="#2a1d16" stroke-width="1.6" fill="none" stroke-linecap="round"/>` + (beard ? '' : `<path d="M-4 ${hy+5}q4 3.5 8 0" stroke="#2a1d16" stroke-width="1.5" fill="none"/>`);
+  return '';
+}
 function person(o){
   o = {...o, s: (o.s || 1) * 1.22};
   const auto = {jose:['jose','José'], jaco:['jaco','Jacó'], farao:['farao','Faraó']}[o.kind];
   const pid = o.id || (auto && auto[0]), pnm = o.nm || (auto && auto[1]);
+  if(pid && EXPR[pid] && !o.ex) o.ex = EXPR[pid];
   const out = person0(o);
   if(!pid) return `<g class="pp" data-pp="anon-${o.kind||'man'}">${out}</g>`;
   const ty = o.y - ((o.kind==='jaco'||o.kind==='old') ? 128 : 120) * (o.s || 1);
@@ -39,7 +48,7 @@ function person0(o){
   let b = '';
   const hy = (kind==='jaco'||kind==='old') ? -106 : kind==='woman' ? -94 : -98;
   if(kind==='mourn'){
-    b = `<path d="M-30 0Q-32 -30 -6 -38Q16 -40 26 -16L28 0Z" fill="#5a4a3e"/><path d="M-26 -6h50" stroke="#3a2e26" stroke-width="3"/><circle cx="27" cy="-16" r="10" fill="${SKIN}"/><path d="M18 -18Q18 -30 30 -29Q38 -26 37 -14Q32 -20 22 -16Z" fill="#d8d2c6"/><path d="M22 -10Q30 2 36 -10Z" fill="#d8d2c6"/>`;
+    b = `<path d="M-30 0Q-32 -30 -6 -38Q16 -40 26 -16L28 0Z" fill="#5a4a3e"/><path d="M-26 -6h50" stroke="#3a2e26" stroke-width="3"/><circle cx="27" cy="-16" r="10" fill="${SKIN}"/><path d="M18 -18Q18 -30 30 -29Q38 -26 37 -14Q32 -20 22 -16Z" fill="#d8d2c6"/><path d="M22 -10Q30 2 36 -10Z" fill="#d8d2c6"/>` + (o.ex === 'chora' ? `<path d="M30 -18q2 1.6 4 0" stroke="#2a1d16" stroke-width="1.5" fill="none"/><path d="M32 -14q-1.6 3 0 4.4q1.6 -1.4 0 -4.4Z" fill="#9fd3f0" class="lagrima"/>` : '');
     return `<g transform="translate(${x} ${y}) scale(${flip?-s:s} ${s})">${b}</g>`;
   }
   if(kind==='man' || kind==='trader'){
@@ -63,6 +72,7 @@ function person0(o){
   else b += `<path d="M-12 ${hy+6}Q-14 ${hy-15} 0 ${hy-15}Q14 ${hy-15} 12 ${hy+6}L11 ${hy+12}Q9 ${hy-2} 0 ${hy-5}Q-9 ${hy-2} -11 ${hy+12}Z" fill="${kind==='old'?'#d8d2c6':hair}"/>`;
   if(kind==='trader') b += `<path d="M-13 ${hy-6}Q0 ${hy-20} 13 ${hy-6}Q0 ${hy-10} -13 ${hy-6}Z" fill="#F0E6CF"/>`;
   if(beard && !['woman','egy','farao'].includes(kind)) b += `<path d="M-9 ${hy+3}Q0 ${hy+24} 9 ${hy+3}Q0 ${hy+8} -9 ${hy+3}Z" fill="${(kind==='jaco'||kind==='old')?'#d8d2c6':hair}"/>`;
+  if(o.ex) b += rosto(o.ex, hy, beard && !['woman','egy','farao'].includes(kind));
   const bow = o.bow ? ` rotate(${flip ? -o.bow : o.bow})` : '';
   return `<g transform="translate(${x} ${y})${bow} scale(${flip?-s:s} ${s})">${b}</g>`;
 }
@@ -221,7 +231,7 @@ const BG = {
 };
 
 function gente(f){ const g = f.gente || [], n = g.length, x0 = 200 - (n - 1) * 26; let o = '';
-  g.forEach((p, i) => { o += person({x: p.x || x0 + i * 52, y: 430 + (i % 2) * 4, s: p.s || 1, kind: p.k || 'man', robe: `url(#${p.r || 'laA'})`, beard: p.b !== false, flip: !!p.flip, bow: p.bow, id: p.id, nm: p.nm}); });
+  g.forEach((p, i) => { o += person({x: p.x || x0 + i * 52, y: 430 + (i % 2) * 4, s: p.s || 1, kind: p.k || 'man', robe: `url(#${p.r || 'laA'})`, beard: p.b !== false, flip: !!p.flip, bow: p.bow, id: p.id, nm: p.nm, ex: p.ex}); });
   return o; }
 /* ---------- mapas ---------- */
 const MAPS = {
@@ -275,5 +285,6 @@ function titleArt(){
   s += `<g transform="translate(90 380)"><path d="M-14 0C-16 -30 -14 -54 -10 -62Q0 -68 10 -62C14 -54 16 -30 14 0Z" fill="#1d140e"/><circle cx="0" cy="-72" r="8" fill="#1d140e"/><path d="M8 -50L22 -86" stroke="#1d140e" stroke-width="5" stroke-linecap="round"/></g>`;
   return s;
 }
+for(const k of Object.keys(BG)){ const f0 = BG[k]; BG[k] = f => { EXPR = (f && f.ex) || {}; const r = f0(f); EXPR = {}; return r; }; }
 return { DEFS, BG, person, mapSVG, MAPS, titleArt, rng };
 })();

@@ -46,6 +46,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'rebeca', num:12, title
   ]},
   {place:'O campo, ao entardecer', ref:'Gn 24:62 – 25:11', bg:'tendas', cue:'isaque', flags:{gente:[ISA, REB]}, hot:[{n:'boa-velhice', x:150, y:250, label:'Em boa velhice'}], beats:[
     {nar:'Isaque tinha saído a meditar no campo, ao cair da tarde. Levantou os olhos e viu que vinham camelos. Rebeca também levantou os olhos, viu Isaque e desceu do camelo, e tomou o véu e se cobriu.', kid:'À tarde, Isaque estava no campo e viu os camelos chegando. Rebeca o viu e cobriu o rosto com o véu.', ref:'Gn 24:63-65'},
+    {game:'lacuna', w:'meditar', ops:['caçar', 'dormir']},
     {nar:'Isaque a levou para a tenda de Sara, sua mãe, e tomou Rebeca por mulher, e amou-a. Assim Isaque foi consolado depois da morte de sua mãe.', kid:'Isaque se casou com Rebeca e a amou, e foi consolado depois da morte da mãe.', ref:'Gn 24:67'},
     {nar:'Abraão viveu cento e setenta e cinco anos. Morreu em boa velhice, idoso e farto de dias, e foi congregado ao seu povo. Isaque e Ismael, seus filhos, o sepultaram na cova de Macpela.', kid:'Abraão morreu velhinho, com 175 anos. Isaque e Ismael o sepultaram na caverna de Macpela.', ref:'Gn 25:7-9'},
     {nar:'Depois da morte de Abraão, Deus abençoou Isaque, seu filho.', ref:'Gn 25:11'},
@@ -84,12 +85,13 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'esau-jaco', num:13, ti
     {nar:'Isaque tinha quarenta anos quando tomou Rebeca por mulher. Isaque orou ao Senhor por sua mulher, porque era estéril; e o Senhor ouviu as suas orações, e Rebeca concebeu.', kid:'Rebeca não podia ter filhos. Isaque orou, e o Senhor ouviu: Rebeca ficou grávida.', ref:'Gn 25:20-21'},
     {nar:'Os filhos lutavam dentro dela, e ela foi consultar o Senhor.', ref:'Gn 25:22'},
     {who:'O Senhor', t:'Duas nações há no teu ventre, e dois povos se dividirão das tuas entranhas; um povo será mais forte do que o outro, e o maior servirá ao menor.', kid:'Há duas nações na sua barriga. O mais velho vai servir ao mais novo.', ref:'Gn 25:23'},
-    {game:'texto', q:'O que o Senhor disse a Rebeca sobre os dois filhos?', ops:['O maior servirá ao menor','O menor servirá ao maior','Os dois serão sacerdotes','Os dois morarão em Harã'], ref:'Gn 25:23', tip:'É o contrário do costume da época.'},
+    {game:'lacuna', w:'menor', ops:['maior', 'pai']},
     {nar:'Saiu o primeiro, ruivo e todo peludo, e chamaram-lhe Esaú. Depois saiu o seu irmão, com a mão agarrada ao calcanhar de Esaú, e chamaram-lhe Jacó. Isaque tinha sessenta anos quando eles nasceram.', kid:'Nasceram gêmeos: primeiro Esaú, ruivo e peludo; depois Jacó, segurando o calcanhar do irmão.', ref:'Gn 25:25-26'},
     {explore:'Toque nos pontos para ler o registro e a nota.', minHot:2}
   ]},
   {place:'O guisado vermelho', ref:'Gn 25:27-34', bg:'campoAberto', cue:'campo', flags:{gente:[ESAU, JACO]}, hot:[{n:'primogenitura', x:290, y:250, label:'A primogenitura'}, {n:'edom', x:120, y:250, label:'Edom'}], beats:[
     {nar:'Os meninos cresceram. Esaú era perito caçador, homem do campo; Jacó era homem pacato, que habitava em tendas. Isaque amava Esaú, porque comia da sua caça; Rebeca, porém, amava Jacó.', kid:'Esaú gostava de caçar no campo. Jacó era calmo e ficava nas tendas. Isaque preferia Esaú, e Rebeca preferia Jacó.', ref:'Gn 25:27-28'},
+    {game:'lacuna', w:'caçador', ops:['pastor', 'pescador']},
     {nar:'Jacó tinha feito um guisado, quando Esaú chegou do campo, cansado.', ref:'Gn 25:29'},
     {who:'Esaú', t:'Deixa-me comer desse guisado vermelho, porque estou cansado.', ref:'Gn 25:30'},
     {who:'Jacó', t:'Vende-me hoje a tua primogenitura.', ref:'Gn 25:31'},
@@ -101,6 +103,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'esau-jaco', num:13, ti
   {place:'Gerar', ref:'Gn 26', bg:'tendas', cue:'isaque', flags:{gente:[ISA, REB], ovelhas:true}, hot:[{n:'gerar-isaque', x:290, y:250, label:'Os poços'}], beats:[
     {nar:'Houve fome na terra, e Isaque foi a Gerar. O Senhor lhe apareceu e confirmou a ele o juramento que tinha feito a Abraão: a terra, a descendência como as estrelas, e a bênção para todas as nações da terra.', kid:'Deus apareceu a Isaque e repetiu para ele as promessas que tinha feito a Abraão.', ref:'Gn 26:1-5'},
     {who:'O Senhor', t:'Eu sou o Deus de Abraão, teu pai. Não temas, porque eu sou contigo; abençoar-te-ei e multiplicarei a tua descendência por amor de Abraão, meu servo.', kid:'Eu sou o Deus de Abraão. Não tenha medo, eu estou com você.', ref:'Gn 26:24'},
+    {game:'lacuna', w:'contigo', ops:['contra ti', 'longe']},
     {explore:'Toque no ponto para ler o registro.', minHot:1}
   ]},
   {place:'A bênção roubada', ref:'Gn 27:1-29', bg:'tendas', cue:'luto', flags:{gente:[ISAV, JACO]}, hot:[{n:'disfarce', x:290, y:250, label:'O disfarce'}], beats:[
@@ -116,6 +119,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'esau-jaco', num:13, ti
     {nar:'Mal Jacó tinha saído, Esaú chegou da caça. Isaque estremeceu muito, e Esaú bradou com grande e amargo brado:', kid:'Logo depois, Esaú chegou. Isaque tremeu, e Esaú gritou de tristeza:', ref:'Gn 27:30-34'},
     {who:'Esaú', t:'Abençoa-me também a mim, meu pai!', ref:'Gn 27:34'},
     {who:'Isaque', t:'Veio teu irmão com astúcia e tomou a tua bênção.', ref:'Gn 27:35'},
+    {game:'ordem', prompt:'Ponha em ordem como a bênção chegou a Jacó.', items:['Esaú vende a primogenitura por um guisado','Isaque pede a Esaú que cace e prepare um guisado','Jacó leva ao pai o guisado que Rebeca fez','Esaú chega da caça e pede uma bênção'], ref:'Gn 25:33; 27:1-34', done:'Tudo aconteceu como o Senhor tinha dito a Rebeca: o maior servirá ao menor.'},
     {nar:'Esaú odiou Jacó por causa da bênção, e disse no seu coração que mataria o irmão depois do luto pelo pai. Rebeca soube e mandou Jacó fugir para a casa de Labão, seu irmão, em Harã.', kid:'Esaú ficou com raiva e quis matar Jacó. Então Rebeca mandou Jacó fugir para a casa de Labão, em Harã.', ref:'Gn 27:41-45'},
     {explore:'Toque nos pontos para ler o registro e a nota.', minHot:2},
     {game:'quem', ref:'Gn 25:23 – 27:35', ops:['O Senhor','Esaú','Jacó','Isaque'], done:'O Senhor anunciou, Esaú desprezou, Jacó enganou, e Isaque percebeu tarde demais.', items:[

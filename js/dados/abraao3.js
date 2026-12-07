@@ -23,6 +23,7 @@ CAPS.push({...PAT, id:'agar', num:7, title:'Agar e o Deus que vê', ref:'Gn 16',
     {who:'O Anjo do Senhor', t:'Agar, serva de Sarai, de onde vens e para onde vais?', ref:'Gn 16:8'},
     {who:'Agar', t:'Venho fugindo da presença de Sarai, minha senhora.', ref:'Gn 16:8'},
     {who:'O Anjo do Senhor', t:'Torna para a tua senhora e humilha-te debaixo das suas mãos. Multiplicarei tanto a tua descendência, que não se poderá contar.', kid:'Volte para a sua senhora. Eu vou dar a você tantos descendentes que ninguém vai conseguir contar.', ref:'Gn 16:9-10'},
+    {game:'lacuna', w:'humilha-te', ops:['esconde-te', 'vinga-te']},
     {who:'O Anjo do Senhor', t:'Eis que concebeste e terás um filho, e chamarás o seu nome Ismael, porque o Senhor ouviu a tua aflição.', ref:'Gn 16:11'},
     {nar:'Ela chamou o nome do Senhor, que com ela falava: Tu és Deus que vê; porque disse: Não vi eu também aqui aquele que me vê?', kid:'Agar disse: Tu és o Deus que me vê.', ref:'Gn 16:13'},
     {nar:'Por isso aquele poço se chama Beer-Laai-Roi; ele está entre Cades e Berede.', ref:'Gn 16:14'},
@@ -74,12 +75,12 @@ CAPS.push({...PAT, id:'circuncisao', num:8, title:'Novos nomes e o sinal da alia
   {place:'O sinal da aliança', ref:'Gn 17:9-14', bg:'manre', cue:'abraao', flags:{sarai:false, novos:true, velho:true}, hot:[{n:'oito-dias', x:290, y:300, label:'Oito dias'}, {n:'selo', x:120, y:260, label:'Selo da justiça', tipo:'teo'}], beats:[
     {who:'Deus', t:'Guardarás a minha aliança, tu e a tua descendência. Todo macho entre vós será circuncidado; isso será o sinal da aliança entre mim e vós.', kid:'O sinal da minha aliança será a circuncisão, em todos os meninos.', ref:'Gn 17:9-11'},
     {who:'Deus', t:'Com oito dias será circuncidado todo macho nas vossas gerações, o nascido em casa e o comprado. O incircunciso será cortado do seu povo: quebrou a minha aliança.', kid:'Os meninos receberão o sinal com oito dias de vida.', ref:'Gn 17:12-14'},
-    {game:'texto', q:'Com quantos dias o menino devia receber o sinal da aliança?', ops:['Oito dias','Um ano','Trinta dias','Doze anos'], ref:'Gn 17:12', tip:'É o mesmo dia em que Jesus recebeu o nome (Lc 2:21).'},
+    {game:'lacuna', w:'oito', ops:['três', 'quarenta']},
     {explore:'Toque nos pontos para ler o registro e a nota.', minHot:2}
   ]},
   {place:'Sara e Isaque', ref:'Gn 17:15-22', bg:'manre', cue:'abraao', flags:{sarai:false, novos:true, velho:true}, hot:[{n:'riso', x:290, y:300, label:'O riso'}], beats:[
     {who:'Deus', t:'Quanto a Sarai, tua mulher, não lhe chamarás mais Sarai, mas Sara será o seu nome. Eu a abençoarei e te darei dela um filho; ela será mãe de nações, e reis de povos sairão dela.', kid:'Sarai agora se chamará Sara. Eu vou dar a você um filho dela.', ref:'Gn 17:15-16'},
-    {nar:'Então Abraão caiu sobre o seu rosto e riu-se, e disse no seu coração: A um homem de cem anos há de nascer um filho? E Sara, de noventa anos, dará à luz?', kid:'Abraão riu e pensou: vou ter um filho com cem anos? E Sara, com noventa?', ref:'Gn 17:17'},
+    {set:{ex:{abrao:'ri'}}, nar:'Então Abraão caiu sobre o seu rosto e riu-se, e disse no seu coração: A um homem de cem anos há de nascer um filho? E Sara, de noventa anos, dará à luz?', kid:'Abraão riu e pensou: vou ter um filho com cem anos? E Sara, com noventa?', ref:'Gn 17:17'},
     {who:'Abraão', t:'Tomara que Ismael viva diante de ti!', ref:'Gn 17:18'},
     {who:'Deus', t:'Na verdade, Sara, tua mulher, te dará um filho, e chamarás o seu nome Isaque; e com ele estabelecerei a minha aliança, por aliança perpétua para a sua descendência depois dele.', kid:'Sara vai ter um filho, e ele se chamará Isaque. A minha aliança será com ele.', ref:'Gn 17:19'},
     {who:'Deus', t:'Quanto a Ismael, também te ouvi: eu o abençoarei, e ele gerará doze príncipes, e farei dele uma grande nação. Mas a minha aliança estabelecerei com Isaque, que Sara te dará neste tempo, no ano que vem.', kid:'Eu também vou abençoar Ismael. Mas a aliança será com Isaque, que vai nascer no ano que vem.', ref:'Gn 17:20-21'},

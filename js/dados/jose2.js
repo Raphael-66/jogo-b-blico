@@ -14,6 +14,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'jose-egito', num:19, t
   {place:'A casa de Potifar', ref:'Gn 39:1-6', bg:'egito', cue:'jose', flags:{gente:[JS_POT, JS_P]}, hot:[{n:'senhor-com-jose', x:200, y:220, label:'O Senhor era com José', tipo:'teo'}, {n:'mordomo', x:300, y:300, label:'Sobre a casa'}], beats:[
     {nar:'José foi levado ao Egito, e Potifar, oficial de Faraó, capitão da guarda, o comprou da mão dos ismaelitas.', ref:'Gn 39:1'},
     {nar:'E o Senhor estava com José, e ele foi homem próspero; e estava na casa de seu senhor egípcio.', ref:'Gn 39:2'},
+    {game:'lacuna', w:'próspero', ops:['pobre', 'escravo']},
     {nar:'Potifar viu que o Senhor estava com ele e que tudo o que ele fazia o Senhor prosperava. Por isso o pôs sobre a sua casa e entregou na sua mão tudo o que tinha; e o Senhor abençoou a casa do egípcio por amor de José.', kid:'Potifar viu que Deus abençoava tudo o que José fazia, e o colocou para cuidar de toda a sua casa.', ref:'Gn 39:3-5'},
     {explore:'Toque nos pontos para ler a nota e o registro.', minHot:2}
   ]},
@@ -29,6 +30,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'jose-egito', num:19, t
     {nar:'O copeiro-mor e o padeiro-mor de Faraó foram presos ali, e cada um teve um sonho na mesma noite. De manhã estavam tristes, porque não havia quem os interpretasse.', kid:'Dois servos de Faraó, o copeiro e o padeiro, tiveram sonhos estranhos na prisão.', ref:'Gn 40:1-8'},
     {who:'José', t:'Não são de Deus as interpretações? Contai-mo, peço-vos.', ref:'Gn 40:8'},
     {nar:'O copeiro sonhou com uma videira de três ramos; José disse que em três dias Faraó o restituiria ao seu cargo. O padeiro sonhou com três cestos, e as aves comiam deles; José disse que em três dias ele morreria.', kid:'José explicou: o copeiro voltaria a servir Faraó, e o padeiro morreria. Em três dias, aconteceu.', ref:'Gn 40:9-22'},
+    {game:'lacuna', w:'três', ops:['sete', 'doze']},
     {who:'José', t:'Lembra-te de mim, quando te for bem, e faze menção de mim a Faraó, e faze-me sair desta casa.', ref:'Gn 40:14'},
     {nar:'Assim aconteceu, como José tinha interpretado. O copeiro-mor, porém, não se lembrou de José, antes se esqueceu dele.', kid:'Tudo aconteceu como José disse. Mas o copeiro se esqueceu de José.', ref:'Gn 40:21-23'},
     {game:'texto', q:'O que José disse antes de interpretar os sonhos?', ops:['Não são de Deus as interpretações?','Eu sei tudo sobre sonhos','Os magos do Egito me ensinaram','Pagai-me e eu direi'], ref:'Gn 40:8', tip:'Ele deu o crédito a outro.'},
@@ -41,6 +43,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'jose-egito', num:19, t
     {who:'O copeiro', t:'Dos meus delitos me lembro hoje. Estava conosco um moço hebreu, que nos interpretou os sonhos, e assim como ele disse, assim aconteceu.', kid:'Agora me lembrei: na prisão, um moço hebreu explicou os nossos sonhos, e tudo aconteceu como ele disse.', ref:'Gn 41:9-13'},
     {nar:'Então Faraó mandou chamar José, e o fizeram sair apressadamente da cova. Ele se barbeou, mudou as suas vestes e veio a Faraó.', kid:'Faraó mandou chamar José. Ele saiu da prisão, se arrumou e foi até o rei.', ref:'Gn 41:14'},
     {who:'José', t:'Isso não está em mim; Deus dará resposta de paz a Faraó.', ref:'Gn 41:16'},
+    {game:'lacuna', w:'Deus', ops:['Faraó', 'José']},
     {who:'José', t:'O sonho de Faraó é um só: o que Deus há de fazer, notificou a Faraó. Virão sete anos de grande fartura em toda a terra do Egito, e depois deles sete anos de fome. Que Faraó escolha um homem entendido e sábio e o ponha sobre a terra do Egito, para guardar o trigo nos anos bons.', kid:'Deus mostrou o futuro: virão sete anos de muita comida e depois sete anos de fome. É preciso guardar comida nos anos bons.', ref:'Gn 41:25-36'},
     {game:'classificar', prompt:'O que cada parte do sonho queria dizer?', cats:['Fartura','Fome'], ref:'Gn 41:26-27', done:'As gordas e as cheias são sete anos de fartura; as magras e as miúdas, sete anos de fome.', items:[
       {t:'As sete vacas gordas', c:'Fartura', ref:'Gn 41:26', tip:'Gordas são anos bons.'},
@@ -52,8 +55,9 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'jose-egito', num:19, t
   {place:'Governador do Egito', ref:'Gn 41:37-57', bg:'egito', cue:'jose', flags:{gente:[JS_FARAO, JS_G]}, hot:[{n:'anel', x:300, y:300, label:'O anel de Faraó'}, {n:'exaltacao', x:120, y:250, label:'Da cova ao trono', tipo:'teo'}, {n:'filhos-jose', x:200, y:210, label:'Manassés e Efraim'}], beats:[
     {who:'Faraó', t:'Acharíamos um homem como este, em quem haja o Espírito de Deus? Pois que Deus te fez saber tudo isto, ninguém há tão entendido e sábio como tu. Eis que te tenho posto sobre toda a terra do Egito.', kid:'O Espírito de Deus está neste homem! José, eu coloco você como chefe de todo o Egito.', ref:'Gn 41:38-41'},
     {nar:'Faraó tirou o anel da sua mão e o pôs na mão de José, vestiu-o de vestes de linho fino e pôs um colar de ouro no seu pescoço. José tinha trinta anos quando se apresentou diante de Faraó.', kid:'Faraó deu a José o seu anel, roupas finas e um colar de ouro. José tinha 30 anos.', ref:'Gn 41:42-46'},
-    {game:'texto', q:'Quantos anos José tinha quando ficou diante de Faraó?', ops:['Trinta anos','Dezessete anos','Cem anos','Vinte anos'], ref:'Gn 41:46', tip:'Ele tinha 17 quando foi vendido (Gn 37:2): treze anos depois.'},
+    {game:'lacuna', w:'trinta', ops:['dezessete', 'vinte']},
     {nar:'Nasceram a José dois filhos. Ao primeiro chamou Manassés, porque disse: Deus me fez esquecer de todo o meu trabalho. Ao segundo chamou Efraim, porque disse: Deus me fez crescer na terra da minha aflição.', kid:'José teve dois filhos, Manassés e Efraim, e deu os nomes agradecendo a Deus.', ref:'Gn 41:50-52'},
+    {game:'lacuna', w:'Manassés', ops:['Efraim', 'Rúben']},
     {nar:'Vieram os sete anos de fartura e depois os sete de fome; e de todas as terras vinham ao Egito para comprar de José, porque a fome prevaleceu em toda a terra.', kid:'A fome chegou a todas as terras, e o povo vinha ao Egito comprar comida de José.', ref:'Gn 41:53-57'},
     {explore:'Toque nos pontos para ler os registros e a nota.', minHot:3},
     {game:'quem', ref:'Gn 39:9 – 41:38', ops:['José','Faraó','O copeiro','Potifar'], done:'José dá o crédito a Deus, o copeiro finalmente se lembra, e Faraó reconhece o Espírito de Deus nele.', items:[
@@ -90,24 +94,28 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'irmaos', num:20, title
  scenes:[
   {place:'Canaã, na fome', ref:'Gn 42:1-5', bg:'tendas', cue:'luto', flags:{gente:[JS_JACO, JS_RUB, JS_JUDA, JS_BEN]}, hot:[], beats:[
     {who:'Jacó', t:'Por que estais olhando uns para os outros? Eis que tenho ouvido que há trigo no Egito; descei para lá e comprai-nos dali, para que vivamos e não morramos.', kid:'Ouvi que há comida no Egito. Desçam lá e comprem, para não morrermos de fome.', ref:'Gn 42:1-2'},
+    {game:'lacuna', w:'trigo', ops:['ouro', 'água']},
     {nar:'Desceram os dez irmãos de José para comprar trigo no Egito. Benjamim, irmão de José, Jacó não enviou, porque dizia: Para que não lhe suceda algum desastre.', kid:'Dez irmãos foram ao Egito. Benjamim ficou com o pai.', ref:'Gn 42:3-4'},
     {game:'map', map:'crescente', at:'neguebe', to:'egito', route:['neguebe'], note:'fome-canaa', prompt:'Para onde os irmãos desceram para comprar trigo?', tip:'É a terra do rio Nilo, a sudoeste de Canaã.', ok:'Desceram ao Egito, onde José tinha guardado o trigo.', wrong:'Não é ali: o texto diz que desceram ao Egito.', ref:'Gn 42:3'}
   ]},
   {place:'Diante do governador', ref:'Gn 42:6-38', bg:'egito', cue:'jose', flags:{gente:[{...JS_G, x:66}, {...bow(JS_RUB), x:150}, {...bow(JS_JUDA), x:208}, {...bow(JS_SIM), x:266}, {...bow(JS_IR), x:324}]}, hot:[{n:'sonhos-cumpridos', x:200, y:220, label:'Os sonhos cumpridos', tipo:'teo'}, {n:'culpados', x:300, y:300, label:'Somos culpados'}], beats:[
     {nar:'José era o governador da terra, o que vendia a todo o povo. Os irmãos de José chegaram e se inclinaram diante dele com o rosto em terra.', kid:'Os irmãos chegaram diante de José e se curvaram até o chão, sem saber quem ele era.', ref:'Gn 42:6'},
-    {game:'texto', q:'O que os irmãos fizeram diante do governador?', ops:['Inclinaram-se diante dele com o rosto em terra','Exigiram trigo de graça','Reconheceram José na hora','Ofereceram Benjamim como escravo'], ref:'Gn 42:6', tip:'Lembre-se dos feixes do sonho de José (Gn 37:7).'},
+    {game:'lacuna', w:'inclinaram', ops:['sentaram', 'esconderam']},
     {nar:'José viu os seus irmãos e os conheceu, mas eles não o conheceram. E José se lembrou dos sonhos que tinha tido a respeito deles.', kid:'José reconheceu os irmãos, mas eles não o reconheceram. E José se lembrou dos sonhos.', ref:'Gn 42:8-9'},
     {who:'José', t:'Vós sois espias; viestes para ver a nudez da terra.', ref:'Gn 42:9'},
     {who:'Os irmãos', t:'Teus servos somos doze irmãos, filhos de um homem da terra de Canaã; o mais novo está hoje com nosso pai, e um já não existe.', kid:'Somos doze irmãos, filhos de um homem de Canaã. O mais novo ficou com o nosso pai, e um não existe mais.', ref:'Gn 42:13'},
+    {game:'lacuna', w:'doze', ops:['dez', 'onze']},
     {who:'Os irmãos', t:'Na verdade, somos culpados acerca de nosso irmão, pois vimos a angústia da sua alma, quando nos rogava, e não o ouvimos; por isso vem sobre nós esta angústia.', kid:'Estamos sofrendo por causa do que fizemos com o nosso irmão. Ele implorou, e não ouvimos.', ref:'Gn 42:21'},
     {who:'Rúben', t:'Não vos dizia eu: Não pequeis contra o moço? Mas não ouvistes.', ref:'Gn 42:22'},
     {nar:'Eles não sabiam que José os entendia, porque falava com eles por intérprete. E José apartou-se deles e chorou. Depois prendeu Simeão e mandou os outros de volta com trigo.', kid:'José entendia tudo o que diziam. Ele se afastou e chorou. Depois prendeu Simeão e mandou os outros para casa com comida.', ref:'Gn 42:23-25'},
+    {game:'lacuna', w:'intérprete', ops:['sinais', 'carta']},
     {explore:'Toque nos pontos para ler a nota e o registro.', minHot:2}
   ]},
   {place:'A segunda viagem', ref:'Gn 43 – 44:13', bg:'egito', cue:'jose', flags:{gente:[JS_G, JS_JUDA, JS_BEN, JS_SIM], sacos:true}, hot:[{n:'fiador', x:120, y:250, label:'Judá, o fiador', tipo:'teo'}, {n:'copo', x:300, y:300, label:'O copo de prata'}], beats:[
     {who:'Judá', t:'Envia o moço comigo, e levantar-nos-emos e iremos, para que vivamos e não morramos. Eu serei fiador por ele; da minha mão o requererás.', kid:'Mande Benjamim comigo. Eu me responsabilizo por ele.', ref:'Gn 43:8-9'},
     {nar:'Quando José viu Benjamim, filho de sua mãe, apressou-se, porque as suas entranhas se comoveram por causa do seu irmão; entrou na câmara e chorou ali.', kid:'José viu Benjamim, seu irmão mais novo, e foi chorar escondido.', ref:'Gn 43:29-30'},
     {nar:'José mandou encher os sacos de trigo e pôr o seu copo de prata na boca do saco do mais novo. Depois mandou o mordomo alcançá-los e procurar o copo.', kid:'José mandou esconder o seu copo de prata no saco de Benjamim, e depois mandou procurar.', ref:'Gn 44:1-12'},
+    {game:'lacuna', w:'copo', ops:['anel', 'manto']},
     {set:{copo:true}, nar:'O mordomo buscou, começando do maior e acabando no mais novo, e achou o copo no saco de Benjamim. Então eles rasgaram as suas vestes e voltaram à cidade.', kid:'O copo foi achado no saco de Benjamim, e todos voltaram desesperados.', ref:'Gn 44:12-13'},
     {game:'achar', x:132, y:416, r:40, prompt:'Onde estava o copo de prata? Toque nele.', done:'No saco de Benjamim, o mais novo.', ref:'Gn 44:12'},
     {explore:'Toque nos pontos para ler a nota e o registro.', minHot:2}
@@ -115,12 +123,13 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'irmaos', num:20, title
   {place:'Eu sou José', ref:'Gn 44:14 – 45:15', bg:'egito', cue:'jose', flags:{gente:[JS_JUDA, JS_G, JS_BEN, JS_RUB]}, hot:[{n:'deus-enviou', x:200, y:210, label:'Deus me enviou', tipo:'teo'}], beats:[
     {who:'Judá', t:'Agora, pois, fique o teu servo em lugar deste moço por escravo de meu senhor, e que suba o moço com os seus irmãos. Porque como subirei eu a meu pai, se o moço não for comigo?', kid:'Deixe que eu fique como escravo no lugar de Benjamim. Não posso voltar para o meu pai sem ele.', ref:'Gn 44:33-34'},
     {game:'texto', q:'O que Judá ofereceu ao governador?', ops:['Ficar como escravo em lugar de Benjamim','Devolver o dobro do dinheiro','Deixar Simeão de novo','Fugir com Benjamim de noite'], ref:'Gn 44:33', tip:'É o mesmo Judá que, anos antes, propôs vender José.'},
-    {nar:'Então José não se pôde conter. Levantou a voz com choro, e disse aos seus irmãos:', ref:'Gn 45:1-3'},
+    {set:{ex:{jose:'chora'}}, nar:'Então José não se pôde conter. Levantou a voz com choro, e disse aos seus irmãos:', ref:'Gn 45:1-3'},
     {who:'José', t:'Eu sou José; vive ainda meu pai?', ref:'Gn 45:3'},
     {nar:'Os irmãos não lhe puderam responder, porque estavam pasmados diante da sua face.', ref:'Gn 45:3'},
     {who:'José', t:'Eu sou José, vosso irmão, a quem vendestes para o Egito. Agora, pois, não vos entristeçais, nem vos pese aos vossos olhos por me haverdes vendido para cá; porque, para conservação da vida, Deus me enviou adiante de vós.', kid:'Eu sou José, o irmão que vocês venderam. Não fiquem tristes: Deus me mandou na frente para salvar vidas.', ref:'Gn 45:4-5'},
     {who:'José', t:'Assim, não fostes vós que me enviastes para cá, senão Deus.', ref:'Gn 45:8'},
     {nar:'E lançou-se ao pescoço de Benjamim, seu irmão, e chorou; e beijou todos os seus irmãos e chorou sobre eles. Depois os seus irmãos falaram com ele.', kid:'José abraçou Benjamim e todos os irmãos, chorando. E eles conversaram com ele.', ref:'Gn 45:14-15'},
+    {game:'ordem', prompt:'Ponha em ordem o que aconteceu com os irmãos no Egito.', items:['Os irmãos se inclinam diante do governador','Simeão fica preso no Egito','O copo de prata é achado no saco de Benjamim','Judá se oferece como escravo no lugar de Benjamim','José diz: Eu sou José'], ref:'Gn 42:6 – 45:3', done:'O que os irmãos fizeram para o mal, Deus usou para conservar a vida.'},
     {explore:'Toque no ponto para ler a nota.', minHot:1}
   ]},
   {place:'Ainda vive José', ref:'Gn 45:16-28', bg:'tendas', cue:'abraao', flags:{gente:[JS_JACO, JS_JUDA, JS_BEN]}, hot:[{n:'carros', x:290, y:300, label:'Os carros'}], beats:[
@@ -169,18 +178,21 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'israel-egito', num:21,
     {nar:'José aprontou o seu carro e subiu ao encontro de Israel, seu pai, a Gósen. Apresentou-se a ele, lançou-se ao seu pescoço e chorou sobre o seu pescoço longo tempo.', kid:'José correu ao encontro do pai, abraçou-o e chorou muito tempo.', ref:'Gn 46:29'},
     {who:'Israel', t:'Morra eu agora, pois já tenho visto o teu rosto, que ainda vives.', ref:'Gn 46:30'},
     {nar:'José apresentou o pai a Faraó, e Jacó abençoou Faraó. Disse Jacó: Os dias dos anos das minhas peregrinações são cento e trinta anos; poucos e maus foram os dias dos anos da minha vida.', kid:'Jacó, com 130 anos, abençoou Faraó.', ref:'Gn 47:7-10'},
+    {game:'lacuna', w:'cento e trinta', ops:['cento e vinte', 'noventa']},
     {nar:'Assim habitou Israel na terra do Egito, na terra de Gósen; e nela tomaram possessão, e frutificaram e multiplicaram-se muito.', kid:'A família de Israel morou em Gósen e cresceu muito.', ref:'Gn 47:27'},
     {explore:'Toque nos pontos para ler os registros.', minHot:2}
   ]},
   {place:'As bênçãos de Jacó', ref:'Gn 48–49', bg:'tendas', cue:'abraao', flags:{gente:[JS_G, JS_JACO, JS_JUDA]}, hot:[{n:'efraim', x:120, y:250, label:'As mãos cruzadas'}, {n:'cetro', x:200, y:210, label:'O cetro de Judá', tipo:'teo'}], beats:[
     {nar:'Jacó abençoou os filhos de José. Estendeu a mão direita sobre Efraim, o menor, e a esquerda sobre Manassés, o primogênito, cruzando as mãos. E disse: o menor será maior do que ele.', kid:'Jacó abençoou os filhos de José com as mãos cruzadas, pondo a mão direita sobre o mais novo.', ref:'Gn 48:13-19'},
+    {game:'lacuna', w:'Efraim', ops:['Manassés', 'Judá']},
     {nar:'Depois Jacó chamou os seus filhos e os abençoou, a cada um segundo a sua bênção. A Judá disse:', ref:'Gn 49:1,28'},
     {who:'Jacó', t:'Judá, a ti te louvarão os teus irmãos. O cetro não se arredará de Judá, nem o legislador dentre seus pés, até que venha Siló; e a ele se congregarão os povos.', kid:'Judá, seus irmãos o louvarão. O cetro de rei não sairá da sua família, até que venha aquele a quem os povos vão obedecer.', ref:'Gn 49:8-10'},
-    {game:'texto', q:'O que Jacó disse que não se arredaria de Judá?', ops:['O cetro','A primogenitura','A túnica de cores','O anel de Faraó'], ref:'Gn 49:10', tip:'É o símbolo do rei.'},
+    {game:'lacuna', w:'cetro', ops:['anel', 'manto']},
     {explore:'Toque nos pontos para ler o registro e a nota.', minHot:2}
   ]},
   {place:'Macpela', ref:'Gn 49:29 – 50:14', bg:'tendas', cue:'luto', flags:{gente:[JS_G, JS_RUB, JS_JUDA, JS_BEN]}, hot:[{n:'macpela-jaco', x:290, y:300, label:'A cova de Macpela'}], beats:[
     {who:'Jacó', t:'Eu me congrego ao meu povo; sepultai-me com meus pais, na cova que está no campo de Macpela, em frente de Manre, na terra de Canaã. Ali sepultaram Abraão e Sara, Isaque e Rebeca, e ali sepultei Lia.', kid:'Vou morrer. Enterrem-me na caverna de Macpela, em Canaã, junto com Abraão, Isaque e a minha família.', ref:'Gn 49:29-31'},
+    {game:'lacuna', w:'Macpela', ops:['Betel', 'Gósen']},
     {nar:'Jacó recolheu os seus pés na cama, expirou e foi congregado ao seu povo. Os seus filhos o levaram à terra de Canaã e o sepultaram na cova do campo de Macpela.', kid:'Jacó morreu, e os filhos o levaram para ser sepultado em Canaã.', ref:'Gn 49:33; 50:13'},
     {game:'map', map:'canaa', at:'neguebe', to:'hebrom', route:['neguebe'], note:'macpela-jaco', prompt:'A cova de Macpela fica em frente de Manre. Que cidade é essa?', tip:'É onde Abraão armou as tendas nos carvalhais de Manre.', ok:'Hebrom: ali estão Abraão, Sara, Isaque, Rebeca, Lia e agora Jacó.', wrong:'Não é ali: Manre é Hebrom (Gn 23:19).', ref:'Gn 50:13'},
     {explore:'Toque no ponto para ler o registro.', minHot:1}
@@ -190,6 +202,7 @@ CAPS.push({era:'patriarcas', eraName:'Os patriarcas', id:'israel-egito', num:21,
     {who:'José', t:'Não temais; porventura estou eu em lugar de Deus? Vós bem intentastes mal contra mim, porém Deus o tornou em bem, para fazer como se vê neste dia, para conservar em vida a um povo grande. Agora, pois, não temais; eu vos sustentarei a vós e a vossos meninos.', kid:'Não tenham medo. Vocês quiseram me fazer mal, mas Deus usou isso para o bem e para salvar muita gente. Eu vou cuidar de vocês.', ref:'Gn 50:19-21'},
     {game:'texto', q:'Que pergunta José fez aos irmãos com medo?', ops:['Porventura estou eu em lugar de Deus?','Por que me vendestes?','Onde está o meu pai?','Quem vos mandou aqui?'], ref:'Gn 50:19', tip:'Ele deixa o julgamento com Deus.'},
     {who:'José', t:'Eu morro; mas Deus certamente vos visitará e vos fará subir desta terra à terra que jurou a Abraão, a Isaque e a Jacó. Certamente vos visitará Deus, e fareis transportar os meus ossos daqui.', kid:'Eu vou morrer, mas Deus vai levar vocês de volta para a terra prometida. Levem os meus ossos quando forem.', ref:'Gn 50:24-25'},
+    {game:'lacuna', w:'visitará', ops:['esquecerá', 'castigará']},
     {nar:'E morreu José da idade de cento e dez anos; e o embalsamaram e o puseram num caixão no Egito.', ref:'Gn 50:26'},
     {explore:'Toque nos pontos para ler a nota e o registro.', minHot:2},
     {game:'quem', ref:'Gn 46:3 – 50:24', ops:['Deus','Israel','José','Faraó'], done:'Deus promete descer junto, Israel vê o filho, e José perdoa e espera a volta.', items:[
