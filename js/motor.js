@@ -6,9 +6,9 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2;
-const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true};
-const S = {v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.9.1';
+const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
+const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
 const ERAS = window.ERAS || [];
 const capById = id => CAPS.find(c => c.id === id);
@@ -35,6 +35,7 @@ function load(){
     S.stats = d.stats && typeof d.stats==='object' ? d.stats : {};
     S.dias = d.dias && typeof d.dias==='object' && Number.isInteger(d.dias.seq) ? d.dias : {ultimo:'', seq:0};
     S.opts = {...DEF_OPTS, ...(d.opts||{})};
+    S.aval = Array.isArray(d.aval) ? d.aval.slice(-60) : [];
   }catch(e){}
 }
 function save(){ try{ localStorage.setItem(SAVE_KEY, JSON.stringify({...S, started:true})); }catch(e){} }
@@ -78,7 +79,7 @@ function openMenu(){
 }
 
 function goCap(id, sceneIdx=0){
-  if(sceneIdx === 0) corrida = {ok: 0, tot: 0};
+  if(sceneIdx === 0){ corrida = {ok: 0, tot: 0}; trilha = {ini: Date.now(), desafios: []}; }
   CAP = capById(id); if(!CAP) return openMenu();
   S.cap = id; goScene(Math.min(sceneIdx, CAP.scenes.length-1));
 }
@@ -462,6 +463,7 @@ function endChapter(){
   if(proms.length) h += `<div class="box"><h3>A linha da promessa</h3><ol class="prom">${proms.map(c => `<li class="${c === CAP ? 'now' : ''}">${esc(c.promessa.t)} <span class="refv">${esc(c.promessa.ref)}</span></li>`).join('')}<li class="fut">…até Belém, onde nasce o Salvador <span class="refv">Lc 2:11</span></li></ol></div>`;
   if(CAP.conversa) h += `<div class="box"><h3>Para conversar em família</h3><ol class="conv">${CAP.conversa.map(q => `<li>${esc(q)}</li>`).join('')}</ol></div>`;
   $('#endExtra').innerHTML = h;
+  formAvaliacao();
   const r = $('#endExtra .rola'); if(r){ const alvo = +r.dataset.n, t0 = performance.now(); const passo = t => { const k = Math.min(1, (t - t0) / 700); r.textContent = Math.round(alvo * (1 - Math.pow(1 - k, 3))); if(k < 1) requestAnimationFrame(passo); }; requestAnimationFrame(passo); }
   const nx = CAPS[CAPS.indexOf(CAP) + 1];
   $('#bNextCap').hidden = !nx; if(nx){ $('#bNextCap').textContent = `Próximo: ${nx.title}`; $('#bNextCap').onclick = () => goCap(nx.id, 0); }
@@ -485,7 +487,9 @@ function openOptions(inGame){
   <div class="opt"><label for="oSfx">Efeitos</label><input id="oSfx" type="range" min="0" max="1" step=".1" value="${o.sfx}"></div>
   <div class="opt"><span>Reduzir movimento</span>${tg('calm',o.calm)}</div>
   ${'vibrate' in navigator ? `<div class="opt"><span>Vibrar ao acertar</span>${tg('vib',o.vib)}</div>` : ''}
-  <p class="hint">Versão 0.9.0. Texto baseado na Almeida Revista e Corrigida (ARC). Linhas entre aspas e marcadas “ARC” são citação exata; as demais seguem a ARC de perto. Confira cada referência na sua Bíblia.</p>
+  <div class="opt"><span>Pedir avaliação no fim do capítulo</span>${tg('aval',o.aval)}</div>
+  ${(S.aval||[]).some(a => !a.enviada) ? `<div class="opt"><span>${S.aval.filter(a => !a.enviada).length} avaliação(ões) ainda não enviada(s)</span><button class="btn ghost" id="oAval" style="color:var(--la2)">Enviar</button></div>` : ''}
+  <p class="hint">Versão ${VERSAO_JOGO}. Texto baseado na Almeida Revista e Corrigida (ARC). Linhas entre aspas e marcadas “ARC” são citação exata; as demais seguem a ARC de perto. Confira cada referência na sua Bíblia.</p>
   <div class="row">${inGame?'<button class="btn" data-close>Voltar ao jogo</button><button class="btn ghost" id="oCaps">Capítulos</button>':'<button class="btn" data-close>Pronto</button>'}</div>`);
   $('#oTxt').oninput = e => { S.opts.txt = +e.target.value; applyOpts(); saveOpts(); };
   $('#oMus').oninput = e => { S.opts.music = +e.target.value; applyVol(); saveOpts(); };
@@ -493,6 +497,7 @@ function openOptions(inGame){
   $('#mcard').querySelectorAll('.toggle').forEach(t => t.onclick = () => { const k = t.dataset.t; S.opts[k] = !S.opts[k]; t.setAttribute('aria-pressed', S.opts[k]); if(k==='tts' && !S.opts.tts) try{speechSynthesis.cancel()}catch(e){} applyOpts(); saveOpts(); });
   $('#mcard').querySelectorAll('.segb').forEach(b => b.onclick = () => { S.opts.modo = b.dataset.m; $('#mcard').querySelectorAll('.segb').forEach(x => x.setAttribute('aria-pressed', x === b)); saveOpts(); refreshTitle(); if(CAP && mode !== 'idle') { updChip(); render(); } });
   const oc = $('#oCaps'); if(oc) oc.onclick = () => { closeModal(); openMenu(); };
+  const oa = $('#oAval'); if(oa) oa.onclick = () => enviarAvaliacoes(S.aval.filter(a => !a.enviada));
 }
 function applyOpts(){
   document.documentElement.style.setProperty('--txt', S.opts.txt + 'px');
@@ -582,13 +587,13 @@ sfx = function(kind, ...r){
   else if(kind === 'mem'){ brilho(lastPt.x, lastPt.y, 10, '#8EC0F0'); vib(10); }
 };
 /* leitura atenta: decisões acertadas de primeira (mede o capítulo; não é pontuação para competir) */
-let corrida = {ok: 0, tot: 0};
-function contaDecisao(b, erros){ const d = decisoes({scenes:[{beats:[b]}]}); if(!d) return; corrida.tot += d; corrida.ok += Math.max(0, d - erros); }
+let corrida = {ok: 0, tot: 0}, trilha = {ini: 0, desafios: []};
+function contaDecisao(b, erros){ const d = decisoes({scenes:[{beats:[b]}]}); if(!d) return; trilha.desafios.push({g: b.game, ref: b.ref || (b.game === 'lacuna' ? b.w : ''), d, e: erros}); corrida.tot += d; corrida.ok += Math.max(0, d - erros); }
 /* ---------- hábito com graça: dias com a Palavra (falhar um dia não zera) ---------- */
 const hoje = () => new Date().toISOString().slice(0, 10);
 function marcaDia(){ const h = hoje(), u = S.dias.ultimo; if(u === h) return;
   const gap = u ? Math.round((Date.parse(h) - Date.parse(u)) / 864e5) : 99;
   S.dias = {ultimo: h, seq: gap <= 2 ? S.dias.seq + 1 : 1}; save(); refreshTitle(); }
 function versDoDia(){ const pool = CAPS.filter(c => c.versiculo && (S.done[c.id] || CAPS.indexOf(c) < 3)); const n = Math.floor(Date.parse(hoje()) / 864e5); return pool[n % pool.length]; }
-window.__T = { fonteLacuna, voltar, S, CAPS, decisoes, marcaDia, versDoDia, get corrida(){return corrida}, versDue, treinar, get CAP(){return CAP}, get mode(){return mode}, get bi(){return bi}, get flags(){return flags}, get game(){return gameState}, goCap, openMenu };
+window.__T = { get trilha(){return trilha}, textoAvaliacao: a => textoAvaliacao(a), fonteLacuna, voltar, S, CAPS, decisoes, marcaDia, versDoDia, get corrida(){return corrida}, versDue, treinar, get CAP(){return CAP}, get mode(){return mode}, get bi(){return bi}, get flags(){return flags}, get game(){return gameState}, goCap, openMenu };
 load(); applyOpts(); $('#titleArt').innerHTML = ARTE.titleArt(); refreshTitle(); cueName = 'titulo';

@@ -206,3 +206,9 @@ details.estudo .sub h3{font-size:17px}
 .lagrima{animation:lagrima 2.2s ease-in infinite}
 @keyframes lagrima{0%{opacity:0;transform:translateY(-2px)}30%{opacity:1}100%{opacity:0;transform:translateY(6px)}}
 .calm .pp.chega,.calm .lagrima{animation:none}
+
+/* avaliação dos testadores */
+.box.aval .aq{margin:12px 0}
+.box.aval .aq p,.box.aval label{display:block;margin:0 0 6px;font-weight:600}
+.box.aval textarea{width:100%;box-sizing:border-box;min-height:52px;border-radius:10px;border:1.5px solid #6e5537;background:#fff8e6;color:var(--noz);font:15px system-ui,sans-serif;padding:8px}
+.box.aval .btn[disabled]{opacity:.45}

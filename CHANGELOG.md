@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.9.1 — 07/12/2026 (avaliação dos testadores)
+- Fim de cada capítulo: formulário curto (1 minuto) com diversão, clareza, se jogariam amanhã, quem jogou, idade da criança mais nova e três respostas abertas.
+- O envio junta as respostas e as medidas do capítulo (tempo, leitura atenta, desafios em que erraram) num texto único, pelo WhatsApp ou pelo compartilhar do celular. Sem nome, e-mail ou telefone; nada sai sem o toque em Enviar.
+- Opções: ligar ou desligar o pedido de avaliação e enviar as que ficaram guardadas.
+- Teste novo: tests/avaliacao.py.
+
 ## 0.9.0 — 07/12/2026 (três rodadas da Barra de Qualidade)
 - Ritmo: nenhum capítulo passa de 40 palavras lidas por decisão nem de 150 palavras seguidas sem decidir nada. Um teste automático barra o que passar disso.
 - Desafios novos com gesto próprio: completar a palavra que falta na fala que acabou de ser lida (62 vezes, 20 delas no lugar de perguntas "O que o texto diz?"), pôr os fatos da cena em ordem (4) e traçar a viagem parada por parada no mapa.

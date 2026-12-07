@@ -12,3 +12,4 @@ jobs:
       - run: python -I tests/play.py . prints 0
       - run: python -I tests/aparelho.py .
       - run: python -I tests/audio.py . 40
+      - run: python -I tests/avaliacao.py .
