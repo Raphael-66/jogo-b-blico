@@ -12,16 +12,17 @@ const EMAIL_AVALIACOES = 'jraphael2505@gmail.com';
 const CONTATO_WHATSAPP = '';
 
 const PERGUNTAS = [
-  {k:'div', q:'Foi divertido?', ops:[['1','😟'],['2','🙁'],['3','😐'],['4','🙂'],['5','😄']], obr:true},
-  {k:'claro', q:'Vocês entenderam o que fazer em cada desafio?', ops:[['sim','Sim'],['mais ou menos','Mais ou menos'],['não','Não']], obr:true},
-  {k:'volta', q:'Jogariam o próximo capítulo amanhã?', ops:[['sim','Sim'],['talvez','Talvez'],['não','Não']], obr:true},
-  {k:'quem', q:'Quem jogou?', ops:[['adulto','Adulto sozinho'],['adulto e criança','Adulto com criança'],['criança','Criança sozinha']], lembra:true},
-  {k:'idade', q:'Idade da criança mais nova', ops:[['sem criança','Sem criança'],['até 6','Até 6'],['7 a 9','7 a 9'],['10 a 12','10 a 12'],['13 ou mais','13+']], lembra:true}
+  {k:'div', q:'O estudo foi interessante?', ops:[['1','😟'],['2','🙁'],['3','😐'],['4','🙂'],['5','😄']], obr:true},
+  {k:'aprendeu', q:'Você aprendeu algo novo sobre o texto?', ops:[['sim','Sim'],['um pouco','Um pouco'],['não','Não']], obr:true},
+  {k:'claro', q:'Ficou claro o que fazer em cada passo?', ops:[['sim','Sim'],['mais ou menos','Mais ou menos'],['não','Não']], obr:true},
+  {k:'volta', q:'Faria o próximo estudo?', ops:[['sim','Sim'],['talvez','Talvez'],['não','Não']], obr:true},
+  {k:'quem', q:'Como você estudou?', ops:[['sozinho','Sozinho'],['dupla ou família','Em dupla ou família'],['grupo','Em grupo (célula, classe)']], lembra:true},
+  {k:'idade', q:'Sua faixa de idade', ops:[['13 a 17','13 a 17'],['18 a 29','18 a 29'],['30 a 49','30 a 49'],['50 ou mais','50+']], lembra:true}
 ];
 const ABERTAS = [
-  {k:'historia', q:'Em uma frase: o que aconteceu neste capítulo? (de preferência, a criança responde)'},
-  {k:'legal', q:'Qual parte foi mais legal?'},
-  {k:'chato', q:'Alguma parte foi chata, difícil ou confusa?'}
+  {k:'historia', q:'O que você aprendeu de novo neste estudo?'},
+  {k:'legal', q:'O que foi mais útil?'},
+  {k:'chato', q:'Algo foi chato, difícil ou confuso?'}
 ];
 
 function formAvaliacao(){
@@ -30,8 +31,8 @@ function formAvaliacao(){
   const ult = (S.aval || []).slice(-1)[0] || {}, r = {};
   PERGUNTAS.forEach(p => { if(p.lembra && ult[p.k]) r[p.k] = ult[p.k]; });
   const nomeCap = CAP;
-  box.innerHTML = `<div class="box aval"><h3>Ajude a melhorar o jogo</h3>
-    <p class="hint">Leva 1 minuto. Ao tocar em Enviar, as respostas vão por e-mail para o autor do jogo. Não escrevam nomes nem telefones.</p>
+  box.innerHTML = `<div class="box aval"><h3>Ajude a melhorar o estudo</h3>
+    <p class="hint">Leva 1 minuto. Ao tocar em Enviar, as respostas vão por e-mail para o autor do aplicativo. Não escrevam nomes nem telefones.</p>
     ${PERGUNTAS.map(p => `<div class="aq"><p>${esc(p.q)}</p><div class="chips" data-k="${p.k}">${p.ops.map(([v, t]) => `<button class="chipbtn${r[p.k] === v ? ' sel' : ''}" data-v="${esc(v)}" aria-pressed="${r[p.k] === v}"${p.k === 'div' ? ` aria-label="${v} de 5"` : ''}>${esc(t)}</button>`).join('')}</div></div>`).join('')}
     ${ABERTAS.map(p => `<div class="aq"><label for="av-${p.k}">${esc(p.q)}</label><textarea id="av-${p.k}" rows="2" maxlength="400"></textarea></div>`).join('')}
     <div class="row"><button class="btn" id="avEnviar" disabled>Enviar avaliação</button><button class="btn ghost" id="avPular" style="color:var(--la2)">Agora não</button></div>
@@ -53,8 +54,8 @@ function formAvaliacao(){
     const a = registro(); (S.aval ||= []).push(a); save();
     $('#avEnviar').disabled = true; $('#avMsg').textContent = 'Enviando…';
     let ok = false; try { await enviarEmail(a); a.enviada = true; save(); ok = true; } catch(e){}
-    box.innerHTML = ok ? `<div class="box aval"><h3>Obrigado!</h3><p>A avaliação foi enviada ao autor do jogo.</p></div>`
-      : `<div class="box aval"><h3>Obrigado!</h3><p>Sem conexão agora. A avaliação ficou guardada e será enviada sozinha na próxima vez que o jogo abrir com internet.</p><div class="row"><button class="btn ghost" id="avWhats" style="color:var(--la2)">Mandar pelo WhatsApp</button></div></div>`;
+    box.innerHTML = ok ? `<div class="box aval"><h3>Obrigado!</h3><p>A avaliação foi enviada ao autor do aplicativo.</p></div>`
+      : `<div class="box aval"><h3>Obrigado!</h3><p>Sem conexão agora. A avaliação ficou guardada e será enviada sozinha na próxima vez que o aplicativo abrir com internet.</p><div class="row"><button class="btn ghost" id="avWhats" style="color:var(--la2)">Mandar pelo WhatsApp</button></div></div>`;
     const w = $('#avWhats'); if(w) w.onclick = () => abrirWhats(textoAvaliacao(a), () => {});
   };
   $('#avPular').onclick = () => { box.innerHTML = ''; };
@@ -64,20 +65,20 @@ function textoAvaliacao(a){
   const l = [`#avaliacao Ur a Belém ${a.versao || ''}`.trim(),
     `Capítulo ${a.num} (${a.cap}) · modo ${a.modo} · ${a.data}`,
     `Tempo: ${a.min != null ? a.min + ' min' : '?'} · Leitura atenta: ${a.atenta ? a.atenta.ok + '/' + a.atenta.tot : '?'}`,
-    `Diversão: ${a.div}/5 · Entendeu: ${a.claro} · Jogaria amanhã: ${a.volta}`,
-    `Quem jogou: ${a.quem || '?'} · Criança mais nova: ${a.idade || '?'}`];
-  if(a.historia) l.push(`O que aconteceu: ${a.historia}`);
-  if(a.legal) l.push(`Mais legal: ${a.legal}`);
+    `Interesse: ${a.div}/5 · Aprendeu algo novo: ${a.aprendeu || '?'} · Ficou claro: ${a.claro} · Faria o próximo: ${a.volta}`,
+    `Como estudou: ${a.quem || '?'} · Idade: ${a.idade || '?'}`];
+  if(a.historia) l.push(`Aprendeu: ${a.historia}`);
+  if(a.legal) l.push(`Mais útil: ${a.legal}`);
   if(a.chato) l.push(`Chato ou confuso: ${a.chato}`);
-  l.push(`Desafios com erro: ${a.erros && a.erros.length ? a.erros.join('; ') : 'nenhum'}`);
+  l.push(`Exercícios com erro: ${a.erros && a.erros.length ? a.erros.join('; ') : 'nenhum'}`);
   return l.join('\n');
 }
 
 async function enviarEmail(a){
   const r = await fetch(`https://formsubmit.co/ajax/${EMAIL_AVALIACOES}`, {method: 'POST',
     headers: {'Content-Type': 'application/json', Accept: 'application/json'},
-    body: JSON.stringify({_subject: `Avaliação do jogo: capítulo ${a.num}, diversão ${a.div}/5`, _template: 'box', _captcha: 'false',
-      capitulo: `${a.num} (${a.cap})`, diversao: `${a.div}/5`, entendeu: a.claro, jogaria_amanha: a.volta, avaliacao: textoAvaliacao(a)})});
+    body: JSON.stringify({_subject: `Avaliação do estudo ${a.num}: interesse ${a.div}/5, aprendeu: ${a.aprendeu || '?'}`, _template: 'box', _captcha: 'false',
+      capitulo: `${a.num} (${a.cap})`, interesse: `${a.div}/5`, aprendeu: a.aprendeu, claro: a.claro, faria_o_proximo: a.volta, avaliacao: textoAvaliacao(a)})});
   const j = await r.json().catch(() => ({}));
   if(!(r.ok && String(j.success) === 'true')) throw new Error(j.message || ('HTTP ' + r.status));
 }
@@ -96,5 +97,5 @@ function abrirWhats(texto, marca){
   const url = `https://wa.me/${CONTATO_WHATSAPP}?text=${encodeURIComponent(texto)}`;
   const w = window.open(url, '_blank');
   if(w){ marca(); return; }
-  try { navigator.clipboard.writeText(texto).then(() => { marca(); const m = $('#avMsg'); if(m) m.textContent = 'Texto copiado. Cole no WhatsApp para o Raphael.'; }); } catch(e){}
+  try { navigator.clipboard.writeText(texto).then(() => { marca(); const m = $('#avMsg'); if(m) m.textContent = 'Texto copiado. Cole no WhatsApp para o Raphael.'; }).catch(() => {}); } catch(e){}
 }

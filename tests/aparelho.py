@@ -35,7 +35,7 @@ with sync_playwright() as p:
     pg.goto(html); t_load = pg.evaluate("performance.now()")
     pg.wait_for_selector('#bNew', state='visible'); t_vis = pg.evaluate("performance.now()")
     pg.evaluate("localStorage.clear()")
-    t0 = pg.evaluate("performance.now()"); pg.tap('#bNew'); pg.wait_for_function("document.querySelector('#scene.on') && document.querySelector('#txt').textContent.length > 3")
+    t0 = pg.evaluate("performance.now()"); pg.tap('#bNew'); pg.wait_for_function("document.querySelector('#estudo.on') && document.querySelectorAll('#estBody .ln').length > 3")
     t_jogo = pg.evaluate("performance.now()") - t0
     # 2. quadros por segundo durante a animação da cena e de um minijogo
     def quadros(ms):
@@ -43,7 +43,7 @@ with sync_playwright() as p:
           const f = now => { d.push(now - last); last = now; if(now < end) requestAnimationFrame(f); else { d.sort((a,b)=>a-b); res({n: d.length, p50: d[Math.floor(d.length*.5)], p95: d[Math.floor(d.length*.95)], max: d[d.length-1]}); } };
           requestAnimationFrame(f); })""", ms)
     q_cena = quadros(2500)
-    t1 = pg.evaluate("performance.now()"); pg.evaluate("__T.goCap('jose-37', 0)"); t_troca = pg.evaluate("performance.now()") - t1
+    t1 = pg.evaluate("performance.now()"); pg.evaluate("__E.abrirEstudo('jose-37')"); t_troca = pg.evaluate("performance.now()") - t1
     q_jose = quadros(2500)
     cdp.send('Emulation.setCPUThrottlingRate', {'rate': 1})
     print(json.dumps({'cpu': '6x mais lenta', 'tela_pronta_ms': round(t_vis), 'toque_ate_texto_ms': round(t_jogo), 'troca_capitulo_ms': round(t_troca),
@@ -58,7 +58,8 @@ with sync_playwright() as p:
             if r['ratio'] < r['min']: piores.append((nome, r))
     pg.evaluate("__T.S.opts.modo='estudo'"); pg.evaluate("toTitle()"); pg.wait_for_timeout(200); checa('início')
     pg.evaluate("__T.openMenu()"); pg.wait_for_timeout(200); checa('menu')
-    pg.evaluate("__T.goCap('ur', 0)"); pg.wait_for_timeout(300); checa('cena')
+    pg.evaluate("__E.abrirEstudo('ur')"); pg.wait_for_timeout(300); checa('estudo')
+    pg.evaluate("document.querySelector('#p-int').scrollIntoView()"); pg.wait_for_timeout(100); checa('interpretar')
     pg.evaluate("openOptions(true)"); pg.wait_for_timeout(200); checa('opções')
     pg.evaluate("closeModal(); openHow()"); pg.wait_for_timeout(200); checa('como jogar')
     pg.evaluate("closeModal()")
@@ -66,16 +67,16 @@ with sync_playwright() as p:
     for n, r in piores[:20]: print('  ', n, r)
     if piores: falhas.append(f'{len(piores)} textos abaixo do contraste AA')
     # 4. gesto de voltar do Android
-    pg.evaluate("__T.goCap('ur', 0)"); pg.wait_for_timeout(100)
-    pg.evaluate("openNoteList ? openNoteList() : 0"); pg.wait_for_timeout(100)
+    pg.evaluate("__E.abrirEstudo('ur')"); pg.wait_for_timeout(100)
+    pg.evaluate("openHow()"); pg.wait_for_timeout(100)
     pg.go_back(); pg.wait_for_timeout(200)
     assert not pg.evaluate("document.querySelector('#modal').classList.contains('on')"), 'voltar não fechou a janela'
-    assert pg.evaluate("!!document.querySelector('#scene.on')"), 'voltar com janela aberta saiu da cena'
+    assert pg.evaluate("!!document.querySelector('#estudo.on')"), 'voltar com janela aberta saiu do estudo'
     pg.go_back(); pg.wait_for_timeout(200)
-    assert pg.evaluate("!!document.querySelector('#menu.on')"), 'voltar na cena não abriu o menu'
+    assert pg.evaluate("!!document.querySelector('#menu.on')"), 'voltar no estudo não abriu o menu'
     pg.go_back(); pg.wait_for_timeout(200)
     assert pg.evaluate("!!document.querySelector('#title.on')"), 'voltar no menu não foi ao início'
-    print('gesto de voltar: janela → cena → menu → início ok')
+    print('gesto de voltar: janela → estudo → menu → início ok')
     if errs: falhas.append('erros: ' + '; '.join(errs[:3]))
     b.close()
 print('FALHAS:', falhas if falhas else 'nenhuma')

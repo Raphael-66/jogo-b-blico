@@ -191,8 +191,7 @@ with sync_playwright() as p:
     # primeira vez: 1 toque até jogar, com dica de toque; versículo do dia na tela inicial
     assert pg.inner_text('#vDia').strip(), 'sem versículo do dia'
     pg.click('#bNew'); pg.wait_for_timeout(150)
-    assert pg.evaluate("__T.CAP && __T.CAP.id") == 'ur' and pg.is_visible('#dicaToque'), 'primeira vez não abriu o capítulo 1'
-    pg.click('#dlg'); assert not pg.is_visible('#dicaToque')
+    assert pg.evaluate("__T.CAP && __T.CAP.id") == 'ur' and pg.is_visible('#estudo'), 'primeira vez não abriu o estudo 1'
     pg.evaluate("localStorage.clear()"); pg.reload()
     pg.evaluate("__T.S.opts.calm = true; __T.S.opts._calm = true; document.querySelector('#app').classList.add('calm')")
     play_all(pg, 'estudo', shots)
@@ -221,10 +220,10 @@ with sync_playwright() as p:
     # salvar / continuar / save corrompido
     pg.evaluate("__T.S.done={}; __T.goCap('chamado',1)"); pg.reload()
     assert pg.is_visible('#bContinue'); pg.click('#bContinue')
-    assert pg.evaluate("__T.CAP.id") == 'chamado' and pg.evaluate("__T.S.scene") == 1
+    assert pg.evaluate("__T.CAP.id") == 'chamado' and pg.is_visible('#estudo')
     pg.evaluate("localStorage.setItem('jogobiblico.v2','{{{ruim')"); pg.reload(); assert not pg.is_visible('#bContinue')
     pg.evaluate("localStorage.setItem('jogobiblico.v2', JSON.stringify({started:true,cap:'inexistente',scene:-4,opts:{modo:'crianca'}}))"); pg.reload()
-    assert 'Criança' in pg.inner_text('#bModo')
+    assert pg.evaluate("__T.S.opts.modo") == 'estudo'
     pg.click('#bNew'); assert pg.is_visible('#menu')
     # monkey: 600 toques aleatórios no capítulo de Melquisedeque
     import random; rnd = random.Random(7)

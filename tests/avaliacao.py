@@ -12,22 +12,22 @@ with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={'width': 360, 'height': 640}); errs = []
     pg.on('pageerror', lambda e: errs.append(str(e)))
     pg.goto(u); pg.evaluate("localStorage.clear()"); pg.evaluate(FALSO % 'true')
-    pg.evaluate("__T.goCap('jose-37',0); endChapter()"); pg.wait_for_timeout(300)
+    pg.evaluate("__E.abrirEstudo('jose-37'); __E.concluirEstudo(__T.CAP)"); pg.wait_for_timeout(300)
     assert pg.is_disabled('#avEnviar')
-    for k, v in [('div', '4'), ('claro', 'mais ou menos'), ('volta', 'sim'), ('quem', 'adulto e criança'), ('idade', '7 a 9')]:
+    for k, v in [('div', '4'), ('aprendeu', 'sim'), ('claro', 'mais ou menos'), ('volta', 'sim'), ('quem', 'grupo'), ('idade', '18 a 29')]:
         pg.click(f'#avalia .chips[data-k="{k}"] [data-v="{v}"]')
     pg.fill('#av-historia', 'Os irmãos venderam José'); pg.fill('#av-chato', 'O mapa foi difícil')
     pg.click('#avEnviar'); pg.wait_for_timeout(300)
     env = pg.evaluate("window.__envios")
     assert len(env) == 1 and env[0]['url'] == 'https://formsubmit.co/ajax/jraphael2505@gmail.com', env
     corpo = env[0]['body']; print(corpo['_subject']); print(corpo['avaliacao'])
-    assert 'Os irmãos venderam José' in corpo['avaliacao'] and corpo['diversao'] == '4/5'
+    assert 'Os irmãos venderam José' in corpo['avaliacao'] and corpo['interesse'] == '4/5'
     assert 'enviada' in pg.inner_text('#avalia')
     assert pg.evaluate("__T.S.aval[0].enviada") is True
     # sem internet: fica guardada e sai depois sozinha
-    pg.evaluate("window.__rede = false; __T.goCap('ur',0); endChapter()"); pg.wait_for_timeout(200)
-    assert pg.evaluate("document.querySelector('#avalia [data-k=idade] .sel').dataset.v") == '7 a 9'
-    for k, v in [('div', '5'), ('claro', 'sim'), ('volta', 'talvez')]:
+    pg.evaluate("window.__rede = false; __E.abrirEstudo('ur'); __E.concluirEstudo(__T.CAP)"); pg.wait_for_timeout(200)
+    assert pg.evaluate("document.querySelector('#avalia [data-k=idade] .sel').dataset.v") == '18 a 29'
+    for k, v in [('div', '5'), ('aprendeu', 'um pouco'), ('claro', 'sim'), ('volta', 'talvez')]:
         pg.click(f'#avalia .chips[data-k="{k}"] [data-v="{v}"]')
     pg.click('#avEnviar'); pg.wait_for_timeout(300)
     assert 'guardada' in pg.inner_text('#avalia') and pg.evaluate("__T.S.aval[1].enviada") is not True
@@ -36,7 +36,7 @@ with sync_playwright() as p:
     # memória entre sessões e "Agora não"
     pg.evaluate("location.reload()"); pg.wait_for_timeout(400)
     assert pg.evaluate("__T.S.aval.length") == 2
-    pg.evaluate("__T.goCap('ur',0); endChapter()"); pg.wait_for_timeout(200)
+    pg.evaluate("__E.abrirEstudo('ur'); __E.concluirEstudo(__T.CAP)"); pg.wait_for_timeout(200)
     pg.click('#avPular'); assert pg.inner_html('#avalia') == ''
     assert not errs, errs
     print('AVALIAÇÃO OK'); b.close()

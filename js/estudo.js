@@ -1,0 +1,199 @@
+"use strict";
+/* ESTUDO BÍBLICO INTERATIVO — cada capítulo vira um estudo em quatro passos:
+   1. Observar: o texto, cena por cena (com a gravura da cena), os registros de história e teologia
+      e exercícios sobre o que o texto diz. Leitura no próprio ritmo, sem tocar para avançar.
+   2. Interpretar: perguntas com comentário e comparação de passagens (CAP.estudo).
+   3. Cristo nesta passagem.
+   4. Aplicar e guardar: perguntas com resposta no caderno, versículo e linha do tempo.
+   A ARC é o texto de referência: o estudo pede a leitura na Bíblia da pessoa; aqui entram só citações curtas. */
+
+const ESTUDOS = window.ESTUDOS || {};
+let EST = null;   // estado do estudo aberto: {cap, n}
+
+function abrirEstudo(id){
+  const c = capById(id); if(!c) return openMenu();
+  CAP = c; S.cap = id; S.scene = 0; save();
+  corrida = {ok: 0, tot: 0}; trilha = {ini: Date.now(), desafios: []};
+  EST = {cap: c, n: 0};
+  try { initAudio(); setCue(c.scenes[0].cue || 'titulo'); } catch(e){}
+  show('estudo'); $('#estudo').scrollTop = 0;
+  $('#estTit').textContent = `${c.num}. ${c.title}`;
+  $('#estBody').innerHTML = htmlEstudo(c);
+  ligaEstudo(c);
+}
+
+/* ---------- montagem ---------- */
+function htmlEstudo(c){
+  const e = c.estudo || {}, lido = (S.lido || {})[c.id];
+  const min = Math.max(8, Math.round(palavrasCap(c) / 160 + 6));
+  let h = `<header class="ehead"><div class="kick">${esc(c.eraName)} · Estudo ${c.num}</div><h2 class="serif">${esc(c.title)}</h2>
+    <p class="eref">${esc(c.ref)} · cerca de ${min} minutos</p>
+    <div class="passo0"><b>Antes de tudo, leia na sua Bíblia:</b> <span class="serif">${esc(e.leitura || c.ref)}</span> (ARC).
+    <label class="lido"><input type="checkbox" id="eLido"${lido ? ' checked' : ''}> Já li o texto</label></div>
+    <nav class="passos"><a href="#p-obs">1 Observar</a><a href="#p-int">2 Interpretar</a><a href="#p-cri">3 Cristo</a><a href="#p-apl">4 Aplicar</a></nav></header>`;
+
+  h += `<section class="passo" id="p-obs"><h3 class="ph"><span>1</span> Observar: o que o texto diz</h3>`;
+  c.scenes.forEach((sc, si) => {
+    const falas = sc.beats.filter(b => b.nar || b.t);
+    if(!falas.length) return;
+    let flags = {...(sc.flags || {})}; const b0 = sc.beats.find(b => b.set); if(b0 && sc.beats.indexOf(b0) < 2) Object.assign(flags, b0.set);
+    let svg = ''; try { svg = ARTE.BG[sc.bg] ? ARTE.BG[sc.bg](flags) : ''; } catch(err){ svg = ''; }
+    h += `<article class="cena"><div class="grav"><svg viewBox="0 255 400 205" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${ARTE.DEFS}${svg}</svg></div>
+      <h4 class="serif">${esc(sc.place)} <span class="refv">${esc(sc.ref)}</span></h4>`;
+    sc.beats.forEach((b, bi) => {
+      if(b.nar) h += `<p class="ln serif">${esc(b.nar)} <span class="refv">${esc(b.ref || '')}</span></p>`;
+      else if(b.t) h += `<p class="ln serif fala"><b>${esc(b.who)}:</b> ${esc(b.t)} <span class="refv">${esc(b.ref || '')}</span></p>`;
+      else if(b.game) h += exercicio(b, sc, bi, c);
+    });
+    const ks = [...new Set([...(sc.hot || []).map(x => x.n), ...sc.beats.filter(b => b.note).map(b => b.note)])].filter(k => c.notes[k]);
+    ks.forEach(k => { const m = c.notes[k], teo = m.tipo === 'teo';
+      h += `<details class="reg${teo ? ' teo' : ''}" data-note="${esc(k)}"><summary><span class="rk">${teo ? 'Teologia' : (m.estudo ? 'Pergunta de estudo' : 'História')}</span> ${esc(m.t)}</summary>${m.p.map(x => `<p>${esc(x)}</p>`).join('')}<div class="src">${esc(m.src)}</div></details>`; });
+    h += `</article>`;
+  });
+  h += `</section>`;
+
+  h += `<section class="passo" id="p-int"><h3 class="ph"><span>2</span> Interpretar: o que o texto significa</h3>`;
+  (e.interpretar || []).forEach((q, i) => { h += q.ops ? mcCard(q.q, q.ops, 0, q.com, null, q.refs, `int${i}`) : abertaCard(q, `int${i}`); });
+  if(e.comparar) h += compararCard(e.comparar);
+  if(!e.interpretar && !e.comparar) h += `<p class="hint">As perguntas de interpretação deste capítulo estão em preparação. Use as perguntas do passo 4 e os registros de teologia acima.</p>`;
+  h += `</section>`;
+
+  h += `<section class="passo" id="p-cri"><h3 class="ph"><span>3</span> Cristo nesta passagem</h3>`;
+  if(e.cristo) h += `<p class="serif cristo">${esc(e.cristo)}</p>`;
+  if(c.promessa) h += `<div class="prom1"><b>A linha da promessa:</b> ${esc(c.promessa.t)} <span class="refv">${esc(c.promessa.ref)}</span></div>`;
+  h += `<ul class="ntl">${c.nt.p.map(x => `<li>${esc(x[0])} <span class="refv">${esc(x[1])}</span></li>`).join('')}</ul></section>`;
+
+  h += `<section class="passo" id="p-apl"><h3 class="ph"><span>4</span> Aplicar e guardar</h3>`;
+  const qs = [...(c.conversa || []), ...(e.aplicar || [])], cad = ((S.caderno || {})[c.id]) || {};
+  qs.forEach((q, i) => { h += `<div class="ap"><label for="cad${i}">${esc(q)}</label><textarea id="cad${i}" data-i="${i}" rows="3" maxlength="1500" placeholder="Escreva aqui. Fica salvo no seu caderno.">${esc(cad[i] || '')}</textarea></div>`; });
+  h += `<div class="row"><button class="btn ghost" id="eExport">Exportar meu caderno</button></div>`;
+  if(c.versiculo) h += `<div class="vers"><div class="kick">Versículo para guardar</div><p class="serif vbig">${esc(c.versiculo.v)}</p><span class="refv">${esc(c.versiculo.ref)} (ARC)</span></div>`;
+  if(c.events && c.events.length > 2) h += ordemCard({prompt: 'Linha do tempo: toque nos fatos na ordem em que aconteceram.', items: c.events.map(x => `${x[0]} (${x[1]})`), ref: c.ref, done: 'Essa é a ordem do texto.'}, 'tl');
+  if(c.read) h += `<p class="read">${esc(c.read)}</p>`;
+  h += `<div class="row"><button class="btn" id="eFim">Concluir o estudo</button></div><div id="eFimBox"></div></section>`;
+  return h;
+}
+
+function palavrasCap(c){ let w = 0; c.scenes.forEach(s => s.beats.forEach(b => { const t = b.nar || b.t; if(t) w += t.split(/\s+/).length; })); return w; }
+
+/* exercícios do texto (observação), a partir dos desafios que o capítulo já tinha */
+function exercicio(b, sc, bi, c){
+  const id = `x${sc.place.length}-${bi}-${c.scenes.indexOf(sc)}`;
+  if(b.game === 'texto') return mcCard(b.q, b.ops, 0, b.ok || b.done || '', b.tip, b.ref, id);
+  if(b.game === 'lacuna'){ const src = fonteLacuna(sc.beats, bi, b.w, false); if(!src) return '';
+    const q = `Complete: “${src.t.slice(0, src.i)}____${src.t.slice(src.i + src.m.length)}”`;
+    return mcCard(q, [src.m, ...b.ops], 0, '', null, src.ref, id); }
+  if(b.game === 'quem') return b.items.map((it, j) => mcCard(`Quem disse: “${it.t}”`, [it.who, ...b.ops.filter(o => o !== it.who)].slice(0, 4), 0, '', null, it.ref, `${id}q${j}`)).join('');
+  if(b.game === 'classificar') return b.items.map((it, j) => { const cats = [it.c, ...b.cats.filter(x => x !== it.c)]; return mcCard(`${b.prompt || 'Classifique'}: “${it.t}”`, cats, 0, '', it.tip, it.ref, `${id}c${j}`); }).join('');
+  if(b.game === 'ordem') return ordemCard(b, id);
+  if(b.game === 'map' && b.to){ const P = ARTE.MAPS[b.map].places, outros = Object.keys(P).filter(k => k !== b.to && !P[k].region && !P[k].minor).slice(0, 2).map(k => P[k].n);
+    return `<div class="atlas">${mapaRecortado(b.map, {at: b.at, route: b.route || [b.at]})}</div>` + mcCard(b.prompt, [P[b.to].n, ...outros], 0, b.ok || '', b.tip, b.ref, id); }
+  if(b.game === 'rota'){ const P = ARTE.MAPS[b.map].places;
+    return `<div class="atlas">${mapaRecortado(b.map, {at: b.stops[b.stops.length - 1], route: [b.at, ...b.stops]})}<p class="hint">${[b.at, ...b.stops].map(k => esc(P[k].n)).join(' → ')} <span class="refv">${esc(b.ref)}</span></p></div>`; }
+  return '';
+}
+
+/* o mapa do jogo ocupa a tela inteira; no estudo, recorta em volta dos lugares */
+function mapaRecortado(key, o){
+  const M = ARTE.MAPS[key], xs = [], ys = [];
+  for(const k in M.places){ const [x, y] = M.proj(...M.places[k].ll); xs.push(x); ys.push(y); }
+  const pad = 64, x0 = Math.max(0, Math.min(...xs) - pad), y0 = Math.max(0, Math.min(...ys) - pad), x1 = Math.min(400, Math.max(...xs) + pad), y1 = Math.min(700, Math.max(...ys) + pad);
+  return ARTE.mapSVG(key, o).replace('class="full" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"', `class="mapa-est" viewBox="${x0.toFixed(0)} ${y0.toFixed(0)} ${(x1 - x0).toFixed(0)} ${(y1 - y0).toFixed(0)}" preserveAspectRatio="xMidYMid meet"`);
+}
+
+/* ---------- cartões ---------- */
+function embaralha(arr, seed){ const R = ARTE.rng(seed); return arr.map((t, i) => ({t, i, k: R()})).sort((x, y) => x.k - y.k); }
+function mcCard(q, ops, certo, com, tip, ref, id){
+  const os = embaralha(ops, (q || '').length * 7 + ops.length);
+  return `<div class="ex" data-ex="${esc(id)}" data-certo="${certo}"><p class="exq">${esc(q)}${ref ? ` <span class="refv">${esc(ref)}</span>` : ''}</p>
+    <div class="exops">${os.map(o => `<button class="exop" data-i="${o.i}">${esc(o.t)}</button>`).join('')}</div>
+    ${tip ? `<p class="extip" hidden>Dica: ${esc(tip)}</p>` : ''}<div class="excom" hidden>${com ? esc(com) : 'Isso mesmo.'}</div></div>`;
+}
+function abertaCard(q, id){
+  const cad = ((S.caderno || {})[CAP.id]) || {};
+  return `<div class="ex aberta" data-ex="${esc(id)}"><p class="exq">${esc(q.q)}${q.refs ? ` <span class="refv">${esc(q.refs)}</span>` : ''}</p>
+    <textarea data-k="${esc(id)}" rows="3" maxlength="1500" placeholder="Pense e escreva a sua resposta antes de ver o comentário.">${esc(cad[id] || '')}</textarea>
+    <button class="btn ghost vercom">Ver comentário</button><div class="excom" hidden>${esc(q.com)}</div></div>`;
+}
+function compararCard(cp){
+  return `<div class="ex comparar" data-ex="cmp"><p class="exq"><b>Compare as passagens:</b> ${esc(cp.t)}</p>
+    <div class="pass">${cp.passagens.map(p => `<div><span class="refv">${esc(p.ref)}</span><p class="serif">${esc(p.t)}</p></div>`).join('')}</div>
+    <p class="exq">${esc(cp.q)}</p><textarea data-k="cmp" rows="3" maxlength="1500" placeholder="Escreva o que você percebeu."></textarea>
+    <button class="btn ghost vercom">Ver comentário</button><div class="excom" hidden>${esc(cp.com)}</div></div>`;
+}
+function ordemCard(b, id){
+  const os = embaralha(b.items, b.items.join('').length);
+  if(os.every((o, j) => o.i === j)) os.push(os.shift());
+  return `<div class="ex ordem" data-ex="${esc(id)}" data-n="${b.items.length}"><p class="exq">${esc(b.prompt || 'Toque nos fatos na ordem em que aconteceram.')} <span class="refv">${esc(b.ref || '')}</span></p>
+    <ol class="feito"></ol><div class="exops">${os.map(o => `<button class="exop" data-i="${o.i}">${esc(o.t)}</button>`).join('')}</div>
+    <div class="excom" hidden>${esc(b.done || 'Essa é a ordem do texto.')}</div></div>`;
+}
+
+/* ---------- interação ---------- */
+function conta(ok){ corrida.tot++; if(ok) corrida.ok++; }
+function ligaEstudo(c){
+  const body = $('#estBody');
+  $('#eLido').onchange = e => { (S.lido ||= {})[c.id] = e.target.checked; save(); };
+  body.querySelectorAll('.passos a').forEach(a => a.onclick = ev => { ev.preventDefault(); const t = $(a.getAttribute('href')); if(t) t.scrollIntoView({behavior: S.opts._calm ? 'auto' : 'smooth'}); });
+  body.querySelectorAll('.ex:not(.ordem):not(.aberta):not(.comparar)').forEach(ex => {
+    let erros = 0; const certo = +ex.dataset.certo;
+    ex.querySelectorAll('.exop').forEach(bt => bt.onclick = () => {
+      if(ex.classList.contains('feito')) return;
+      if(+bt.dataset.i === certo){ bt.classList.add('ok'); ex.classList.add('feito'); conta(erros === 0); sfx('encaixa');
+        trilha.desafios.push({g: 'obs', ref: ex.dataset.ex, d: 1, e: erros}); ex.querySelector('.excom').hidden = false; }
+      else { erros++; bt.classList.add('no'); bt.disabled = true; sfx('wrong'); const t = ex.querySelector('.extip'); if(t) t.hidden = false; }
+    });
+  });
+  body.querySelectorAll('.ex.ordem').forEach(ex => {
+    let pos = 0, erros = 0; const n = +ex.dataset.n;
+    ex.querySelectorAll('.exop').forEach(bt => bt.onclick = () => {
+      if(+bt.dataset.i === pos){ pos++; sfx('passo', null, pos); bt.remove(); const li = document.createElement('li'); li.textContent = bt.textContent; ex.querySelector('.feito').appendChild(li);
+        if(pos === n){ ex.classList.add('feito'); ex.querySelector('.excom').hidden = false; conta(erros === 0); trilha.desafios.push({g: 'ordem', ref: ex.dataset.ex, d: 1, e: erros}); } }
+      else { erros++; sfx('wrong'); bt.classList.add('shake'); setTimeout(() => bt.classList.remove('shake'), 400); }
+    });
+  });
+  body.querySelectorAll('.vercom').forEach(bt => bt.onclick = () => { bt.hidden = true; bt.parentElement.querySelector('.excom').hidden = false; sfx('tap'); });
+  const guarda = (k, v) => { ((S.caderno ||= {})[c.id] ||= {})[k] = v; save(); };
+  body.querySelectorAll('textarea[data-i]').forEach(t => t.oninput = () => guarda(t.dataset.i, t.value));
+  body.querySelectorAll('textarea[data-k]').forEach(t => t.oninput = () => guarda(t.dataset.k, t.value));
+  body.querySelectorAll('details.reg').forEach(d => d.ontoggle = () => { if(d.open){ const k = d.dataset.note; (S.notes[c.id] ||= []).includes(k) || S.notes[c.id].push(k); save(); } });
+  $('#eExport').onclick = () => exportarCaderno(c);
+  $('#eFim').onclick = () => concluirEstudo(c);
+}
+
+function concluirEstudo(c){
+  S.done[c.id] = true; if(corrida.tot) S.stats[c.id] = {ok: corrida.ok, tot: corrida.tot};
+  if(c.versiculo && !S.rev[c.id]) S.rev[c.id] = {n: 0, t: hoje()};
+  marcaDia(); save(); sfx('star', null, 7); brilho(innerWidth / 2, 200, 20);
+  const idx = CAPS.indexOf(c), prox = CAPS[idx + 1], st = S.stats[c.id];
+  $('#eFimBox').innerHTML = `<div class="box fimest"><h3>Estudo concluído</h3>
+    ${st ? `<p>${st.ok} de ${st.tot} exercícios acertados de primeira.</p>` : ''}
+    <p>${prox ? `Próximo estudo: <b>${esc(prox.title)}</b> (${esc(prox.ref)}).` : 'Você chegou ao fim dos estudos disponíveis desta era.'}</p>
+    <div class="row">${prox ? `<button class="btn" id="eProx">Próximo estudo</button>` : ''}<button class="btn ghost" id="eMenu">Estudos</button></div></div><div id="avalia"></div>`;
+  if(prox) $('#eProx').onclick = () => abrirEstudo(prox.id);
+  $('#eMenu').onclick = () => openMenu();
+  formAvaliacao();
+  $('#eFimBox').scrollIntoView({behavior: 'auto', block: 'start'});
+}
+
+function exportarCaderno(c){
+  const cad = ((S.caderno || {})[c.id]) || {}, e = c.estudo || {};
+  const qs = [...(c.conversa || []), ...(e.aplicar || [])];
+  const l = [`Caderno de estudo · ${c.title} (${c.ref})`, ''];
+  (e.interpretar || []).forEach((q, i) => { if(!q.ops && cad[`int${i}`]) l.push(q.q, '→ ' + cad[`int${i}`], ''); });
+  if(e.comparar && cad.cmp) l.push(e.comparar.q, '→ ' + cad.cmp, '');
+  qs.forEach((q, i) => { if(cad[i]) l.push(q, '→ ' + cad[i], ''); });
+  if(l.length === 2) l.push('(Ainda sem anotações.)');
+  const t = l.join('\n');
+  const mostra = () => openModal(`<div class="kick">Meu caderno</div><h2 class="serif">${esc(c.title)}</h2><textarea readonly style="width:100%;min-height:260px;box-sizing:border-box;font:15px system-ui,sans-serif">${esc(t)}</textarea><p class="hint">Selecione o texto e copie.</p><div class="row"><button class="btn" data-close>Fechar</button></div>`);
+  if(navigator.share) navigator.share({title: `Caderno: ${c.title}`, text: t}).catch(() => {});
+  else if(navigator.clipboard) navigator.clipboard.writeText(t).then(() => { $('#eExport').textContent = 'Copiado'; }).catch(mostra);
+  else mostra();
+  return t;
+}
+
+/* o menu e o "Continuar" abrem o estudo */
+goCap = function(id){ abrirEstudo(id); };
+$('#bEstVolta').onclick = () => openMenu();
+$('#bEstOpts').onclick = () => openOptions(false);
+window.__E = { abrirEstudo, concluirEstudo, exportarCaderno, htmlEstudo };

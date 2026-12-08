@@ -212,3 +212,63 @@ details.estudo .sub h3{font-size:17px}
 .box.aval .aq p,.box.aval label{display:block;margin:0 0 6px;font-weight:600}
 .box.aval textarea{width:100%;box-sizing:border-box;min-height:52px;border-radius:10px;border:1.5px solid #6e5537;background:#fff8e6;color:var(--noz);font:15px system-ui,sans-serif;padding:8px}
 .box.aval .btn[disabled]{opacity:.45}
+
+/* ===== estudo bíblico interativo ===== */
+#estudo{background:var(--la2);color:var(--noz);overflow:auto}
+.ebar{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:8px;padding:calc(env(safe-area-inset-top) + 8px) 10px 8px;background:#2a1e15;color:var(--la2)}
+.ebar #estTit{flex:1;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#estBody{max-width:680px;margin:0 auto;padding:16px 16px calc(env(safe-area-inset-bottom) + 40px);font-size:var(--txt);line-height:1.55}
+.ehead h2{margin:4px 0 2px;font-size:30px;font-weight:400}
+.ehead .kick{color:#7a5a32}
+.eref{margin:0 0 12px;color:#6b5436;font-size:15px}
+.passo0{background:#fff8e6;border:1.5px solid #d9c49a;border-radius:14px;padding:12px 14px;font-size:16px}
+.lido{display:flex;align-items:center;gap:10px;margin-top:10px;min-height:44px;font-weight:600}
+.lido input{width:24px;height:24px;accent-color:var(--verde)}
+.passos{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 4px}
+.passos a{flex:1 1 auto;text-align:center;padding:10px 8px;min-height:44px;box-sizing:border-box;border-radius:22px;background:#2a1e15;color:var(--la2);text-decoration:none;font-size:14px;font-weight:600}
+.passo{margin-top:26px;scroll-margin-top:64px}
+.ph{display:flex;align-items:center;gap:10px;font-size:21px;margin:0 0 12px;border-bottom:2px solid #d9c49a;padding-bottom:8px}
+.ph span{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--gar);color:#fff;font-size:16px;flex:none}
+.cena{margin:0 0 22px}
+.grav{height:150px;border-radius:14px;overflow:hidden;background:#cdb48a;margin-bottom:8px}
+.grav svg{width:100%;height:100%;display:block}
+.grav .pp,.grav *{animation:none!important}
+.cena h4{margin:6px 0 6px;font-size:20px;font-weight:400}
+.ln{margin:0 0 10px}
+.ln.fala{padding-left:12px;border-left:3px solid #c9a96a}
+#estudo .refv{color:#6a4e2a;font-size:.78em;white-space:nowrap}
+details.reg{margin:8px 0;background:#efe2c4;border-radius:12px;padding:0 12px;font-size:16px}
+details.reg.teo{background:#dfe7ef}
+details.reg summary{min-height:44px;display:flex;align-items:center;gap:8px;cursor:pointer;font-weight:600}
+details.reg .rk{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#7a5a32;font-weight:700}
+details.reg.teo .rk{color:#2c5580}
+details.reg .src{font-size:13px;color:#6b5436;padding-bottom:10px}
+.ex{background:#fff8e6;border:1.5px solid #d9c49a;border-radius:14px;padding:12px 14px;margin:12px 0;font-size:16px}
+.ex.feito{border-color:var(--verde)}
+.exq{margin:0 0 10px;font-weight:600}
+.exops{display:flex;flex-direction:column;gap:8px}
+.exop{min-height:44px;text-align:left;padding:10px 14px;border-radius:12px;border:1.5px solid #c9a96a;background:#fff;color:var(--noz);font:inherit;cursor:pointer}
+.exop.ok{background:var(--verde);border-color:var(--verde);color:#fff}
+.exop.no{background:#f3d9d3;border-color:#c98b80;color:#7a2a1d;text-decoration:line-through}
+.extip{margin:8px 0 0;color:#7a5a32;font-size:15px}
+.excom{margin-top:10px;padding:10px 12px;border-radius:10px;background:#e8efdf;color:#2f4419}
+.ex textarea,.ap textarea{width:100%;box-sizing:border-box;min-height:80px;border-radius:10px;border:1.5px solid #c9a96a;background:#fff;color:var(--noz);font:16px system-ui,sans-serif;padding:10px;margin:0 0 8px}
+.ex .btn.ghost,.passo .btn.ghost{color:var(--noz);border-color:#8a6a3a}
+.pass{display:grid;gap:8px;margin:0 0 10px}
+.pass>div{background:#efe2c4;border-radius:10px;padding:8px 12px}
+.pass p{margin:4px 0 0}
+.ex.ordem ol.feito{margin:0 0 8px;padding-left:24px}
+.ex.ordem ol.feito li{margin:4px 0;color:#2f4419;font-weight:600}
+.atlas{border-radius:14px;overflow:hidden;background:#e9dcbc;margin:12px 0 -4px;padding:4px}
+.atlas svg{width:100%;height:auto;display:block;max-height:300px}
+.cristo{font-size:1.05em;background:#dfe7ef;border-radius:14px;padding:14px 16px;margin:0 0 12px}
+.prom1{margin:0 0 10px}
+.ntl{padding-left:20px}
+.ap label{display:block;font-weight:600;margin:14px 0 6px}
+.vers{background:#2a1e15;color:var(--la2);border-radius:14px;padding:14px 16px;margin:18px 0}
+.vers .refv{color:#e6c98f}
+.box.fimest{background:#2a1e15;color:var(--la2);margin-top:16px}
+#estudo .box.aval{background:#2a1e15;color:var(--la2)}
+.ebar .chip{min-height:44px}
+#estudo .vers .refv{color:#e6c98f}
+#estudo .read{color:#4a3826;font-style:italic}

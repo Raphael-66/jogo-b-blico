@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 0.10.0 — 07/12/2026 (de jogo a estudo bíblico interativo)
+- Nova proposta, depois da primeira avaliação real: estudo bíblico interativo para adolescentes e adultos, em vez de jogo de tocar para avançar.
+- Cada capítulo vira um estudo em quatro passos: observar (texto cena por cena, gravuras estáticas, registros, exercícios), interpretar (perguntas com comentário, comparação de passagens), Cristo nesta passagem, aplicar e guardar (caderno com exportação, versículo, linha do tempo).
+- Estudos 1 a 3 com interpretação completa (Gn 11:27 – 13:4; Js 24:2; At 7:2-4; Gl 3; Gn 20 e 26).
+- Sem modo Criança. Avaliação com perguntas de estudo: interesse, se aprendeu algo novo, clareza, faixa de idade.
+- Teste novo: tests/estudo.py.
+
 ## 0.9.3 — 07/12/2026
 - Avaliação chega sozinha por e-mail ao autor (FormSubmit), sem escolher contato. Sem internet, fica guardada e sai na próxima abertura do jogo conectado. WhatsApp fica como alternativa.
 - Data e hora da avaliação no horário local.

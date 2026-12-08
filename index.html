@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#2a1e15">
-<title>Da saída de Ur a Belém — jogo bíblico em família</title>
+<title>Da saída de Ur a Belém — estudo bíblico interativo</title>
 <link rel="stylesheet" href="css/estilo.css">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icone.svg">
@@ -17,14 +17,19 @@
     <div class="shade"></div>
     <div class="inner">
       <h1 class="serif">Da saída de Ur<br>a Belém</h1>
-      <p class="sub serif">A história da redenção, passagem por passagem</p>
-      <p class="note">Texto na Almeida Revista e Corrigida, com a referência de cada versículo. História e teologia separadas do texto bíblico, sempre com a fonte.</p>
+      <p class="sub serif">Estudo bíblico interativo da história do povo de Deus</p>
+      <p class="note">De Abraão ao nascimento de Cristo, passagem por passagem. Observar, interpretar, ver Cristo no texto e aplicar. Texto de referência: Almeida Revista e Corrigida.</p>
       <p id="vDia" class="vdia"></p>
       <button class="btn" id="bContinue" hidden>Continuar</button>
       <button class="btn" id="bNew">Começar</button>
-      <button class="btn ghost" id="bModo" style="color:var(--la2);min-height:40px;padding:6px 16px;font-size:15px">Modo: Estudo</button>
-      <div class="row" style="justify-content:center;margin:0"><button class="btn ghost" id="bHow" style="color:var(--la2)">Como jogar</button><button class="btn ghost" id="bOpts" style="color:var(--la2)">Opções</button></div>
+      <button class="btn ghost" id="bModo" hidden style="color:var(--la2);min-height:40px;padding:6px 16px;font-size:15px">Modo: Estudo</button>
+      <div class="row" style="justify-content:center;margin:0"><button class="btn ghost" id="bHow" style="color:var(--la2)">Como estudar</button><button class="btn ghost" id="bOpts" style="color:var(--la2)">Opções</button></div>
     </div>
+  </section>
+
+  <section id="estudo" class="screen" aria-label="Estudo">
+    <div class="ebar"><button class="chip" id="bEstVolta">‹ Estudos</button><span id="estTit"></span><button class="chip" id="bEstOpts" aria-label="Opções">Aa</button></div>
+    <div id="estBody"></div>
   </section>
 
   <section id="menu" class="screen" aria-label="Capítulos">
@@ -74,7 +79,6 @@
       </div>
       </details>
       <p class="read" id="endRead"></p>
-      <div id="avalia"></div>
       <div class="row"><button class="btn" id="bNextCap" hidden></button><button class="btn ghost" id="bAgain" style="color:var(--la2)">Jogar de novo</button><button class="btn ghost" id="bToMenu" style="color:var(--la2)">Capítulos</button></div>
     </div>
   </section>
@@ -95,5 +99,7 @@
 <script src="js/dados/revisao.js"></script>
 <script src="js/motor.js"></script>
 <script src="js/avaliacao.js"></script>
+<script src="js/dados/estudo-abraao.js"></script>
+<script src="js/estudo.js"></script>
 </body>
 </html>

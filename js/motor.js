@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.9.3';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.10.0';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -34,7 +34,9 @@ function load(){
     S.rev = d.rev && typeof d.rev==='object' ? d.rev : {};
     S.stats = d.stats && typeof d.stats==='object' ? d.stats : {};
     S.dias = d.dias && typeof d.dias==='object' && Number.isInteger(d.dias.seq) ? d.dias : {ultimo:'', seq:0};
-    S.opts = {...DEF_OPTS, ...(d.opts||{})};
+    S.opts = {...DEF_OPTS, ...(d.opts||{}), modo: 'estudo'};
+    S.caderno = d.caderno && typeof d.caderno==='object' ? d.caderno : {};
+    S.lido = d.lido && typeof d.lido==='object' ? d.lido : {};
     S.aval = Array.isArray(d.aval) ? d.aval.slice(-60) : [];
   }catch(e){}
 }
@@ -49,7 +51,7 @@ function show(id){ document.querySelectorAll('.screen').forEach(e => e.classList
 function voltar(){
   if($('#modal').classList.contains('on')){ closeModal(); return true; }
   const on = document.querySelector('.screen.on'), id = on && on.id;
-  if(id === 'scene' || id === 'end'){ stopType(); openMenu(); return true; }
+  if(id === 'scene' || id === 'end' || id === 'estudo'){ stopType(); openMenu(); return true; }
   if(id === 'menu'){ toTitle(); return false; }
   return false;
 }
@@ -505,14 +507,14 @@ function applyOpts(){
   $('#app').classList.toggle('calm', calm); S.opts._calm = calm;
 }
 function openHow(){
-  openModal(`<div class="kick">Como jogar</div><h2 class="serif">Da saída de Ur a Belém</h2>
-  <p><b>Para que serve:</b> percorrer a história do povo de Deus como a Escritura a conta, de Abraão até o nascimento de Cristo. A Bíblia é a medida: cada fala e narração traz o seu versículo.</p>
-  <p><b>Ler:</b> toque na tela para passar cada fala.</p>
-  <p><b>Decidir:</b> o jogo pergunta sobre o próprio texto: o que o versículo diz, quem disse cada fala, para onde a família foi no mapa, o que o texto cita. Errar não tem castigo: o jogo devolve o versículo para você conferir.</p>
-  <p><b>Pontos claros</b> na cena são registros históricos. <b>Pontos azuis</b> são notas de teologia: como o próprio Novo Testamento lê a passagem.</p>
-  <p><b>No fim de cada capítulo:</b> ponha os fatos em ordem, monte o versículo para guardar, veja a linha da promessa crescer até Belém e conversem em família com as três perguntas.</p>
-  <p><b>Modos:</b> Criança (frases mais curtas, menos opções, dica mais cedo) e Estudo (notas completas e perguntas de estudo). Troque na tela inicial ou nas Opções.</p>
-  <p class="hint">Funciona sem internet depois da primeira visita. Pode ser instalado na tela do celular.</p>
+  openModal(`<div class="kick">Como estudar</div><h2 class="serif">Da saída de Ur a Belém</h2>
+  <p><b>Para que serve:</b> estudar a história do povo de Deus como a Escritura a conta, de Abraão até o nascimento de Cristo. A Bíblia é a medida: cada linha traz o seu versículo.</p>
+  <p><b>Antes de cada estudo:</b> leia o trecho indicado na sua Bíblia (Almeida Revista e Corrigida).</p>
+  <p><b>1. Observar:</b> o texto cena por cena, com registros de história e de teologia e exercícios sobre o que o texto diz.</p>
+  <p><b>2. Interpretar:</b> perguntas com comentário e comparação de passagens. Escreva a sua resposta antes de ver o comentário.</p>
+  <p><b>3. Cristo nesta passagem:</b> como o texto aponta para Cristo e como o Novo Testamento o lê.</p>
+  <p><b>4. Aplicar e guardar:</b> perguntas para você ou o seu grupo, com respostas salvas no seu caderno (dá para exportar), o versículo para guardar e a linha do tempo.</p>
+  <p class="hint">Para estudo pessoal, em dupla, em família ou em grupo. Funciona sem internet depois da primeira visita e pode ser instalado na tela do celular.</p>
   <div class="row"><button class="btn" data-close>Entendi</button></div>`);
 }
 $('#bMenu').onclick = e => { e.stopPropagation(); openOptions(true); };
