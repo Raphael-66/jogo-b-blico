@@ -12,7 +12,7 @@ Estudo bíblico interativo, para celular e navegador, da história do povo de De
 No fim, um formulário curto de avaliação chega por e-mail ao autor.
 
 ## Estudos prontos (versão 0.10.0)
-22 estudos de Gênesis 11 a 50. Os estudos 1 a 3 têm os quatro passos completos; nos demais, o passo 2 (interpretar) está em produção.
+22 estudos de Gênesis 11 a 50, todos com os quatro passos completos. As próximas eras (Êxodo a Deuteronômio em diante) estão em produção.
 
 ## Em produção
 Era por era, na ordem da Escritura: o resto de Gênesis, Êxodo a Deuteronômio, Josué a Rute, o reino, os profetas e o exílio, até Belém (cerca de 54 capítulos). O mapa completo aparece no menu do jogo.

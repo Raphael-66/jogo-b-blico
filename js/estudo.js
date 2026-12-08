@@ -72,7 +72,7 @@ function htmlEstudo(c){
   h += `<div class="row"><button class="btn ghost" id="eExport">Exportar meu caderno</button></div>`;
   if(c.versiculo) h += `<div class="vers"><div class="kick">Versículo para guardar</div><p class="serif vbig">${esc(c.versiculo.v)}</p><span class="refv">${esc(c.versiculo.ref)} (ARC)</span></div>`;
   if(c.events && c.events.length > 2) h += ordemCard({prompt: 'Linha do tempo: toque nos fatos na ordem em que aconteceram.', items: c.events.map(x => x[0]), refs: c.events.map(x => x[1]), ref: livroCap(c.ref), done: 'Essa é a ordem do texto.'}, 'tl');
-  if(c.read) h += `<p class="read">${esc(c.read)}</p>`;
+  if(c.read) h += `<p class="read"><b>Para estudar em grupo:</b> ${esc(c.read.replace(/^Leiam em família/, 'Leiam'))}</p>`;
   h += `<div class="row"><button class="btn" id="eFim">Concluir o estudo</button></div><div id="eFimBox"></div></section>`;
   return h;
 }

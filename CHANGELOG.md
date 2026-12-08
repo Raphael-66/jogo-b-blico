@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.11.0 — 08/12/2026 (Gênesis completo)
+- Os 22 estudos de Gênesis agora têm os quatro passos: leitura indicada, interpretar (3 perguntas com comentário), comparação de passagens, Cristo nesta passagem e aplicação.
+- 268 referências bíblicas conferidas automaticamente (livro e capítulo existentes).
+- Pergunta de grupo no fim de cada estudo, marcada "Para estudar em grupo".
+- O teste do estudo agora exige os quatro passos em todos os estudos.
+
 ## 0.10.2 — 08/12/2026 (avaliação do Jeff)
 - Linha do tempo: os fatos aparecem sem versículo enquanto a pessoa ordena (o versículo entregava a ordem); a referência surge ao lado de cada fato depois de colocado. O cartão mostra só livro e capítulo.
 - Figuras: cada estudo abre com uma ilustração grande da cena, e as ilustrações das cenas ficaram maiores.
