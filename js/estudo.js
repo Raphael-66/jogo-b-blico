@@ -26,7 +26,7 @@ function abrirEstudo(id){
 function htmlEstudo(c){
   const e = c.estudo || {}, lido = (S.lido || {})[c.id];
   const min = Math.max(8, Math.round(palavrasCap(c) / 160 + 6));
-  let h = `<header class="ehead"><div class="kick">${esc(c.eraName)} · Estudo ${c.num}</div><h2 class="serif">${esc(c.title)}</h2>
+  let h = `<header class="ehead"><div class="kick">${(L => L ? `${esc(L.nome)} · ${esc(L.secao)}` : esc(c.eraName))(livroDe(c.ref))} · Estudo ${c.num}</div><h2 class="serif">${esc(c.title)}</h2>
     <p class="eref">${esc(c.ref)} · cerca de ${min} minutos</p>
     <div class="passo0"><b>Antes de tudo, leia na sua Bíblia:</b> <span class="serif">${esc(e.leitura || c.ref)}</span> (ARC).
     <label class="lido"><input type="checkbox" id="eLido"${lido ? ' checked' : ''}> Já li o texto</label></div>

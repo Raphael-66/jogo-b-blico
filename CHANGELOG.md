@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## 0.10.1 — 08/12/2026
+- Menu separado pelas seções da Bíblia (Pentateuco, Livros históricos, Profetas, Evangelhos), com as eras na ordem da história dentro de cada seção.
+- Nova vista "Por livro": Gênesis, Êxodo, Isaías… na ordem do cânon, com quantos estudos de cada livro já foram feitos.
+- Cada estudo mostra o livro e a seção (ex.: Gênesis · Pentateuco).
+
 ## 0.10.0 — 07/12/2026 (de jogo a estudo bíblico interativo)
 - Nova proposta, depois da primeira avaliação real: estudo bíblico interativo para adolescentes e adultos, em vez de jogo de tocar para avançar.
 - Cada capítulo vira um estudo em quatro passos: observar (texto cena por cena, gravuras estáticas, registros, exercícios), interpretar (perguntas com comentário, comparação de passagens), Cristo nesta passagem, aplicar e guardar (caderno com exportação, versículo, linha do tempo).

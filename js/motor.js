@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.10.0';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.10.1';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -63,21 +63,45 @@ function openMenu(){
   const cont = $('#eras'); let h = '';
   const total = CAPS.length + ERAS.reduce((n, e) => n + (e.planned || []).length, 0), feitos = CAPS.filter(c => S.done[c.id]).length;
   const prox = CAPS.find(c => !S.done[c.id]);
-  h += `<div class="prog"><div class="prog-t"><b>${feitos} de ${CAPS.length}</b> capítulos concluídos · ${CAPS.length} de ${total} já disponíveis</div><div class="bar"><i style="width:${(feitos / total * 100).toFixed(1)}%"></i><i class="disp" style="width:${((CAPS.length - feitos) / total * 100).toFixed(1)}%"></i></div></div>`;
-  for(const era of ERAS){
-    const caps = CAPS.filter(c => c.era === era.id);
-    h += `<section class="era"><div class="era-h"><h3 class="serif">${esc(era.t)}</h3><span class="refv">${esc(era.ref)}</span></div>${era.intro ? `<p class="era-p">${esc(era.intro)}</p>` : ''}`;
-    const lista = [...caps.map(c => ({n:c.num, c})), ...(era.planned||[]).map(p => ({n:p[2] || 999, p}))].sort((x, y) => x.n - y.n);
-    lista.forEach(({c, p}) => {
-      if(c){ const done = !!S.done[c.id];
-        h += `<button class="capcard${done?' done':''}${c === prox ? ' prox' : ''}" data-cap="${c.id}"><span class="num">${done?'✓':c.num}</span><span><b>${esc(c.title)}</b><small>${esc(c.ref)}${c === prox ? ' · próximo' : ''}</small></span></button>`; }
-      else h += `<div class="capcard soon"><span class="num">${p[2] || '·'}</span><span><b>${esc(p[0])}</b><small>${esc(p[1])} · em produção</small></span></div>`;
-    });
-    h += `</section>`;
+  h += `<div class="prog"><div class="prog-t"><b>${feitos} de ${CAPS.length}</b> estudos concluídos · ${CAPS.length} de ${total} já disponíveis</div><div class="bar"><i style="width:${(feitos / total * 100).toFixed(1)}%"></i><i class="disp" style="width:${((CAPS.length - feitos) / total * 100).toFixed(1)}%"></i></div></div>`;
+  const vista = S.opts.vista === 'livros' ? 'livros' : 'historia';
+  h += `<div class="vistas" role="tablist"><button class="chip${vista === 'historia' ? ' sel' : ''}" data-vista="historia" role="tab" aria-selected="${vista === 'historia'}">Ordem da história</button><button class="chip${vista === 'livros' ? ' sel' : ''}" data-vista="livros" role="tab" aria-selected="${vista === 'livros'}">Por livro</button></div>`;
+  const cartao = ({c, p}) => {
+    if(c){ const done = !!S.done[c.id], L = livroDe(c.ref);
+      return `<button class="capcard${done?' done':''}${c === prox ? ' prox' : ''}" data-cap="${c.id}"><span class="num">${done?'✓':c.num}</span><span><b>${esc(c.title)}</b><small>${esc(c.ref)}${c === prox ? ' · próximo' : ''}</small></span></button>`; }
+    const L = livroDe(p[1]), prof = vista === 'historia' && L && L.secao === 'Profetas';
+    return `<div class="capcard soon"><span class="num">${vista === 'historia' ? (p[2] || '·') : '·'}</span><span><b>${esc(p[0])}</b><small>${prof ? '<i class="tagp">Profetas</i> ' : ''}${esc(p[1])} · em produção</small></span></div>`;
+  };
+  if(vista === 'historia'){
+    let secAtual = null;
+    for(const era of ERAS){
+      if(era.secao !== secAtual){ if(secAtual) h += `</div>`; secAtual = era.secao; h += `<div class="secao"><h2 class="secao-h serif">${esc(era.secao)}</h2>`; }
+      const caps = CAPS.filter(c => c.era === era.id);
+      h += `<section class="era"><div class="era-h"><h3 class="serif">${esc(era.t)}</h3><span class="refv">${esc(era.ref)}</span></div>${era.intro ? `<p class="era-p">${esc(era.intro)}</p>` : ''}`;
+      const lista = [...caps.map(c => ({n:c.num, c})), ...(era.planned||[]).map(p => ({n:p[2] || 999, p}))].sort((x, y) => x.n - y.n);
+      lista.forEach(it => { h += cartao(it); });
+      h += `</section>`;
+    }
+    if(secAtual) h += `</div>`;
+  } else {
+    const itens = [...CAPS.map(c => ({c, L: livroDe(c.ref), n: c.num})), ...ERAS.flatMap(e => (e.planned || []).map(p => ({p, L: livroDe(p[1]), n: 100 + (p[2] || 0)})))].filter(x => x.L);
+    for(const sec of SECOES){
+      const doSec = itens.filter(x => x.L.secao === sec); if(!doSec.length) continue;
+      h += `<div class="secao"><h2 class="secao-h serif">${esc(sec)}</h2>`;
+      const livros = [...new Set(doSec.map(x => x.L.ordem))].sort((a, b) => a - b);
+      for(const o of livros){
+        const doLivro = doSec.filter(x => x.L.ordem === o).sort((x, y) => x.n - y.n), feitosL = doLivro.filter(x => x.c && S.done[x.c.id]).length, prontos = doLivro.filter(x => x.c).length;
+        h += `<section class="era"><div class="era-h"><h3 class="serif">${esc(LIVROS[o][1])}</h3><span class="refv">${prontos ? `${feitosL} de ${prontos} feitos` : 'em produção'}</span></div>`;
+        doLivro.forEach(it => { h += cartao(it); });
+        h += `</section>`;
+      }
+      h += `</div>`;
+    }
   }
   cont.innerHTML = h; treinoBtn();
   setTimeout(() => { const p = cont.querySelector('.prox'); if(p && feitos) p.scrollIntoView({block:'center'}); }, 30);
   cont.querySelectorAll('[data-cap]').forEach(b => b.onclick = () => { initAudio(); goCap(b.dataset.cap, 0); });
+  cont.querySelectorAll('[data-vista]').forEach(b => b.onclick = () => { S.opts.vista = b.dataset.vista; save(); openMenu(); $('#menu').scrollTop = 0; });
 }
 
 function goCap(id, sceneIdx=0){
