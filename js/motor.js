@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.9.2';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.9.3';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -497,7 +497,7 @@ function openOptions(inGame){
   $('#mcard').querySelectorAll('.toggle').forEach(t => t.onclick = () => { const k = t.dataset.t; S.opts[k] = !S.opts[k]; t.setAttribute('aria-pressed', S.opts[k]); if(k==='tts' && !S.opts.tts) try{speechSynthesis.cancel()}catch(e){} applyOpts(); saveOpts(); });
   $('#mcard').querySelectorAll('.segb').forEach(b => b.onclick = () => { S.opts.modo = b.dataset.m; $('#mcard').querySelectorAll('.segb').forEach(x => x.setAttribute('aria-pressed', x === b)); saveOpts(); refreshTitle(); if(CAP && mode !== 'idle') { updChip(); render(); } });
   const oc = $('#oCaps'); if(oc) oc.onclick = () => { closeModal(); openMenu(); };
-  const oa = $('#oAval'); if(oa) oa.onclick = () => { const p = S.aval.filter(a => !a.enviada); enviarAvaliacoes(p.length ? p : S.aval.slice(-5)); };
+  const oa = $('#oAval'); if(oa) oa.onclick = async () => { const p = S.aval.filter(a => !a.enviada), l = p.length ? p : S.aval.slice(-5); oa.disabled = true; oa.textContent = 'Enviando…'; const n = await enviarAvaliacoes(l); oa.textContent = n ? `Enviada(s): ${n}` : 'Sem conexão'; };
 }
 function applyOpts(){
   document.documentElement.style.setProperty('--txt', S.opts.txt + 'px');

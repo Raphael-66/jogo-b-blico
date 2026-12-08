@@ -1,25 +1,42 @@
-"""Testa o formulário de avaliação do fim do capítulo: respostas, texto enviado, memória entre sessões e "Agora não".
+"""Testa o formulário de avaliação do fim do capítulo: respostas, envio por e-mail (FormSubmit, simulado),
+avaliação guardada sem internet e enviada depois, memória entre sessões e "Agora não".
 Uso: python3 -I tests/avaliacao.py <pasta-do-jogo>"""
-import pathlib, sys
+import pathlib, sys, json
 from playwright.sync_api import sync_playwright
-u=(pathlib.Path(sys.argv[1]).resolve()/'index.html').as_uri()
+u = (pathlib.Path(sys.argv[1]).resolve() / 'index.html').as_uri()
+FALSO = """window.__envios = []; window.__rede = %s;
+window.fetch = async (url, o) => { if(!window.__rede) throw new TypeError('sem rede');
+  window.__envios.push({url, body: JSON.parse(o.body)});
+  return {ok: true, status: 200, json: async () => ({success: 'true', message: 'The form was submitted successfully.'})}; }; 0;"""
 with sync_playwright() as p:
-    b=p.chromium.launch(); pg=b.new_page(viewport={'width':360,'height':640},device_scale_factor=2); errs=[]
+    b = p.chromium.launch(); pg = b.new_page(viewport={'width': 360, 'height': 640}); errs = []
     pg.on('pageerror', lambda e: errs.append(str(e)))
-    pg.goto(u); pg.evaluate("localStorage.clear(); window.__aberto=null; window.open = (x) => { window.__aberto = x; return {}; }")
+    pg.goto(u); pg.evaluate("localStorage.clear()"); pg.evaluate(FALSO % 'true')
     pg.evaluate("__T.goCap('jose-37',0); endChapter()"); pg.wait_for_timeout(300)
     assert pg.is_disabled('#avEnviar')
-    for k,v in [('div','4'),('claro','mais ou menos'),('volta','sim'),('quem','adulto e criança'),('idade','7 a 9')]:
+    for k, v in [('div', '4'), ('claro', 'mais ou menos'), ('volta', 'sim'), ('quem', 'adulto e criança'), ('idade', '7 a 9')]:
         pg.click(f'#avalia .chips[data-k="{k}"] [data-v="{v}"]')
-    pg.fill('#av-historia','Os irmãos venderam José'); pg.fill('#av-chato','O mapa foi difícil')
-
-    assert not pg.is_disabled('#avEnviar'); pg.click('#avEnviar'); pg.wait_for_timeout(200)
-    url = pg.evaluate("window.__aberto"); import urllib.parse as up; txt = up.unquote(url.split('text=')[1])
-    print(txt)
-    a = pg.evaluate("__T.S.aval"); assert len(a)==1 and a[0]['enviada'] and a[0]['div']=='4', a
+    pg.fill('#av-historia', 'Os irmãos venderam José'); pg.fill('#av-chato', 'O mapa foi difícil')
+    pg.click('#avEnviar'); pg.wait_for_timeout(300)
+    env = pg.evaluate("window.__envios")
+    assert len(env) == 1 and env[0]['url'] == 'https://formsubmit.co/ajax/jraphael2505@gmail.com', env
+    corpo = env[0]['body']; print(corpo['_subject']); print(corpo['avaliacao'])
+    assert 'Os irmãos venderam José' in corpo['avaliacao'] and corpo['diversao'] == '4/5'
+    assert 'enviada' in pg.inner_text('#avalia')
+    assert pg.evaluate("__T.S.aval[0].enviada") is True
+    # sem internet: fica guardada e sai depois sozinha
+    pg.evaluate("window.__rede = false; __T.goCap('ur',0); endChapter()"); pg.wait_for_timeout(200)
+    assert pg.evaluate("document.querySelector('#avalia [data-k=idade] .sel').dataset.v") == '7 a 9'
+    for k, v in [('div', '5'), ('claro', 'sim'), ('volta', 'talvez')]:
+        pg.click(f'#avalia .chips[data-k="{k}"] [data-v="{v}"]')
+    pg.click('#avEnviar'); pg.wait_for_timeout(300)
+    assert 'guardada' in pg.inner_text('#avalia') and pg.evaluate("__T.S.aval[1].enviada") is not True
+    pg.evaluate("window.__rede = true"); n = pg.evaluate("enviarPendentes()")
+    assert n == 1 and pg.evaluate("__T.S.aval[1].enviada") is True and pg.evaluate("window.__envios.length") == 2
+    # memória entre sessões e "Agora não"
     pg.evaluate("location.reload()"); pg.wait_for_timeout(400)
-    assert pg.evaluate("__T.S.aval.length")==1
+    assert pg.evaluate("__T.S.aval.length") == 2
     pg.evaluate("__T.goCap('ur',0); endChapter()"); pg.wait_for_timeout(200)
-    assert pg.evaluate("document.querySelector('#avalia [data-k=idade] .sel').dataset.v")=='7 a 9'
-    pg.click('#avPular'); assert pg.inner_html('#avalia')==''
-    print('AVALIAÇÃO OK', errs); b.close()
+    pg.click('#avPular'); assert pg.inner_html('#avalia') == ''
+    assert not errs, errs
+    print('AVALIAÇÃO OK'); b.close()

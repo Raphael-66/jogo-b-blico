@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 0.9.3 — 07/12/2026
+- Avaliação chega sozinha por e-mail ao autor (FormSubmit), sem escolher contato. Sem internet, fica guardada e sai na próxima abertura do jogo conectado. WhatsApp fica como alternativa.
+- Data e hora da avaliação no horário local.
+
 ## 0.9.2 — 07/12/2026
 - Opções: as avaliações guardadas podem ser enviadas de novo (as 5 últimas), caso a primeira mensagem não tenha saído.
 
