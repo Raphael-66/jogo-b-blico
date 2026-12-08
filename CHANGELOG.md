@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.9.2 — 07/12/2026
+- Opções: as avaliações guardadas podem ser enviadas de novo (as 5 últimas), caso a primeira mensagem não tenha saído.
+
 ## 0.9.1 — 07/12/2026 (avaliação dos testadores)
 - Fim de cada capítulo: formulário curto (1 minuto) com diversão, clareza, se jogariam amanhã, quem jogou, idade da criança mais nova e três respostas abertas.
 - O envio junta as respostas e as medidas do capítulo (tempo, leitura atenta, desafios em que erraram) num texto único, pelo WhatsApp ou pelo compartilhar do celular. Sem nome, e-mail ou telefone; nada sai sem o toque em Enviar.
