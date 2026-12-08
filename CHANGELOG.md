@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 0.10.2 — 08/12/2026 (avaliação do Jeff)
+- Linha do tempo: os fatos aparecem sem versículo enquanto a pessoa ordena (o versículo entregava a ordem); a referência surge ao lado de cada fato depois de colocado. O cartão mostra só livro e capítulo.
+- Figuras: cada estudo abre com uma ilustração grande da cena, e as ilustrações das cenas ficaram maiores.
+
 ## 0.10.1 — 08/12/2026
 - Menu separado pelas seções da Bíblia (Pentateuco, Livros históricos, Profetas, Evangelhos), com as eras na ordem da história dentro de cada seção.
 - Nova vista "Por livro": Gênesis, Êxodo, Isaías… na ordem do cânon, com quantos estudos de cada livro já foram feitos.

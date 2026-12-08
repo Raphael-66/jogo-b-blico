@@ -1,6 +1,6 @@
 /* Guarda o jogo no aparelho para funcionar sem internet.
    Toda publicação sobe a versão V; assim o celular troca a cópia antiga. */
-const V = 'ur-belem-0.10.1';
+const V = 'ur-belem-0.10.2';
 const FILES = ['./', 'index.html', 'css/estilo.css', 'manifest.webmanifest', 'icone.svg', 'icone-192.png', 'icone-512.png',
   'js/arte.js', 'js/audio.js', 'js/motor.js', 'js/avaliacao.js', 'js/estudo.js', 'js/dados/estudo-abraao.js',
   'js/dados/eras.js', 'js/dados/abraao.js', 'js/dados/abraao2.js', 'js/dados/abraao3.js', 'js/dados/abraao4.js', 'js/dados/isaque.js', 'js/dados/jaco.js', 'js/dados/jose.js', 'js/dados/jose2.js', 'js/dados/revisao.js'];

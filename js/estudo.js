@@ -32,6 +32,9 @@ function htmlEstudo(c){
     <label class="lido"><input type="checkbox" id="eLido"${lido ? ' checked' : ''}> Já li o texto</label></div>
     <nav class="passos"><a href="#p-obs">1 Observar</a><a href="#p-int">2 Interpretar</a><a href="#p-cri">3 Cristo</a><a href="#p-apl">4 Aplicar</a></nav></header>`;
 
+  { const sc = c.scenes.find(x => ARTE.BG[x.bg]) || c.scenes[0]; let f = {...(sc.flags || {})}; const b0 = sc.beats.find(b => b.set); if(b0) Object.assign(f, b0.set);
+    let svg = ''; try { svg = ARTE.BG[sc.bg](f); } catch(err){}
+    if(svg) h = h.replace('<header class="ehead">', `<div class="hero"><svg viewBox="0 120 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${ARTE.DEFS}${svg}</svg></div><header class="ehead">`); }
   h += `<section class="passo" id="p-obs"><h3 class="ph"><span>1</span> Observar: o que o texto diz</h3>`;
   c.scenes.forEach((sc, si) => {
     const falas = sc.beats.filter(b => b.nar || b.t);
@@ -68,7 +71,7 @@ function htmlEstudo(c){
   qs.forEach((q, i) => { h += `<div class="ap"><label for="cad${i}">${esc(q)}</label><textarea id="cad${i}" data-i="${i}" rows="3" maxlength="1500" placeholder="Escreva aqui. Fica salvo no seu caderno.">${esc(cad[i] || '')}</textarea></div>`; });
   h += `<div class="row"><button class="btn ghost" id="eExport">Exportar meu caderno</button></div>`;
   if(c.versiculo) h += `<div class="vers"><div class="kick">Versículo para guardar</div><p class="serif vbig">${esc(c.versiculo.v)}</p><span class="refv">${esc(c.versiculo.ref)} (ARC)</span></div>`;
-  if(c.events && c.events.length > 2) h += ordemCard({prompt: 'Linha do tempo: toque nos fatos na ordem em que aconteceram.', items: c.events.map(x => `${x[0]} (${x[1]})`), ref: c.ref, done: 'Essa é a ordem do texto.'}, 'tl');
+  if(c.events && c.events.length > 2) h += ordemCard({prompt: 'Linha do tempo: toque nos fatos na ordem em que aconteceram.', items: c.events.map(x => x[0]), refs: c.events.map(x => x[1]), ref: livroCap(c.ref), done: 'Essa é a ordem do texto.'}, 'tl');
   if(c.read) h += `<p class="read">${esc(c.read)}</p>`;
   h += `<div class="row"><button class="btn" id="eFim">Concluir o estudo</button></div><div id="eFimBox"></div></section>`;
   return h;
@@ -101,6 +104,9 @@ function mapaRecortado(key, o){
   return ARTE.mapSVG(key, o).replace('class="full" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"', `class="mapa-est" viewBox="${x0.toFixed(0)} ${y0.toFixed(0)} ${(x1 - x0).toFixed(0)} ${(y1 - y0).toFixed(0)}" preserveAspectRatio="xMidYMid meet"`);
 }
 
+/* só o livro e o capítulo (Gn 11:27-32 → Gn 11), para não entregar a ordem pelos versículos */
+function livroCap(ref){ const m = String(ref).match(/^(\d?\s?[A-Za-zÀ-ú]+)\s*(\d+)/); return m ? `${m[1]} ${m[2]}` : ref; }
+
 /* ---------- cartões ---------- */
 function embaralha(arr, seed){ const R = ARTE.rng(seed); return arr.map((t, i) => ({t, i, k: R()})).sort((x, y) => x.k - y.k); }
 function mcCard(q, ops, certo, com, tip, ref, id){
@@ -125,7 +131,7 @@ function ordemCard(b, id){
   const os = embaralha(b.items, b.items.join('').length);
   if(os.every((o, j) => o.i === j)) os.push(os.shift());
   return `<div class="ex ordem" data-ex="${esc(id)}" data-n="${b.items.length}"><p class="exq">${esc(b.prompt || 'Toque nos fatos na ordem em que aconteceram.')} <span class="refv">${esc(b.ref || '')}</span></p>
-    <ol class="feito"></ol><div class="exops">${os.map(o => `<button class="exop" data-i="${o.i}">${esc(o.t)}</button>`).join('')}</div>
+    <ol class="feito"></ol><div class="exops">${os.map(o => `<button class="exop" data-i="${o.i}"${b.refs ? ` data-r="${esc(b.refs[o.i])}"` : ''}>${esc(o.t)}</button>`).join('')}</div>
     <div class="excom" hidden>${esc(b.done || 'Essa é a ordem do texto.')}</div></div>`;
 }
 
@@ -147,7 +153,7 @@ function ligaEstudo(c){
   body.querySelectorAll('.ex.ordem').forEach(ex => {
     let pos = 0, erros = 0; const n = +ex.dataset.n;
     ex.querySelectorAll('.exop').forEach(bt => bt.onclick = () => {
-      if(+bt.dataset.i === pos){ pos++; sfx('passo', null, pos); bt.remove(); const li = document.createElement('li'); li.textContent = bt.textContent; ex.querySelector('.feito').appendChild(li);
+      if(+bt.dataset.i === pos){ pos++; sfx('passo', null, pos); bt.remove(); const li = document.createElement('li'); li.textContent = bt.textContent; if(bt.dataset.r){ const r = document.createElement('span'); r.className = 'refv'; r.textContent = ' ' + bt.dataset.r; li.appendChild(r); } ex.querySelector('.feito').appendChild(li);
         if(pos === n){ ex.classList.add('feito'); ex.querySelector('.excom').hidden = false; conta(erros === 0); trilha.desafios.push({g: 'ordem', ref: ex.dataset.ex, d: 1, e: erros}); } }
       else { erros++; sfx('wrong'); bt.classList.add('shake'); setTimeout(() => bt.classList.remove('shake'), 400); }
     });
