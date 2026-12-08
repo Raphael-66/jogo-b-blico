@@ -26,7 +26,11 @@ with sync_playwright() as p:
         assert e and len(e['interpretar']) >= 3 and e.get('comparar') and e.get('cristo') and e.get('aplicar') and e.get('leitura'), cid + ': estudo incompleto'
         assert all(q.get('com') and (('ops' not in q) or len(q['ops']) >= 3) for q in e['interpretar']), cid + ': pergunta sem comentário'
         assert pg.evaluate("document.querySelectorAll('#p-int .ex').length") >= 4, cid
-    print('22 estudos abrem, todos com os quatro passos:', len(caps))
+    nfig = 0
+    for cid in caps:
+        pg.evaluate(f"__E.abrirEstudo('{cid}')"); nfig += pg.evaluate("document.querySelectorAll('details.reg .figg svg').length")
+    assert nfig >= 40, nfig
+    print('22 estudos abrem, todos com os quatro passos; desenhos nos registros:', nfig)
     # estudo completo do capítulo 2
     pg.evaluate("__E.abrirEstudo('chamado')"); pg.wait_for_timeout(50)
     exs = pg.evaluate("[...document.querySelectorAll('#estBody .ex:not(.ordem):not(.aberta):not(.comparar)')].map(e => e.dataset.ex)")

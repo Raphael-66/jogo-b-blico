@@ -50,7 +50,8 @@ function htmlEstudo(c){
     });
     const ks = [...new Set([...(sc.hot || []).map(x => x.n), ...sc.beats.filter(b => b.note).map(b => b.note)])].filter(k => c.notes[k]);
     ks.forEach(k => { const m = c.notes[k], teo = m.tipo === 'teo';
-      h += `<details class="reg${teo ? ' teo' : ''}" data-note="${esc(k)}"><summary><span class="rk">${teo ? 'Teologia' : (m.estudo ? 'Pergunta de estudo' : 'História')}</span> ${esc(m.t)}</summary>${m.p.map(x => `<p>${esc(x)}</p>`).join('')}<div class="src">${esc(m.src)}</div></details>`; });
+      const fig = (typeof FIG !== 'undefined' && !teo) ? FIG.de(k) : '';
+      h += `<details class="reg${teo ? ' teo' : ''}${fig ? ' comfig' : ''}" data-note="${esc(k)}"><summary>${fig ? `<span class="mini" aria-hidden="true">${fig}</span>` : ''}<span class="rt"><span class="rk">${teo ? 'Teologia' : (m.estudo ? 'Pergunta de estudo' : 'História')}</span> ${esc(m.t)}</span></summary>${fig ? `<div class="figg">${fig}</div>` : ''}${m.p.map(x => `<p>${esc(x)}</p>`).join('')}<div class="src">${esc(m.src)}</div></details>`; });
     h += `</article>`;
   });
   h += `</section>`;

@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.12.0 — 08/12/2026
+- Desenhos de objetos e lugares do texto nos registros de história: zigurate de Ur, ídolos, tenda, altar, rebanho, poço, cova, túnica, prata, caravana, copo, anel, carro, trigo, coluna, sal, Macpela, os ossos de José, pão e vinho, betume, carneiro, monte Moriá, vau do Jaboque, o Nilo. Miniatura no título do registro e o desenho grande ao abrir.
+
 ## 0.11.0 — 08/12/2026 (Gênesis completo)
 - Os 22 estudos de Gênesis agora têm os quatro passos: leitura indicada, interpretar (3 perguntas com comentário), comparação de passagens, Cristo nesta passagem e aplicação.
 - 268 referências bíblicas conferidas automaticamente (livro e capítulo existentes).
