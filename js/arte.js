@@ -390,6 +390,14 @@ Object.assign(BG, {
     if(f.feixes) s += [[90,446],[140,452],[330,448]].map(([x,y]) => `<g transform="translate(${x} ${y})"><path d="M-8 0l8 -28l8 28z" fill="#c9a24a"/><path d="M-8 -12h16" stroke="#8a6a2a" stroke-width="2"/></g>`).join('');
     if(f.porta) s += `<g transform="translate(200 380)"><rect x="-110" y="-110" width="220" height="110" fill="#b38a5a"/><path d="M-30 0V-70Q0 -96 30 -70V0Z" fill="#3a2a1c"/></g>`;
     return s + gente(f); },
+  /* os altos de Baal: Balaão vê o arraial de Israel lá embaixo, com sete altares (Nm 22:41 – 23:1); a estrela de Jacó (Nm 24:17) */
+  mispe(f){ let s = sky(f.noite ? '#141a30' : '#F2DCAE', f.noite ? '#28304e' : '#E6C08A', f.noite ? '#3a3a4a' : '#D29C64');
+    if(f.estrela) s += `<g transform="translate(300 90)"><path d="M0 -26L6 -6 26 0 6 6 0 26 -6 6 -26 0 -6 -6Z" fill="#FFE9A8"/><circle r="40" fill="#FFE9A8" opacity=".15"/></g>` + Array.from({length: 30}, (_, i) => `<circle cx="${(i * 53) % 400}" cy="${(i * 37) % 200}" r="1" fill="#fff" opacity=".5"/>`).join('');
+    s += `<path d="M0 340Q200 320 400 340V420H0Z" fill="${f.noite ? '#2a2a24' : '#b9a26a'}"/>` + [[60,352],[110,348],[160,354],[210,350],[260,352],[310,348],[350,354]].map(([x,y]) => tent(x,y,.28)).join('');
+    s += `<path d="M-20 700V430Q120 380 260 410T420 400V700Z" fill="${f.noite ? '#3a3226' : '#a98660'}"/>`;
+    if(f.altares) s += [40,80,120,300,340].map(x => `<g transform="translate(${x} 440)"><rect x="-12" y="-14" width="24" height="14" fill="#9c8a70"/>${f.noite ? '' : '<path d="M-4 -14q2 -10 4 -3q2 -8 4 3" fill="#E0812A" class="chama"/>'}</g>`).join('');
+    if(f.jumenta) s += `<g transform="translate(300 470)"><ellipse cx="0" cy="-20" rx="24" ry="12" fill="#8a7a6a"/><path d="M20 -24l12 -16l6 2l-6 16z" fill="#8a7a6a"/><path d="M30 -42l-2 -10M36 -40l2 -10" stroke="#8a7a6a" stroke-width="3"/><rect x="-16" y="-10" width="4" height="14" fill="#8a7a6a"/><rect x="12" y="-10" width="4" height="14" fill="#8a7a6a"/></g>`;
+    return s + gente(f); },
   /* o vale de Escol: os espias voltam com o cacho de uvas numa vara (Nm 13:23) */
   escol(f){ let s = sky('#EFE2BC','#DCCB92','#C8B57A') + `<path d="M0 330Q100 280 200 320T400 300V400H0Z" fill="#8fa35a"/><rect y="390" width="400" height="310" fill="#a9b36a"/>`;
     for(let i=0;i<7;i++){ const x = 20 + i*58; s += `<path d="M${x} 400V372" stroke="#6b4a22" stroke-width="3"/><circle cx="${x}" cy="366" r="12" fill="#6f8a3e"/><circle cx="${x+6}" cy="376" r="4" fill="#6a2c5a"/>`; }

@@ -3,6 +3,15 @@
    Texto original: stempublishing.com/authors/mackintosh/Pent/ e gutenberg.org/ebooks/40596.
    Conferir as traduções em docs/mackintosh.md antes de publicar na loja. */
 window.MACKINTOSH = {
+  ofertas:{t:'O Senhor começa pelo holocausto e termina com a oferta pela culpa. Quer dizer: ele termina onde nós começamos.', cap:'Levítico 1', en:'The Lord begins with the burnt offering, and ends with the trespass offering. That is to say, He leaves off where we begin.', url:'LEVITIC1.html'},
+  santos:{t:'É, de todos os modos, digno de Deus que o seu povo seja santo.', cap:'Levítico 11', en:'It is, in every way, worthy of God that His people should be holy.', url:'LEVITIC2.html'},
+  festas:{t:'O cordeiro pascal era figura da morte de Cristo.', cap:'Levítico 23', en:'The paschal lamb typified the death of Christ.', url:'LEVITIC3.html'},
+  acampamento:{t:'Cristo é o estandarte para tudo.', cap:'Números 1–2', en:'Christ is the standard for everything.', url:'NUM01.html'},
+  core:{t:'Arão sabia mais. Ele foi chamado por Deus, e isso lhe bastava.', cap:'Números 17', en:'Aaron knew better. He was called of God, and that was quite enough for him.', url:'NUM03.html'},
+  meriba:{t:'Deus se deleita em ser usado. Ele nunca se cansa de servir às necessidades do seu povo.', cap:'Números 20', en:'God delights to be used. He never grows weary of ministering to the need of His people.', url:'NUM03.html'},
+  balaao:{t:'Satanás conhecia o seu homem, e o preço pelo qual ele podia ser comprado.', cap:'Números 22', en:'Satan knew his man, and the price at which he could be purchased.', url:'NUM03.html'},
+  'deut-caminho':{t:'Ele não só os alimentou, mas os vestiu e cuidou deles de todos os modos. Assim, por quarenta anos, velou por eles com toda a ternura de um coração de pai.', cap:'Deuteronômio 8', en:'He not only fed them, but clothed them and cared for them in every way. Thus, for forty years, did He watch over them, with all the exquisite tenderness of a father\'s heart.', url:'DEUT04.html'},
+  'deut-rocha':{t:'Bendito seja o seu nome: ele nunca falha a um coração que confia.', cap:'Deuteronômio 1', en:'Blessed be His Name, He never fails a trusting heart.', url:'DEUT01.html'},
   criacao:{t:'Deus estava sozinho na criação.', cap:'Gênesis 1', en:'God was alone in creation.', url:'GENESIS1.html'},
   queda:{t:'A serpente foi a origem da ruína; e a semente da mulher seria a origem da redenção.', cap:'Gênesis 3', en:'The serpent was the source of the ruin; and the seed of the woman was to be the source of the redemption.', url:'GENESIS1.html'},
   'caim-abel':{t:'A diferença não estava neles, na natureza ou nas circunstâncias deles; estava inteiramente nos seus sacrifícios.', cap:'Gênesis 4', en:'The difference was not in themselves, in their nature, or their circumstances; it lay, entirely, in their sacrifices.', url:'GENESIS1.html'},

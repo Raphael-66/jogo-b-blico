@@ -215,3 +215,8 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 ### Revisão: a terra e os juízes
 - Rt 4:14 (As mulheres): “Bendito seja o Senhor, que não deixou hoje de te dar remidor.”
 - Versículo para guardar, Js 21:45: “Palavra alguma falhou de todas as boas palavras que o Senhor falara”
+
+## 0.22.0 — Levítico, Números, Deuteronômio (conferir com a ARC)
+- Lv 1:4; 2:11,13; 8:23-24; 9:24; 10:3; 19:2,18; 23:2; 25:10,23
+- Nm 2:2; 6:24-27; 9:23; 10:35; 16:3,5,48; 17:8; 19:2; 20:8,10,12; 22:28,38; 23:11,19,21; 24:17
+- Dt 1:2-3; 2:7; 4:7; 7:7-8; 8:2-5; 27:26; 28:2; 29:29; 32:4,11-12; 33:27

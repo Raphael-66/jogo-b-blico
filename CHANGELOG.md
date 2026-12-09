@@ -1,5 +1,17 @@
 # Histórico de versões
 
+## 0.22.0 — Levítico, Números e Deuteronômio em profundidade
+- Oito estudos novos na era "Do Egito ao Jordão", com base nas Notas sobre o Pentateuco de C. H. Mackintosh:
+  - As cinco ofertas (Lv 1–7): holocausto, manjares, pacífica, pelo pecado e pela culpa, com figura para tocar.
+  - Sede santos (Lv 8–11; 19): a consagração dos sacerdotes, o fogo estranho, a santidade no dia a dia.
+  - As festas do Senhor (Lv 23; 25): calendário das oito solenidades para tocar e o ano do jubileu.
+  - O acampamento e a bênção (Nm 1–10): as tribos ao redor do tabernáculo, a bênção de Arão, a nuvem que guiava.
+  - Corá e a vara que floresceu (Nm 16–17).
+  - A novilha vermelha e Meribá (Nm 19–20).
+  - Balaão e a estrela de Jacó (Nm 22–24), com a nova gravura do alto de Moabe à noite.
+  - Lembra-te de todo o caminho (Dt 1–8) e A Rocha: bênçãos e o cântico de Moisés (Dt 27–33).
+- Os estudos da era seguem a ordem do texto bíblico (Êxodo → Levítico → Números → Deuteronômio).
+
 ## 0.21.0 — A terra e os juízes; botão Estudos; correção de cópias misturadas
 - Nova era "A terra e os juízes", com 6 estudos: Raabe e Jericó (Js 1–6), Dá-me este monte (Js 13–24), o ciclo dos juízes e Gideão (Jz 2; 6–8), Sansão (Jz 13–16), Rute e Boaz (Rt 1–4) e a revisão da era.
 - Figura de Rute a Davi para tocar (Rute, Boaz, Obede, Jessé, Davi); gravuras novas: Jericó, o Jordão, a eira de Gideão (de dia e com as tochas), o templo de Dagom, os campos de Belém. Jericó, Belém, Siló, Gaza, Zorá e Moabe no mapa, com cartões.
