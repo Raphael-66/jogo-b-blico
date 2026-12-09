@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.33.0 — Êxodo capítulo por capítulo, lote 4
+- Cinco módulos: os primogênitos consagrados (13:1-16), a coluna de nuvem e de fogo (13:17-22), o Senhor pelejará por vós (14), o cântico de Moisés e de Miriã (15:1-21) e Mara, o Senhor que te sara (15:22-27). Gravura do deserto com a coluna e a arca dos ossos de José.
+
 ## 0.32.0 — Êxodo capítulo por capítulo, lote 3
 - Cinco módulos: a peste, as úlceras e a saraiva (9), gafanhotos e trevas (10), o anúncio da última praga (11), o sangue nos umbrais (12:1-28) e a saída do Egito (12:29-51). Gravura do Egito com saraiva, gafanhotos e trevas.
 

@@ -195,7 +195,7 @@ function vidaEstudo(body){
   const sc = $('#estudo'), prog = $('#eProg'), links = [...body.querySelectorAll('.passos a')], secs = links.map(a => $(a.getAttribute('href')));
   sc.onscroll = () => { const max = sc.scrollHeight - sc.clientHeight; if(prog) prog.style.width = (max > 0 ? Math.min(100, sc.scrollTop / max * 100) : 0) + '%';
     let at = -1; secs.forEach((s, i) => { if(s && s.getBoundingClientRect().top < 140) at = i; }); links.forEach((a, i) => a.classList.toggle('aqui', i === at)); };
-  sc.onscroll();
+  requestAnimationFrame(() => sc.onscroll());
   body.querySelectorAll('.grav').forEach(g => g.classList.toggle('compp', !!g.querySelector('.pp')));
   /* toque nos personagens da gravura: o nome aparece e ele "responde" */
   body.querySelectorAll('.grav, .hero').forEach(g => g.addEventListener('click', ev => { const p = ev.target.closest('.pp'); if(!p) return;

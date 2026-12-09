@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.32.0';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.33.0';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -64,6 +64,14 @@ function voltar(){
 addEventListener('popstate', () => { if(voltar()) try { history.pushState({dentro:true}, ''); } catch(e){} });
 addEventListener('keydown', e => { if(e.key === 'Escape'){ e.preventDefault(); if(voltar() === false && document.querySelector('#menu.on')) toTitle(); } });
 
+/* pontos da estrada do menu calculados em JS (a mesma curva de RD), sem medir o SVG: medir força o navegador a montar a página antes da hora */
+const pontoEstrada = (() => { const bz = (p0, p1, p2, p3, t) => { const u = 1 - t; return u*u*u*p0 + 3*u*u*t*p1 + 3*u*t*t*p2 + t*t*t*p3; };
+  const seg = [[6,30, 50,6, 90,44, 140,26], [140,26, 190,8, 230,8, 294,24]], pts = [];
+  for(const [x0,y0,x1,y1,x2,y2,x3,y3] of seg) for(let i = pts.length ? 1 : 0; i <= 60; i++){ const t = i / 60; pts.push({x: bz(x0,x1,x2,x3,t), y: bz(y0,y1,y2,y3,t)}); }
+  const acc = [0]; for(let i = 1; i < pts.length; i++) acc.push(acc[i-1] + Math.hypot(pts[i].x - pts[i-1].x, pts[i].y - pts[i-1].y));
+  const L = acc[acc.length - 1];
+  return f => { const d = Math.max(0, Math.min(1, f)) * L; let i = 1; while(i < acc.length - 1 && acc[i] < d) i++; const k = (d - acc[i-1]) / ((acc[i] - acc[i-1]) || 1);
+    return {x: pts[i-1].x + (pts[i].x - pts[i-1].x) * k, y: pts[i-1].y + (pts[i].y - pts[i-1].y) * k}; }; })();
 function openMenu(){
   stopType(); setCue('titulo'); show('menu');
   const cont = $('#eras'); let h = '';
@@ -117,7 +125,7 @@ function openMenu(){
   cont.innerHTML = h; treinoBtn();
   cont.querySelectorAll('details.emprod').forEach(d => d.addEventListener('toggle', () => { if(d.open && d.dataset.g){ d.insertAdjacentHTML('beforeend', gavetas[+d.dataset.g]); delete d.dataset.g; } }));
   { const e0 = cont.querySelector('.estrada .e0'), pin = cont.querySelector('.estrada .pin');
-    if(e0 && pin && e0.getTotalLength){ const L = e0.getTotalLength(), pt = e0.getPointAtLength(L * +pin.dataset.p); const pos = f => { const q = e0.getPointAtLength(L * f); pin.setAttribute('transform', `translate(${q.x.toFixed(1)} ${q.y.toFixed(1)})`); };
+    if(e0 && pin){ const pos = f => { const q = pontoEstrada(f); pin.setAttribute('transform', `translate(${q.x.toFixed(1)} ${q.y.toFixed(1)})`); };
       pos(+pin.dataset.p);
       /* o peregrino caminha de Ur até onde você está, junto com a tinta da estrada */
       if(!S.opts.calm && !matchMedia('(prefers-reduced-motion: reduce)').matches && +pin.dataset.p > 0){

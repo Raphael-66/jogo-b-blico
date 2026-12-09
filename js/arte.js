@@ -210,6 +210,9 @@ const BG = {
     if(f.agar !== false) s += person({x:150,y:432,kind:'woman',robe:'url(#laB)',id:'agar',nm:'Agar'});
     if(f.menino) s += person({x:196,y:436,s:.7,beard:false,robe:'url(#laD)',id:'ismael',nm:'Ismael'});
     if(f.bode) s += bode(300,452,1.1);
+    /* a coluna de nuvem de dia e de fogo de noite (Êx 13:21-22); a arca com os ossos de José (Êx 13:19) */
+    if(f.coluna) s += `<g opacity=".92"><path d="M60 400Q48 250 66 110" stroke="${f.noite ? '#f0a040' : '#ece6da'}" stroke-width="40" stroke-linecap="round" fill="none" opacity=".7"/><path d="M60 400Q52 250 66 110" stroke="${f.noite ? '#ffd27a' : '#fffaf0'}" stroke-width="16" stroke-linecap="round" fill="none" opacity=".8"/></g>`;
+    if(f.ossos) s += `<g transform="translate(300 448)"><rect x="-34" y="-20" width="68" height="22" rx="4" fill="#8a6a3a" stroke="#5a4222" stroke-width="2"/><path d="M-34 -20Q0 -34 34 -20" fill="#a07a48" stroke="#5a4222" stroke-width="2"/><rect x="-50" y="-4" width="100" height="5" rx="2" fill="#6b4a22"/></g>`;
     if(f.serpentes){ const r = rng(11); for(let i=0;i<9;i++) s += cobra(20+r()*360, 440+r()*40, .9+r()*.4); }
     if(f.haste) s += `<g transform="translate(316 452)"><rect x="-3" y="-150" width="6" height="150" fill="#6b4a22"/><path d="M-18 -138q10 -12 18 0t18 0q6 -8 10 -2" stroke="#B87333" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M-22 -128q8 -6 22 -10" stroke="#B87333" stroke-width="5" fill="none"/><circle cx="28" cy="-140" r="3.5" fill="#B87333"/></g>`;
     if(f.gente) s += gente(f);

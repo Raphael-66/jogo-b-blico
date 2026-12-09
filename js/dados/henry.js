@@ -3,6 +3,14 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'ex-16':{t:"Mostramos que amamos a Deus acima de tudo, como devemos, quando estamos dispostos a dar a ele o que mais amamos neste mundo.", cap:"Êxodo 13", en:"By this it will appear that we love God best (as we ought) if we are willing to part with that to him which we love best in this world."},
+  'ex-17':[{t:"O Senhor ia adiante deles na coluna: Cristo estava com a igreja no deserto.", cap:"Êxodo 13", en:"The Lord went before them in a pillar... Christ was with the church in the wilderness."},
+    {t:"Só Jesus Cristo, como se mostra na Bíblia, é o Caminho, a Verdade e a Vida.", cap:"Êxodo 13", en:"Jesus Christ alone, as shown in the Bible... is the Way, the Truth, and the Life."}],
+  'ex-18':[{t:"É sempre nosso dever, quando não conseguimos sair das dificuldades, ao menos sair de cima dos nossos medos.", cap:"Êxodo 14", en:"It is always our duty and interest, when we cannot get out of troubles, yet to get above our fears."},
+    {t:"Se Deus põe o seu povo em apertos, achará um caminho para tirá-lo.", cap:"Êxodo 14", en:"If God brings his people into straits, he will find a way to bring them out."}],
+  'ex-19':{t:"Houve maravilhas de poder e maravilhas de graça; em ambas, Deus deve ser humildemente adorado.", cap:"Êxodo 15", en:"There were wonders of power and wonders of grace; in both, God was to be humbly adored."},
+  'ex-20':[{t:"Embora Deus possa, por algum tempo, mandar o seu povo acampar junto às águas amargas de Mara, essa não será sempre a sua sorte. Não desanimemos nas tribulações.", cap:"Êxodo 15", en:"Though God may, for a time, order his people to encamp by the bitter waters of Marah, that shall not always be their lot. Let us not faint at tribulations."},
+    {t:"A amargura dos sofrimentos e da morte de Cristo muda a natureza dos nossos.", cap:"Êxodo 15", en:"The bitterness of Christ's sufferings and death alters the property of ours."}],
   'ex-11':{t:"Os que não melhoram com os juízos e as misericórdias normalmente ficam piores.", cap:"Êxodo 9", en:"Those that are not bettered by judgments and mercies, commonly become worse."},
   'ex-12':[{t:"Se três dias de trevas foram tão terríveis, como serão as trevas eternas?", cap:"Êxodo 10", en:"If three days' darkness was so dreadful, what will everlasting darkness be?"},
     {t:"Onde houver um verdadeiro israelita, mesmo neste mundo escuro, há luz.", cap:"Êxodo 10", en:"Wherever there is an Israelite indeed, though in this dark world, there is light."}],
