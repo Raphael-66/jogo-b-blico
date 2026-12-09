@@ -1,5 +1,15 @@
 # Histórico de versões
 
+## 0.14.0 — 08/12/2026 (mais vida no app inteiro)
+- Transições suaves entre as telas; no menu, os estudos chegam em cascata e o próximo estudo pulsa.
+- No estudo: barra de progresso da leitura no topo, e o passo atual (Observar, Interpretar, Cristo, Aplicar) acende enquanto você rola.
+- O texto, as cenas, os registros e as seções aparecem suavemente ao rolar; os números das seções dão um pequeno salto.
+- As gravuras ganham vida: aproximam-se devagar, as pessoas chegam à cena e, ao tocar numa pessoa, ela pula e mostra o nome.
+- No mapa, a rota se desenha; os registros abrem com animação e som de página; "Já li o texto" comemora.
+- Versículo para guardar: as palavras surgem uma a uma, e o botão "Treinar de memória" esconde palavras em três níveis; tocar numa palavra escondida a revela.
+- No fim do estudo, uma comemoração maior.
+- "Reduzir movimento" desliga tudo isso.
+
 ## 0.13.2 — 08/12/2026 (avaliação do Davi)
 - Botões de resposta com cara de botão: letra (A, B, C) num círculo, relevo, sombra e um leve levantar ao passar o dedo ou o mouse.
 - Animação: as opções sobem uma a uma quando o exercício aparece na tela; o botão afunda ao toque, com uma onda dourada no ponto tocado; o acerto pulsa em verde com ✓ e o erro treme em vermelho com ✕.

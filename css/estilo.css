@@ -232,7 +232,7 @@ details.estudo .sub h3{font-size:17px}
 .cena{margin:0 0 22px}
 .grav{height:150px;border-radius:14px;overflow:hidden;background:#cdb48a;margin-bottom:8px}
 .grav svg{width:100%;height:100%;display:block}
-.grav .pp,.grav *{animation:none!important}
+.grav .lagrima{animation:none}
 .cena h4{margin:6px 0 6px;font-size:20px;font-weight:400}
 .ln{margin:0 0 10px}
 .ln.fala{padding-left:12px;border-left:3px solid #c9a96a}
@@ -287,7 +287,7 @@ details.reg .src{font-size:13px;color:#6b5436;padding-bottom:10px}
 /* figuras maiores */
 .hero{height:210px;margin:-16px -16px 12px;overflow:hidden;background:#2a1e15}
 .hero svg{width:100%;height:100%;display:block}
-.hero *{animation:none!important}
+.hero .lagrima{animation:none}
 .grav{height:190px}
 
 /* desenhos dos registros */
@@ -328,3 +328,67 @@ details.reg[open] .mini{display:none}
 .calm .ex.feito .exop:not(.ok){opacity:.55}
 .calm .onda{display:none}
 @media (prefers-reduced-motion:reduce){.ex .exop,.ex.vis .exop{animation:none!important;opacity:1}}
+
+/* ===== vida em todo o app ===== */
+/* transições entre telas */
+.screen.chegou{animation:telaChega .38s ease-out}
+@keyframes telaChega{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+/* progresso da leitura */
+.ebar{flex-wrap:wrap}
+.eprog{position:absolute;left:0;right:0;bottom:0;height:3px;background:#ffffff14}
+.eprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#D99A2B,#F3C969);transition:width .15s linear}
+.ebar{position:sticky}
+.passos a{transition:transform .25s}
+.passos a.aqui{background:#D99A2B;color:#2a1e15;transform:translateY(-2px)}
+/* aparece ao rolar */
+.surge{opacity:0;transform:translateY(16px)}
+.surge.vis{opacity:1;transform:none;transition:opacity .5s ease-out,transform .5s ease-out}
+.ph.surge.vis span{animation:selo .5s ease-out}
+@keyframes selo{0%{transform:scale(.4)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
+/* gravuras vivas: devagar se aproximam, e as pessoas chegam */
+.grav,.hero{position:relative}
+.grav svg,.hero svg{transform-origin:50% 70%}
+.cena.vis .grav svg{animation:respiraCena 14s ease-in-out infinite alternate}
+.hero svg{animation:respiraCena 16s ease-in-out infinite alternate}
+@keyframes respiraCena{from{transform:scale(1)}to{transform:scale(1.06) translateX(-1.5%)}}
+.grav .pp,.hero .pp{cursor:pointer}
+#estudo .grav .pp,#estudo .hero .pp{animation:none}
+.cena.vis .grav .pp{animation:pessoaChega .6s ease-out backwards!important}
+.cena.vis .grav .pp:nth-of-type(2){animation-delay:.12s!important}
+.cena.vis .grav .pp:nth-of-type(3){animation-delay:.24s!important}
+@keyframes pessoaChega{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+.grav .pp.toque,.hero .pp.toque{animation:pula .5s ease-out!important}
+.grav .pp.toque .ptag,.hero .pp.toque .ptag{display:inline}
+@keyframes pula{0%{translate:0 0}35%{translate:0 -14px}60%{translate:0 0}80%{translate:0 -4px}100%{translate:0 0}}
+.grav .chama,.hero .chama{animation:chama 1.4s ease-in-out infinite!important}
+.grav::after{content:"toque nas pessoas";position:absolute;right:8px;bottom:6px;font:600 11px system-ui,sans-serif;color:#fff;background:#2a1e15aa;border-radius:8px;padding:2px 7px;opacity:0;transition:opacity .4s}
+.cena.vis .grav.compp::after{opacity:.9}
+/* mapa: a rota se desenha */
+.atlas.vis svg path[stroke-dasharray]{animation:rota 1.6s ease-out backwards}
+@keyframes rota{from{stroke-dashoffset:400}to{stroke-dashoffset:0}}
+/* registros abrem suavemente */
+details.reg summary::after{content:"›";margin-left:auto;font-size:22px;transition:transform .25s;color:#7a5a32}
+details.reg[open] summary::after{transform:rotate(90deg)}
+details.reg[open] > :not(summary){animation:abre .35s ease-out}
+@keyframes abre{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+details.reg summary:active{transform:scale(.98)}
+/* menu: cartões chegam em cascata e afundam ao toque */
+#menu.chegou .capcard{animation:sobe .4s ease-out backwards}
+#menu.chegou .era:nth-child(2) .capcard{animation-delay:.05s}#menu.chegou .era:nth-child(3) .capcard{animation-delay:.1s}
+.capcard{transition:background .2s,transform .12s}
+.capcard:not(.soon):hover{background:#ffffff0d}
+.capcard.prox .num{animation:pulsaNum 2s ease-in-out infinite}
+@keyframes pulsaNum{50%{box-shadow:0 0 0 6px #D99A2B33}}
+/* versículo: palavras surgem; treinar de memória */
+.vers.vis .vw{display:inline-block;animation:sobe .35s ease-out backwards;animation-delay:calc(var(--i) * 45ms)}
+.vw{cursor:default;transition:color .2s}
+.vw.oculta{color:transparent;border-bottom:2px dashed #e6c98f;cursor:pointer;min-width:1.6em}
+.vw.lembrou{color:#9fd18a}
+.vers .btn.ghost.vmem{color:#F3DDA8!important;border-color:#e6c98f!important}
+/* "já li" */
+.lido input{transition:transform .2s}
+.lido input:checked{transform:scale(1.15)}
+/* modo calmo: nada se mexe */
+.calm .screen.chegou,.calm .cena.vis .grav svg,.calm .hero svg,.calm .cena.vis .grav .pp,.calm .atlas.vis svg path,.calm #menu.chegou .capcard,.calm .vers.vis .vw,.calm .capcard.prox .num,.calm .grav .chama,.calm .hero .chama,.calm .ph.surge.vis span{animation:none!important}
+.calm .surge{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.surge{opacity:1;transform:none}.screen.chegou,.grav svg,.hero svg{animation:none!important}}

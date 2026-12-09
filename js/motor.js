@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.13.2';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.14.0';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -45,7 +45,7 @@ function saveOpts(){ try{ const d = JSON.parse(localStorage.getItem(SAVE_KEY)||'
 const notesOf = id => (S.notes[id] ||= []);
 
 /* ---------- telas ---------- */
-function show(id){ document.querySelectorAll('.screen').forEach(e => e.classList.toggle('on', e.id===id)); window.scrollTo(0,0);
+function show(id){ document.querySelectorAll('.screen').forEach(e => { const on = e.id === id; if(on && !e.classList.contains('on')){ e.classList.remove('chegou'); void e.offsetWidth; e.classList.add('chegou'); } e.classList.toggle('on', on); }); window.scrollTo(0,0);
   if(id !== 'title' && !(history.state && history.state.dentro)) try { history.pushState({dentro:true}, ''); } catch(e){} }
 /* gesto de voltar do Android e tecla Esc: fecha a janela aberta, sai da cena para o menu, do menu para o início */
 function voltar(){

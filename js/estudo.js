@@ -75,7 +75,7 @@ function htmlEstudo(c){
   const qs = [...(c.conversa || []), ...(e.aplicar || [])], cad = ((S.caderno || {})[c.id]) || {};
   qs.forEach((q, i) => { h += `<div class="ap"><label for="cad${i}">${esc(q)}</label><textarea id="cad${i}" data-i="${i}" rows="3" maxlength="1500" placeholder="Escreva aqui. Fica salvo no seu caderno.">${esc(cad[i] || '')}</textarea></div>`; });
   h += `<div class="row"><button class="btn ghost" id="eExport">Exportar meu caderno</button></div>`;
-  if(c.versiculo) h += `<div class="vers"><div class="kick">Versículo para guardar</div><p class="serif vbig">${esc(c.versiculo.v)}</p><span class="refv">${esc(c.versiculo.ref)} (ARC)</span></div>`;
+  if(c.versiculo) h += `<div class="vers"><div class="kick">Versículo para guardar</div><p class="serif vbig" id="eVers">${c.versiculo.v.split(' ').map((w, i) => `<span class="vw" style="--i:${i}">${esc(w)}</span>`).join(' ')}</p><span class="refv">${esc(c.versiculo.ref)} (ARC)</span><div class="row"><button class="btn ghost vmem" id="eMem">Treinar de memória</button></div></div>`;
   if(c.events && c.events.length > 2) h += ordemCard({prompt: 'Linha do tempo: toque nos fatos na ordem em que aconteceram.', items: c.events.map(x => x[0]), refs: c.events.map(x => x[1]), ref: livroCap(c.ref), done: 'Essa é a ordem do texto.'}, 'tl');
   if(c.read) h += `<p class="read"><b>Para estudar em grupo:</b> ${esc(c.read.replace(/^Leiam em família/, 'Leiam'))}</p>`;
   h += `<div class="row"><button class="btn" id="eFim">Concluir o estudo</button></div><div id="eFimBox"></div></section>`;
@@ -173,14 +173,45 @@ function ligaEstudo(c){
     body.querySelectorAll('.ex').forEach(ex => io.observe(ex)); } else body.querySelectorAll('.ex').forEach(ex => ex.classList.add('vis'));
   body.addEventListener('pointerdown', ev => { const bt = ev.target.closest('.exop'); if(!bt || bt.disabled || S.opts.calm) return;
     const r = bt.getBoundingClientRect(), o = document.createElement('span'); o.className = 'onda'; o.style.left = (ev.clientX - r.left) + 'px'; o.style.top = (ev.clientY - r.top) + 'px'; bt.appendChild(o); setTimeout(() => o.remove(), 600); });
+  vidaEstudo(body);
   $('#eExport').onclick = () => exportarCaderno(c);
   $('#eFim').onclick = () => concluirEstudo(c);
+}
+
+/* ---------- vida: o estudo reage à leitura e ao toque ---------- */
+function vidaEstudo(body){
+  const calm = () => S.opts._calm;
+  /* aparece ao rolar: linhas, cenas, registros, mapas, seções */
+  const alvos = body.querySelectorAll('.cena, .ln, details.reg, .atlas, .ph, .cristo, .prom1, .vers, .ap, .pass > div');
+  if('IntersectionObserver' in window){ const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target);
+        if(e.target.classList.contains('ph') && !calm()) sfx('tap', null, .4); } }), {threshold: .15, rootMargin: '0px 0px -8% 0px'});
+    alvos.forEach(a => { a.classList.add('surge'); io.observe(a); }); }
+  /* progresso da leitura e passo atual */
+  const sc = $('#estudo'), prog = $('#eProg'), links = [...body.querySelectorAll('.passos a')], secs = links.map(a => $(a.getAttribute('href')));
+  sc.onscroll = () => { const max = sc.scrollHeight - sc.clientHeight; if(prog) prog.style.width = (max > 0 ? Math.min(100, sc.scrollTop / max * 100) : 0) + '%';
+    let at = -1; secs.forEach((s, i) => { if(s && s.getBoundingClientRect().top < 140) at = i; }); links.forEach((a, i) => a.classList.toggle('aqui', i === at)); };
+  sc.onscroll();
+  body.querySelectorAll('.grav').forEach(g => g.classList.toggle('compp', !!g.querySelector('.pp')));
+  /* toque nos personagens da gravura: o nome aparece e ele "responde" */
+  body.querySelectorAll('.grav, .hero').forEach(g => g.addEventListener('click', ev => { const p = ev.target.closest('.pp'); if(!p) return;
+    p.classList.remove('toque'); void p.getBBox(); p.classList.add('toque'); sfx('tap'); vib(10); setTimeout(() => p.classList.remove('toque'), 1600); }));
+  /* abrir um registro: som de página */
+  body.querySelectorAll('details.reg').forEach(d => d.addEventListener('toggle', () => { if(d.open) sfx('pagina'); }));
+  /* "Já li": pequena comemoração */
+  const lido = $('#eLido'); if(lido) lido.addEventListener('change', () => { if(lido.checked){ sfx('encaixa'); const r = lido.getBoundingClientRect(); brilho(r.left + 12, r.top + 12, 10); } });
+  /* versículo: treinar de memória escondendo palavras; tocar numa palavra a revela */
+  const mem = $('#eMem'), vv = $('#eVers');
+  if(mem && vv){ let nivel = 0; const ws = [...vv.querySelectorAll('.vw')];
+    mem.onclick = () => { nivel = (nivel + 1) % 4; const R = ARTE.rng(ws.length * 7 + nivel);
+      ws.forEach((w, i) => w.classList.toggle('oculta', nivel > 0 && (nivel === 3 || R() < nivel / 3) && i > 0));
+      mem.textContent = ['Treinar de memória', 'Esconder mais', 'Esconder tudo', 'Mostrar o versículo'][nivel]; sfx('tap'); };
+    ws.forEach(w => w.onclick = () => { if(w.classList.contains('oculta')){ w.classList.remove('oculta'); w.classList.add('lembrou'); sfx('encaixa'); } }); }
 }
 
 function concluirEstudo(c){
   S.done[c.id] = true; if(corrida.tot) S.stats[c.id] = {ok: corrida.ok, tot: corrida.tot};
   if(c.versiculo && !S.rev[c.id]) S.rev[c.id] = {n: 0, t: hoje()};
-  marcaDia(); save(); sfx('star', null, 7); brilho(innerWidth / 2, 200, 20);
+  marcaDia(); save(); sfx('star', null, 7); brilho(innerWidth / 2, 200, 20); if(!S.opts._calm) [0, 1, 2].forEach(k => setTimeout(() => brilho(innerWidth * (.2 + .3 * k), 160 + 60 * k, 16, ['#F3C969', '#8fc06a', '#e9a6a0'][k]), 220 * (k + 1)));
   const idx = CAPS.indexOf(c), prox = CAPS[idx + 1], st = S.stats[c.id];
   $('#eFimBox').innerHTML = `<div class="box fimest"><h3>Estudo concluído</h3>
     ${st ? `<p>${st.ok} de ${st.tot} exercícios acertados de primeira.</p>` : ''}
