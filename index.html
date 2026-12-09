@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#2a1e15">
+<meta name="theme-color" content="#1A1512">
 <title>Peregrinos — estudo bíblico de Ur a Belém</title>
 <link rel="stylesheet" href="css/estilo.css">
+<link rel="stylesheet" href="css/peregrino.css">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icone.svg">
 <link rel="apple-touch-icon" href="icone-192.png">
@@ -17,7 +18,8 @@
     <div class="shade"></div>
     <div class="inner">
       <h1 class="serif">Peregrinos</h1>
-      <p class="sub serif">Estudo bíblico de Ur a Belém</p>
+      <p class="sub">Estudo bíblico</p>
+      <svg class="rota-t" viewBox="0 0 260 30" aria-hidden="true"><path class="r0" d="M14 14C70 2 105 24 130 14S205 3 246 14"/><path class="r1" d="M14 14C70 2 105 24 130 14S205 3 246 14"/><circle cx="14" cy="14" r="3"/><circle cx="246" cy="14" r="3"/><text x="14" y="29" text-anchor="middle">Ur</text><text x="246" y="29" text-anchor="middle">Belém</text></svg>
       <p class="note">De Abraão ao nascimento de Cristo, passagem por passagem. Observar, interpretar, ver Cristo no texto e aplicar. Texto de referência: Almeida Revista e Corrigida.</p>
       <p id="vDia" class="vdia"></p>
       <button class="btn" id="bContinue" hidden>Continuar</button>
@@ -34,7 +36,7 @@
 
   <section id="menu" class="screen" aria-label="Capítulos">
     <div class="wrap">
-      <h2 class="serif">Estudos</h2>
+      <div><span class="kick">De Ur a Belém</span><h2 class="serif">O caminho</h2></div>
       <div id="eras"></div>
       <div class="row"><button class="btn" id="bVers">Meus versículos</button><button class="btn ghost" id="bMenuBack" style="color:var(--la2)">Tela inicial</button></div>
     </div>
@@ -104,6 +106,7 @@
 <script src="js/dados/estudo-abraao2.js"></script>
 <script src="js/dados/estudo-jaco-jose.js"></script>
 <script src="js/lugares.js"></script>
+<script src="js/selo.js"></script>
 <script src="js/figuras.js"></script>
 <script src="js/estudo.js"></script>
 </body>

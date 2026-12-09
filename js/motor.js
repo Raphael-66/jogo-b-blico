@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.15.0';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.16.0';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -63,12 +63,13 @@ function openMenu(){
   const cont = $('#eras'); let h = '';
   const total = CAPS.length + ERAS.reduce((n, e) => n + (e.planned || []).length, 0), feitos = CAPS.filter(c => S.done[c.id]).length;
   const prox = CAPS.find(c => !S.done[c.id]);
-  h += `<div class="prog"><div class="prog-t"><b>${feitos} de ${CAPS.length}</b> estudos concluídos · ${CAPS.length} de ${total} já disponíveis</div><div class="bar"><i style="width:${(feitos / total * 100).toFixed(1)}%"></i><i class="disp" style="width:${((CAPS.length - feitos) / total * 100).toFixed(1)}%"></i></div></div>`;
+  const RD = 'M6 30C50 6 90 44 140 26S230 8 294 24', pf = (feitos / total * 100).toFixed(1), pd = (CAPS.length / total * 100).toFixed(1);
+  h += `<div class="estrada" style="--feito:${pf}"><div class="estrada-t"><b>${feitos} de ${CAPS.length}</b> estudos concluídos · ${CAPS.length} de ${total} já disponíveis</div><svg viewBox="0 0 300 46" role="img" aria-label="Estrada de Ur a Belém: ${feitos} de ${total} paradas"><path class="e0" d="${RD}" pathLength="100"/><path class="e2" d="${RD}" pathLength="100" stroke-dasharray="${pd} 100"/><path class="e1" d="${RD}" pathLength="100"/><g class="pin" data-p="${feitos / total}"><circle r="6"/></g></svg><div class="estrada-pts"><span>Ur</span><span>Belém</span></div></div>`;
   const vista = S.opts.vista === 'livros' ? 'livros' : 'historia';
   h += `<div class="vistas" role="tablist"><button class="chip${vista === 'historia' ? ' sel' : ''}" data-vista="historia" role="tab" aria-selected="${vista === 'historia'}">Ordem da história</button><button class="chip${vista === 'livros' ? ' sel' : ''}" data-vista="livros" role="tab" aria-selected="${vista === 'livros'}">Por livro</button></div>`;
   const cartao = ({c, p}) => {
     if(c){ const done = !!S.done[c.id], L = livroDe(c.ref);
-      return `<button class="capcard${done?' done':''}${c === prox ? ' prox' : ''}" data-cap="${c.id}"><span class="num">${done?'✓':c.num}</span><span><b>${esc(c.title)}</b><small>${esc(c.ref)}${c === prox ? ' · próximo' : ''}</small></span></button>`; }
+      return `<button class="capcard${done?' done':''}${c === prox ? ' prox' : ''}" data-cap="${c.id}"><span class="num">${done ? seloSVG(c) : c.num}</span><span><b>${esc(c.title)}</b><small>${esc(c.ref)}${c === prox ? ' · próximo' : ''}</small></span></button>`; }
     const L = livroDe(p[1]), prof = vista === 'historia' && L && L.secao === 'Profetas';
     return `<div class="capcard soon"><span class="num">${vista === 'historia' ? (p[2] || '·') : '·'}</span><span><b>${esc(p[0])}</b><small>${prof ? '<i class="tagp">Profetas</i> ' : ''}${esc(p[1])} · em produção</small></span></div>`;
   };
@@ -99,6 +100,14 @@ function openMenu(){
     }
   }
   cont.innerHTML = h; treinoBtn();
+  { const e0 = cont.querySelector('.estrada .e0'), pin = cont.querySelector('.estrada .pin');
+    if(e0 && pin && e0.getTotalLength){ const L = e0.getTotalLength(), pt = e0.getPointAtLength(L * +pin.dataset.p); const pos = f => { const q = e0.getPointAtLength(L * f); pin.setAttribute('transform', `translate(${q.x.toFixed(1)} ${q.y.toFixed(1)})`); };
+      pos(+pin.dataset.p);
+      /* o peregrino caminha de Ur até onde você está, junto com a tinta da estrada */
+      if(!S.opts.calm && !matchMedia('(prefers-reduced-motion: reduce)').matches && +pin.dataset.p > 0){
+        const t0 = performance.now() + 150, dur = 1400, alvo = +pin.dataset.p;
+        const passo = t => { const k = Math.min(1, Math.max(0, (t - t0) / dur)), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; pos(alvo * e); if(k < 1) requestAnimationFrame(passo); };
+        pos(0); requestAnimationFrame(passo); } } }
   setTimeout(() => { const p = cont.querySelector('.prox'); if(p && feitos) p.scrollIntoView({block:'center'}); }, 30);
   cont.querySelectorAll('[data-cap]').forEach(b => b.onclick = () => { initAudio(); goCap(b.dataset.cap, 0); });
   cont.querySelectorAll('[data-vista]').forEach(b => b.onclick = () => { S.opts.vista = b.dataset.vista; save(); openMenu(); $('#menu').scrollTop = 0; });
@@ -576,7 +585,10 @@ $('#bVers').onclick = () => {
 function toTitle(){ stopType(); try{speechSynthesis.cancel()}catch(e){} setCue('titulo'); show('title'); refreshTitle(); }
 function refreshTitle(){
   const vd = versDoDia(), vt = $('#vDia');
-  if(vt && vd) vt.innerHTML = `<span class="kick">Versículo do dia</span><span class="serif">“${esc(vd.versiculo.v)}”</span><span class="refv">${esc(vd.versiculo.ref)}</span>${S.dias.seq > 1 ? `<span class="dias">${S.dias.seq} dias com a Palavra</span>` : ''}`;
+  if(vt && vd) vt.innerHTML = `<span class="kick">Versículo do dia</span><span class="serif">“${esc(vd.versiculo.v)}”</span><span class="refv">${esc(vd.versiculo.ref)}</span><span class="vacoes"><button class="vbt" id="vEst">Estudar: ${esc(vd.title)}</button><button class="vbt" id="vShare">Compartilhar</button></span>${S.dias.seq > 1 ? `<span class="dias">${S.dias.seq} dias com a Palavra</span>` : ''}`;
+  if(vt && vd){ $('#vEst').onclick = () => { initAudio(); goCap(vd.id, 0); };
+    $('#vShare').onclick = async () => { const t = `“${vd.versiculo.v}” (${vd.versiculo.ref}, ARC)\n\nVersículo do dia no Peregrinos: ${location.href.split('#')[0]}`;
+      try { if(navigator.share) await navigator.share({text: t}); else { await navigator.clipboard.writeText(t); $('#vShare').textContent = 'Copiado'; } } catch(e){} }; }
   $('#bModo').textContent = 'Modo: ' + (kid() ? 'Criança' : 'Estudo');
   let has = false; try{ const d = JSON.parse(localStorage.getItem(SAVE_KEY)||'null'); has = !!(d && d.started && d.cap); }catch(e){}
   $('#bContinue').hidden = !has; $('#bNew').textContent = has ? 'Capítulos' : 'Começar';
@@ -621,6 +633,14 @@ const hoje = () => new Date().toISOString().slice(0, 10);
 function marcaDia(){ const h = hoje(), u = S.dias.ultimo; if(u === h) return;
   const gap = u ? Math.round((Date.parse(h) - Date.parse(u)) / 864e5) : 99;
   S.dias = {ultimo: h, seq: gap <= 2 ? S.dias.seq + 1 : 1}; save(); refreshTitle(); }
-function versDoDia(){ const pool = CAPS.filter(c => c.versiculo && (S.done[c.id] || CAPS.indexOf(c) < 3)); const n = Math.floor(Date.parse(hoje()) / 864e5); return pool[n % pool.length]; }
+/* versículo do dia: todos os versículos dos estudos, um por dia, sem repetir até a lista acabar.
+   A ordem é embaralhada com uma semente por ciclo, então cada volta tem uma ordem nova. */
+function versDoDia(dia){
+  const pool = CAPS.filter(c => c.versiculo); if(!pool.length) return null;
+  const n = dia != null ? dia : Math.floor(Date.parse(hoje()) / 864e5), ciclo = Math.floor(n / pool.length);
+  let s = (ciclo * 2654435761 + 97) >>> 0; const rnd = () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296;
+  const ord = pool.map((c, i) => i); for(let i = ord.length - 1; i > 0; i--){ const j = Math.floor(rnd() * (i + 1)); [ord[i], ord[j]] = [ord[j], ord[i]]; }
+  return pool[ord[n % pool.length]];
+}
 window.__T = { get trilha(){return trilha}, textoAvaliacao: a => textoAvaliacao(a), fonteLacuna, voltar, S, CAPS, decisoes, marcaDia, versDoDia, get corrida(){return corrida}, versDue, treinar, get CAP(){return CAP}, get mode(){return mode}, get bi(){return bi}, get flags(){return flags}, get game(){return gameState}, goCap, openMenu };
 load(); applyOpts(); $('#titleArt').innerHTML = ARTE.titleArt(); refreshTitle(); cueName = 'titulo';

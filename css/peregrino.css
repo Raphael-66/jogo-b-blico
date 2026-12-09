@@ -1,0 +1,195 @@
+/* =====================================================================
+   PEREGRINOS — "O caderno do peregrino"
+   Um diário de viagem à luz da candeia: pergaminho, tinta sépia, rubricas
+   vermelhas para a Escritura, selos que marcam cada parada e a estrada
+   desenhada a cada passo, de Ur a Belém. Este arquivo é a camada do design
+   system: tokens, tipografia, componentes e movimento. Vem depois de estilo.css.
+   ===================================================================== */
+
+@font-face{font-family:Cardo;src:url(../fonts/Cardo-Regular.woff) format("woff");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Cardo;src:url(../fonts/Cardo-Italic.woff) format("woff");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Cardo;src:url(../fonts/Cardo-Bold.woff) format("woff");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Fira Sans";src:url(../fonts/FiraSans-Regular.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Fira Sans";src:url(../fonts/FiraSans-Medium.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:"Fira Sans";src:url(../fonts/FiraSans-SemiBold.woff) format("woff");font-weight:600 700;font-display:swap}
+
+:root{
+  /* papel */
+  --papel:#F5ECD7; --papel-2:#EBDDBD; --folha:#FCF7EA; --filete:#CDB88E;
+  /* tinta */
+  --tinta:#2B2118; --tinta-2:#5A4430; --tinta-3:#6E5840;
+  /* cores com uma função só */
+  --rubrica:#9E3324;   /* a Escritura: referências e selos */
+  --rubrica-noite:#E8836F; /* a mesma rubrica sobre a noite */
+  --candeia:#D99A2B;   /* só o que se toca */
+  --candeia-2:#F2C566; --candeia-borda:#8A5F14;
+  --oliva:#4F6B32;     /* acerto */
+  --lapis:#2F5D8A;     /* teologia */
+  --terra:#7A4E24;     /* história e arqueologia */
+  --ouro-claro:#F8E7BC;/* Cristo no texto */
+  /* noite da promessa (Gn 15:5) */
+  --noite:#1A1512; --noite-2:#2A211A; --estrela:#F3DDA8;
+  /* letra */
+  --f-livro:Cardo,"Palatino Linotype",Georgia,serif;
+  --f-ui:"Fira Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  /* forma */
+  --r-s:8px; --r-m:14px; --r-l:20px;
+  --sombra-folha:0 1px 0 #cdb88e99,0 10px 24px -16px #2b211866;
+  /* movimento */
+  --t-toque:120ms; --t-estado:240ms; --t-entra:420ms; --t-solene:900ms;
+  --e-passo:cubic-bezier(.2,.7,.2,1); --e-selo:cubic-bezier(.34,1.56,.64,1); --e-tinta:cubic-bezier(.65,0,.35,1);
+  /* compatibilidade com os nomes antigos */
+  --la2:#F5ECD7; --noz:#2B2118; --gar:#9E3324; --aca:#D99A2B; --verde:#4F6B32; --azul:#2F5D8A;
+}
+html,body{font-family:var(--f-ui);font-feature-settings:"kern","lnum"}
+.serif{font-family:var(--f-livro)}
+#app{background:var(--noite)}
+
+/* ---------- botões: a candeia ---------- */
+.btn{font:600 17px var(--f-ui);border-radius:var(--r-m);background:var(--candeia) linear-gradient(#E8AD47,var(--candeia));color:var(--tinta);box-shadow:0 3px 0 var(--candeia-borda),inset 0 1px 0 #fff7;transition:transform var(--t-toque) var(--e-passo),box-shadow var(--t-toque) var(--e-passo)}
+.btn:hover{box-shadow:0 3px 0 var(--candeia-borda),inset 0 1px 0 #fff7,0 0 0 5px #D99A2B2e}
+.btn:active{transform:translateY(3px);box-shadow:0 0 0 var(--candeia-borda),inset 0 1px 0 #fff5,0 0 18px #F2C56688}
+.btn.ghost{background:transparent;box-shadow:none;border:1.5px solid currentColor}
+.btn.ghost:active{transform:translateY(2px)}
+.btn:focus-visible,.chip:focus-visible,.exop:focus-visible,.capcard:focus-visible,.passos a:focus-visible{outline:3px solid var(--lapis);outline-offset:2px}
+.chip,.iconbtn{font-family:var(--f-ui)}
+
+/* ---------- tela de título: a noite das estrelas ---------- */
+#title h1{font-family:var(--f-livro);font-size:54px;letter-spacing:.01em;color:var(--estrela)}
+#title .sub{font:600 13px var(--f-ui);letter-spacing:.2em;text-transform:uppercase;color:#E6CF9E}
+#title .note{font-size:14px;color:#D2BD92}
+.rota-t{width:250px;height:30px;overflow:visible;margin:-2px 0 2px}
+.rota-t path{fill:none;stroke-linecap:round}
+.rota-t .r0{stroke:#F3DDA840;stroke-width:1.5;stroke-dasharray:3 5}
+.rota-t .r1{stroke:var(--candeia-2);stroke-width:2;stroke-dasharray:300;stroke-dashoffset:300;animation:tinta 2.4s var(--e-tinta) .3s forwards}
+.rota-t circle{fill:var(--estrela)}
+.rota-t text{font:600 9px var(--f-ui);letter-spacing:.12em;fill:#E6CF9E;text-transform:uppercase}
+@keyframes tinta{to{stroke-dashoffset:0}}
+.vdia{font-family:var(--f-livro);font-size:17px;background:#0005;border:1px solid #F3DDA826}
+
+/* ---------- transição: virar a página ---------- */
+.screen.chegou{animation:pagina var(--t-entra) var(--e-passo)}
+@keyframes pagina{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+
+/* ---------- o Caminho (lista de estudos) ---------- */
+#menu{background:radial-gradient(120% 60% at 50% 0,#FBF3E0,var(--papel) 60%,#EEDFC0);color:var(--tinta)}
+#menu h2{font-family:var(--f-livro);color:var(--tinta);font-size:34px}
+#menu .kick{display:block;font:600 12px var(--f-ui);letter-spacing:.16em;text-transform:uppercase;color:var(--terra);margin-bottom:-8px}
+#menu .btn.ghost{color:var(--tinta)!important}
+.estrada{background:var(--folha);border:1px solid var(--filete);border-radius:var(--r-l);padding:12px 14px 8px;box-shadow:var(--sombra-folha)}
+.estrada-t{font-size:14px;color:var(--tinta-2)}
+.estrada-t b{color:var(--tinta);font-variant-numeric:tabular-nums}
+.estrada svg{display:block;width:100%;height:46px;overflow:visible}
+.estrada .e0{fill:none;stroke:#B9A47D;stroke-width:2;stroke-dasharray:2 5;stroke-linecap:round}
+.estrada .e1{fill:none;stroke:var(--rubrica);stroke-width:3.5;stroke-linecap:round}
+.estrada .e2{fill:none;stroke:var(--candeia);stroke-width:2;stroke-linecap:round;opacity:.35}
+.estrada .pin{offset-rotate:0deg}
+.estrada .pin circle{fill:var(--candeia);stroke:var(--tinta);stroke-width:1.5}
+.estrada-pts{display:flex;justify-content:space-between;font:600 11px var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+#menu .estrada .e1{stroke-dasharray:0 100;animation:tinta-e 1.4s var(--e-tinta) .15s forwards}
+@keyframes tinta-e{to{stroke-dasharray:var(--feito) 100}}
+.vistas .chip{background:var(--folha);border:1.5px solid var(--filete);color:var(--tinta)}
+.vistas .chip.sel{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.secao-h{font-family:var(--f-livro);color:var(--tinta);border-bottom:1px solid var(--filete);font-size:28px}
+.era{background:var(--folha);border:1px solid var(--filete);border-radius:var(--r-l);box-shadow:var(--sombra-folha);padding:14px 12px 8px}
+.era h3{color:var(--tinta);font-size:23px}
+.era-p{color:var(--tinta-2)}
+.refv{color:var(--rubrica)}
+.capcard{position:relative;border-top:0;padding:6px 6px;min-height:56px}
+.capcard::before{content:"";position:absolute;left:23px;top:0;bottom:0;border-left:2.5px dashed #BBA67F}
+.capcard.done::before{border-left:2.5px solid #C98A7F}
+.capcard b{font-family:var(--f-livro);font-size:18px;font-weight:700;line-height:1.2}
+.capcard small{color:var(--tinta-3)}
+.capcard .num{position:relative;z-index:1;width:36px;height:36px;background:var(--papel);border:2px dashed #A8916A;color:var(--tinta-2);font-family:var(--f-livro)}
+.capcard.done .num{background:transparent;border:0;color:var(--rubrica);width:44px;height:44px;margin:-4px}
+.capcard .num .selo{width:44px;height:44px;transform:rotate(var(--giro))}
+.capcard.prox{background:#F2C5662e;outline:2px solid var(--candeia);border-radius:var(--r-m)}
+.capcard.prox .num{background:var(--candeia);border:2px solid var(--candeia-borda);color:var(--tinta)}
+.capcard.prox small{color:var(--tinta-2)}
+.capcard.soon{opacity:.62}
+.capcard.soon .num{border-style:dotted}
+.capcard:not(.soon):hover{background:#2b211808}
+.tagp{background:var(--lapis)}
+
+/* ---------- estudo ---------- */
+#estudo{background:var(--papel)}
+.ebar{background:var(--noite-2)}
+.ebar #estTit{font-family:var(--f-livro);font-size:17px}
+.eprog{height:4px;background:repeating-linear-gradient(90deg,#F3DDA855 0 6px,#0000 6px 11px)}
+.eprog i{background:var(--candeia-2);position:relative}
+.eprog i::after{content:"";position:absolute;right:-5px;top:-3px;width:10px;height:10px;border-radius:50%;background:var(--candeia);box-shadow:0 0 0 2px var(--noite-2)}
+#estBody{font-family:var(--f-livro);font-size:calc(var(--txt) + 1px);line-height:1.6}
+.ehead h2{font-family:var(--f-livro);font-size:34px;line-height:1.1}
+.ehead .kick,#estudo .kick{font:600 12px var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.eref{font-family:var(--f-ui);color:var(--tinta-2)}
+#estudo .refv{color:var(--rubrica);font-family:var(--f-ui);font-weight:600}
+.passo0,.ex,.lugar-info{font-family:var(--f-ui);background:var(--folha);border:1.5px solid var(--filete);box-shadow:var(--sombra-folha);border-radius:var(--r-m)}
+.passos a{font-family:var(--f-ui);background:var(--folha);color:var(--tinta);border:1.5px solid var(--filete);border-radius:12px 12px 6px 6px;transition:transform var(--t-estado) var(--e-passo),background var(--t-estado)}
+.passos a.aqui{background:var(--candeia);border-color:var(--candeia-borda);color:var(--tinta);clip-path:polygon(0 0,100% 0,100% 100%,50% 86%,0 100%);padding-bottom:14px;transform:translateY(-2px)}
+.ph{font-family:var(--f-livro);font-size:24px;border-bottom:1px solid var(--filete)}
+.ph span{font-family:var(--f-livro);font-weight:700;font-size:17px;background:var(--rubrica);box-shadow:0 0 0 2px var(--papel),0 0 0 3.5px var(--rubrica)}
+.ph.surge.vis span{animation:carimba .6s var(--e-selo)}
+.cena h4{font-family:var(--f-livro);font-size:22px}
+.ln.fala{border-left:3px solid var(--filete)}
+.grav,.atlas{border-radius:var(--r-m);box-shadow:0 0 0 1px #2b21181a,var(--sombra-folha)}
+.lido{font-family:var(--f-ui)}
+.lido input{accent-color:var(--oliva)}
+
+/* registros: história (terra), teologia (lápis) */
+details.reg{font-family:var(--f-ui);background:var(--papel-2);border:1px solid #cdb88e88}
+details.reg .rk{color:var(--terra)}
+details.reg.teo{background:#DDE5ED;border-color:#2F5D8A33}
+details.reg.teo .rk{color:var(--lapis)}
+details.reg summary::after{color:var(--tinta-3)}
+.lugar-info h5{font-family:var(--f-livro);font-size:21px}
+
+/* exercícios: a folha e as respostas */
+.exq{font-weight:600;color:var(--tinta)}
+.exop{font-family:var(--f-ui);background:#FDF6E6 linear-gradient(#FFFDF7,#FBF2DE);border:2px solid var(--filete);box-shadow:0 4px 0 var(--filete),0 8px 16px -10px #2b211855}
+.exop:hover{box-shadow:0 6px 0 var(--filete),0 0 0 4px #D99A2B22}
+.exop:active{box-shadow:0 0 0 var(--filete)}
+.exop .exl{background:transparent;border:1.5px solid var(--tinta-2);color:var(--tinta);font:700 16px var(--f-livro)}
+.exop.ok{background:var(--oliva) linear-gradient(#5F7E3F,var(--oliva));border-color:#3D5426;box-shadow:0 4px 0 #3D5426,0 0 0 4px #4F6B3233}
+.exop.ok .exl{background:#FCF7EA;border:0;color:var(--oliva);box-shadow:0 0 0 2px #FCF7EA66,0 0 0 4px #FCF7EA33;animation:carimba .55s var(--e-selo)}
+.exop.no{background:#EEE6D6;border-color:#C2B395;color:var(--tinta-3);box-shadow:0 1px 0 #C2B395}
+.exop.no .exl{background:#B5A68A;border:0;color:#fff}
+.exop .exl::after{font-family:system-ui,sans-serif}
+.exop.no .exl::after{content:"×";font-size:20px;line-height:1}
+.extip{color:var(--terra)}
+.excom{background:#E6EDDC;color:#2E4219;border-radius:var(--r-s)}
+.onda{background:#F2C56666}
+@keyframes carimba{0%{transform:scale(1.9) rotate(-16deg);opacity:0}55%{transform:scale(.92) rotate(-4deg);opacity:1}100%{transform:scale(1) rotate(0)}}
+
+/* Cristo no texto: o ouro */
+.cristo{position:relative;background:var(--ouro-claro) linear-gradient(#FCF1D3,var(--ouro-claro));border:1.5px solid #D9B25A;padding-top:18px}
+.cristo::before{content:"✦";position:absolute;top:-12px;left:16px;width:24px;height:24px;border-radius:50%;background:var(--candeia);color:var(--tinta);display:grid;place-items:center;font-size:13px}
+
+/* versículo e fim: a noite das estrelas */
+.vers,.box.fimest,#estudo .box.aval{background:radial-gradient(1px 1px at 12% 22%,#F3DDA8aa 50%,#0000),radial-gradient(1px 1px at 78% 14%,#F3DDA899 50%,#0000),radial-gradient(1.5px 1.5px at 62% 70%,#F3DDA8 50%,#0000),radial-gradient(1px 1px at 30% 82%,#F3DDA888 50%,#0000),radial-gradient(1px 1px at 90% 58%,#F3DDA8aa 50%,#0000),linear-gradient(160deg,var(--noite-2),var(--noite));color:var(--papel);border-radius:var(--r-l)}
+.vers{font-family:var(--f-livro);font-size:1.1em}
+.box.fimest h3{font-family:var(--f-livro);font-weight:400;font-size:28px;color:var(--estrela);margin:0}
+.carimbo{display:flex;align-items:center;gap:14px;margin:4px 0 10px}
+.carimbo .selo{flex:none;width:112px;height:112px;color:var(--rubrica-noite);transform:rotate(var(--giro));animation:carimba var(--t-solene) var(--e-selo) .15s backwards}
+.carimbo p{margin:0;font-size:15px;color:#E6D6B4}
+.carimbo .kick{color:var(--candeia-2)!important}
+#estudo .box.fimest .btn.ghost{color:var(--papel)!important;border-color:#E6CF9E}
+
+/* opções */
+#modal .card{background:var(--papel);border:1px solid var(--filete);border-radius:var(--r-l)}
+#modal h2{font-family:var(--f-livro)}
+
+/* modo calmo e movimento reduzido */
+.calm .rota-t .r1{animation:none;stroke-dashoffset:0}
+.calm #menu .estrada .e1{animation:none;stroke-dasharray:var(--feito) 100}
+.calm .carimbo .selo,.calm .exop.ok .exl,.calm .ph.surge.vis span{animation:none}
+@media (prefers-reduced-motion:reduce){
+  .rota-t .r1{animation:none;stroke-dashoffset:0}
+  #menu .estrada .e1{animation:none;stroke-dasharray:var(--feito) 100}
+  .carimbo .selo,.exop.ok .exl,.screen.chegou{animation:none}
+}
+
+/* rubrica sobre fundos de noite */
+.vdia .refv,#title .refv,.vers .refv,#estudo .vers .refv,.box.fimest .refv,#estudo .box.aval .refv{color:var(--rubrica-noite)}
+.vacoes{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+.vbt{font:600 13px var(--f-ui);color:var(--estrela);background:#F3DDA81a;border:1px solid #F3DDA855;border-radius:999px;min-height:36px;padding:6px 12px;cursor:pointer;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vbt:active{transform:translateY(2px)}

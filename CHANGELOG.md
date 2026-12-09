@@ -1,5 +1,15 @@
 # Histórico de versões
 
+## 0.16.0 — O caderno do peregrino (identidade visual e de movimento)
+- Identidade nova: pergaminho, tinta sépia, rubricas vermelhas para a Escritura, candeia dourada só no que se toca, noite estrelada (Gn 15:5) no título, no versículo e no fim do estudo. Camada própria em `css/peregrino.css` com tokens de cor, letra, forma e movimento.
+- Letras embutidas (funcionam sem internet): Cardo, feita para textos bíblicos e clássicos, nos títulos e na leitura; Fira Sans na interface. Licença OFL em `fonts/`.
+- "O caminho": a lista de estudos vira uma estrada, com selo carimbado em cada estudo feito, a candeia no próximo e a estrada pontilhada adiante. No topo, a estrada de Ur a Belém com o peregrino andando até onde você está.
+- Selo do peregrino: ao concluir um estudo, o selo do lugar é carimbado no caderno (nome e passagem em volta).
+- Respostas: acerto carimba um selo verde-oliva; erro fica desbotado e riscado, sem vermelho (o vermelho é só da Escritura).
+- Abas dos passos como marcadores de livro; registros por cor de função (história = terra, teologia = lápis-lazúli); "Cristo nesta passagem" em ouro com estrela.
+- Transição de tela como página virando; a rota do título se desenha à tinta. Tudo desligado no modo calmo e com movimento reduzido.
+- Versículo do dia: agora gira por todos os versículos dos estudos, sem repetir até completar a lista, com botões "Estudar" e "Compartilhar".
+
 ## 0.15.0 — Mapas e figuras que respondem ao toque
 - Mapas dos estudos: toda cidade pode ser tocada (Siquém, Babel, Damasco, Betel, Hebrom, Gósen, Sinai e outras 12). Abre um cartão com **Na Bíblia** (com referências) e **Na história** (arqueologia), nessa ordem, e a fonte. Pontos discutidos são ditos como discutidos.
 - Figura "Outros deuses" (estudo 1): tocar em cada ídolo mostra Nanna, o deus-lua de Ur; Inana/Ishtar; e os terafins.
