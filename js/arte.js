@@ -302,8 +302,9 @@ Object.assign(BG, {
     return s + gente(f); },
   /* a margem do Nilo, com os juncos (Êx 2:3-10) */
   nilo(f){ let s = sky('#F2E4BE','#E8CE98','#DDB57A') + `<path d="M0 330Q200 312 400 330V380H0Z" fill="#c8b27a"/>` + palm(60,334,.6) + palm(350,330,.55);
-    s += `<rect y="372" width="400" height="70" fill="#d2b276"/><path d="M0 442Q200 432 400 442V560H0Z" fill="#6f98b8"/><path d="M0 462Q100 454 200 462T400 460" stroke="#a9c7da" stroke-width="3" fill="none"/><rect y="560" width="400" height="140" fill="#c9a86e"/>`;
+    s += `<rect y="372" width="400" height="70" fill="#d2b276"/><path d="M0 442Q200 432 400 442V560H0Z" fill="${f.sangue ? '#8e2a22' : '#6f98b8'}"/><path d="M0 462Q100 454 200 462T400 460" stroke="#a9c7da" stroke-width="3" fill="none"/><rect y="560" width="400" height="140" fill="#c9a86e"/>`;
     s += reeds(250,448,7) + reeds(40,450,4,.8);
+    if(f.ras){ const r = rng(41); for(let i=0;i<14;i++){ const x = (r()*380+10).toFixed(0), y = (378 + r()*60).toFixed(0); s += `<g transform="translate(${x} ${y})"><ellipse rx="7" ry="4.5" fill="#5f7d3a"/><circle cx="-3" cy="-4" r="2" fill="#7a9a4a"/><circle cx="3" cy="-4" r="2" fill="#7a9a4a"/></g>`; } }
     if(f.cesto) s += `<g transform="translate(296 444)"><path d="M-26 0Q-24 16 0 16Q24 16 26 0Z" fill="#a97a3e" stroke="#6b4a22" stroke-width="2"/><path d="M-22 4H22M-20 9H20" stroke="#7a5528" stroke-width="1.5"/><path d="M-24 0Q0 -12 24 0" fill="#8a6a3a"/></g>`;
     return s + gente(f); },
   /* o monte Horebe e a sarça que ardia sem se consumir (Êx 3:1-6) */

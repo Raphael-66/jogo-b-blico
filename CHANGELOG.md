@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.31.0 — Êxodo capítulo por capítulo, lote 2
+- Cinco módulos: a volta ao Egito (4:18-31), mais palha mais trabalho (5:1 – 6:1), eu sou o Senhor (6:2-30), a água em sangue (7) e rãs, piolhos e moscas (8). Gravura do Nilo com o rio em sangue e as rãs.
+
 ## 0.30.0 — Êxodo capítulo por capítulo, lote 1
 - Cinco módulos novos: Êxodo 1 (quanto mais os afligiam), 2:1-10 (o menino salvo das águas), 2:11-25 (a fuga para Midiã), 3 (a sarça ardente, EU SOU) e 4:1-17 (os sinais e as desculpas de Moisés).
 - Cada módulo fica logo depois do estudo de visão geral do mesmo trecho e traz Mackintosh e Matthew Henry.

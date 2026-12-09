@@ -3,6 +3,14 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'ex-06':{t:"Se Israel recebeu assim a notícia do seu livramento e adorou ao Senhor, como devemos nós receber as boas-novas da redenção, abraçá-las com fé e adorar o Redentor!", cap:"Êxodo 4", en:"If Israel welcomed the tidings of their deliverance, and worshipped the Lord, how should we welcome the glad tidings of redemption, embrace it in faith, and adore the Redeemer!"},
+  'ex-07':[{t:"De todos os pecadores, nenhum é tão obstinado, nem tão difícil de convencer a deixar o pecado, quanto os perseguidores.", cap:"Êxodo 5", en:"Of all sinners none are so obstinate, nor so hardly persuaded to leave their sin, as persecutors are."},
+    {t:"As decepções no nosso trabalho não devem nos afastar do nosso Deus.", cap:"Êxodo 5", en:"Disappointments in our work must not drive us from our God."}],
+  'ex-08':[{t:"Eu vos tomarei por meu povo, e serei vosso Deus. Mais do que isso não precisamos pedir, nem podemos ter, para sermos felizes.", cap:"Êxodo 6", en:"I will take you to me for a people... and I will be to you a God. More than this we need not ask, we cannot have, to make us happy."},
+    {t:"Dando lugar ao descontentamento e à irritação, nos privamos do conforto que poderíamos ter da palavra de Deus e da sua providência.", cap:"Êxodo 6", en:"By indulging discontent and fretfulness, we deprive ourselves of the comfort we might have, both from God's word and from his providence."}],
+  'ex-09':{t:"A criatura que idolatramos, Deus justamente a tira de nós, ou a torna amarga.", cap:"Êxodo 7", en:"That creature which we idolize, God justly takes from us, or makes bitter to us."},
+  'ex-10':[{t:"Até o pó da terra obedece a ele.", cap:"Êxodo 8", en:"Even the dust of the earth obeys him."},
+    {t:"Cedo ou tarde, Deus fará até os seus inimigos reconhecerem o seu poder.", cap:"Êxodo 8", en:"Sooner or later God will force even his enemies to acknowledge his own power."}],
   'ex-01':{t:'Não há visão mais odiosa para o homem mau do que a prosperidade do justo.', cap:'Êxodo 1', en:'There is no sight more hateful to a wicked man than the prosperity of the righteous.'},
   'ex-02':[{t:'O dever é nosso; os acontecimentos são de Deus. A fé em Deus nos põe acima do medo dos homens.', cap:'Êxodo 2', en:'Duty is ours, events are God\'s. Faith in God will set us above the fear of man.'},
     {t:'Quando parecemos mais esquecidos e desamparados, Deus está mais presente conosco.', cap:'Êxodo 2', en:'When we seem most neglected and forlorn, God is most present with us.'}],

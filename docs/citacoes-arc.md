@@ -238,3 +238,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.30.0 — Êxodo 1 – 4:17 (conferir com a ARC)
 - Êx 1:1-22; 2:1-25; 3:1-22; 4:1-17; Hb 11:23
+
+## 0.31.0 — Êxodo capítulo por capítulo, lote 2 (conferir com a ARC)
+- Êx 4:18-31; 5:1-23; 6:1-30; 7:1-25; 8:1-32
