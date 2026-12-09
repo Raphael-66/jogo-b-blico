@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.26.0 — As festas do Senhor, uma por uma
+- Oito estudos novos, um para cada festa de Levítico 23: o sábado, a Páscoa, os pães asmos, as primícias, Pentecostes, as trombetas, o Dia da Expiação e os tabernáculos. O estudo "As festas do Senhor" continua como visão geral do calendário e do jubileu.
+- Cada festa liga Levítico ao resto da Bíblia: a segunda Páscoa (Nm 9), o maná que cessou em Gilgal (Js 5), Rute e as semanas, as trombetas de prata (Nm 10), Zacarias 12:10, a festa de Neemias 8, e o cumprimento em Cristo (Lc 22; 1Co 5; 15; At 2; 1Ts 4; Jo 7; Ap 21).
+- Citações de Mackintosh (Levítico 23) e de Matthew Henry em cada festa. Gravura do tabernáculo com o shofar, as trombetas de prata e os dois pães.
+- Jesus e Pedro entram como falantes, sempre com o texto dos Evangelhos e de Atos.
+
 ## 0.25.0 — Rute, capítulo por capítulo
 - Rute agora tem quatro estudos, um por capítulo: o teu Deus é o meu Deus (Rt 1), no campo de Boaz (Rt 2), na eira: estende a tua aba (Rt 3) e à porta: o remidor e o rei (Rt 4).
 - Notas novas: a lei das espigas, quase um efa, descanso, a aba e a asa, o remidor mais chegado, o sapato, Belém cidade do rei, cheia e vazia.

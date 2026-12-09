@@ -231,3 +231,7 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.25.0 — Rute (conferir com a ARC)
 - Rt 1:1-22; 2:1-23; 3:1-18; 4:1-22 (falas e narrações dos quatro estudos)
+
+## 0.26.0 — As festas (conferir com a ARC)
+- Lv 23:2-43; 25:8-10; Nm 9:6-14; 10:2-10; 29:1; Êx 12:3-15,34-39,46; 13:8; 20:8-11; 31:13; Dt 5:14-15; 16:3; Js 5:10-12; Ne 8:14-18; Is 27:13; Zc 12:10; 13:1
+- NT: Mc 2:23-28; 16:1-6; Lc 22:15,19; Jo 1:14; 7:2,37-38; 19:33-36; At 2:1-4,38,41; 1Co 5:6-8; 15:20,23,52; 1Ts 4:16; Hb 4:9-10; 9:11-12; Ap 21:3

@@ -70,7 +70,7 @@ function htmlEstudo(c){
   h += `<section class="passo" id="p-cri"><h3 class="ph"><span>3</span> Cristo nesta passagem</h3>`;
   if(e.cristo) h += `<p class="serif cristo">${esc(e.cristo)}</p>`;
   { const mk = (typeof MACKINTOSH !== 'undefined') && MACKINTOSH[c.id];
-    if(mk) h += `<figure class="mack"><blockquote class="serif">“${esc(mk.t)}”</blockquote><figcaption>C. H. Mackintosh, <i>Notas sobre o Pentateuco</i>, ${esc(mk.cap)} (tradução livre)</figcaption></figure>`;
+    if(mk) (Array.isArray(mk) ? mk : [mk]).forEach(q => { h += `<figure class="mack"><blockquote class="serif">“${esc(q.t)}”</blockquote><figcaption>C. H. Mackintosh, <i>Notas sobre o Pentateuco</i>, ${esc(q.cap)} (tradução livre)</figcaption></figure>`; });
     const mh = (typeof HENRY !== 'undefined') && HENRY[c.id];
     if(mh) (Array.isArray(mh) ? mh : [mh]).forEach(q => { h += `<figure class="mack"><blockquote class="serif">“${esc(q.t)}”</blockquote><figcaption>Matthew Henry, <i>Comentário bíblico</i>, ${esc(q.cap)} (tradução livre)</figcaption></figure>`; }); }
   if(c.promessa) h += `<div class="prom1"><b>A linha da promessa:</b> ${esc(c.promessa.t)} <span class="refv">${esc(c.promessa.ref)}</span></div>`;
