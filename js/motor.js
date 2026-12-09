@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.31.0';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.32.0';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -22,7 +22,7 @@ let CAP = null, SC = null, Q = [], bi = 0, flags = {}, mode = 'idle', typing = n
 
 const WHO = {'O Senhor':'#9A6B00','José':'#9E3324','Jacó':'#6B4E2E','Israel':'#6B4E2E','Os irmãos':'#5A4A3A','Rúben':'#3F6E9E','Judá':'#8A5A2B','Um homem':'#5E6B3A',
   'Abrão':'#7A3B20','Sarai':'#3F6E9E','Ló':'#5E7A3E','Faraó':'#8A6A2A','Estêvão':'#4A4A6A',
-  'Melquisedeque':'#6A3F8A','O rei de Sodoma':'#5A4A3A','Agar':'#7A5A2E','O Anjo do Senhor':'#9A6B00','Sara':'#3F6E9E','Abraão':'#7A3B20','Isaque':'#4A6A3A','Os homens de Sodoma':'#5A4A3A','Os anjos':'#4A4A6A','Deus':'#9A6B00','O Anjo de Deus':'#9A6B00','Rebeca':'#3F6E9E','Esaú':'#8A3B20','O servo':'#5E6B3A','Labão e Betuel':'#5A4A3A','Labão':'#5A6B3A','Lia':'#6A4A7A','O homem':'#4A4A6A','O copeiro':'#5E6B3A','Os espias':'#5A4A3A','Calebe':'#5E6B3A','Josué e Calebe':'#5E6B3A','O Senhor Deus':'#9A6B00','A serpente':'#4E5A3A','Adão':'#7A3B20','Eva':'#3F6E9E','Caim':'#8A3B20','Jó':'#6B4E2E','Eliú':'#4A4A6A','Os homens':'#5A4A3A','Raabe':'#9E3324','Josué':'#5E6B3A','Gideão':'#6B4E2E','Sansão':'#8A5A2B','Rute':'#3F6E9E','Noemi':'#6A4A7A','Boaz':'#7A3B20','As mulheres':'#5A4A3A','Corá':'#8A3B20','A jumenta':'#6B6460','Balaão':'#6A4A7A','Balaque':'#8A5A2B','Os levitas':'#5A4A3A','Acã':'#8A5A2B','Os gibeonitas':'#5A4A3A','Débora':'#3F6E9E','Baraque':'#5E6B3A','Mica':'#8A3B20','Jefté':'#6B4E2E','A filha de Jefté':'#3F6E9E','Eúde':'#5E6B3A','Abimeleque':'#8A3B20','Jotão':'#4A6A3A','Os segadores':'#5A4A3A','O remidor':'#5A6B3A','Os anciãos e o povo':'#5A4A3A','Jesus':'#9E3324','Pedro':'#3F6E9E'};
+  'Melquisedeque':'#6A3F8A','O rei de Sodoma':'#5A4A3A','Agar':'#7A5A2E','O Anjo do Senhor':'#9A6B00','Sara':'#3F6E9E','Abraão':'#7A3B20','Isaque':'#4A6A3A','Os homens de Sodoma':'#5A4A3A','Os anjos':'#4A4A6A','Deus':'#9A6B00','O Anjo de Deus':'#9A6B00','Rebeca':'#3F6E9E','Esaú':'#8A3B20','O servo':'#5E6B3A','Labão e Betuel':'#5A4A3A','Labão':'#5A6B3A','Lia':'#6A4A7A','O homem':'#4A4A6A','O copeiro':'#5E6B3A','Os espias':'#5A4A3A','Calebe':'#5E6B3A','Josué e Calebe':'#5E6B3A','O Senhor Deus':'#9A6B00','A serpente':'#4E5A3A','Adão':'#7A3B20','Eva':'#3F6E9E','Caim':'#8A3B20','Jó':'#6B4E2E','Eliú':'#4A4A6A','Os homens':'#5A4A3A','Raabe':'#9E3324','Josué':'#5E6B3A','Gideão':'#6B4E2E','Sansão':'#8A5A2B','Rute':'#3F6E9E','Noemi':'#6A4A7A','Boaz':'#7A3B20','As mulheres':'#5A4A3A','Corá':'#8A3B20','A jumenta':'#6B6460','Balaão':'#6A4A7A','Balaque':'#8A5A2B','Os levitas':'#5A4A3A','Acã':'#8A5A2B','Os gibeonitas':'#5A4A3A','Débora':'#3F6E9E','Baraque':'#5E6B3A','Mica':'#8A3B20','Jefté':'#6B4E2E','A filha de Jefté':'#3F6E9E','Eúde':'#5E6B3A','Abimeleque':'#8A3B20','Jotão':'#4A6A3A','Os segadores':'#5A4A3A','O remidor':'#5A6B3A','Os anciãos e o povo':'#5A4A3A','Jesus':'#9E3324','Pedro':'#3F6E9E','Os servos de Faraó':'#5A4A3A'};
 const kid = () => S.opts.modo === 'crianca';
 const tipN = () => kid() ? 1 : 2;
 const noteOn = k => { const n = CAP && CAP.notes[k]; return !!n && !(kid() && n.estudo); };
@@ -80,10 +80,12 @@ function openMenu(){
     return `<div class="capcard soon"><span class="num">${vista === 'historia' ? (p[3] || p[2] || '·') : '·'}</span><span><b>${esc(p[0])}</b><small>${prof ? '<i class="tagp">Profetas</i> ' : ''}${esc(p[1])} · em produção</small></span></div>`;
   };
   /* os módulos ainda em produção ficam numa gaveta: a lista fica leve e o que está pronto aparece primeiro */
+  /* o conteúdo das gavetas só entra na página quando a gaveta abre: o menu fica leve no celular */
+  const gavetas = [];
   const lista = its => { const prontos = its.filter(it => it.c), plan = its.filter(it => !it.c);
     let s = prontos.map(cartao).join('');
     if(plan.length) s += prontos.length || plan.length > 8
-      ? `<details class="emprod"><summary><span>${plan.length} ${plan.length === 1 ? 'módulo' : 'módulos'} em produção</span></summary>${plan.map(cartao).join('')}</details>`
+      ? `<details class="emprod" data-g="${gavetas.push(plan.map(cartao).join('')) - 1}"><summary><span>${plan.length} ${plan.length === 1 ? 'módulo' : 'módulos'} em produção</span></summary></details>`
       : plan.map(cartao).join('');
     return s; };
   if(vista === 'historia'){
@@ -113,6 +115,7 @@ function openMenu(){
     }
   }
   cont.innerHTML = h; treinoBtn();
+  cont.querySelectorAll('details.emprod').forEach(d => d.addEventListener('toggle', () => { if(d.open && d.dataset.g){ d.insertAdjacentHTML('beforeend', gavetas[+d.dataset.g]); delete d.dataset.g; } }));
   { const e0 = cont.querySelector('.estrada .e0'), pin = cont.querySelector('.estrada .pin');
     if(e0 && pin && e0.getTotalLength){ const L = e0.getTotalLength(), pt = e0.getPointAtLength(L * +pin.dataset.p); const pos = f => { const q = e0.getPointAtLength(L * f); pin.setAttribute('transform', `translate(${q.x.toFixed(1)} ${q.y.toFixed(1)})`); };
       pos(+pin.dataset.p);

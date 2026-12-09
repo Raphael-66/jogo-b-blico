@@ -3,6 +3,13 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'ex-11':{t:"Os que não melhoram com os juízos e as misericórdias normalmente ficam piores.", cap:"Êxodo 9", en:"Those that are not bettered by judgments and mercies, commonly become worse."},
+  'ex-12':[{t:"Se três dias de trevas foram tão terríveis, como serão as trevas eternas?", cap:"Êxodo 10", en:"If three days' darkness was so dreadful, what will everlasting darkness be?"},
+    {t:"Onde houver um verdadeiro israelita, mesmo neste mundo escuro, há luz.", cap:"Êxodo 10", en:"Wherever there is an Israelite indeed, though in this dark world, there is light."}],
+  'ex-13':{t:"Se os homens soubessem a diferença que Deus põe, e porá por toda a eternidade, entre os que o servem e os que não o servem, a religião não lhes pareceria uma coisa indiferente.", cap:"Êxodo 11", en:"Did men know what a difference God puts, and will put to eternity, between those that serve him and those that serve him not, religion would not seem to them an indifferent thing."},
+  'ex-14':[{t:"A fé é o molho de hissopo pelo qual aplicamos a nós mesmos as promessas e os benefícios do sangue de Cristo.", cap:"Êxodo 12", en:"Faith is the bunch of hyssop, by which we apply the promises, and the benefits of the blood of Christ laid up in them, to ourselves."},
+    {t:"É sangue precioso, e deve ser precioso para nós.", cap:"Êxodo 12", en:"It is precious blood, and must be precious to us."}],
+  'ex-15':{t:"O sangue de Cristo é o único resgate das nossas almas; sem derramá-lo não há remissão, sem aspergi-lo não pode haver salvação.", cap:"Êxodo 12", en:"His blood is the only ransom for our souls; without the shedding of it there is no remission; without the sprinkling of it there can be no salvation."},
   'ex-06':{t:"Se Israel recebeu assim a notícia do seu livramento e adorou ao Senhor, como devemos nós receber as boas-novas da redenção, abraçá-las com fé e adorar o Redentor!", cap:"Êxodo 4", en:"If Israel welcomed the tidings of their deliverance, and worshipped the Lord, how should we welcome the glad tidings of redemption, embrace it in faith, and adore the Redeemer!"},
   'ex-07':[{t:"De todos os pecadores, nenhum é tão obstinado, nem tão difícil de convencer a deixar o pecado, quanto os perseguidores.", cap:"Êxodo 5", en:"Of all sinners none are so obstinate, nor so hardly persuaded to leave their sin, as persecutors are."},
     {t:"As decepções no nosso trabalho não devem nos afastar do nosso Deus.", cap:"Êxodo 5", en:"Disappointments in our work must not drive us from our God."}],

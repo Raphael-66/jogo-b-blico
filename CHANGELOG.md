@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.32.0 — Êxodo capítulo por capítulo, lote 3
+- Cinco módulos: a peste, as úlceras e a saraiva (9), gafanhotos e trevas (10), o anúncio da última praga (11), o sangue nos umbrais (12:1-28) e a saída do Egito (12:29-51). Gravura do Egito com saraiva, gafanhotos e trevas.
+
 ## 0.31.0 — Êxodo capítulo por capítulo, lote 2
 - Cinco módulos: a volta ao Egito (4:18-31), mais palha mais trabalho (5:1 – 6:1), eu sou o Senhor (6:2-30), a água em sangue (7) e rãs, piolhos e moscas (8). Gravura do Nilo com o rio em sangue e as rãs.
 

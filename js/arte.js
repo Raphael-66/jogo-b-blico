@@ -116,6 +116,9 @@ const BG = {
     for(const x of [70,130,190,250,310]) s += `<rect x="${x}" y="206" width="22" height="174" fill="#d8c08a"/><rect x="${x-4}" y="206" width="30" height="10" fill="#3F6E9E"/>`;
     s += `<rect y="380" width="400" height="320" fill="#c9ab72"/><path d="M0 380h400" stroke="#9E3324" stroke-width="4"/>`;
     if(f.sacos) s += [60,96,132].map(x => `<g transform="translate(${x} 440)"><path d="M-14 0Q-18 -30 -8 -40H8Q18 -30 14 0Z" fill="#cdb48a" stroke="#8a6d44" stroke-width="2"/><path d="M-8 -40Q0 -48 8 -40" stroke="#6b4a2a" stroke-width="3" fill="none"/></g>`).join('');
+    if(f.granizo){ s += `<rect width="400" height="380" fill="#4a4e58" opacity=".55"/><path d="M120 40L104 92L118 94L98 150" stroke="#FFE28A" stroke-width="3" fill="none"/>`; const r = rng(33); for(let i=0;i<60;i++) s += `<circle cx="${(r()*400).toFixed(0)}" cy="${(r()*460).toFixed(0)}" r="${(1.6 + r()*2.2).toFixed(1)}" fill="#eef2f4" opacity=".9"/>`; }
+    if(f.gafanhotos){ const r = rng(35); for(let i=0;i<90;i++){ const x = (r()*400).toFixed(0), y = (r()*420).toFixed(0), a = (r()*60-30).toFixed(0); s += `<g transform="translate(${x} ${y}) rotate(${a})"><ellipse rx="5" ry="1.8" fill="#5a4a22"/><path d="M-2 0L3 -4M-2 0L3 4" stroke="#7a6a3a" stroke-width="1"/></g>`; } }
+    if(f.trevas) s += `<rect width="400" height="700" fill="#07060c" opacity=".86"/>` + (f.gente ? `<ellipse cx="200" cy="420" rx="170" ry="110" fill="#ffcf7a" opacity=".16"/><ellipse cx="200" cy="420" rx="100" ry="70" fill="#ffcf7a" opacity=".14"/>` : '');
     if(f.copo) s += `<g transform="translate(132 412)"><path d="M-7 -6h14l-3 10h-8z" fill="#d9dde4" stroke="#8b93a0" stroke-width="1.5"/><rect x="-2" y="4" width="4" height="6" fill="#b8bec8"/></g>`;
     if(f.gente) return s + gente(f);
     return s + person({x:270,y:428,kind:'egy',beard:false,id:'potifar',nm:'Potifar'}) + person({x:150,y:426,s:.92,kind:'jose',beard:false}); },
