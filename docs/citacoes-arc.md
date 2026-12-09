@@ -89,3 +89,36 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 - Êx 33:20 (O Senhor): “Não poderás ver a minha face, porquanto homem nenhum verá a minha face e viverá.”
 - Êx 34:6 (O Senhor): “Senhor, Senhor, Deus misericordioso e piedoso, tardio em iras e grande em beneficência e verdade.”
 - Versículo para guardar, Êx 34:6: “Senhor, Senhor, Deus misericordioso e piedoso, tardio em iras e grande em beneficência e verdade”
+
+## Lote C — Levítico, Números e Deuteronômio (estudos 32 a 35) — conferir na ARC
+
+### 32. O Dia da Expiação
+- Lv 10:3 (Moisés): “Isto é o que o Senhor falou, dizendo: Serei santificado naqueles que se cheguem a mim.”
+- Lv 16:2 (O Senhor): “Dize a Arão, teu irmão, que não entre no santuário em todo tempo, para dentro do véu, diante do propiciatório, para que não morra.”
+- Versículo para guardar, Lv 16:30: “E sereis purificados de todos os vossos pecados perante o Senhor”
+
+### 33. Os espias e a serpente de metal
+- Nm 13:18,20 (Moisés): “Vede que terra é, e o povo que nela habita; se é forte ou fraco, se pouco ou muito; e esforçai-vos e tomai do fruto da terra.”
+- Nm 13:27-28 (Os espias): “Fomos à terra a que nos enviaste; e verdadeiramente mana leite e mel, e este é o fruto dela. O povo, porém, que habita nessa terra é poderoso.”
+- Nm 13:30 (Calebe): “Subamos animosamente e possuamo-la em herança; porque certamente prevaleceremos contra ela.”
+- Nm 13:33 (Os espias): “Éramos aos nossos olhos como gafanhotos, e assim também éramos aos seus olhos.”
+- Nm 14:8-9 (Josué e Calebe): “Se o Senhor se agradar de nós, nos porá nesta terra. Tão somente não sejais rebeldes contra o Senhor; o Senhor é conosco; não os temais.”
+- Nm 14:34 (O Senhor): “Segundo o número dos dias em que espiastes esta terra, quarenta dias, cada dia representando um ano, levareis sobre vós as vossas iniquidades quarenta anos.”
+- Nm 21:5 (O povo): “Por que nos fizestes subir do Egito, para que morrêssemos neste deserto? A nossa alma tem fastio deste pão tão vil.”
+- Nm 21:7 (O povo): “Havemos pecado, porquanto temos falado contra o Senhor e contra ti; ora ao Senhor que tire de nós estas serpentes.”
+- Nm 21:8 (O Senhor): “Faze uma serpente ardente e põe-na sobre uma haste; e será que viverá todo mordido que olhar para ela.”
+- Versículo para guardar, Nm 14:9: “O Senhor é conosco; não os temais”
+
+### 34. A aliança renovada e a morte de Moisés
+- Dt 6:4-5 (Moisés): “Ouve, Israel, o Senhor, nosso Deus, é o único Senhor. Amarás, pois, o Senhor, teu Deus, de todo o teu coração, e de toda a tua alma, e de todo o teu poder.”
+- Dt 6:6-7 (Moisés): “E estas palavras que hoje te ordeno estarão no teu coração; e as intimarás a teus filhos e delas falarás assentado em tua casa, e andando pelo caminho.”
+- Dt 18:15 (Moisés): “O Senhor, teu Deus, te despertará um profeta do meio de ti, de teus irmãos, como eu; a ele ouvireis.”
+- Dt 18:18 (O Senhor): “Porei as minhas palavras na sua boca, e ele lhes falará tudo o que eu lhe ordenar.”
+- Dt 30:14 (Moisés): “Esta palavra está mui perto de ti, na tua boca e no teu coração, para a fazeres.”
+- Dt 30:19 (Moisés): “Os céus e a terra tomo hoje por testemunhas contra vós, que te tenho proposto a vida e a morte, a bênção e a maldição; escolhe, pois, a vida.”
+- Dt 34:4 (O Senhor): “Esta é a terra que jurei a Abraão, a Isaque e a Jacó, dizendo: À tua semente a darei; mostro-ta para a veres com os teus olhos; porém lá não passarás.”
+- Versículo para guardar, Dt 6:4: “Ouve, Israel, o Senhor, nosso Deus, é o único Senhor”
+
+### 35. Revisão: do Egito ao Jordão
+- Dt 18:15 (Moisés): “O Senhor, teu Deus, te despertará um profeta do meio de ti, de teus irmãos, como eu; a ele ouvireis.”
+- Versículo para guardar, Dt 18:15: “Te despertará um profeta do meio de ti, de teus irmãos, como eu; a ele ouvireis”

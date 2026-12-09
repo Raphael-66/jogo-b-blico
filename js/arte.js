@@ -85,6 +85,9 @@ const palm = (x,y,s=1) => `<g transform="translate(${x} ${y}) scale(${s})"><path
 const oak = (x,y,s=1) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-8" y="-54" width="16" height="58" fill="#5a4026"/><ellipse cx="0" cy="-84" rx="54" ry="40" fill="#556332"/><ellipse cx="-30" cy="-66" rx="26" ry="20" fill="#647440"/><ellipse cx="28" cy="-70" rx="28" ry="22" fill="#4b582c"/></g>`;
 const altar = (x,y,s=1) => `<g transform="translate(${x} ${y}) scale(${s})">${[[-24,0],[0,0],[24,0],[-12,-16],[12,-16],[0,-32]].map(([a,b])=>`<ellipse cx="${a}" cy="${b-8}" rx="14" ry="9" fill="#8f8474" stroke="#6d6356" stroke-width="2"/>`).join('')}</g>`;
 
+/* bode (Lv 16) e serpentes (Nm 21) */
+const bode = (x,y,s=1,cor='#6b5236') => `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="0" cy="-14" rx="18" ry="9" fill="${cor}"/><path d="M14 -18l8 -12l4 4l-6 12z" fill="${cor}"/><path d="M20 -30q-4 -8 2 -10M24 -28q2 -9 8 -8" stroke="#3a2a1c" stroke-width="2" fill="none"/><path d="M24 -16l2 6" stroke="${cor}" stroke-width="3"/><rect x="-12" y="-7" width="3" height="12" fill="${cor}"/><rect x="-4" y="-7" width="3" height="12" fill="${cor}"/><rect x="6" y="-7" width="3" height="12" fill="${cor}"/><rect x="12" y="-7" width="3" height="12" fill="${cor}"/><path d="M-18 -16q-6 -2 -6 4" stroke="${cor}" stroke-width="2" fill="none"/></g>`;
+const cobra = (x,y,s=1) => `<path transform="translate(${x} ${y}) scale(${s})" d="M-14 0q4 -6 8 0t8 0t8 0q3 -3 6 -1" stroke="#7a5a2a" stroke-width="3" fill="none" stroke-linecap="round"/>`;
 const BG = {
   // ---------- José (Gn 37) ----------
   hebrom(f){ let s = sky('#E9D3A6','#E2BE86','#D6A86A') + hills('#B98E5A','#A07A48','#AE8C58') + oak(80,344,.8) + tent(304,372,1) + flock(150,350,3);
@@ -203,6 +206,9 @@ const BG = {
     s += `<rect y="380" width="400" height="320" fill="#D8B678"/>` + (f.poco !== false ? `<ellipse cx="250" cy="420" rx="46" ry="12" fill="#6F9DB0"/><ellipse cx="250" cy="416" rx="40" ry="8" fill="#8DB7C6"/>` : '') + palm(300,392,.7) + palm(210,396,.6);
     if(f.agar !== false) s += person({x:150,y:432,kind:'woman',robe:'url(#laB)',id:'agar',nm:'Agar'});
     if(f.menino) s += person({x:196,y:436,s:.7,beard:false,robe:'url(#laD)',id:'ismael',nm:'Ismael'});
+    if(f.bode) s += bode(300,452,1.1);
+    if(f.serpentes){ const r = rng(11); for(let i=0;i<9;i++) s += cobra(20+r()*360, 440+r()*40, .9+r()*.4); }
+    if(f.haste) s += `<g transform="translate(316 452)"><rect x="-3" y="-150" width="6" height="150" fill="#6b4a22"/><path d="M-18 -138q10 -12 18 0t18 0q6 -8 10 -2" stroke="#B87333" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M-22 -128q8 -6 22 -10" stroke="#B87333" stroke-width="5" fill="none"/><circle cx="28" cy="-140" r="3.5" fill="#B87333"/></g>`;
     if(f.gente) s += gente(f);
     if(f.camelos) s += camel(330,430,.8) + camel(370,436,.7);
     return s; },
@@ -318,6 +324,14 @@ Object.assign(BG, {
       if(f.rodas) s += [[120,372],[230,402],[300,360]].map(([x,y]) => `<g transform="translate(${x} ${y})" opacity=".85"><circle r="12" fill="none" stroke="#3a2a1c" stroke-width="3"/><path d="M-12 0H12M0 -12V12M-8 -8L8 8M8 -8L-8 8" stroke="#3a2a1c" stroke-width="1.6"/></g>`).join(''); }
     if(f.coluna) s += `<g opacity=".9"><path d="M${f.aberto ? 330 : 360} 300Q${f.aberto ? 318 : 348} 160 ${f.aberto ? 336 : 366} 40" stroke="${f.noite ? '#f0a040' : '#ece6da'}" stroke-width="34" stroke-linecap="round" fill="none" opacity=".75"/><path d="M${f.aberto ? 330 : 360} 300Q${f.aberto ? 322 : 352} 160 ${f.aberto ? 336 : 366} 40" stroke="${f.noite ? '#ffd27a' : '#fff'}" stroke-width="12" stroke-linecap="round" fill="none" opacity=".7"/></g>`;
     return s + gente(f); },
+  /* o vale de Escol: os espias voltam com o cacho de uvas numa vara (Nm 13:23) */
+  escol(f){ let s = sky('#EFE2BC','#DCCB92','#C8B57A') + `<path d="M0 330Q100 280 200 320T400 300V400H0Z" fill="#8fa35a"/><rect y="390" width="400" height="310" fill="#a9b36a"/>`;
+    for(let i=0;i<7;i++){ const x = 20 + i*58; s += `<path d="M${x} 400V372" stroke="#6b4a22" stroke-width="3"/><circle cx="${x}" cy="366" r="12" fill="#6f8a3e"/><circle cx="${x+6}" cy="376" r="4" fill="#6a2c5a"/>`; }
+    if(f.cacho) s += `<g transform="translate(200 410)"><path d="M-70 -40H70" stroke="#6b4a22" stroke-width="5" stroke-linecap="round"/><g fill="#6a2c5a">${Array.from({length: 18}, (_, i) => `<circle cx="${-14 + (i % 4) * 9 + ((i >> 2) % 2) * 4}" cy="${-30 + (i >> 2) * 9}" r="6"/>`).join('')}</g><path d="M0 -40v10" stroke="#4a6a2a" stroke-width="3"/></g>`;
+    return s + gente(f); },
+  /* o monte Nebo: Moisés vê a terra de Gileade até Dã, as campinas de Jericó e o mar (Dt 34:1-3) */
+  nebo(f){ let s = sky('#F4DFB2','#EAC48A','#D9A86C') + `<path d="M0 300H400V340H0Z" fill="#9db7c4" opacity=".0"/><path d="M0 300Q120 280 220 296T400 288V350H0Z" fill="#9fb06a"/><path d="M60 330Q140 316 230 330T400 322V360H0V336Z" fill="#c8b77e"/><path d="M150 360Q170 340 200 352T260 346" stroke="#6F9DB0" stroke-width="4" fill="none"/><ellipse cx="96" cy="350" rx="40" ry="8" fill="#6F9DB0"/>` + [[250,346],[264,344],[278,348]].map(([x,y]) => `<path d="M${x} ${y}V332" stroke="#6b4a22" stroke-width="2"/><path d="M${x-6} ${y-12}Q${x} ${y-18} ${x+6} ${y-12}" stroke="#5f7438" stroke-width="3" fill="none"/>`).join('') + `<path d="M-20 470L80 380L170 400L260 372L420 470V700H-20Z" fill="#a98660"/><path d="M80 380L120 398L60 404Z" fill="#b99a70"/><rect y="460" width="400" height="240" fill="#a07a50"/>`;
+    return s + gente(f); },
   /* o arraial no deserto: tendas, e conforme o texto o maná no chão, as codornizes, a rocha que dá água (Êx 16–17) */
   arraial(f){ let s = sky(f.manha ? '#F7E6C4' : '#F3DDB0', '#EBC994', '#DDB078') + `<path d="M0 330L60 270L110 300L170 230L230 290L290 250L360 300L400 280V380H0Z" fill="#c79a66" opacity=".75"/><rect y="372" width="400" height="328" fill="#D9B97E"/>`;
     for(const [x,y,k] of [[40,376,.45],[110,372,.4],[330,376,.45],[380,372,.35]]) s += tent(x,y,k);
@@ -341,6 +355,7 @@ Object.assign(BG, {
     s += `<rect x="60" y="330" width="280" height="56" fill="#F6F1E4"/>` + Array.from({length: 15}, (_, i) => `<rect x="${60 + i * 20}" y="326" width="3" height="62" fill="#8a6a42"/>`).join('') + `<rect x="170" y="336" width="60" height="50" fill="#3F5F8A"/><rect x="170" y="336" width="60" height="50" fill="url(#portao)" opacity=".001"/><path d="M178 340V386M190 340V386M202 340V386M214 340V386M222 340V386" stroke="#9E3324" stroke-width="2" opacity=".7"/>`;
     s += `<path d="M215 250L335 250L335 330L215 330Z" fill="#5a4a3a"/><path d="M205 252L225 236L345 236L325 252Z" fill="#7a6a54"/><path d="M215 250H335" stroke="#3F5F8A" stroke-width="5"/>`;
     s += `<g transform="translate(132 420)"><rect x="-22" y="-20" width="44" height="22" fill="#B87333" stroke="#7a4a1e" stroke-width="1.5"/><rect x="-24" y="-24" width="6" height="6" fill="#B87333"/><rect x="18" y="-24" width="6" height="6" fill="#B87333"/>${f.fogo !== false ? `<path d="M-8 -20q3 -14 8 -4q5 -12 8 4" fill="#E0812A" class="chama"/>` : ''}</g><g transform="translate(186 424)"><ellipse cx="0" cy="-12" rx="14" ry="5" fill="#B87333" stroke="#7a4a1e"/><rect x="-3" y="-12" width="6" height="12" fill="#B87333"/><ellipse cx="0" cy="0" rx="9" ry="3" fill="#B87333"/></g>`;
+    if(f.bodes) s += bode(80,452,.9) + bode(30,448,.9,'#8a7a5a');
     if(f.gloria) s += `<g><ellipse cx="275" cy="262" rx="100" ry="34" fill="${f.noite ? '#f0a040' : '#fbf6ea'}" opacity=".85"/><ellipse cx="258" cy="252" rx="60" ry="22" fill="${f.noite ? '#ffd27a' : '#fff'}" opacity=".9"/><path d="M266 240Q260 160 274 60" stroke="${f.noite ? '#ffd27a' : '#fff'}" stroke-width="30" stroke-linecap="round" fill="none" opacity=".55"/></g>`;
     return s + gente(f); },
 });
@@ -348,7 +363,7 @@ MAPS.exodo = { proj:(lat,lon)=>[(lon-30.4)*68,(32.2-lat)*120+60], places:{
     gosen:{n:'Gósen (Ramessés)', ll:[30.8,31.85]}, sucote:{n:'Sucote', ll:[30.55,32.1]}, mar:{n:'Mar Vermelho', ll:[30.0,32.55]},
     sinai:{n:'Monte Sinai', ll:[28.54,33.97]}, midia:{n:'Midiã', ll:[28.0,35.05]},
     mara:{n:'Mara', ll:[29.45,33.02]}, elim:{n:'Elim', ll:[29.15,33.12]}, refidim:{n:'Refidim', ll:[28.72,33.6], side:'l'},
-    cades:{n:'Cades', ll:[30.6,34.4], minor:true}, egito:{n:'Egito', ll:[29.2,31.1], region:true}, canaa:{n:'Canaã', ll:[31.45,35.0], region:true}, deserto:{n:'Deserto', ll:[29.6,33.6], region:true}},
+    cades:{n:'Cades', ll:[30.6,34.4]}, nebo:{n:'Monte Nebo', ll:[31.77,35.73], side:'l'}, egito:{n:'Egito', ll:[29.2,31.1], region:true}, canaa:{n:'Canaã', ll:[31.45,35.0], region:true}, deserto:{n:'Deserto', ll:[29.6,33.6], region:true}},
   draw(P){ let s=''; const L = pts => pts.map((p,i)=>{ const [x,y]=P(...p); return (i?'L':'M')+x.toFixed(0)+' '+y.toFixed(0); }).join('');
     s += `<path d="M0 0 ${L([[31.5,30.4],[31.55,31.0],[31.5,32.2],[31.15,33.0],[31.25,34.2],[31.6,34.5],[32.2,34.8]]).replace('M','L')} L400 0Z" fill="#9DB7C4"/>`;
     s += `<path d="${L([[30.0,32.55],[29.6,32.7],[29.0,33.0],[28.3,33.4],[27.4,34.0],[27.4,33.5],[28.2,33.0],[29.0,32.6],[29.6,32.45]])}Z" fill="#9DB7C4"/>`;

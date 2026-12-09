@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## 0.18.0 — O Pentateuco completo (estudos 32 a 35)
+- 32. O Dia da Expiação (Lv 10; 16): o fogo estranho, os dois bodes, o sangue sobre o propiciatório e o bode emissário. Figura interativa com os dois bodes, o sumo sacerdote de linho e o propiciatório.
+- 33. Os espias e a serpente de metal (Nm 13–14; 21): o cacho de Escol, "como gafanhotos", "o Senhor é conosco", os quarenta anos e a serpente levantada (Jo 3:14). Figura interativa da serpente, com o achado de Timna.
+- 34. A aliança renovada e a morte de Moisés (Dt 6; 18; 30; 34): o Shemá, o profeta como Moisés, "escolhe, pois, a vida" e o monte Nebo.
+- 35. Revisão: do Egito ao Jordão. Rota, ordem da história, quem disse e as figuras que apontam para Cristo.
+- Gravuras novas: o vale de Escol e o monte Nebo; bodes e serpentes no deserto. Cades e o monte Nebo no mapa, com cartões.
+- Linha teológica registrada em `docs/linha-teologica.md` (irmão Romeu Bornelli: Cristo no centro e como vida e sustento, a cruz, o deserto como escola de Deus, a casa de Deus).
+
 ## 0.17.0 — O deserto e o Sinai (estudos 28 a 31)
 - Quatro estudos novos, completando o Êxodo:
   - 28. Maná, codornizes e a rocha (Êx 15:22 – 17:16): Mara, Elim, o pão do céu, o sábado no deserto, a rocha em Horebe e as mãos levantadas contra Amaleque.
