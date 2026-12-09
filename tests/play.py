@@ -7,9 +7,9 @@ out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
 shots = (sys.argv[3] != '0') if len(sys.argv) > 3 else True
 html = (root / 'index.html').as_uri()
 errors = []
-FALANTES = ['A irmã do menino','Os egípcios','Moisés','Arão','Miriã','A filha de Faraó','Os oficiais','Os filhos de Israel','O povo','As parteiras','Moisés e Arão','Os magos','O hebreu','O copeiro','Labão','Lia','O homem','Rebeca','Esaú','O servo','Labão e Betuel','Deus','O Anjo do Senhor','O Anjo de Deus','Agar','Abraão','Sara','Isaque','Os anjos','O Senhor','Abrão','Sarai','Ló','Faraó','José','Jacó','Israel','Os irmãos','Rúben','Judá','Um homem','Melquisedeque','O rei de Sodoma','Os espias','Calebe','Josué e Calebe']
+FALANTES = ['A irmã do menino','Os egípcios','Moisés','Arão','Miriã','A filha de Faraó','Os oficiais','Os filhos de Israel','O povo','As parteiras','Moisés e Arão','Os magos','O hebreu','O copeiro','Labão','Lia','O homem','Rebeca','Esaú','O servo','Labão e Betuel','Deus','O Anjo do Senhor','O Anjo de Deus','Agar','Abraão','Sara','Isaque','Os anjos','O Senhor','Abrão','Sarai','Ló','Faraó','José','Jacó','Israel','Os irmãos','Rúben','Judá','Um homem','Melquisedeque','O rei de Sodoma','Os espias','Calebe','Josué e Calebe','O Senhor Deus','A serpente','Adão','Eva','Caim','Jó','Eliú','Os homens']
 
-AUDIT = """(ok) => { const bad=[]; const okS=new Set(ok); const refRe=/^(\\d?[A-ZÊa-zçãõé]+) \\d+:\\d+/;
+AUDIT = """(ok) => { const bad=[]; const okS=new Set(ok); const refRe=/^(\\d?[A-ZÊa-zçãõéó]+) \\d+:\\d+/;
   for(const c of __T.CAPS){ for(const sc of c.scenes){ for(const b of sc.beats){
       if((b.nar||b.t) && !refRe.test(b.ref||'')) bad.push(c.id+': sem ref '+(b.nar||b.t).slice(0,30));
       if(b.who && !okS.has(b.who)) bad.push(c.id+': falante '+b.who);
@@ -191,7 +191,7 @@ with sync_playwright() as p:
     # primeira vez: 1 toque até jogar, com dica de toque; versículo do dia na tela inicial
     assert pg.inner_text('#vDia').strip(), 'sem versículo do dia'
     pg.click('#bNew'); pg.wait_for_timeout(150)
-    assert pg.evaluate("__T.CAP && __T.CAP.id") == 'ur' and pg.is_visible('#estudo'), 'primeira vez não abriu o estudo 1'
+    assert pg.evaluate("__T.CAP && __T.CAP.id") == 'criacao' and pg.is_visible('#estudo'), 'primeira vez não abriu o estudo 1'
     pg.evaluate("localStorage.clear()"); pg.reload()
     pg.evaluate("__T.S.opts.calm = true; __T.S.opts._calm = true; document.querySelector('#app').classList.add('calm')")
     play_all(pg, 'estudo', shots)

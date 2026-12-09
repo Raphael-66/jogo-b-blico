@@ -122,3 +122,55 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 ### 35. Revisão: do Egito ao Jordão
 - Dt 18:15 (Moisés): “O Senhor, teu Deus, te despertará um profeta do meio de ti, de teus irmãos, como eu; a ele ouvireis.”
 - Versículo para guardar, Dt 18:15: “Te despertará um profeta do meio de ti, de teus irmãos, como eu; a ele ouvireis”
+
+## Era O princípio — Gênesis 1–11 e Jó 37–42 — conferir na ARC
+
+### No princípio
+- Gn 1:3 (Deus): “Haja luz.”
+- Gn 1:26 (Deus): “Façamos o homem à nossa imagem, conforme a nossa semelhança; e domine sobre os peixes do mar, e sobre as aves dos céus, e sobre toda a terra.”
+- Versículo para guardar, Gn 1:1: “No princípio, criou Deus os céus e a terra”
+
+### Onde estavas tu? Deus fala a Jó
+- Jó 37:5 (Eliú): “Com a sua voz troveja Deus maravilhosamente; faz grandes coisas, que nós não compreendemos.”
+- Jó 37:14 (Eliú): “Inclina, Jó, os teus ouvidos a isto; para e considera as maravilhas de Deus.”
+- Jó 38:4 (O Senhor): “Onde estavas tu quando eu fundava a terra? Faze-mo saber, se tens inteligência.”
+- Jó 38:7 (O Senhor): “Quando as estrelas da alva juntas alegremente cantavam, e todos os filhos de Deus rejubilavam?”
+- Jó 38:11 (O Senhor): “Até aqui virás, e não mais adiante, e aqui se quebrará o orgulho das tuas ondas.”
+- Jó 40:4 (Jó): “Eis que sou vil; que te responderia eu? A minha mão ponho à boca.”
+- Jó 42:2 (Jó): “Bem sei eu que tudo podes, e nenhum dos teus pensamentos pode ser impedido.”
+- Jó 42:5 (Jó): “Com o ouvir dos meus ouvidos ouvi, mas agora te veem os meus olhos.”
+- Versículo para guardar, Jó 42:2: “Bem sei eu que tudo podes, e nenhum dos teus pensamentos pode ser impedido”
+
+### O jardim do Éden
+- Gn 2:16-17 (O Senhor Deus): “De toda árvore do jardim comerás livremente, mas da árvore da ciência do bem e do mal, dela não comerás; porque, no dia em que dela comeres, certamente morrerás.”
+- Gn 2:18 (O Senhor Deus): “Não é bom que o homem esteja só; far-lhe-ei uma adjutora que esteja como diante dele.”
+- Gn 2:23 (Adão): “Esta é agora osso dos meus ossos e carne da minha carne; esta será chamada varoa, porquanto do varão foi tomada.”
+- Versículo para guardar, Gn 2:7: “Soprou em seus narizes o fôlego da vida; e o homem foi feito alma vivente”
+
+### A queda e a primeira promessa
+- Gn 3:1 (A serpente): “É assim que Deus disse: Não comereis de toda árvore do jardim?”
+- Gn 3:4-5 (A serpente): “Certamente não morrereis. Porque Deus sabe que, no dia em que dele comerdes, se abrirão os vossos olhos, e sereis como Deus.”
+- Gn 3:9 (O Senhor Deus): “Onde estás?”
+- Gn 3:12 (Adão): “A mulher que me deste por companheira, ela me deu da árvore, e comi.”
+- Gn 3:13 (Eva): “A serpente me enganou, e eu comi.”
+- Gn 3:15 (O Senhor Deus): “E porei inimizade entre ti e a mulher e entre a tua semente e a sua semente; esta te ferirá a cabeça, e tu lhe ferirás o calcanhar.”
+- Versículo para guardar, Gn 3:15: “Esta te ferirá a cabeça, e tu lhe ferirás o calcanhar”
+
+### Caim e Abel
+- Gn 4:7 (O Senhor): “Se bem fizeres, não haverá aceitação para ti? E, se não fizeres bem, o pecado jaz à porta.”
+- Gn 4:9 (O Senhor): “Onde está Abel, teu irmão?”
+- Gn 4:9 (Caim): “Não sei; sou eu guardador do meu irmão?”
+- Gn 4:10 (O Senhor): “Que fizeste? A voz do sangue do teu irmão clama a mim desde a terra.”
+- Versículo para guardar, Gn 5:24: “E andou Enoque com Deus; e não se viu mais, porquanto Deus para si o tomou”
+
+### Noé e o dilúvio
+- Gn 6:14 (Deus): “Faze para ti uma arca de madeira de gofer; farás compartimentos na arca e a betumarás por dentro e por fora com betume.”
+- Gn 7:1 (O Senhor): “Entra tu e toda a tua casa na arca, porque te hei visto justo diante de mim nesta geração.”
+- Gn 8:22 (O Senhor): “Enquanto a terra durar, sementeira e sega, e frio e calor, e verão e inverno, e dia e noite não cessarão.”
+- Gn 9:13 (Deus): “O meu arco tenho posto na nuvem; este será por sinal do concerto entre mim e a terra.”
+- Versículo para guardar, Gn 6:8: “Noé, porém, achou graça aos olhos do Senhor”
+
+### A torre de Babel
+- Gn 11:4 (Os homens): “Eia, edifiquemos nós uma cidade e uma torre cujo cume toque nos céus, e façamo-nos um nome.”
+- Gn 11:7 (O Senhor): “Eia, desçamos e confundamos ali a sua língua, para que não entenda um a língua do outro.”
+- Versículo para guardar, Gn 11:9: “Ali confundiu o Senhor a língua de toda a terra”

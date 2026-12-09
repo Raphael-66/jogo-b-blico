@@ -228,7 +228,7 @@ function concluirEstudo(c){
   marcaDia(); save(); sfx('star', null, 7); brilho(innerWidth / 2, 200, 20); if(!S.opts._calm) [0, 1, 2].forEach(k => setTimeout(() => brilho(innerWidth * (.2 + .3 * k), 160 + 60 * k, 16, ['#F3C969', '#8fc06a', '#e9a6a0'][k]), 220 * (k + 1)));
   const idx = CAPS.indexOf(c), prox = CAPS[idx + 1], st = S.stats[c.id];
   $('#eFimBox').innerHTML = `<div class="box fimest"><h3>Estudo concluído</h3>
-    <div class="carimbo">${seloSVG(c, {grande: true})}<div><p class="kick">Selo no seu caderno</p><p>${esc(c.title)} está marcado no caminho de Ur a Belém.</p></div></div>
+    <div class="carimbo">${seloSVG(c, {grande: true})}<div><p class="kick">Selo no seu caderno</p><p>${esc(c.title)} está marcado no caminho do Éden a Belém.</p></div></div>
     ${st ? `<p>${st.ok} de ${st.tot} exercícios acertados de primeira.</p>` : ''}
     <p>${prox ? `Próximo estudo: <b>${esc(prox.title)}</b> (${esc(prox.ref)}).` : 'Você chegou ao fim dos estudos disponíveis desta era.'}</p>
     <div class="row">${prox ? `<button class="btn" id="eProx">Próximo estudo</button>` : ''}<button class="btn ghost" id="eMenu">Estudos</button></div></div><div id="avalia"></div>`;

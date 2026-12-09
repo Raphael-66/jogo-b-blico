@@ -1,5 +1,15 @@
 # Histórico de versões
 
+## 0.20.0 — Plenitude: da Criação a Belém
+- Novo nome: **Plenitude** ("vindo a plenitude dos tempos, Deus enviou seu Filho", Gl 4:4). O app agora vai da criação até o nascimento de Cristo. A estrada passa a ir do Éden a Belém.
+- Nova era "O princípio", antes de Ur, com 7 estudos:
+  - No princípio (Gn 1:1 – 2:3), com a figura dos sete dias para tocar.
+  - Onde estavas tu? Deus fala a Jó (Jó 37–42), com as criaturas das perguntas de Deus para tocar (Plêiades, cavalo, avestruz, águia, beemote, leviatã).
+  - O jardim do Éden (Gn 2), a queda e a primeira promessa (Gn 3:15), Caim e Abel com Enoque (Gn 4–5), Noé e o dilúvio (Gn 6–9) e a torre de Babel até Tera (Gn 10–11).
+- Gravuras novas: a criação por dias, o Éden (com a serpente e os querubins), a arca (chuva, pomba, arco), Babel e o redemoinho de Jó. Adão e Eva só aparecem depois de Gn 3:7.
+- Os estudos agora são numerados na ordem da história (a criação é o estudo 1).
+- Mackintosh também nos estudos de Gênesis 1–11.
+
 ## 0.19.0 — C. H. Mackintosh no Pentateuco
 - Cada estudo do Pentateuco (34 de 35) traz, no passo "Cristo nesta passagem", uma frase de C. H. Mackintosh, *Notas sobre o Pentateuco* (domínio público), em tradução livre, com o capítulo comentado.
 - Lista com o original em inglês e a tradução em `docs/mackintosh.md`, para conferência.

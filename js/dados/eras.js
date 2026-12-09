@@ -1,6 +1,7 @@
 /* Eras do jogo. A ordem segue a Escritura, de Abrão ao nascimento de Cristo.
    Cada capítulo novo é produzido era por era; "planned" mostra o que vem. */
 window.ERAS = [
+ {id:'origens', secao:'Pentateuco', t:'O princípio', ref:'Gênesis 1–11; Jó 37–42', intro:'Antes de Ur: a criação, o Criador que responde a Jó, o Éden, a queda e a primeira promessa, Caim e Abel, o dilúvio e Babel. A semente prometida no Éden é o fio que leva até Belém.', planned:[]},
  {id:'patriarcas', secao:'Pentateuco', t:'Os patriarcas', ref:'Gn 11:27 – Gn 50',
   intro:'Completa: de Ur até o caixão de José no Egito. Deus chama Abrão e faz com ele a aliança que corre por toda a Bíblia: uma descendência, uma terra e uma bênção para todas as famílias da terra.',
   planned:[]},

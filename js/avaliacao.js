@@ -62,7 +62,7 @@ function formAvaliacao(){
 }
 
 function textoAvaliacao(a){
-  const l = [`#avaliacao Peregrinos ${a.versao || ''}`.trim(),
+  const l = [`#avaliacao Plenitude ${a.versao || ''}`.trim(),
     `Capítulo ${a.num} (${a.cap}) · modo ${a.modo} · ${a.data}`,
     `Tempo: ${a.min != null ? a.min + ' min' : '?'} · Leitura atenta: ${a.atenta ? a.atenta.ok + '/' + a.atenta.tot : '?'}`,
     `Interesse: ${a.div}/5 · Aprendeu algo novo: ${a.aprendeu || '?'} · Ficou claro: ${a.claro} · Faria o próximo: ${a.volta}`,
@@ -77,7 +77,7 @@ function textoAvaliacao(a){
 async function enviarEmail(a){
   const r = await fetch(`https://formsubmit.co/ajax/${EMAIL_AVALIACOES}`, {method: 'POST',
     headers: {'Content-Type': 'application/json', Accept: 'application/json'},
-    body: JSON.stringify({_subject: `Peregrinos · avaliação do estudo ${a.num}: interesse ${a.div}/5, aprendeu: ${a.aprendeu || '?'}`, _template: 'box', _captcha: 'false',
+    body: JSON.stringify({_subject: `Plenitude · avaliação do estudo ${a.num}: interesse ${a.div}/5, aprendeu: ${a.aprendeu || '?'}`, _template: 'box', _captcha: 'false',
       capitulo: `${a.num} (${a.cap})`, interesse: `${a.div}/5`, aprendeu: a.aprendeu, claro: a.claro, faria_o_proximo: a.volta, avaliacao: textoAvaliacao(a)})});
   const j = await r.json().catch(() => ({}));
   if(!(r.ok && String(j.success) === 'true')) throw new Error(j.message || ('HTTP ' + r.status));

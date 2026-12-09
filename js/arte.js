@@ -324,6 +324,41 @@ Object.assign(BG, {
       if(f.rodas) s += [[120,372],[230,402],[300,360]].map(([x,y]) => `<g transform="translate(${x} ${y})" opacity=".85"><circle r="12" fill="none" stroke="#3a2a1c" stroke-width="3"/><path d="M-12 0H12M0 -12V12M-8 -8L8 8M8 -8L-8 8" stroke="#3a2a1c" stroke-width="1.6"/></g>`).join(''); }
     if(f.coluna) s += `<g opacity=".9"><path d="M${f.aberto ? 330 : 360} 300Q${f.aberto ? 318 : 348} 160 ${f.aberto ? 336 : 366} 40" stroke="${f.noite ? '#f0a040' : '#ece6da'}" stroke-width="34" stroke-linecap="round" fill="none" opacity=".75"/><path d="M${f.aberto ? 330 : 360} 300Q${f.aberto ? 322 : 352} 160 ${f.aberto ? 336 : 366} 40" stroke="${f.noite ? '#ffd27a' : '#fff'}" stroke-width="12" stroke-linecap="round" fill="none" opacity=".7"/></g>`;
     return s + gente(f); },
+  /* a criação: trevas sobre o abismo, a luz, as águas separadas, os luminares (Gn 1). Deus não é desenhado. */
+  criacao(f){ const d = f.dia || 0; let s = sky(d < 1 ? '#05070d' : d < 4 ? '#22324a' : '#F2DFB4', d < 1 ? '#0b1020' : d < 4 ? '#3e5a78' : '#E9C58E', d < 1 ? '#121a2a' : '#6f97b0');
+    if(d >= 1) s += `<ellipse cx="200" cy="160" rx="${d >= 4 ? 40 : 160}" ry="${d >= 4 ? 40 : 90}" fill="${d >= 4 ? '#F4C64A' : '#fff6d8'}" opacity="${d >= 4 ? 1 : .35}"/>`;
+    if(d >= 4){ const r = rng(3); for(let i=0;i<14;i++) s += `<circle cx="${(r()*400).toFixed(0)}" cy="${(r()*120).toFixed(0)}" r="1.2" fill="#fff" opacity=".6"/>`; s += `<circle cx="330" cy="70" r="16" fill="#efe6cf" opacity=".8"/>`; }
+    s += `<rect y="${d >= 3 ? 400 : 300}" width="400" height="400" fill="${d < 1 ? '#0e1726' : '#2f5d7a'}"/>` + [0,1,2,3].map(i => `<path d="M0 ${(d >= 3 ? 420 : 330) + i*30}q25 -8 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0" stroke="${d < 1 ? '#22324a' : '#6f97b0'}" stroke-width="3" fill="none"/>`).join('');
+    if(d >= 3) s += `<path d="M-10 420Q80 330 180 360T410 330V430H-10Z" fill="#7a9a4a"/>` + [[60,372],[150,352],[300,340],[360,350]].map(([x,y]) => `<path d="M${x} ${y}v-26" stroke="#6b4a22" stroke-width="4"/><circle cx="${x}" cy="${y-34}" r="16" fill="#5f7438"/>`).join('');
+    if(d >= 5) s += `<path d="M90 120q8 -8 16 0q8 -8 16 0M250 90q6 -6 12 0q6 -6 12 0" stroke="#3a2a1c" stroke-width="2.4" fill="none"/><path d="M120 470q14 -10 28 0q-14 10 -28 0z" fill="#d9a441"/><path d="M260 500q12 -8 24 0q-12 8 -24 0z" fill="#d9a441"/>`;
+    if(d >= 6) s += flock(200,392,3,.5);
+    return s + gente(f); },
+  /* o jardim do Éden: árvores, o rio, e no meio a árvore da vida e a da ciência do bem e do mal (Gn 2:9-10) */
+  eden(f){ let s = sky('#F3E9C6','#DCE6B6','#B9D08E') + `<rect y="380" width="400" height="320" fill="#8fb05a"/><path d="M40 700Q120 520 200 470T380 380" stroke="#6F9DB0" stroke-width="26" fill="none"/><path d="M40 700Q120 520 200 470T380 380" stroke="#BFDCE8" stroke-width="6" fill="none"/>`;
+    for(const [x,y,k] of [[30,380,.9],[90,370,1.1],[330,372,1],[380,382,.8],[250,364,.9]]) s += `<g transform="translate(${x} ${y}) scale(${k})"><rect x="-4" y="-40" width="8" height="40" fill="#6b4a22"/><circle cx="0" cy="-56" r="26" fill="#5f8a3a"/><circle cx="-14" cy="-48" r="16" fill="#6f9a44"/><circle cx="8" cy="-62" r="4" fill="#c9433a"/><circle cx="-10" cy="-54" r="4" fill="#d9a441"/></g>`;
+    s += `<g transform="translate(170 392)"><rect x="-5" y="-60" width="10" height="60" fill="#5a3e22"/><circle cx="0" cy="-80" r="34" fill="#4e7a30"/><circle cx="-12" cy="-86" r="5" fill="#d9a441"/><circle cx="12" cy="-74" r="5" fill="#d9a441"/><circle cx="2" cy="-96" r="5" fill="#d9a441"/></g>`;
+    if(f.serpente) s += `<path d="M178 330q-12 6 -6 16q10 10 -2 20q-10 10 2 18" stroke="#6f7d3c" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="180" cy="328" r="5" fill="#6f7d3c"/>`;
+    if(f.querubins) s += `<g transform="translate(330 420)"><path d="M-30 -40q-30 -20 -20 -50q14 20 20 30q6 -10 20 -30q10 30 -20 50z" fill="#efe6cf" opacity=".9"/><path d="M0 -70l6 -70" stroke="#F4C64A" stroke-width="5"/><path d="M6 -140q10 -10 0 -22q-10 12 0 22z" fill="#E0812A" class="chama"/></g>`;
+    return s + gente(f); },
+  /* a arca de Noé: sob a chuva, sobre as águas, ou no monte com o arco nas nuvens (Gn 6–9) */
+  arca(f){ let s = sky(f.chuva ? '#4a5360' : '#F2E0B8', f.chuva ? '#6a7380' : '#E3C894', f.chuva ? '#8a8f94' : '#D2AC72');
+    if(f.chuva){ const r = rng(13); for(let i=0;i<90;i++){ const x = r()*420, y = r()*460; s += `<path d="M${x.toFixed(0)} ${y.toFixed(0)}l-6 16" stroke="#c9d6e0" stroke-width="1.4" opacity=".7"/>`; } }
+    if(f.arco) s += [['#c9433a',0],['#E0812A',8],['#F4C64A',16],['#6f9a44',24],['#3F6E9E',32],['#6a4a8a',40]].map(([c,o]) => `<path d="M-20 480 A220 220 0 0 1 420 480" transform="translate(0 ${o})" stroke="${c}" stroke-width="8" fill="none" opacity=".75"/>`).join('');
+    s += f.agua === false ? `<path d="M-20 470L120 330L210 390L300 340L420 470V700H-20Z" fill="#9c8a70"/><rect y="460" width="400" height="240" fill="#8a9a5a"/>` : `<rect y="410" width="400" height="290" fill="#3d6a88"/>` + [430,460,490].map(y => `<path d="M0 ${y}q25 -8 50 0t50 0t50 0t50 0t50 0t50 0t50 0t50 0" stroke="#7fa6bf" stroke-width="3" fill="none"/>`).join('');
+    const ay = f.agua === false ? 330 : 400;
+    s += `<g transform="translate(200 ${ay})"><path d="M-150 0H150L120 40H-120Z" fill="#7a5530" stroke="#4a3320" stroke-width="2"/><rect x="-110" y="-46" width="220" height="46" fill="#8a6338" stroke="#4a3320" stroke-width="2"/><path d="M-120 -46L0 -78L120 -46Z" fill="#6b4a2a"/><rect x="-14" y="-30" width="28" height="30" fill="#3a2a1c"/><path d="M-110 -12H110" stroke="#4a3320" stroke-width="1.5"/></g>`;
+    if(f.pomba) s += `<path d="M300 150q10 -10 20 0q10 -10 20 0q-10 6 -20 4q-10 2 -20 -4z" fill="#fff"/><path d="M342 150l10 -4" stroke="#5f7438" stroke-width="3"/>`;
+    if(f.altar) s += `<g transform="translate(110 456)"><rect x="-18" y="-16" width="36" height="16" fill="#9c8a70"/><path d="M-6 -16q2 -14 6 -4q4 -12 6 4" fill="#E0812A" class="chama"/></g>`;
+    return s + gente(f); },
+  /* a torre de Babel: tijolo por pedra e betume por cal (Gn 11:3-4) */
+  babel(f){ let s = sky('#F3E2B6','#E8C58E','#D8A86C') + `<rect y="390" width="400" height="310" fill="#cfae74"/>`;
+    s += `<g transform="translate(250 392)"><path d="M-120 0H120L108 -40H-108Z" fill="#a8673f"/><path d="M-96 -40H96L86 -80H-86Z" fill="#b8784a"/><path d="M-74 -80H74L66 -120H-66Z" fill="#a8673f"/><path d="M-54 -120H54L48 -160H-48Z" fill="#b8784a"/><path d="M-36 -160H${f.parada ? 10 : 36}L${f.parada ? 6 : 30} -196H-30Z" fill="#a8673f"/><path d="M-120 0L-60 -120" stroke="#8a5530" stroke-width="3"/>${f.parada ? '<path d="M8 -196l14 -18M14 -186l18 -8" stroke="#6b4a2a" stroke-width="3"/>' : ''}</g>`;
+    s += `<g transform="translate(70 440)">` + [0,1,2].map(r => [0,1,2,3].map(c => `<rect x="${c*16 + (r%2)*8}" y="${-r*9}" width="15" height="8" rx="1" fill="${(r+c)%2 ? '#a8673f' : '#b8784a'}"/>`).join('')).join('') + `</g><ellipse cx="40" cy="452" rx="20" ry="6" fill="#1e1712"/>`;
+    return s + gente(f); },
+  /* o redemoinho: o Senhor responde a Jó do meio de um redemoinho (Jó 38:1). Deus não é desenhado. */
+  redemoinho(f){ let s = sky('#4a4f58','#7a7a78','#a89a80') + `<path d="M210 40Q300 60 250 110Q190 150 260 190Q320 230 240 270Q190 300 230 340" stroke="#d9d3c4" stroke-width="22" fill="none" opacity=".45" stroke-linecap="round"/><path d="M210 40Q300 60 250 110Q190 150 260 190Q320 230 240 270Q190 300 230 340" stroke="#fff" stroke-width="6" fill="none" opacity=".5" stroke-linecap="round"/><path d="M120 60L134 96L124 98L140 134" stroke="#FFE28A" stroke-width="3" fill="none"/>` + `<rect y="380" width="400" height="320" fill="#9c8a70"/><path d="M0 380Q100 360 200 380T400 372V392H0Z" fill="#8a7a62"/>`;
+    if(f.cinza) s += `<ellipse cx="120" cy="446" rx="50" ry="10" fill="#6b6460"/>`;
+    return s + gente(f); },
   /* o vale de Escol: os espias voltam com o cacho de uvas numa vara (Nm 13:23) */
   escol(f){ let s = sky('#EFE2BC','#DCCB92','#C8B57A') + `<path d="M0 330Q100 280 200 320T400 300V400H0Z" fill="#8fa35a"/><rect y="390" width="400" height="310" fill="#a9b36a"/>`;
     for(let i=0;i<7;i++){ const x = 20 + i*58; s += `<path d="M${x} 400V372" stroke="#6b4a22" stroke-width="3"/><circle cx="${x}" cy="366" r="12" fill="#6f8a3e"/><circle cx="${x+6}" cy="376" r="4" fill="#6a2c5a"/>`; }

@@ -3,7 +3,11 @@
    Texto original: stempublishing.com/authors/mackintosh/Pent/ e gutenberg.org/ebooks/40596.
    Conferir as traduções em docs/mackintosh.md antes de publicar na loja. */
 window.MACKINTOSH = {
-  ur:{t:'O coração humano sempre busca um nome, uma porção e um centro na terra.', cap:'Gênesis 11', en:'The human heart ever seeks a name, a portion, and a centre in the earth.', url:'GENESIS1.html'},
+  criacao:{t:'Deus estava sozinho na criação.', cap:'Gênesis 1', en:'God was alone in creation.', url:'GENESIS1.html'},
+  queda:{t:'A serpente foi a origem da ruína; e a semente da mulher seria a origem da redenção.', cap:'Gênesis 3', en:'The serpent was the source of the ruin; and the seed of the woman was to be the source of the redemption.', url:'GENESIS1.html'},
+  'caim-abel':{t:'A diferença não estava neles, na natureza ou nas circunstâncias deles; estava inteiramente nos seus sacrifícios.', cap:'Gênesis 4', en:'The difference was not in themselves, in their nature, or their circumstances; it lay, entirely, in their sacrifices.', url:'GENESIS1.html'},
+  diluvio:{t:'Nada pode expressar mais plenamente a perfeita segurança do crente em Cristo do que estas palavras: o Senhor o fechou por fora.', cap:'Gênesis 7', en:'Nothing can more fully express the believer\'s perfect security in Christ than those words, "the Lord shut him in."', url:'GENESIS1.html'},
+  babel:{t:'O coração humano sempre busca um nome, uma porção e um centro na terra.', cap:'Gênesis 11', en:'The human heart ever seeks a name, a portion, and a centre in the earth.', url:'GENESIS1.html'},
   chamado:{t:'A fé descansa num fundamento muito mais sólido do que a evidência dos sentidos: a palavra de Deus.', cap:'Gênesis 12', en:'Faith rests on a far more solid ground than the evidence of our senses, and that is, the word of God.', url:'GENESIS1.html'},
   'egito-abrao':{t:'Nada pode satisfazer a Deus, quanto a alguém que se desviou, senão a sua completa restauração.', cap:'Gênesis 13', en:'Nothing can satisfy God, in reference to a wanderer or backslider, but his being entirely restored.', url:'GENESIS1.html'},
   melquisedeque:{t:'O único modo verdadeiro de libertar outro é estar eu mesmo inteiramente liberto.', cap:'Gênesis 14', en:'The only true way in which to deliver another is to be thoroughly delivered myself.', url:'GENESIS1.html'},

@@ -1,4 +1,6 @@
-# Peregrinos — estudo bíblico de Ur a Belém
+# Plenitude — estudo bíblico da Criação a Belém
+
+"Vindo, porém, a plenitude dos tempos, Deus enviou seu Filho, nascido de mulher" (Gl 4:4). O nome anterior do app era Peregrinos.
 
 Estudo bíblico interativo, para celular e navegador, da história do povo de Deus: da saída de Abrão de Ur até o nascimento de Cristo. Para adolescentes e adultos, sozinhos, em dupla, em família ou em grupo. A medida de tudo é a Escritura; o texto de referência é a Almeida Revista e Corrigida (ARC).
 
@@ -12,7 +14,7 @@ Estudo bíblico interativo, para celular e navegador, da história do povo de De
 No fim, um formulário curto de avaliação chega por e-mail ao autor.
 
 ## Estudos prontos (versão 0.10.0)
-22 estudos de Gênesis 11 a 50 e 5 de Êxodo 1–15 (em teste), todos com os quatro passos. O plano completo tem 76 estudos, de Ur a Belém.
+42 estudos, todos com os quatro passos: o princípio (Gênesis 1–11 e Jó 37–42), os patriarcas (Gênesis 11–50) e do Egito ao Jordão (Êxodo a Deuteronômio). O Pentateuco está completo; em seguida vêm os livros históricos, até Belém.
 
 ## Em produção
 Era por era, na ordem da Escritura: o resto de Gênesis, Êxodo a Deuteronômio, Josué a Rute, o reino, os profetas e o exílio, até Belém (cerca de 54 capítulos). O mapa completo aparece no menu do jogo.

@@ -6,17 +6,20 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.19.0';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.20.0';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
+/* os estudos são numerados na ordem da história (a ordem em que os arquivos de dados carregam) */
+CAPS.forEach((c, i) => { c.num = i + 1; });
+
 const ERAS = window.ERAS || [];
 const capById = id => CAPS.find(c => c.id === id);
 let CAP = null, SC = null, Q = [], bi = 0, flags = {}, mode = 'idle', typing = null, typingFull = '', gameState = null;
 
 const WHO = {'O Senhor':'#9A6B00','José':'#9E3324','Jacó':'#6B4E2E','Israel':'#6B4E2E','Os irmãos':'#5A4A3A','Rúben':'#3F6E9E','Judá':'#8A5A2B','Um homem':'#5E6B3A',
   'Abrão':'#7A3B20','Sarai':'#3F6E9E','Ló':'#5E7A3E','Faraó':'#8A6A2A','Estêvão':'#4A4A6A',
-  'Melquisedeque':'#6A3F8A','O rei de Sodoma':'#5A4A3A','Agar':'#7A5A2E','O Anjo do Senhor':'#9A6B00','Sara':'#3F6E9E','Abraão':'#7A3B20','Isaque':'#4A6A3A','Os homens de Sodoma':'#5A4A3A','Os anjos':'#4A4A6A','Deus':'#9A6B00','O Anjo de Deus':'#9A6B00','Rebeca':'#3F6E9E','Esaú':'#8A3B20','O servo':'#5E6B3A','Labão e Betuel':'#5A4A3A','Labão':'#5A6B3A','Lia':'#6A4A7A','O homem':'#4A4A6A','O copeiro':'#5E6B3A','Os espias':'#5A4A3A','Calebe':'#5E6B3A','Josué e Calebe':'#5E6B3A'};
+  'Melquisedeque':'#6A3F8A','O rei de Sodoma':'#5A4A3A','Agar':'#7A5A2E','O Anjo do Senhor':'#9A6B00','Sara':'#3F6E9E','Abraão':'#7A3B20','Isaque':'#4A6A3A','Os homens de Sodoma':'#5A4A3A','Os anjos':'#4A4A6A','Deus':'#9A6B00','O Anjo de Deus':'#9A6B00','Rebeca':'#3F6E9E','Esaú':'#8A3B20','O servo':'#5E6B3A','Labão e Betuel':'#5A4A3A','Labão':'#5A6B3A','Lia':'#6A4A7A','O homem':'#4A4A6A','O copeiro':'#5E6B3A','Os espias':'#5A4A3A','Calebe':'#5E6B3A','Josué e Calebe':'#5E6B3A','O Senhor Deus':'#9A6B00','A serpente':'#4E5A3A','Adão':'#7A3B20','Eva':'#3F6E9E','Caim':'#8A3B20','Jó':'#6B4E2E','Eliú':'#4A4A6A','Os homens':'#5A4A3A'};
 const kid = () => S.opts.modo === 'crianca';
 const tipN = () => kid() ? 1 : 2;
 const noteOn = k => { const n = CAP && CAP.notes[k]; return !!n && !(kid() && n.estudo); };
@@ -64,7 +67,7 @@ function openMenu(){
   const total = CAPS.length + ERAS.reduce((n, e) => n + (e.planned || []).length, 0), feitos = CAPS.filter(c => S.done[c.id]).length;
   const prox = CAPS.find(c => !S.done[c.id]);
   const RD = 'M6 30C50 6 90 44 140 26S230 8 294 24', pf = (feitos / total * 100).toFixed(1), pd = (CAPS.length / total * 100).toFixed(1);
-  h += `<div class="estrada" style="--feito:${pf}"><div class="estrada-t"><b>${feitos} de ${CAPS.length}</b> estudos concluídos · ${CAPS.length} de ${total} já disponíveis</div><svg viewBox="0 0 300 46" role="img" aria-label="Estrada de Ur a Belém: ${feitos} de ${total} paradas"><path class="e0" d="${RD}" pathLength="100"/><path class="e2" d="${RD}" pathLength="100" stroke-dasharray="${pd} 100"/><path class="e1" d="${RD}" pathLength="100"/><g class="pin" data-p="${feitos / total}"><circle r="6"/></g></svg><div class="estrada-pts"><span>Ur</span><span>Belém</span></div></div>`;
+  h += `<div class="estrada" style="--feito:${pf}"><div class="estrada-t"><b>${feitos} de ${CAPS.length}</b> estudos concluídos · ${CAPS.length} de ${total} já disponíveis</div><svg viewBox="0 0 300 46" role="img" aria-label="Estrada do Éden a Belém: ${feitos} de ${total} paradas"><path class="e0" d="${RD}" pathLength="100"/><path class="e2" d="${RD}" pathLength="100" stroke-dasharray="${pd} 100"/><path class="e1" d="${RD}" pathLength="100"/><g class="pin" data-p="${feitos / total}"><circle r="6"/></g></svg><div class="estrada-pts"><span>Éden</span><span>Belém</span></div></div>`;
   const vista = S.opts.vista === 'livros' ? 'livros' : 'historia';
   h += `<div class="vistas" role="tablist"><button class="chip${vista === 'historia' ? ' sel' : ''}" data-vista="historia" role="tab" aria-selected="${vista === 'historia'}">Ordem da história</button><button class="chip${vista === 'livros' ? ' sel' : ''}" data-vista="livros" role="tab" aria-selected="${vista === 'livros'}">Por livro</button></div>`;
   const cartao = ({c, p}) => {
@@ -540,7 +543,7 @@ function applyOpts(){
   $('#app').classList.toggle('calm', calm); S.opts._calm = calm;
 }
 function openHow(){
-  openModal(`<div class="kick">Como estudar</div><h2 class="serif">Peregrinos</h2>
+  openModal(`<div class="kick">Como estudar</div><h2 class="serif">Plenitude</h2>
   <p><i>Os que morreram na fé foram "confessando que eram estrangeiros e peregrinos na terra" (Hb 11:13, ARC). Abraão saiu de Ur sem saber para onde ia; o povo de Deus caminhou pela promessa até Belém.</i></p>
   <p><b>Para que serve:</b> estudar a história do povo de Deus como a Escritura a conta, de Abraão até o nascimento de Cristo. A Bíblia é a medida: cada linha traz o seu versículo.</p>
   <p><b>Antes de cada estudo:</b> leia o trecho indicado na sua Bíblia (Almeida Revista e Corrigida).</p>
@@ -587,7 +590,7 @@ function refreshTitle(){
   const vd = versDoDia(), vt = $('#vDia');
   if(vt && vd) vt.innerHTML = `<span class="kick">Versículo do dia</span><span class="serif">“${esc(vd.versiculo.v)}”</span><span class="refv">${esc(vd.versiculo.ref)}</span><span class="vacoes"><button class="vbt" id="vEst">Estudar: ${esc(vd.title)}</button><button class="vbt" id="vShare">Compartilhar</button></span>${S.dias.seq > 1 ? `<span class="dias">${S.dias.seq} dias com a Palavra</span>` : ''}`;
   if(vt && vd){ $('#vEst').onclick = () => { initAudio(); goCap(vd.id, 0); };
-    $('#vShare').onclick = async () => { const t = `“${vd.versiculo.v}” (${vd.versiculo.ref}, ARC)\n\nVersículo do dia no Peregrinos: ${location.href.split('#')[0]}`;
+    $('#vShare').onclick = async () => { const t = `“${vd.versiculo.v}” (${vd.versiculo.ref}, ARC)\n\nVersículo do dia no Plenitude: ${location.href.split('#')[0]}`;
       try { if(navigator.share) await navigator.share({text: t}); else { await navigator.clipboard.writeText(t); $('#vShare').textContent = 'Copiado'; } } catch(e){} }; }
   $('#bModo').textContent = 'Modo: ' + (kid() ? 'Criança' : 'Estudo');
   let has = false; try{ const d = JSON.parse(localStorage.getItem(SAVE_KEY)||'null'); has = !!(d && d.started && d.cap); }catch(e){}

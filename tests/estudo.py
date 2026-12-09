@@ -13,7 +13,7 @@ with sync_playwright() as p:
     pg.reload(); pg.evaluate("window.__ex = null; navigator.share = async (o) => { window.__ex = o.text; }; window.fetch = async () => ({ok:true,status:200,json:async()=>({success:'true'})}); 0")
     if shots: pg.screenshot(path=f'{shots}/inicio.png')
     pg.click('#bNew'); pg.wait_for_selector('#estudo.on')
-    assert pg.evaluate("__T.CAP.id") == 'ur'
+    assert pg.evaluate("__T.CAP.id") == 'criacao'
     if shots: pg.screenshot(path=f'{shots}/estudo-topo.png')
     caps = pg.evaluate("__T.CAPS.map(c => c.id)")
     for cid in caps:
