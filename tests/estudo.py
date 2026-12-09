@@ -44,6 +44,9 @@ with sync_playwright() as p:
     for k, nome in [('hapi','Nilo'),('ra','sol'),('apis','touro'),('heqet','rã')]:
         pg.locator(f'details.reg[data-note="deuses-egito"] .figg [data-info="{k}"]').click(force=True); pg.wait_for_timeout(30)
         assert nome in pg.inner_text('details.reg[data-note="deuses-egito"] .lugar-info'), k
+    n_mk = pg.evaluate("Object.keys(MACKINTOSH).filter(k => !__T.CAPS.some(c => c.id === k))")
+    assert not n_mk, ('Mackintosh para estudo inexistente', n_mk)
+    pg.evaluate("__E.abrirEstudo('pascoa')"); assert pg.evaluate("document.querySelectorAll('#estBody .mack').length") == 1
     print(len(caps), 'estudos abrem, todos com os quatro passos; desenhos nos registros:', nfig)
     # estudo completo do capítulo 2
     pg.evaluate("__E.abrirEstudo('chamado')"); pg.wait_for_timeout(50)

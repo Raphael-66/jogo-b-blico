@@ -30,6 +30,10 @@ A Escritura é a métrica central. As notas de teologia seguem a linha do irmão
 - Em passagens de deserto e de provação, dizer o propósito de Deus (provar, ensinar, formar).
 - Não atribuir a ele frases que não estão nas fontes. As notas citam a Escritura, não o pregador.
 
+## Comentário clássico: C. H. Mackintosh
+
+No passo "Cristo nesta passagem" de cada estudo do Pentateuco aparece uma frase de C. H. Mackintosh, *Notas sobre o Pentateuco* (domínio público), em tradução livre. A lista completa, com o original em inglês, está em `docs/mackintosh.md`.
+
 ## Fontes
 
 - Goodreads: autor Romeu Bornelli (*Retendo a Cabeça*; *Comentário de Colossenses*).

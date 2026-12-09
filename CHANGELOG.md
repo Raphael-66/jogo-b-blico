@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 0.19.0 — C. H. Mackintosh no Pentateuco
+- Cada estudo do Pentateuco (34 de 35) traz, no passo "Cristo nesta passagem", uma frase de C. H. Mackintosh, *Notas sobre o Pentateuco* (domínio público), em tradução livre, com o capítulo comentado.
+- Lista com o original em inglês e a tradução em `docs/mackintosh.md`, para conferência.
+
 ## 0.18.0 — O Pentateuco completo (estudos 32 a 35)
 - 32. O Dia da Expiação (Lv 10; 16): o fogo estranho, os dois bodes, o sangue sobre o propiciatório e o bode emissário. Figura interativa com os dois bodes, o sumo sacerdote de linho e o propiciatório.
 - 33. Os espias e a serpente de metal (Nm 13–14; 21): o cacho de Escol, "como gafanhotos", "o Senhor é conosco", os quarenta anos e a serpente levantada (Jo 3:14). Figura interativa da serpente, com o achado de Timna.
