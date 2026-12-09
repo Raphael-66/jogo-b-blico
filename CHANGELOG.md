@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.29.0 — Plano de Êxodo
+- 45 módulos planejados de Êxodo, capítulo por capítulo (do Egito à glória que enche o tabernáculo), na gaveta "em produção" da era do Egito ao Jordão, antes de Levítico.
+
 ## 0.28.0 — Plano de Levítico, Números, Deuteronômio e Josué
 - 107 módulos planejados, capítulo por capítulo, visíveis como "em produção" depois dos estudos já prontos: Levítico (23), Números (33), Deuteronômio (28) e Josué (23).
 - Os módulos planejados numeram dentro de cada livro e ficam numa gaveta "N módulos em produção" em cada era e em cada livro: a lista abre mais rápido no celular e o que está pronto aparece primeiro.
