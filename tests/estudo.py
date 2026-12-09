@@ -49,6 +49,9 @@ with sync_playwright() as p:
     n_mk = pg.evaluate("Object.keys(MACKINTOSH).filter(k => !__T.CAPS.some(c => c.id === k))")
     assert not n_mk, ('Mackintosh para estudo inexistente', n_mk)
     pg.evaluate("__E.abrirEstudo('pascoa')"); assert pg.evaluate("document.querySelectorAll('#estBody .mack').length") == 1
+    n_mh = pg.evaluate("Object.keys(HENRY).filter(k => !__T.CAPS.some(c => c.id === k))")
+    assert not n_mh, ('Matthew Henry para estudo inexistente', n_mh)
+    pg.evaluate("__E.abrirEstudo('aca')"); assert 'Matthew Henry' in pg.inner_text('#estBody .mack')
     print(len(caps), 'estudos abrem, todos com os quatro passos; desenhos nos registros:', nfig)
     # estudo completo do capítulo 2
     pg.evaluate("__E.abrirEstudo('chamado')"); pg.wait_for_timeout(50)

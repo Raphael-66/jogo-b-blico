@@ -244,7 +244,7 @@ const MAPS = {
   canaa: { proj:(lat,lon)=>[(lon-34.3)*200,(33.0-lat)*230+60], places:{
       hebrom:{n:'Hebrom', ll:[31.53,35.10]}, siquem:{n:'Siquém', ll:[32.21,35.28]}, dota:{n:'Dotã', ll:[32.42,35.24]},
       betel:{n:'Betel', ll:[31.93,35.22], side:'l'}, ai:{n:'Ai', ll:[31.92,35.26], minor:true}, jerusalem:{n:'Salém', ll:[31.78,35.23]},
-      neguebe:{n:'Sul (Neguebe)', ll:[31.0,34.85]}, jerico:{n:'Jericó', ll:[31.84,35.45]}, belem:{n:'Belém', ll:[31.65,35.17], side:'l'}, silo:{n:'Siló', ll:[32.06,35.29]}, gaza:{n:'Gaza', ll:[31.50,34.46]}, zora:{n:'Zorá', ll:[31.77,34.98], side:'l'}, moabe:{n:'Moabe', ll:[31.45,35.80]}, gileade:{n:'Gileade', ll:[32.30,35.78], region:true}, campina:{n:'Campina', ll:[32.0,35.64]}},
+      neguebe:{n:'Sul (Neguebe)', ll:[31.0,34.85]}, jerico:{n:'Jericó', ll:[31.84,35.45]}, belem:{n:'Belém', ll:[31.65,35.17], side:'l'}, silo:{n:'Siló', ll:[32.06,35.29]}, gaza:{n:'Gaza', ll:[31.50,34.46]}, zora:{n:'Zorá', ll:[31.77,34.98], side:'l'}, moabe:{n:'Moabe', ll:[31.45,35.80]}, gileade:{n:'Gileade', ll:[32.30,35.78], region:true}, campina:{n:'Campina', ll:[32.0,35.64]}, tabor:{n:'Monte Tabor', ll:[32.69,35.39]}},
     draw(P){ let s=''; const coast=[[33.1,35.10],[32.83,35.0],[32.5,34.9],[32.05,34.74],[31.6,34.52],[31.25,34.27],[30.8,34.0]].map(p=>P(...p));
       s += `<path d="M0 0H${coast[0][0]} ${coast.map(p=>'L'+p[0].toFixed(0)+' '+p[1].toFixed(0)).join(' ')} L0 700Z" fill="#9DB7C4"/><text x="70" y="420" font-size="13" fill="#3e5866" font-family="system-ui" transform="rotate(-68 70 420)">Mar Grande (Mediterrâneo)</text>`;
       const j=[[32.7,35.57],[32.4,35.56],[32.1,35.53],[31.77,35.55]].map(p=>P(...p)); s += `<path d="${j.map((p,i)=>(i?'L':'M')+p[0].toFixed(0)+' '+p[1].toFixed(0)).join('')}" stroke="#7fa3b6" stroke-width="4" fill="none"/><text x="${j[2][0]+8}" y="${j[2][1]+20}" font-size="12" fill="#3e5866" font-family="system-ui">Jordão</text>`;
@@ -389,6 +389,23 @@ Object.assign(BG, {
     s += `<rect y="380" width="400" height="320" fill="#d9bf6e"/>` + Array.from({length: 40}, (_, i) => `<path d="M${(i * 37) % 400} ${400 + (i * 13) % 50}q2 -16 0 -26" stroke="#b08f3e" stroke-width="2" fill="none"/>`).join('');
     if(f.feixes) s += [[90,446],[140,452],[330,448]].map(([x,y]) => `<g transform="translate(${x} ${y})"><path d="M-8 0l8 -28l8 28z" fill="#c9a24a"/><path d="M-8 -12h16" stroke="#8a6a2a" stroke-width="2"/></g>`).join('');
     if(f.porta) s += `<g transform="translate(200 380)"><rect x="-110" y="-110" width="220" height="110" fill="#b38a5a"/><path d="M-30 0V-70Q0 -96 30 -70V0Z" fill="#3a2a1c"/></g>`;
+    return s + gente(f); },
+  /* Gibeom e o vale de Aijalom: o sol e a lua parados, a saraivada (Js 10:11-13); Ai no alto e o montão de pedras de Acor (Js 7–8) */
+  gibeom(f){ let s = sky(f.granizo ? '#8a8a88' : '#F2DFB0', f.granizo ? '#a8a294' : '#E6C48A', '#D6A86C');
+    if(f.sol) s += `<circle cx="312" cy="276" r="18" fill="#FFE08A"/><circle cx="312" cy="276" r="30" fill="#FFE08A" opacity=".25"/><path d="M100 262a20 20 0 1 0 20 26a16 16 0 1 1 -20 -26z" fill="#F4F0E2" opacity=".95"/>`;
+    s += hills('#B98E5A','#A07A48','#C2A06A') + `<path d="M60 380Q200 360 340 380L300 470H100Z" fill="#cdb27e" opacity=".7"/>`;
+    if(f.ai) s += `<g transform="translate(300 318)"><path d="M-50 14L-40 -6H40L50 14Z" fill="#a98660"/><rect x="-36" y="-26" width="72" height="22" fill="${f.fumaca ? '#6b5a48' : '#b38a5a'}"/>` + [-32,-16,0,16].map(x => `<rect x="${x}" y="-34" width="12" height="9" fill="${f.fumaca ? '#6b5a48' : '#b38a5a'}"/>`).join('') + `</g>` + (f.fumaca ? `<path d="M300 290Q280 270 300 256Q320 240 304 222" stroke="#4a4038" stroke-width="16" fill="none" opacity=".55" stroke-linecap="round"/>` : '');
+    if(f.pedras) s += `<g transform="translate(110 448)">` + Array.from({length: 15}, (_, i) => { const row = i < 6 ? 0 : i < 10 ? 1 : i < 13 ? 2 : 3, k = [0,6,10,13][row], n = [6,4,3,2][row]; return `<ellipse cx="${(i - k) * 13 - (n - 1) * 6.5}" cy="${-row * 9}" rx="7" ry="5" fill="${i % 2 ? '#9c8a70' : '#b9a58a'}"/>`; }).join('') + `</g>`;
+    if(f.granizo){ const r = rng(31); for(let i=0;i<46;i++) s += `<circle cx="${(r()*400).toFixed(0)}" cy="${(260 + r()*190).toFixed(0)}" r="${(1.5 + r()*2).toFixed(1)}" fill="#eef2f4" opacity=".85"/>`; }
+    return s + gente(f); },
+  /* o monte Tabor e o ribeiro de Quisom; a palmeira de Débora; os carros de Sísera; a tenda de Jael (Jz 4–5) */
+  tabor(f){ let s = sky(f.chuva ? '#6a7078' : '#EFE0B8', f.chuva ? '#8a8a84' : '#E2C892', f.chuva ? '#a49a80' : '#CFAE74');
+    s += `<path d="M-10 384Q80 250 190 384Z" fill="#8fa35a"/><path d="M40 330Q80 300 120 320" stroke="#a9b36a" stroke-width="8" fill="none"/><rect y="380" width="400" height="320" fill="#c9b27a"/>`;
+    s += `<path d="M0 ${f.chuva ? 404 : 414}Q100 ${f.chuva ? 392 : 404} 200 ${f.chuva ? 410 : 418}T400 ${f.chuva ? 400 : 410}V${f.chuva ? 446 : 430}Q300 ${f.chuva ? 450 : 436} 200 ${f.chuva ? 444 : 432}T0 ${f.chuva ? 442 : 428}Z" fill="#6F9DB0"/>`;
+    if(f.chuva){ for(let i=0;i<40;i++) s += `<path d="M${(i*41)%400} ${260 + (i*29)%120}l-6 14" stroke="#cfd8de" stroke-width="1.5" opacity=".7"/>`; }
+    if(f.palmeira) s += palm(296,404,.85);
+    if(f.carros) s += [210,260,310].map((x,i) => `<g transform="translate(${x} ${416 + i*6})${f.chuva ? ' rotate(-12)' : ''}"><rect x="-16" y="-14" width="26" height="10" fill="#5a4632"/><circle cx="-8" cy="-2" r="7" fill="none" stroke="#3a2a1c" stroke-width="3"/><path d="M10 -10h14" stroke="#3a2a1c" stroke-width="3"/></g>`).join('');
+    if(f.tenda) s += tent(250,470,.6);
     return s + gente(f); },
   /* os altos de Baal: Balaão vê o arraial de Israel lá embaixo, com sete altares (Nm 22:41 – 23:1); a estrela de Jacó (Nm 24:17) */
   mispe(f){ let s = sky(f.noite ? '#141a30' : '#F2DCAE', f.noite ? '#28304e' : '#E6C08A', f.noite ? '#3a3a4a' : '#D29C64');

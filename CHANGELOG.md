@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.23.0 — Josué, Juízes e Rute com comentários
+- Quatro estudos novos na era "A terra e os juízes": Acã e o vale de Acor (Js 7–8), Gibeom e o dia em que o sol parou (Js 9–10), Débora, Baraque e Jael (Jz 4–5), e Não havia rei: cada um fazia o que parecia reto (Jz 17–21).
+- Matthew Henry (domínio público) entra no passo "Cristo nesta passagem" de todos os estudos da era, em tradução livre.
+- Notas com as ideias de Woudstra (Josué), Block (Juízes e Rute) e Hubbard (Rute), em paráfrase e com crédito. Novo registro em Rute: "Caiu-lhe em sorte" (hesed e providência).
+- Gravuras novas: Gibeom e o vale de Aijalom (sol, lua e saraiva; Ai e o montão de pedras de Acor) e o monte Tabor com o ribeiro de Quisom. Monte Tabor no mapa.
+
 ## 0.22.0 — Levítico, Números e Deuteronômio em profundidade
 - Oito estudos novos na era "Do Egito ao Jordão", com base nas Notas sobre o Pentateuco de C. H. Mackintosh:
   - As cinco ofertas (Lv 1–7): holocausto, manjares, pacífica, pelo pecado e pela culpa, com figura para tocar.
