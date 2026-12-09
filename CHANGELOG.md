@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 0.27.0 — Plano de Samuel e Reis
+- Nova divisão das eras históricas: "O reino: Samuel, Saul e Davi" (1–2 Samuel, 36 módulos planejados) e "Os reis: de Salomão ao exílio" (1–2 Reis, 31 módulos planejados), já visíveis na lista como "em produção".
+- Elias e a queda de Samaria passam para a era dos reis; a era seguinte fica com os profetas, o exílio e o retorno.
+
 ## 0.26.0 — As festas do Senhor, uma por uma
 - Oito estudos novos, um para cada festa de Levítico 23: o sábado, a Páscoa, os pães asmos, as primícias, Pentecostes, as trombetas, o Dia da Expiação e os tabernáculos. O estudo "As festas do Senhor" continua como visão geral do calendário e do jubileu.
 - Cada festa liga Levítico ao resto da Bíblia: a segunda Páscoa (Nm 9), o maná que cessou em Gilgal (Js 5), Rute e as semanas, as trombetas de prata (Nm 10), Zacarias 12:10, a festa de Neemias 8, e o cumprimento em Cristo (Lc 22; 1Co 5; 15; At 2; 1Ts 4; Jo 7; Ap 21).
