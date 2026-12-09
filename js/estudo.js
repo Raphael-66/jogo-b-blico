@@ -55,7 +55,8 @@ function htmlEstudo(c){
     const ks = [...new Set([...(sc.hot || []).map(x => x.n), ...sc.beats.filter(b => b.note).map(b => b.note)])].filter(k => c.notes[k]);
     ks.forEach(k => { const m = c.notes[k], teo = m.tipo === 'teo';
       const fig = (typeof FIG !== 'undefined') ? FIG.de(k) : '';
-      h += `<details class="reg${teo ? ' teo' : ''}${fig ? ' comfig' : ''}" data-note="${esc(k)}"><summary>${fig ? `<span class="mini" aria-hidden="true">${fig}</span>` : ''}<span class="rt"><span class="rk">${teo ? 'Teologia' : (m.estudo ? 'Pergunta de estudo' : 'História')}</span> ${esc(m.t)}</span></summary>${fig ? `<div class="figg">${fig}</div>` : ''}${m.p.map(x => `<p>${esc(x)}</p>`).join('')}<div class="src">${esc(m.src)}</div></details>`; });
+      const viva = fig && fig.includes('data-info');
+      h += `<details class="reg${teo ? ' teo' : ''}${fig ? ' comfig' : ''}" data-note="${esc(k)}"><summary>${fig ? `<span class="mini" aria-hidden="true">${fig.replace(/data-info=/g, 'data-x=')}</span>` : ''}<span class="rt"><span class="rk">${teo ? 'Teologia' : (m.estudo ? 'Pergunta de estudo' : 'História')}</span> ${esc(m.t)}</span></summary>${fig ? `<div class="figg${viva ? ' viva' : ''}">${fig}</div>${viva ? '<p class="dicamapa">Toque em cada figura para saber o que era.</p><div class="lugar-info" hidden></div>' : ''}` : ''}${m.p.map(x => `<p>${esc(x)}</p>`).join('')}<div class="src">${esc(m.src)}</div></details>`; });
     h += `</article>`;
   });
   h += `</section>`;
@@ -95,9 +96,9 @@ function exercicio(b, sc, bi, c){
   if(b.game === 'classificar') return b.items.map((it, j) => { const cats = [it.c, ...b.cats.filter(x => x !== it.c)]; return mcCard(`${b.prompt || 'Classifique'}: “${it.t}”`, cats, 0, '', it.tip, it.ref, `${id}c${j}`); }).join('');
   if(b.game === 'ordem') return ordemCard(b, id);
   if(b.game === 'map' && b.to){ const P = ARTE.MAPS[b.map].places, outros = Object.keys(P).filter(k => k !== b.to && !P[k].region && !P[k].minor).slice(0, 2).map(k => P[k].n);
-    return `<div class="atlas">${mapaRecortado(b.map, {at: b.at, route: b.route || [b.at]})}</div>` + mcCard(b.prompt, [P[b.to].n, ...outros], 0, b.ok || '', b.tip, b.ref, id); }
+    return `<div class="atlas">${mapaRecortado(b.map, {at: b.at, route: b.route || [b.at]})}<p class="dicamapa">Toque nas cidades para conhecer cada uma.</p><div class="lugar-info" hidden></div></div>` + mcCard(b.prompt, [P[b.to].n, ...outros], 0, b.ok || '', b.tip, b.ref, id); }
   if(b.game === 'rota'){ const P = ARTE.MAPS[b.map].places;
-    return `<div class="atlas">${mapaRecortado(b.map, {at: b.stops[b.stops.length - 1], route: [b.at, ...b.stops]})}<p class="hint">${[b.at, ...b.stops].map(k => esc(P[k].n)).join(' → ')} <span class="refv">${esc(b.ref)}</span></p></div>`; }
+    return `<div class="atlas">${mapaRecortado(b.map, {at: b.stops[b.stops.length - 1], route: [b.at, ...b.stops]})}<p class="hint">${[b.at, ...b.stops].map(k => esc(P[k].n)).join(' → ')} <span class="refv">${esc(b.ref)}</span></p><p class="dicamapa">Toque nas cidades para conhecer cada uma.</p><div class="lugar-info" hidden></div></div>`; }
   return '';
 }
 
@@ -106,7 +107,7 @@ function mapaRecortado(key, o){
   const M = ARTE.MAPS[key], xs = [], ys = [];
   for(const k in M.places){ const [x, y] = M.proj(...M.places[k].ll); xs.push(x); ys.push(y); }
   const pad = 64, x0 = Math.max(0, Math.min(...xs) - pad), y0 = Math.max(0, Math.min(...ys) - pad), x1 = Math.min(400, Math.max(...xs) + pad), y1 = Math.min(700, Math.max(...ys) + pad);
-  return ARTE.mapSVG(key, o).replace('class="full" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"', `class="mapa-est" viewBox="${x0.toFixed(0)} ${y0.toFixed(0)} ${(x1 - x0).toFixed(0)} ${(y1 - y0).toFixed(0)}" preserveAspectRatio="xMidYMid meet"`);
+  return ARTE.mapSVG(key, {...o, todos: true}).replace('class="full" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"', `class="mapa-est" viewBox="${x0.toFixed(0)} ${y0.toFixed(0)} ${(x1 - x0).toFixed(0)} ${(y1 - y0).toFixed(0)}" preserveAspectRatio="xMidYMid meet"`);
 }
 
 /* só o livro e o capítulo (Gn 11:27-32 → Gn 11), para não entregar a ordem pelos versículos */
@@ -195,6 +196,17 @@ function vidaEstudo(body){
   /* toque nos personagens da gravura: o nome aparece e ele "responde" */
   body.querySelectorAll('.grav, .hero').forEach(g => g.addEventListener('click', ev => { const p = ev.target.closest('.pp'); if(!p) return;
     p.classList.remove('toque'); void p.getBBox(); p.classList.add('toque'); sfx('tap'); vib(10); setTimeout(() => p.classList.remove('toque'), 1600); }));
+  /* cidades do mapa e figuras dos deuses: tocar mostra o que a Bíblia diz e o que a história sabe */
+  const cartao = (box, d) => { box.hidden = false; box.innerHTML = `<h5 class="serif">${esc(d.n)}</h5><p><b>Na Bíblia:</b> ${esc(d.biblia)}</p><p><b>Na história:</b> ${esc(d.hist)}</p><div class="src">${esc(d.src)}</div>`;
+    box.classList.remove('abre'); void box.offsetWidth; box.classList.add('abre'); };
+  body.querySelectorAll('.atlas').forEach(at => at.addEventListener('click', ev => { const pt = ev.target.closest('.place-pt'); if(!pt) return;
+    const d = (typeof LUGARES !== 'undefined') && LUGARES[pt.dataset.p]; if(!d) return;
+    at.querySelectorAll('.place-pt.sel').forEach(x => x.classList.remove('sel')); pt.classList.add('sel');
+    cartao(at.querySelector('.lugar-info'), d); sfx('tap'); vib(10); }));
+  body.querySelectorAll('.figg.viva').forEach(fg => fg.addEventListener('click', ev => { const g = ev.target.closest('[data-info]'); if(!g) return;
+    const d = (typeof DEUSES !== 'undefined') && DEUSES[g.dataset.info]; if(!d) return;
+    fg.querySelectorAll('.sel').forEach(x => x.classList.remove('sel')); g.classList.add('sel');
+    cartao(fg.parentElement.querySelector('.lugar-info'), d); sfx('tap'); vib(10); }));
   /* abrir um registro: som de página */
   body.querySelectorAll('details.reg').forEach(d => d.addEventListener('toggle', () => { if(d.open) sfx('pagina'); }));
   /* "Já li": pequena comemoração */

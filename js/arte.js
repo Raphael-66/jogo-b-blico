@@ -270,7 +270,7 @@ function mapSVG(key, o){
   for(const k in M.places){
     const p = M.places[k], [x,y] = pt(k);
     if(p.region){ s += `<text x="${x}" y="${y+(p.dy||0)}" font-size="14" font-style="italic" fill="#6e5537" font-family="Georgia,serif" text-anchor="middle">${p.n}</text>`; continue; }
-    if(p.minor){ s += `<g pointer-events="none"><circle cx="${x}" cy="${y}" r="4" fill="#6e5537"/><text x="${x+8}" y="${y+4}" font-size="11" fill="#6e5537" font-family="system-ui">${p.n}</text></g>`; continue; }
+    if(p.minor && !o.todos){ s += `<g pointer-events="none"><circle cx="${x}" cy="${y}" r="4" fill="#6e5537"/><text x="${x+8}" y="${y+4}" font-size="11" fill="#6e5537" font-family="system-ui">${p.n}</text></g>`; continue; }
     const here = o.at === k, w = p.n.length*8.6+14, left = p.side === 'l' || x + 12 + w > 392;
     s += `<g class="place-pt" data-p="${k}"><circle cx="${x}" cy="${y}" r="26" fill="transparent"/>${here?'':`<circle class="pr" cx="${x}" cy="${y}" r="14"${o.hint===k?' stroke-width="6"':''}/>`}<circle cx="${x}" cy="${y}" r="8" fill="${here?'#9E3324':'#2A1E17'}"/><rect x="${left?x-12-w:x+12}" y="${y-13}" width="${w}" height="24" rx="12" fill="#F6ECD3"/><text x="${left?x-12-w+7:x+19}" y="${y+4}" font-size="14" font-weight="700" fill="#2A1E17" font-family="system-ui">${p.n}</text></g>`;
   }

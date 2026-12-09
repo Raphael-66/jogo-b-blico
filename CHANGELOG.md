@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 0.15.0 — Mapas e figuras que respondem ao toque
+- Mapas dos estudos: toda cidade pode ser tocada (Siquém, Babel, Damasco, Betel, Hebrom, Gósen, Sinai e outras 12). Abre um cartão com **Na Bíblia** (com referências) e **Na história** (arqueologia), nessa ordem, e a fonte. Pontos discutidos são ditos como discutidos.
+- Figura "Outros deuses" (estudo 1): tocar em cada ídolo mostra Nanna, o deus-lua de Ur; Inana/Ishtar; e os terafins.
+- Nova figura "Os deuses do Egito" (estudo 25): Nilo/Hapi, sol/Rá, touro Ápis e rã/Heqet, cada um ligado à praga e ao versículo.
+- Os pontos das cidades piscam de leve e as figuras "convidam" ao toque (desligado no modo calmo).
+- Testes: toda cidade dos mapas e todo ídolo têm cartão; toque em Siquém, Nanna e nos quatro deuses do Egito verificado.
+
 ## 0.14.0 — 08/12/2026 (mais vida no app inteiro)
 - Transições suaves entre as telas; no menu, os estudos chegam em cascata e o próximo estudo pulsa.
 - No estudo: barra de progresso da leitura no topo, e o passo atual (Observar, Interpretar, Cristo, Aplicar) acende enquanto você rola.

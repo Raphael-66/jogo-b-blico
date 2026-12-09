@@ -30,6 +30,20 @@ with sync_playwright() as p:
     for cid in caps:
         pg.evaluate(f"__E.abrirEstudo('{cid}')"); nfig += pg.evaluate("document.querySelectorAll('details.reg .figg svg').length")
     assert nfig >= 40, nfig
+    falta = pg.evaluate("Object.entries(ARTE.MAPS).flatMap(([m, M]) => Object.entries(M.places).filter(([k, v]) => !v.region && !LUGARES[k]).map(([k]) => m + ':' + k))")
+    assert not falta, ('lugar sem cartão', falta)
+    falta = pg.evaluate("FIG.todas().flatMap(k => [...FIG.desenha(k).matchAll(/data-info=\"([^\"]+)\"/g)].map(m => m[1])).filter(k => !DEUSES[k])")
+    assert not falta, ('figura sem cartão', falta)
+    pg.evaluate("__E.abrirEstudo('ur')"); pg.wait_for_timeout(50)
+    pg.locator('.atlas .place-pt[data-p="siquem"]').first.click(force=True); pg.wait_for_timeout(50)
+    assert 'Siquém' in pg.inner_text('.atlas .lugar-info') and 'Na Bíblia' in pg.inner_text('.atlas .lugar-info')
+    pg.evaluate("document.querySelector('details.reg[data-note=idolos]').open = true")
+    pg.locator('details.reg[data-note=idolos] .figg [data-info="nanna"]').click(force=True); pg.wait_for_timeout(50)
+    assert 'Nanna' in pg.inner_text('details.reg[data-note=idolos] .lugar-info')
+    pg.evaluate("__E.abrirEstudo('pragas'); document.querySelector('details.reg[data-note=\"deuses-egito\"]').open = true")
+    for k, nome in [('hapi','Nilo'),('ra','sol'),('apis','touro'),('heqet','rã')]:
+        pg.locator(f'details.reg[data-note="deuses-egito"] .figg [data-info="{k}"]').click(force=True); pg.wait_for_timeout(30)
+        assert nome in pg.inner_text('details.reg[data-note="deuses-egito"] .lugar-info'), k
     print(len(caps), 'estudos abrem, todos com os quatro passos; desenhos nos registros:', nfig)
     # estudo completo do capítulo 2
     pg.evaluate("__E.abrirEstudo('chamado')"); pg.wait_for_timeout(50)
