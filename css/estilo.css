@@ -298,3 +298,33 @@ details.reg .rt{flex:1}
 details.reg .figg{border-radius:12px;overflow:hidden;margin:4px 0 8px;aspect-ratio:16/9}
 details.reg[open] .mini{display:none}
 .chama{animation:chama 1.4s ease-in-out infinite;transform-origin:center bottom}@keyframes chama{50%{transform:scaleY(1.12)}}.calm .chama,.grav .chama,.hero .chama{animation:none}
+
+/* botões de resposta: com cara de botão, letra, profundidade e animação */
+.exop{position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;min-height:52px;padding:10px 14px 10px 10px;border:2px solid #c9a96a;border-radius:14px;background:linear-gradient(#fffdf6,#fff3dc);box-shadow:0 4px 0 #c9a96a,0 6px 14px #4a332022;transition:transform .12s ease,box-shadow .12s ease,background .2s,border-color .2s;-webkit-tap-highlight-color:transparent}
+.exop .exl{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#2a1e15;color:#F3DDA8;font:700 14px system-ui,sans-serif;transition:transform .2s,background .2s}
+.exop .ext{flex:1}
+.exop:hover{transform:translateY(-2px);box-shadow:0 6px 0 #c9a96a,0 10px 18px #4a332026}
+.exop:focus-visible{outline:3px solid #3F6E9E;outline-offset:2px}
+.exop:active{transform:translateY(4px);box-shadow:0 0 0 #c9a96a,0 2px 6px #4a332022}
+.exop.ok{background:linear-gradient(#6f9550,#5E7A3E);border-color:#4a6430;color:#fff;box-shadow:0 4px 0 #3f5528,0 0 0 4px #5E7A3E33;animation:acerta .45s ease-out}
+.exop.ok .exl{background:#fff;color:#3f5a26;transform:scale(1.1)}
+.exop.ok .exl::after{content:"✓";position:absolute}
+.exop.ok .exl{font-size:0}
+.exop.ok .exl::after{font-size:16px}
+.exop.no{background:#f3d9d3;border-color:#c98b80;color:#7a2a1d;box-shadow:0 2px 0 #c98b80;transform:translateY(2px);animation:erra .4s ease-in-out}
+.exop.no .exl{background:#9E3324;color:#fff;font-size:0}
+.exop.no .exl::after{content:"✕";font-size:15px}
+.ex.feito .exop:not(.ok){opacity:.55}
+.onda{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#D99A2B66;pointer-events:none;animation:onda .6s ease-out forwards}
+@keyframes onda{to{transform:scale(28);opacity:0}}
+@keyframes acerta{0%{transform:scale(1)}35%{transform:scale(1.05)}100%{transform:scale(1)}}
+@keyframes erra{0%,100%{transform:translate(0,2px)}20%{transform:translate(-7px,2px)}40%{transform:translate(6px,2px)}60%{transform:translate(-4px,2px)}80%{transform:translate(3px,2px)}}
+.ex:not(.vis) .exop{opacity:0}
+.ex.vis .exop{animation:sobe .4s ease-out backwards;animation-delay:calc(var(--i) * 70ms)}
+.ex.vis .exop.ok{animation:acerta .45s ease-out}
+.ex.vis .exop.no{animation:erra .4s ease-in-out}
+@keyframes sobe{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.calm .ex .exop,.calm .ex.vis .exop{animation:none!important;opacity:1}
+.calm .ex.feito .exop:not(.ok){opacity:.55}
+.calm .onda{display:none}
+@media (prefers-reduced-motion:reduce){.ex .exop,.ex.vis .exop{animation:none!important;opacity:1}}

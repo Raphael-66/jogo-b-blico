@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.13.2 — 08/12/2026 (avaliação do Davi)
+- Botões de resposta com cara de botão: letra (A, B, C) num círculo, relevo, sombra e um leve levantar ao passar o dedo ou o mouse.
+- Animação: as opções sobem uma a uma quando o exercício aparece na tela; o botão afunda ao toque, com uma onda dourada no ponto tocado; o acerto pulsa em verde com ✓ e o erro treme em vermelho com ✕.
+- Na ordem dos fatos, os botões mostram + (o número da posição dava uma pista falsa).
+- "Reduzir movimento" desliga todas essas animações.
+
 ## 0.13.1 — 08/12/2026
 - Novo nome: Peregrinos — estudo bíblico de Ur a Belém (Hb 11:13). Tela inicial, título, ícone instalado, "Como estudar", avaliações e ficha da loja.
 

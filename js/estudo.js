@@ -117,7 +117,7 @@ function embaralha(arr, seed){ const R = ARTE.rng(seed); return arr.map((t, i) =
 function mcCard(q, ops, certo, com, tip, ref, id){
   const os = embaralha(ops, (q || '').length * 7 + ops.length);
   return `<div class="ex" data-ex="${esc(id)}" data-certo="${certo}"><p class="exq">${esc(q)}${ref ? ` <span class="refv">${esc(ref)}</span>` : ''}</p>
-    <div class="exops">${os.map(o => `<button class="exop" data-i="${o.i}">${esc(o.t)}</button>`).join('')}</div>
+    <div class="exops">${os.map((o, j) => `<button class="exop" data-i="${o.i}" data-l="${'ABCDEF'[j]}" style="--i:${j}"><span class="exl" aria-hidden="true">${'ABCDEF'[j]}</span><span class="ext">${esc(o.t)}</span></button>`).join('')}</div>
     ${tip ? `<p class="extip" hidden>Dica: ${esc(tip)}</p>` : ''}<div class="excom" hidden>${com ? esc(com) : 'Isso mesmo.'}</div></div>`;
 }
 function abertaCard(q, id){
@@ -136,7 +136,7 @@ function ordemCard(b, id){
   const os = embaralha(b.items, b.items.join('').length);
   if(os.every((o, j) => o.i === j)) os.push(os.shift());
   return `<div class="ex ordem" data-ex="${esc(id)}" data-n="${b.items.length}"><p class="exq">${esc(b.prompt || 'Toque nos fatos na ordem em que aconteceram.')} <span class="refv">${esc(b.ref || '')}</span></p>
-    <ol class="feito"></ol><div class="exops">${os.map(o => `<button class="exop" data-i="${o.i}"${b.refs ? ` data-r="${esc(b.refs[o.i])}"` : ''}>${esc(o.t)}</button>`).join('')}</div>
+    <ol class="feito"></ol><div class="exops">${os.map((o, j) => `<button class="exop" data-i="${o.i}" style="--i:${j}"${b.refs ? ` data-r="${esc(b.refs[o.i])}"` : ''}><span class="exl" aria-hidden="true">+</span><span class="ext">${esc(o.t)}</span></button>`).join('')}</div>
     <div class="excom" hidden>${esc(b.done || 'Essa é a ordem do texto.')}</div></div>`;
 }
 
@@ -158,7 +158,7 @@ function ligaEstudo(c){
   body.querySelectorAll('.ex.ordem').forEach(ex => {
     let pos = 0, erros = 0; const n = +ex.dataset.n;
     ex.querySelectorAll('.exop').forEach(bt => bt.onclick = () => {
-      if(+bt.dataset.i === pos){ pos++; sfx('passo', null, pos); bt.remove(); const li = document.createElement('li'); li.textContent = bt.textContent; if(bt.dataset.r){ const r = document.createElement('span'); r.className = 'refv'; r.textContent = ' ' + bt.dataset.r; li.appendChild(r); } ex.querySelector('.feito').appendChild(li);
+      if(+bt.dataset.i === pos){ pos++; sfx('passo', null, pos); bt.remove(); const li = document.createElement('li'); li.textContent = bt.querySelector('.ext').textContent; if(bt.dataset.r){ const r = document.createElement('span'); r.className = 'refv'; r.textContent = ' ' + bt.dataset.r; li.appendChild(r); } ex.querySelector('.feito').appendChild(li);
         if(pos === n){ ex.classList.add('feito'); ex.querySelector('.excom').hidden = false; conta(erros === 0); trilha.desafios.push({g: 'ordem', ref: ex.dataset.ex, d: 1, e: erros}); } }
       else { erros++; sfx('wrong'); bt.classList.add('shake'); setTimeout(() => bt.classList.remove('shake'), 400); }
     });
@@ -168,6 +168,11 @@ function ligaEstudo(c){
   body.querySelectorAll('textarea[data-i]').forEach(t => t.oninput = () => guarda(t.dataset.i, t.value));
   body.querySelectorAll('textarea[data-k]').forEach(t => t.oninput = () => guarda(t.dataset.k, t.value));
   body.querySelectorAll('details.reg').forEach(d => d.ontoggle = () => { if(d.open){ const k = d.dataset.note; (S.notes[c.id] ||= []).includes(k) || S.notes[c.id].push(k); save(); } });
+  /* botões vivos: aparecem quando o cartão entra na tela, afundam ao toque, com uma onda no ponto tocado */
+  if('IntersectionObserver' in window){ const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }), {threshold: .25});
+    body.querySelectorAll('.ex').forEach(ex => io.observe(ex)); } else body.querySelectorAll('.ex').forEach(ex => ex.classList.add('vis'));
+  body.addEventListener('pointerdown', ev => { const bt = ev.target.closest('.exop'); if(!bt || bt.disabled || S.opts.calm) return;
+    const r = bt.getBoundingClientRect(), o = document.createElement('span'); o.className = 'onda'; o.style.left = (ev.clientX - r.left) + 'px'; o.style.top = (ev.clientY - r.top) + 'px'; bt.appendChild(o); setTimeout(() => o.remove(), 600); });
   $('#eExport').onclick = () => exportarCaderno(c);
   $('#eFim').onclick = () => concluirEstudo(c);
 }
