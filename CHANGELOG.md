@@ -1,5 +1,17 @@
 # Histórico de versões
 
+## 0.17.0 — O deserto e o Sinai (estudos 28 a 31)
+- Quatro estudos novos, completando o Êxodo:
+  - 28. Maná, codornizes e a rocha (Êx 15:22 – 17:16): Mara, Elim, o pão do céu, o sábado no deserto, a rocha em Horebe e as mãos levantadas contra Amaleque.
+  - 29. O Sinai e os Dez Mandamentos (Êx 19–20): sobre asas de águias, o monte em fogo, as dez palavras e o pedido por um mediador.
+  - 30. O tabernáculo (Êx 25–31; 35–40): ofertas voluntárias, Bezalel, a arca e o propiciatório, do altar ao Santo dos Santos, a glória que enche a tenda.
+  - 31. O bezerro de ouro (Êx 32–34): a idolatria, a intercessão de Moisés, as tábuas quebradas e o nome do Senhor (Êx 34:6).
+- Gravuras novas: o arraial (com maná, codornizes e a rocha que dá água), o monte Sinai (nuvem, fogo, limites, bezerro, tábuas) e o tabernáculo (pátio, altar, pia, tenda e a glória).
+- Planta do tabernáculo interativa: toque em cada peça (porta, altar, pia, mesa, castiçal, altar do incenso, véu e arca) para ver o que a Bíblia diz, a ligação com Cristo e o que a história sabe.
+- Figura do bezerro de ouro e de Ápis com cartões; Mara, Elim e Refidim no mapa do Êxodo, com cartões.
+- Exercícios novos: classificar os mandamentos (amor a Deus / ao próximo), ordenar as peças do tabernáculo, rota do mar a Refidim.
+- Falas da ARC dos estudos novos listadas em `docs/citacoes-arc.md` para conferência.
+
 ## 0.16.0 — O caderno do peregrino (identidade visual e de movimento)
 - Identidade nova: pergaminho, tinta sépia, rubricas vermelhas para a Escritura, candeia dourada só no que se toca, noite estrelada (Gn 15:5) no título, no versículo e no fim do estudo. Camada própria em `css/peregrino.css` com tokens de cor, letra, forma e movimento.
 - Letras embutidas (funcionam sem internet): Cardo, feita para textos bíblicos e clássicos, nos títulos e na leitura; Fira Sans na interface. Licença OFL em `fonts/`.

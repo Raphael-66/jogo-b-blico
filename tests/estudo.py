@@ -32,7 +32,7 @@ with sync_playwright() as p:
     assert nfig >= 40, nfig
     falta = pg.evaluate("Object.entries(ARTE.MAPS).flatMap(([m, M]) => Object.entries(M.places).filter(([k, v]) => !v.region && !LUGARES[k]).map(([k]) => m + ':' + k))")
     assert not falta, ('lugar sem cartão', falta)
-    falta = pg.evaluate("FIG.todas().flatMap(k => [...FIG.desenha(k).matchAll(/data-info=\"([^\"]+)\"/g)].map(m => m[1])).filter(k => !DEUSES[k])")
+    falta = pg.evaluate("FIG.todas().flatMap(k => [...FIG.desenha(k).matchAll(/data-info=\"([^\"]+)\"/g)].map(m => m[1])).filter(k => !DEUSES[k] && !OBJETOS[k])")
     assert not falta, ('figura sem cartão', falta)
     pg.evaluate("__E.abrirEstudo('ur')"); pg.wait_for_timeout(50)
     pg.locator('.atlas .place-pt[data-p="siquem"]').first.click(force=True); pg.wait_for_timeout(50)

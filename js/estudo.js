@@ -204,7 +204,7 @@ function vidaEstudo(body){
     at.querySelectorAll('.place-pt.sel').forEach(x => x.classList.remove('sel')); pt.classList.add('sel');
     cartao(at.querySelector('.lugar-info'), d); sfx('tap'); vib(10); }));
   body.querySelectorAll('.figg.viva').forEach(fg => fg.addEventListener('click', ev => { const g = ev.target.closest('[data-info]'); if(!g) return;
-    const d = (typeof DEUSES !== 'undefined') && DEUSES[g.dataset.info]; if(!d) return;
+    const k = g.dataset.info, d = (typeof DEUSES !== 'undefined' && DEUSES[k]) || (typeof OBJETOS !== 'undefined' && OBJETOS[k]); if(!d) return;
     fg.querySelectorAll('.sel').forEach(x => x.classList.remove('sel')); g.classList.add('sel');
     cartao(fg.parentElement.querySelector('.lugar-info'), d); sfx('tap'); vib(10); }));
   /* abrir um registro: som de página */

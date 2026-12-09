@@ -42,3 +42,50 @@ O jogo segue a Almeida Revista e Corrigida de perto, mas só estas linhas preten
 - [ ] Gn 37:31 — “Então, tomaram a túnica de José, e mataram um cabrito, e tingiram a túnica no sangue.”
 - [ ] Gn 37:32 — “Temos achado esta túnica; conhece agora se esta será ou não a túnica de teu filho.”
 - [ ] Gn 37:36 — “E os midianitas venderam-no no Egito a Potifar, eunuco de Faraó, capitão da guarda.”
+
+## Lote B — Êxodo 15:22 a 34 (estudos 28 a 31) — conferir na ARC
+
+Falas e versículos de memória usados nos estudos novos. Conferir palavra por palavra na ARC; o texto narrado segue a ARC de perto, mas resumido.
+
+### 28. Maná, codornizes e a rocha
+- Êx 15:24 (O povo): “Que havemos de beber?”
+- Êx 15:26 (O Senhor): “Se ouvires atento a voz do Senhor, teu Deus, nenhuma das enfermidades porei sobre ti; porque eu sou o Senhor que te sara.”
+- Êx 16:3 (O povo): “Quem dera que nós morrêssemos por mão do Senhor na terra do Egito, quando estávamos sentados junto às panelas das carnes!”
+- Êx 16:4 (O Senhor): “Eis que vos farei chover pão dos céus, e o povo sairá e colherá cada dia a porção para cada dia, para que eu veja se anda em minha lei ou não.”
+- Êx 16:15 (Moisés): “Este é o pão que o Senhor vos deu para comer.”
+- Êx 16:23,26 (Moisés): “Amanhã é repouso, o santo sábado do Senhor. Seis dias o colhereis, mas o sétimo dia é o sábado; nele não haverá.”
+- Êx 17:2 (O povo): “Dá-nos água para beber.”
+- Êx 17:2 (Moisés): “Por que contendeis comigo? Por que tentais ao Senhor?”
+- Êx 17:6 (O Senhor): “Eis que eu estarei ali diante de ti sobre a rocha, em Horebe, e tu ferirás a rocha, e dela sairão águas, e o povo beberá.”
+- Êx 17:9 (Moisés): “Escolhe-nos homens, e sai, peleja contra Amaleque; amanhã eu estarei sobre o cume do outeiro, e a vara de Deus estará na minha mão.”
+- Versículo para guardar, Êx 15:26: “Eu sou o Senhor que te sara”
+
+### 29. O Sinai e os Dez Mandamentos
+- Êx 19:4 (O Senhor): “Vós tendes visto o que fiz aos egípcios, como vos levei sobre asas de águias e vos trouxe a mim.”
+- Êx 19:5-6 (O Senhor): “Se diligentemente ouvirdes a minha voz e guardardes o meu concerto, sereis a minha propriedade peculiar dentre todos os povos; e vós me sereis reino sacerdotal e povo santo.”
+- Êx 19:8 (O povo): “Tudo o que o Senhor tem falado faremos.”
+- Êx 20:2-3 (O Senhor): “Eu sou o Senhor, teu Deus, que te tirei da terra do Egito, da casa da servidão. Não terás outros deuses diante de mim.”
+- Êx 20:19 (O povo): “Fala tu conosco, e ouviremos; e não fale Deus conosco, para que não morramos.”
+- Êx 20:20 (Moisés): “Não temais, que Deus veio para provar-vos, e para que o seu temor esteja diante de vós, para que não pequeis.”
+- Versículo para guardar, Êx 20:2: “Eu sou o Senhor, teu Deus, que te tirei da terra do Egito, da casa da servidão”
+
+### 30. O tabernáculo
+- Êx 25:2 (O Senhor): “Fala aos filhos de Israel que me tragam uma oferta alçada; de todo homem cujo coração se mover voluntariamente.”
+- Êx 25:8 (O Senhor): “E me farão um santuário, e habitarei no meio deles.”
+- Êx 25:22 (O Senhor): “E ali virei a ti, e falarei contigo de cima do propiciatório, do meio dos dois querubins que estão sobre a arca do Testemunho.”
+- Versículo para guardar, Êx 25:8: “E me farão um santuário, e habitarei no meio deles”
+
+### 31. O bezerro de ouro
+- Êx 32:1 (O povo): “Levanta-te, faze-nos deuses que vão adiante de nós; porque, quanto a este Moisés, não sabemos o que lhe sucedeu.”
+- Êx 32:4 (O povo): “Estes são teus deuses, ó Israel, que te tiraram da terra do Egito.”
+- Êx 32:5 (Arão): “Amanhã será festa ao Senhor.”
+- Êx 32:7 (O Senhor): “Vai, desce; porque o teu povo, que fizeste subir do Egito, se tem corrompido.”
+- Êx 32:11 (Moisés): “Senhor, por que se acende o teu furor contra o teu povo, que tu tiraste da terra do Egito com grande força?”
+- Êx 32:13 (Moisés): “Lembra-te de Abraão, de Isaque e de Israel, os teus servos, aos quais por ti mesmo tens jurado.”
+- Êx 32:24 (Arão): “Eu lhes disse: Quem tem ouro, arranque-o; e deram-mo, e lancei-o no fogo, e saiu este bezerro.”
+- Êx 32:32 (Moisés): “Agora, pois, perdoa o seu pecado; se não, risca-me, peço-te, do teu livro, que tens escrito.”
+- Êx 33:15 (Moisés): “Se a tua presença não for comigo, não nos faças subir daqui.”
+- Êx 33:18 (Moisés): “Rogo-te que me mostres a tua glória.”
+- Êx 33:20 (O Senhor): “Não poderás ver a minha face, porquanto homem nenhum verá a minha face e viverá.”
+- Êx 34:6 (O Senhor): “Senhor, Senhor, Deus misericordioso e piedoso, tardio em iras e grande em beneficência e verdade.”
+- Versículo para guardar, Êx 34:6: “Senhor, Senhor, Deus misericordioso e piedoso, tardio em iras e grande em beneficência e verdade”
