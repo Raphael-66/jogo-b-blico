@@ -101,7 +101,7 @@ html,body{font-family:var(--f-ui);font-feature-settings:"kern","lnum"}
 .capcard b{font-family:var(--f-livro);font-size:18px;font-weight:700;line-height:1.2}
 .capcard small{color:var(--tinta-3)}
 .capcard .num{position:relative;z-index:1;width:36px;height:36px;background:var(--papel);border:2px dashed #A8916A;color:var(--tinta-2);font-family:var(--f-livro)}
-.capcard.done .num{background:transparent;border:0;color:var(--rubrica);width:44px;height:44px;margin:-4px}
+.capcard.done .num{background:var(--folha);border:0;color:var(--rubrica);width:44px;height:44px;margin:-4px}
 .capcard .num .selo{width:44px;height:44px;transform:rotate(var(--giro))}
 .capcard.prox{background:#F2C5662e;outline:2px solid var(--candeia);border-radius:var(--r-m)}
 .capcard.prox .num{background:var(--candeia);border:2px solid var(--candeia-borda);color:var(--tinta)}
