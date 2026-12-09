@@ -224,3 +224,7 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 ## 0.23.0 — Josué, Juízes (conferir com a ARC)
 - Js 7:1,4-6,10-11,19,21,25-26; 8:1,30-35; 9:9,14-15; 10:8,11-14,42; 11:23
 - Jz 4:1-8,14-15,23; 5:2,20-21; 17:5-6,13; 19:30; 21:25
+
+## 0.24.0 — Jefté (conferir com a ARC)
+- Jz 10:6-8,14,16; 11:1-7,27,29-40
+- Jz 2:10-23; 3:5-31; 6:12,15,24-40; 7:2; 8:23-34; 9:2-57; 10:1-5; 12:8-15 (estudos de cada juiz)

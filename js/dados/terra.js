@@ -158,19 +158,11 @@ CAPS.push({...ERA, id:'terra-repartida', title:'Dá-me este monte: a terra repar
  }});
 
 /* ===================== O ciclo dos juízes e Gideão ===================== */
-CAPS.push({...ERA, id:'juizes', title:'O ciclo dos juízes e Gideão', ref:'Jz 2; 6–8',
+CAPS.push({...ERA, id:'juizes', title:'Gideão: o Senhor é paz', ref:'Jz 6–8',
  scenes:[
-  {place:'Outra geração', ref:'Jz 2:7-19', bg:'tendas', cue:'luto', flags:{gente:POVO},
-   hot:[{n:'ciclo',x:200,y:250,label:'O ciclo'}], beats:[
-    {nar:'Depois que morreu toda aquela geração, outra geração se levantou depois deles, que não conhecia o Senhor, nem a obra que fizera a Israel.', ref:'Jz 2:10'},
-    {nar:'Fizeram o que parecia mal aos olhos do Senhor e serviram aos baalins; e o Senhor os entregou na mão dos inimigos.', ref:'Jz 2:11,14'},
-    {nar:'E levantou o Senhor juízes, que os livraram da mão dos que os despojaram. Mas, falecendo o juiz, tornavam a corromper-se.', ref:'Jz 2:16,19'},
-    {game:'ordem', prompt:'Ponha o ciclo dos juízes em ordem.', items:['O povo esquece o Senhor e serve aos ídolos','O Senhor os entrega aos inimigos','O povo clama ao Senhor','O Senhor levanta um juiz que os livra','Morre o juiz, e o povo volta a se corromper'], ref:'Jz 2:11-19', done:'O ciclo se repete por todo o livro, e cada volta fica pior.'},
-    {explore:'Toque no ponto para ler o registro.', minHot:1}
-  ]},
-  {place:'O Senhor é paz', ref:'Jz 6:1-40', bg:'eira', cue:'sonho', flags:{velo:true, gente:[{...GIDEAO, x:200}]},
+  {place:'O Senhor é paz', ref:'Jz 6:1-24', bg:'eira', cue:'sonho', flags:{gente:[{...GIDEAO, x:200}]},
    hot:[{n:'anjo-senhor',x:280,y:260,label:'O Anjo do Senhor'}], beats:[
-    {nar:'Os midianitas oprimiam Israel. Gideão malhava o trigo no lagar, para o esconder dos midianitas, quando o Anjo do Senhor lhe apareceu.', ref:'Jz 6:1-6,11'},
+    {nar:'Os midianitas oprimiam Israel sete anos. Gideão malhava o trigo no lagar, para o esconder dos midianitas, quando o Anjo do Senhor lhe apareceu.', ref:'Jz 6:1-6,11'},
     {who:'O Anjo do Senhor', t:'O Senhor é contigo, varão valoroso.', ref:'Jz 6:12'},
     {who:'Gideão', t:'Ai, Senhor meu, com que livrarei a Israel? Eis que a minha família é a mais pobre em Manassés, e eu, o menor na casa de meu pai.', ref:'Jz 6:15'},
     {game:'texto', q:'Como Gideão via a si mesmo?', ops:['O menor da casa mais pobre de Manassés','O homem mais forte de Israel','Um rei escolhido'], ref:'Jz 6:15', tip:'Ele se achava pequeno demais.'},
@@ -178,13 +170,24 @@ CAPS.push({...ERA, id:'juizes', title:'O ciclo dos juízes e Gideão', ref:'Jz 2
     {game:'lacuna', w:'paz', ops:['força','guerra']},
     {explore:'Toque no ponto para ler o registro.', minHot:1}
   ]},
-  {place:'Espada do Senhor e de Gideão', ref:'Jz 7:1 – 8:23', bg:'eira', cue:'abraao', flags:{noite:true, tochas:true, gente:[{...GIDEAO, x:200}]},
+  {place:'O altar de Baal e o velo', ref:'Jz 6:25-40', bg:'eira', cue:'alianca', flags:{velo:true, gente:[{...GIDEAO, x:200}]},
+   hot:[{n:'velo',x:200,y:300,label:'O velo de lã'}], beats:[
+    {nar:'Naquela mesma noite, o Senhor mandou Gideão derribar o altar de Baal que era de seu pai e cortar o bosque. Gideão o fez de noite, com dez homens, porque temia a casa de seu pai.', ref:'Jz 6:25-27'},
+    {nar:'Os homens da cidade queriam matá-lo, mas Joás, seu pai, disse: Se é deus, por si mesmo contenda. E chamaram a Gideão Jerubaal.', ref:'Jz 6:30-32'},
+    {game:'lacuna', w:'contenda', ops:['dorme','fuja']},
+    {who:'Gideão', t:'Se hás de livrar a Israel por minha mão, como tens dito, eis que eu porei um velo de lã na eira.', ref:'Jz 6:36-37'},
+    {nar:'O velo ficou molhado e a terra seca. Na noite seguinte, Gideão pediu o contrário, e Deus fez assim: só o velo ficou seco, e em toda a terra havia orvalho.', ref:'Jz 6:38-40'},
+    {game:'texto', q:'O que Gideão fez primeiro, antes de enfrentar Midiã?', ops:['Derribou o altar de Baal da casa do seu pai','Juntou um exército de cem mil','Fez as pazes com os midianitas'], ref:'Jz 6:25-27', tip:'A reforma começou em casa.'},
+    {explore:'Toque no ponto para ler o registro.', minHot:1}
+  ]},
+  {place:'Espada do Senhor e de Gideão', ref:'Jz 7:1 – 8:27', bg:'eira', cue:'abraao', flags:{noite:true, tochas:true, gente:[{...GIDEAO, x:200}]},
    hot:[{n:'trezentos',x:200,y:240,label:'Trezentos homens'}], beats:[
     {who:'O Senhor', t:'Muito é o povo que está contigo, para eu dar os midianitas em sua mão; a fim de que Israel se não glorie contra mim, dizendo: A minha mão me livrou.', ref:'Jz 7:2'},
     {nar:'De trinta e dois mil, ficaram trezentos. Gideão deu a cada um uma buzina e um cântaro vazio, com uma tocha dentro.', ref:'Jz 7:3-8,16'},
     {game:'lacuna', w:'trezentos', ops:['três mil','trinta']},
     {nar:'Tocaram as buzinas, quebraram os cântaros e gritaram: Espada do Senhor e de Gideão! E o Senhor tornou a espada de um contra o outro no arraial de Midiã.', ref:'Jz 7:20-22'},
     {who:'Gideão', t:'Sobre vós eu não dominarei, nem tampouco meu filho; o Senhor sobre vós dominará.', ref:'Jz 8:23'},
+    {nar:'Mas Gideão fez um éfode do ouro dos despojos e o pôs na sua cidade, em Ofra; e todo o Israel se prostituiu ali após ele, e foi por tropeço a Gideão e à sua casa.', ref:'Jz 8:24-27'},
     {game:'texto', q:'Por que o Senhor reduziu o exército de Gideão?', ops:['Para que Israel não dissesse que a sua mão o livrou','Porque faltava comida','Porque os soldados eram covardes demais'], ref:'Jz 7:2', tip:'Está na primeira fala do Senhor.'},
     {game:'quem', ops:['O Anjo do Senhor','Gideão','O Senhor'], ref:'Jz 6–8', done:'O Senhor chama um homem fraco e vence com poucos, para que a glória seja dele.', items:[
       {t:'O Senhor é contigo, varão valoroso.', who:'O Anjo do Senhor', ref:'Jz 6:12'},
@@ -192,27 +195,27 @@ CAPS.push({...ERA, id:'juizes', title:'O ciclo dos juízes e Gideão', ref:'Jz 2
       {t:'A fim de que Israel se não glorie contra mim.', who:'O Senhor', ref:'Jz 7:2'},
       {t:'O Senhor sobre vós dominará.', who:'Gideão', ref:'Jz 8:23'}]},
     {explore:'Toque no ponto para ler o registro.', minHot:1},
-    {game:'versiculo', v:'E levantou o Senhor juízes, que os livraram da mão dos que os despojaram', ref:'Jz 2:16'}
+    {game:'versiculo', v:'O Senhor é contigo, varão valoroso', ref:'Jz 6:12'}
   ]}
  ],
  notes:{
-  ciclo:{tipo:'teo', t:'O ciclo', p:['Juízes repete um ciclo: pecado, opressão, clamor, livramento, e de novo pecado (Jz 2:11-19). O problema não estava nos inimigos de fora, mas no coração de dentro: cada um fazia o que parecia reto aos seus olhos (Jz 21:25).','Cada juiz livrava por um tempo e morria. O livro deixa uma pergunta: quem será o libertador que não morre e muda o coração do povo? A resposta é Cristo.','Daniel Block (Judges, Ruth, NAC) lembra que os "juízes" eram mais líderes e libertadores das tribos do que juízes de tribunal. Para ele, o tema do livro é a "cananização" de Israel: a cada volta do ciclo, o povo fica mais parecido com os cananeus. Mas a graça de Deus brilha mais forte quanto mais escuro fica o coração humano.'], src:'Jz 2:7-19; 17:6; 21:25; D. I. Block, Judges, Ruth (NAC, 1999).'},
   'anjo-senhor':{tipo:'teo', t:'O Anjo do Senhor', p:['O Anjo do Senhor fala como o próprio Senhor: o Senhor olhou para ele e disse: Vai nesta tua força (Jz 6:14). Gideão teme ter visto a Deus face a face (Jz 6:22-23).','Muitos intérpretes, desde os pais da igreja, veem nessas aparições o Filho de Deus antes da encarnação, como na sarça ardente. Ele é o Senhor que traz paz: Gideão chamou o altar "O Senhor é paz" (Jz 6:24), e Cristo é a nossa paz (Ef 2:14).'], src:'Jz 6:11-24; Êx 3:2-6; Ef 2:14.'},
-  trezentos:{tipo:'teo', t:'Trezentos homens', p:['Deus reduziu o exército de trinta e dois mil para trezentos, para que ninguém dissesse: a minha mão me livrou (Jz 7:2). A arma eram buzinas, cântaros e tochas.','Paulo diz que temos esse tesouro em vasos de barro, para que a excelência do poder seja de Deus e não de nós (2Co 4:7). Como os cântaros quebrados deixavam a luz aparecer, Deus mostra a sua força na nossa fraqueza (2Co 12:9).'], src:'Jz 7:1-22; 2Co 4:6-7; 12:9.'}
+  velo:{tipo:'teo', t:'O velo de lã', p:['Deus já tinha dado a Gideão a promessa e um sinal (Jz 6:14-21). Mesmo assim, Gideão pediu mais dois sinais com o velo. Deus foi paciente com a fé fraca e respondeu as duas vezes (Jz 6:36-40).','O texto não apresenta o velo como modelo para descobrir a vontade de Deus; mostra a bondade de Deus com um homem medroso. Hoje temos a palavra de Deus escrita e o Espírito. Jesus disse a Tomé: bem-aventurados os que não viram e creram (Jo 20:29).'], src:'Jz 6:14-24,36-40; Jo 20:27-29; Tg 1:5-6.'},
+  trezentos:{tipo:'teo', t:'Trezentos homens', p:['Deus reduziu o exército de trinta e dois mil para trezentos, para que ninguém dissesse: a minha mão me livrou (Jz 7:2). A arma eram buzinas, cântaros e tochas.','Paulo diz que temos esse tesouro em vasos de barro, para que a excelência do poder seja de Deus e não de nós (2Co 4:7). Como os cântaros quebrados deixavam a luz aparecer, Deus mostra a sua força na nossa fraqueza (2Co 12:9).','O fim de Gideão é triste: recusou ser rei, mas fez um éfode de ouro que virou laço para Israel (Jz 8:27). Daniel Block (NAC) mostra que até os libertadores do livro vão se parecendo com os cananeus.'], src:'Jz 7:1-22; 8:22-27; 2Co 4:6-7; 12:9; D. I. Block, Judges, Ruth (NAC, 1999).'}
  },
- endTitle:'O Senhor dominará', endText:'Uma geração esqueceu o Senhor, e o ciclo começou. Deus chamou Gideão, o menor da casa mais pobre, e com trezentos homens, buzinas, cântaros e tochas livrou Israel. Gideão recusou ser rei: o Senhor dominará.',
- events:[['Outra geração, que não conhecia o Senhor','Jz 2:10'],['O Senhor levanta juízes','Jz 2:16'],['O Senhor é contigo, varão valoroso','Jz 6:12'],['O altar: O Senhor é paz','Jz 6:24'],['Trezentos homens com tochas','Jz 7:16'],['O Senhor sobre vós dominará','Jz 8:23']],
+ endTitle:'O Senhor dominará', endText:'Deus chamou Gideão, o menor da casa mais pobre. Gideão derrubou o altar de Baal do seu pai, pediu o sinal do velo, e com trezentos homens, buzinas, cântaros e tochas livrou Israel de Midiã. Recusou ser rei, mas o éfode que fez virou laço.',
+ events:[['O Senhor é contigo, varão valoroso','Jz 6:12'],['O altar: O Senhor é paz','Jz 6:24'],['O altar de Baal derribado','Jz 6:27'],['O velo de lã na eira','Jz 6:37'],['Trezentos homens com tochas','Jz 7:16'],['O Senhor sobre vós dominará','Jz 8:23']],
  nt:{t:'O que o Novo Testamento diz sobre este ponto', p:[['Temos, porém, esse tesouro em vasos de barro, para que a excelência do poder seja de Deus.','2Co 4:7'],['O meu poder se aperfeiçoa na fraqueza.','2Co 12:9'],['Que mais direi? Faltar-me-ia o tempo contando de Gideão... os quais pela fé venceram reinos.','Hb 11:32-33']]},
- promessa:{t:'O Senhor levanta um libertador para o seu povo', ref:'Jz 2:16; Lc 1:68-69'},
- versiculo:{v:'E levantou o Senhor juízes, que os livraram da mão dos que os despojaram', ref:'Jz 2:16'},
- conversa:['Qual é o ciclo que se repete no livro de Juízes? (Jz 2:11-19)','Como Gideão se via, e como o Anjo do Senhor o chamou? (Jz 6:12-15)','Por que Deus quis vencer com só trezentos homens? (Jz 7:2)'],
- read:'Leiam Juízes 2:10-19 e 7:1-8, e depois 2 Coríntios 4:7. Perguntem: por que Deus gosta de usar o que é fraco?',
+ promessa:{t:'O Senhor está com o fraco que ele chama', ref:'Jz 6:12-16; 2Co 12:9'},
+ versiculo:{v:'O Senhor é contigo, varão valoroso', ref:'Jz 6:12'},
+ conversa:['Como Gideão se via, e como o Anjo do Senhor o chamou? (Jz 6:12-15)','O que Gideão fez com o altar de Baal do seu pai? (Jz 6:25-27)','Por que Deus quis vencer com só trezentos homens? (Jz 7:2)'],
+ read:'Leiam Juízes 6:11-16 e 7:1-8, e depois 2 Coríntios 4:7. Perguntem: por que Deus gosta de usar o que é fraco?',
  estudo:{
-  leitura:'Juízes 2; 6–8; 21:25; 2 Coríntios 4:6-7; 12:9-10; Hebreus 11:32-34',
+  leitura:'Juízes 6–8; 2 Coríntios 4:6-7; 12:9-10; Hebreus 11:32-34',
   interpretar:[
-   {q:'Segundo Juízes 2:10, qual foi o começo do problema?',
-    ops:['Uma geração que não conhecia o Senhor nem as suas obras','A falta de exércitos','A seca na terra'],
-    com:'Outra geração se levantou, que não conhecia o Senhor, nem a obra que fizera a Israel (Jz 2:10). As pedras de memória de Gilgal deviam ter sido explicadas aos filhos (Js 4:6-7). Quando a fé não é passada adiante, a geração seguinte se perde.', refs:'Jz 2:7-10; Js 4:6-7; Sl 78:4-8'},
+   {q:'Antes de enfrentar Midiã, que ordem Deus deu a Gideão?',
+    ops:['Derribar o altar de Baal da casa do seu pai','Fazer um éfode de ouro','Pedir ajuda ao Egito'],
+    com:'Naquela mesma noite, Deus mandou derribar o altar de Baal e cortar o bosque (Jz 6:25-26). O problema de Israel não era só Midiã: era a idolatria dentro de casa. Gideão obedeceu com medo, de noite, mas obedeceu.', refs:'Jz 6:25-32; Êx 20:3-5'},
    {q:'Por que Deus escolheu Gideão, que era "o menor" (Jz 6:15)?',
     com:'Deus escolhe as coisas fracas deste mundo para confundir as fortes, para que nenhuma carne se glorie perante ele (1Co 1:27-29). A força de Gideão não era dele: vai nesta tua força... não te enviei eu? (Jz 6:14). O que tornava Gideão valoroso era o Senhor estar com ele.', refs:'Jz 6:12-16; 1Co 1:26-31'},
    {q:'Segundo 2 Coríntios 4:7, o que os vasos de barro mostram?',
@@ -225,8 +228,8 @@ CAPS.push({...ERA, id:'juizes', title:'O ciclo dos juízes e Gideão', ref:'Jz 2
     {ref:'1Co 1:27', t:'Deus escolheu as coisas fracas deste mundo para confundir as fortes.'}],
    q:'O que essas passagens mostram sobre o modo de Deus agir?',
    com:'Deus repete o padrão: vence com poucos e com fracos, para que a glória seja dele. Na cruz o padrão chega ao máximo: o que parecia derrota e fraqueza foi a maior vitória de Deus.'},
-  cristo:'Cada juiz livrou o povo por um tempo e morreu, e o povo voltou ao pecado. Juízes faz esperar um libertador maior. Cristo é o Juiz e Libertador que não morre mais (Rm 6:9), que vence pela fraqueza da cruz e muda o coração do seu povo. Ele é o Senhor que é paz (Ef 2:14).',
-  aplicar:['Que história de Deus você está passando para a próxima geração, para que ela não "esqueça o Senhor"?','Em que você se sente "o menor"? Leia Juízes 6:14 e 2 Coríntios 12:9 e escreva o que Deus diz a você.']
+  cristo:'Gideão foi chamado fraco, venceu com cântaros quebrados e depois tropeçou no ouro. Cristo é o Libertador que não tropeçou. Ele é o Senhor que é paz (Ef 2:14) e venceu pela fraqueza da cruz. Como os cântaros quebrados deixavam a luz brilhar, o seu corpo partido trouxe a luz ao mundo (2Co 4:6-7).',
+  aplicar:['Em que você se sente "o menor"? Leia Juízes 6:14 e 2 Coríntios 12:9 e escreva o que Deus diz a você.','Que "altar de Baal" dentro de casa Deus pode estar pedindo que você derrube antes da próxima batalha?']
  }});
 
 /* ===================== Sansão ===================== */

@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## 0.24.0 — Um estudo para cada juiz
+- Juízes agora tem um estudo para cada juiz, na ordem do livro: o ciclo e Otniel (Jz 2–3), Eúde e Sangar (Jz 3), Débora (Jz 4–5), Gideão (Jz 6–8, agora só dele, com o altar de Baal, o velo e o éfode), Abimeleque e a fábula de Jotão (Jz 9), Jefté (Jz 10–12), os juízes menores Tola, Jair, Ibsã, Elom e Abdom (Jz 10; 12) e Sansão (Jz 13–16).
+- Jefté: a alma do Senhor angustiada, o filho rejeitado, o voto precipitado e as duas leituras sobre a filha (Block e Matthew Henry), sem esconder o debate.
+- Matthew Henry em todos os novos estudos.
+
 ## 0.23.0 — Josué, Juízes e Rute com comentários
 - Quatro estudos novos na era "A terra e os juízes": Acã e o vale de Acor (Js 7–8), Gibeom e o dia em que o sol parou (Js 9–10), Débora, Baraque e Jael (Jz 4–5), e Não havia rei: cada um fazia o que parecia reto (Jz 17–21).
 - Matthew Henry (domínio público) entra no passo "Cristo nesta passagem" de todos os estudos da era, em tradução livre.

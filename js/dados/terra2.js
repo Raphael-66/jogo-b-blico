@@ -291,6 +291,82 @@ CAPS.push({...ERA, id:'sem-rei', title:'Não havia rei: cada um fazia o que pare
   aplicar:['Em que área da sua vida você tem feito "o que parece reto aos seus olhos" em vez de perguntar o que Deus diz?','Mica achou que um sacerdote garantia a bênção. Há algo religioso em que você confia mais do que no próprio Senhor?']
  }});
 
+/* ===================== Jefté (Jz 10:6 – 12:7) ===================== */
+const JEFTE = {id:'jefte', nm:'Jefté', r:'laA'};
+CAPS.push({...ERA, id:'jefte', title:'Jefté e o voto', ref:'Jz 10:6 – 12:7',
+ scenes:[
+  {place:'O filho rejeitado', ref:'Jz 10:6-16; 11:1-11', bg:'tendas', cue:'luto', flags:{gente:[{...JEFTE, x:140},{id:'anciao',nm:'Ancião de Gileade',k:'old',r:'laD',x:250}]},
+   hot:[{n:'angustia-deus',x:200,y:250,label:'A alma do Senhor'}], beats:[
+    {nar:'Os filhos de Israel tornaram a fazer o que parecia mal aos olhos do Senhor e serviram aos baalins e a Astarote, e deixaram o Senhor. Os amonitas os oprimiram dezoito anos.', ref:'Jz 10:6-8'},
+    {who:'O Senhor', t:'Andai e clamai aos deuses que escolhestes; que eles vos livrem no tempo do vosso aperto.', ref:'Jz 10:14'},
+    {nar:'E tiraram os deuses alheios do meio de si e serviram ao Senhor; então, se angustiou a sua alma por causa da desgraça de Israel.', ref:'Jz 10:16'},
+    {game:'lacuna', w:'angustiou', ops:['alegrou','esqueceu']},
+    {nar:'Jefté, o gileadita, era homem valente, filho de uma prostituta. Os seus irmãos o expulsaram de casa, e ele habitou na terra de Tobe. Quando os amonitas atacaram, os anciãos de Gileade foram buscá-lo.', ref:'Jz 11:1-5'},
+    {who:'Jefté', t:'Porventura, não me aborrecestes a mim e não me expulsastes da casa de meu pai? Por que, pois, agora viestes a mim, quando estais em aperto?', ref:'Jz 11:7'},
+    {game:'texto', q:'Por que os irmãos expulsaram Jefté?', ops:['Porque era filho de outra mulher, uma prostituta','Porque ele roubou a herança','Porque ele serviu a Baal'], ref:'Jz 11:1-2', tip:'Ele não escolheu a sua origem.'},
+    {explore:'Toque no ponto para ler o registro.', minHot:1}
+  ]},
+  {place:'O Senhor, que é juiz, julgue', ref:'Jz 11:12-33', bg:'mispe', cue:'abraao', flags:{gente:[{...JEFTE, x:200}]},
+   hot:[{n:'voto-jefte',x:280,y:260,label:'O voto'}], beats:[
+    {nar:'Jefté mandou mensageiros ao rei dos amonitas e contou a história: Israel não tomou a terra de Amom; foi o Senhor quem deu a terra dos amorreus a Israel, havia trezentos anos.', ref:'Jz 11:12-26'},
+    {who:'Jefté', t:'O Senhor, que é juiz, julgue hoje entre os filhos de Israel e entre os filhos de Amom.', ref:'Jz 11:27'},
+    {game:'lacuna', w:'juiz', ops:['rei','pai']},
+    {nar:'Então, o Espírito do Senhor veio sobre Jefté. E Jefté fez um voto ao Senhor: se o Senhor lhe desse os amonitas, aquilo que primeiro saísse da porta da sua casa ao seu encontro seria do Senhor e ele o ofereceria em holocausto.', ref:'Jz 11:29-31'},
+    {nar:'Jefté passou aos filhos de Amom, e o Senhor os deu na sua mão; e foram subjugados diante dos filhos de Israel.', ref:'Jz 11:32-33'},
+    {game:'texto', q:'Antes do voto, o que já tinha acontecido com Jefté?', ops:['O Espírito do Senhor tinha vindo sobre ele','Ele tinha perdido uma batalha','Os amonitas tinham fugido'], ref:'Jz 11:29', tip:'Deus já estava com ele antes da promessa.'},
+    {explore:'Toque no ponto para ler o registro.', minHot:1}
+  ]},
+  {place:'Ah! Filha minha', ref:'Jz 11:34-40; 12:7', bg:'tendas', cue:'luto', flags:{gente:[{...JEFTE, x:150},{id:'filha-jefte',nm:'A filha de Jefté',k:'woman',r:'laB',x:250}]},
+   hot:[{n:'filha-jefte',x:200,y:250,label:'Quatro dias por ano'}], beats:[
+    {nar:'Vindo Jefté a Mispa, à sua casa, eis que a sua filha lhe saiu ao encontro com adufes e com danças; e era ela só a única; não tinha outro filho nem filha.', ref:'Jz 11:34'},
+    {who:'Jefté', t:'Ah! Filha minha, muito me abateste! Porque eu abri a minha boca ao Senhor e não tornarei atrás.', ref:'Jz 11:35'},
+    {who:'A filha de Jefté', t:'Pai meu, abriste a tua boca ao Senhor; faze de mim como saiu da tua boca.', ref:'Jz 11:36'},
+    {game:'lacuna', w:'boca', ops:['casa','mão']},
+    {nar:'Ela chorou dois meses pelos montes com as suas companheiras, e o pai fez com ela conforme o voto. E ficou costume em Israel que as filhas de Israel iam, de ano em ano, lamentar a filha de Jefté quatro dias no ano.', ref:'Jz 11:37-40'},
+    {game:'quem', ops:['O Senhor','Jefté','A filha de Jefté'], ref:'Jz 10–11', done:'O Senhor se angustia pelo seu povo; Jefté vence, mas o voto sem pensar lhe custa caro; a filha aceita com coragem.', items:[
+      {t:'Clamai aos deuses que escolhestes.', who:'O Senhor', ref:'Jz 10:14'},
+      {t:'Não me expulsastes da casa de meu pai?', who:'Jefté', ref:'Jz 11:7'},
+      {t:'O Senhor, que é juiz, julgue hoje.', who:'Jefté', ref:'Jz 11:27'},
+      {t:'Faze de mim como saiu da tua boca.', who:'A filha de Jefté', ref:'Jz 11:36'}]},
+    {game:'ordem', prompt:'Ponha a história de Jefté em ordem.', items:['Israel serve aos baalins','O povo tira os deuses alheios','Os anciãos buscam Jefté em Tobe','O Espírito vem sobre Jefté','O voto e a vitória','A filha sai com adufes'], ref:'Jz 10–11', done:'Deus livrou o povo por meio de um homem rejeitado, mas a vitória veio junto com uma dor que Israel lembrava todo ano.'},
+    {explore:'Toque no ponto para ler o registro.', minHot:1},
+    {game:'versiculo', v:'Se angustiou a sua alma por causa da desgraça de Israel', ref:'Jz 10:16'}
+  ]}
+ ],
+ notes:{
+  'angustia-deus':{tipo:'teo', t:'A alma do Senhor', p:['Primeiro Deus respondeu com dureza: clamai aos deuses que escolhestes (Jz 10:14). Mas, quando o povo tirou os ídolos, o texto diz algo surpreendente: a alma do Senhor se angustiou por causa da desgraça de Israel (Jz 10:16).','Deus não é indiferente ao sofrimento do seu povo, nem quando o sofrimento é consequência do pecado. Isaías diz: em toda a angústia deles ele foi angustiado (Is 63:9). Jesus chorou sobre Jerusalém (Lc 19:41).'], src:'Jz 10:10-16; Is 63:9; Os 11:8; Lc 19:41-44.'},
+  'voto-jefte':{tipo:'teo', t:'O voto', p:['O Espírito do Senhor já tinha vindo sobre Jefté (Jz 11:29) quando ele fez o voto. A vitória não dependia da promessa, mas ele tentou garantir o resultado com uma oferta. Matthew Henry tira daí uma lição: mesmo no coração de crentes verdadeiros e grandes pode sobrar desconfiança e dúvida.','A lei dizia que não se faria com o Senhor como as nações faziam com os seus deuses, que queimavam os filhos no fogo (Dt 12:31). Daniel Block (Judges, Ruth, NAC) lê o voto de Jefté como uma tentativa de negociar com Deus à maneira pagã, mais um sinal da "cananização" de Israel. Eclesiastes aconselha: não te precipites com a tua boca (Ec 5:2).'], src:'Lv 27:1-8; Dt 12:31; 23:21-23; Jz 11:29-31; Ec 5:2-5; Matthew Henry, Comentário sobre Juízes 11; D. I. Block, Judges, Ruth (NAC, 1999).'},
+  'filha-jefte':{tipo:'hist', t:'Quatro dias por ano', p:['O texto diz que o pai "fez com ela conforme o voto" e acrescenta: ela não conheceu varão (Jz 11:39). Os intérpretes se dividem. Uns, como Block e muitos antigos, entendem que Jefté a sacrificou, numa terrível desobediência à lei de Deus. Outros, como Matthew Henry, pensam que ela não foi oferecida em holocausto, mas consagrada ao Senhor, ficando solteira por toda a vida, servindo no tabernáculo.','O que o texto deixa claro: Deus nunca pediu sacrifício humano (Dt 12:31; Jr 7:31), a palavra de Jefté foi precipitada, e a coragem da filha foi lembrada todo ano pelas filhas de Israel (Jz 11:40).'], src:'Jz 11:34-40; Dt 12:31; Jr 7:31; 1Sm 14:24-45; Matthew Henry, Comentário sobre Juízes 11; D. I. Block, Judges, Ruth (NAC, 1999).'}
+ },
+ endTitle:'O Senhor, que é juiz', endText:'Israel serviu aos baalins, mas, quando tirou os ídolos, o Senhor se angustiou pela sua desgraça. Jefté, o filho rejeitado, foi buscado para livrar o povo. O Espírito veio sobre ele e Amom foi vencido, mas o voto precipitado trouxe dor à sua casa.',
+ events:[['Israel serve aos baalins','Jz 10:6'],['A alma do Senhor se angustia','Jz 10:16'],['Jefté é buscado em Tobe','Jz 11:5'],['O Senhor, que é juiz, julgue','Jz 11:27'],['O voto e a vitória','Jz 11:30-33'],['A filha sai com adufes','Jz 11:34']],
+ nt:{t:'O que o Novo Testamento diz sobre este ponto', p:[['Faltar-me-ia o tempo contando de Gideão, e de Baraque, e de Sansão, e de Jefté.','Hb 11:32'],['A pedra que os edificadores rejeitaram, essa foi posta por cabeça de esquina.','Mt 21:42'],['Seja, porém, o vosso falar: Sim, sim; não, não.','Mt 5:37']]},
+ promessa:{t:'O Senhor, que é juiz, se compadece do seu povo e o livra', ref:'Jz 10:16; 11:27'},
+ versiculo:{v:'Se angustiou a sua alma por causa da desgraça de Israel', ref:'Jz 10:16'},
+ conversa:['O que aconteceu quando o povo tirou os deuses alheios? (Jz 10:16)','Por que Jefté tinha sido expulso de casa? (Jz 11:1-2)','O que o voto de Jefté ensina sobre falar com Deus? (Jz 11:30-35; Ec 5:2)'],
+ read:'Leiam Juízes 10:10-16 e 11:29-35, e depois Eclesiastes 5:1-5. Perguntem: Deus precisa ser comprado com promessas?',
+ estudo:{
+  leitura:'Juízes 10:6 – 12:7; Deuteronômio 12:31; Eclesiastes 5:1-5; Hebreus 11:32-34',
+  interpretar:[
+   {q:'O que Juízes 10:16 revela sobre o coração de Deus?',
+    ops:['Que ele se angustia com o sofrimento do seu povo','Que ele não se importa com Israel','Que ele só age quando recebe ofertas'],
+    com:'Então, se angustiou a sua alma por causa da desgraça de Israel (Jz 10:16). O mesmo Deus que tinha dito "clamai aos deuses que escolhestes" se comoveu quando o povo deixou os ídolos. Em toda a angústia deles ele foi angustiado (Is 63:9).', refs:'Jz 10:14-16; Is 63:9; Os 11:8'},
+   {q:'O Espírito já estava sobre Jefté (Jz 11:29). Por que, então, o voto foi um erro?',
+    com:'Porque Deus já tinha dado o que era preciso para a vitória, e Jefté tentou garantir o resultado com uma promessa feita sem pensar. Deus não precisa ser comprado. A lei proibia tratar o Senhor como as nações tratavam os seus deuses (Dt 12:31). Block vê aqui um homem de Deus pensando como pagão. Henry vê os restos de desconfiança que ficam até em grandes crentes.', refs:'Jz 11:29-31; Dt 12:31; Ec 5:2-5'},
+   {q:'Jefté foi rejeitado pelos irmãos e depois buscado por eles para salvá-los. Que outros personagens da Bíblia passaram por algo parecido?',
+    ops:['José e, acima de todos, Jesus','Faraó e Balaque','Acã e Mica'],
+    com:'José foi vendido pelos irmãos e depois os salvou da fome (Gn 45:5). Matthew Henry nota que Jefté, como José e Davi, foi rejeitado pelos homens antes de ser chamado por Deus. Jesus é a pedra que os edificadores rejeitaram e que foi posta por cabeça de esquina (Mt 21:42).', refs:'Gn 37; 45:5; Jz 11:1-11; Mt 21:42; Jo 1:11'}
+  ],
+  comparar:{t:'votos e palavras', passagens:[
+    {ref:'Jz 11:35', t:'Abri a minha boca ao Senhor e não tornarei atrás.'},
+    {ref:'Ec 5:2', t:'Não te precipites com a tua boca, nem o teu coração se apresse a pronunciar palavra alguma diante de Deus.'},
+    {ref:'Mt 5:37', t:'Seja, porém, o vosso falar: Sim, sim; não, não.'}],
+   q:'O que essas passagens mostram?',
+   com:'Palavras ditas a Deus são sérias. Jefté prometeu sem pensar e pagou caro. Eclesiastes aconselha cuidado antes de falar, e Jesus ensina uma fala simples e verdadeira, sem promessas para "garantir" Deus.'},
+  cristo:'Jefté foi rejeitado pelos irmãos e depois buscado para salvá-los. Cristo veio para o que era seu, e os seus não o receberam (Jo 1:11), mas ele é a pedra rejeitada que virou cabeça de esquina (Mt 21:42). Jefté tentou comprar a vitória com um voto, e a sua filha pagou o preço. Em Cristo é o contrário: Deus não pede o nosso filho, ele dá o seu próprio Filho por nós (Rm 8:32).',
+  aplicar:['Você já tentou "negociar" com Deus, prometendo algo em troca de uma resposta? Leia Romanos 8:32 e pense no que Deus já deu.','Jefté foi rejeitado pela família, e Deus o usou. Há alguém excluído perto de você que você pode acolher?']
+ }});
+
 /* a era da terra na ordem do texto: Josué, Juízes (com o apêndice de 17–21), Rute */
-window.ORDEM_ESTUDOS = (window.ORDEM_ESTUDOS || []).concat(['jerico','aca','gibeom','terra-repartida','juizes','debora','sansao','sem-rei','rute','terra-revisao']);
+window.ORDEM_ESTUDOS = (window.ORDEM_ESTUDOS || []).concat(['jerico','aca','gibeom','terra-repartida','otniel','eude','debora','juizes','abimeleque','jefte','juizes-menores','sansao','sem-rei','rute','terra-revisao']);
 })();
