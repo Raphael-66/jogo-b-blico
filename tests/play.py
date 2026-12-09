@@ -1,4 +1,4 @@
-"""Joga todos os capítulos nos dois modos, com toques reais, audita a fidelidade e testa o modo offline.
+"""Joga todos os capítulos (motor de cenas e auditoria dos dados), com toques reais, audita a fidelidade e testa o modo offline.
 Uso: python3 -I tests/play.py <pasta-do-jogo> <pasta-de-prints> [prints 0/1]"""
 import sys, pathlib, subprocess, time, socket
 from playwright.sync_api import sync_playwright
@@ -7,7 +7,7 @@ out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
 shots = (sys.argv[3] != '0') if len(sys.argv) > 3 else True
 html = (root / 'index.html').as_uri()
 errors = []
-FALANTES = ['O copeiro','Labão','Lia','O homem','Rebeca','Esaú','O servo','Labão e Betuel','Deus','O Anjo do Senhor','O Anjo de Deus','Agar','Abraão','Sara','Isaque','Os anjos','O Senhor','Abrão','Sarai','Ló','Faraó','José','Jacó','Israel','Os irmãos','Rúben','Judá','Um homem','Melquisedeque','O rei de Sodoma']
+FALANTES = ['A irmã do menino','Os egípcios','Moisés','Arão','Miriã','A filha de Faraó','Os oficiais','Os filhos de Israel','O povo','As parteiras','Moisés e Arão','Os magos','O hebreu','O copeiro','Labão','Lia','O homem','Rebeca','Esaú','O servo','Labão e Betuel','Deus','O Anjo do Senhor','O Anjo de Deus','Agar','Abraão','Sara','Isaque','Os anjos','O Senhor','Abrão','Sarai','Ló','Faraó','José','Jacó','Israel','Os irmãos','Rúben','Judá','Um homem','Melquisedeque','O rei de Sodoma']
 
 AUDIT = """(ok) => { const bad=[]; const okS=new Set(ok); const refRe=/^(\\d?[A-ZÊa-zçãõé]+) \\d+:\\d+/;
   for(const c of __T.CAPS){ for(const sc of c.scenes){ for(const b of sc.beats){
@@ -15,13 +15,12 @@ AUDIT = """(ok) => { const bad=[]; const okS=new Set(ok); const refRe=/^(\\d?[A-
       if(b.who && !okS.has(b.who)) bad.push(c.id+': falante '+b.who);
       if(b.game==='map' && b.note && !c.notes[b.note]) bad.push(c.id+': nota do mapa '+b.note);
       if(b.game==='texto' && b.ops.length<3) bad.push(c.id+': texto com poucas opções');
-      if((b.nar||b.t) && (b.nar||b.t).length>110 && !b.kid) bad.push(c.id+': linha longa sem versão infantil '+b.ref);
       if(b.game==='versiculo' && b.v.split(' ').length>18) bad.push(c.id+': versículo longo demais para citação');
     }
     if((sc.hot||[]).length && !sc.beats.some(b=>b.explore)) bad.push(c.id+': cena com pontos e sem exploração');
     for(const h of sc.hot||[]){ if(!c.notes[h.n]) bad.push(c.id+': registro faltando '+h.n); if(h.y<190||h.y>330||h.x<60||h.x>340) bad.push(c.id+': ponto fora da faixa '+h.n); }
   }
-  for(const k in c.notes){ const n=c.notes[k]; if(!n.estudo && !n.kid) bad.push(c.id+': nota sem versão infantil '+k);
+  for(const k in c.notes){ const n=c.notes[k];
     if(!c.scenes.some(sc=>(sc.hot||[]).some(h=>h.n===k)) && !c.scenes.some(sc=>sc.beats.some(b=>b.note===k||(b.hotAdd||[]).some(h=>h.n===k)))) bad.push(c.id+': nota inalcançável '+k); if(!n.src||!n.p.length||!['hist','teo'].includes(n.tipo)) bad.push(c.id+': nota incompleta '+k);
     if(/Institutas|app de teologia/.test(n.src)) bad.push(c.id+': fonte sem página '+k); }
   if(c.events.length<5) bad.push(c.id+': linha do tempo curta');
@@ -195,7 +194,7 @@ with sync_playwright() as p:
     pg.evaluate("localStorage.clear()"); pg.reload()
     pg.evaluate("__T.S.opts.calm = true; __T.S.opts._calm = true; document.querySelector('#app').classList.add('calm')")
     play_all(pg, 'estudo', shots)
-    play_all(pg, 'crianca', False)
+    pass  # o modo Criança saiu na versão 0.10.0
     # menu, versículos, modo
     pg.evaluate("__T.openMenu()"); 
     if shots: pg.screenshot(path=str(out / '00_menu.png'), full_page=True)

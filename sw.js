@@ -1,9 +1,9 @@
 /* Guarda o jogo no aparelho para funcionar sem internet.
    Toda publicação sobe a versão V; assim o celular troca a cópia antiga. */
-const V = 'ur-belem-0.12.0';
+const V = 'ur-belem-0.13.0';
 const FILES = ['./', 'index.html', 'css/estilo.css', 'manifest.webmanifest', 'icone.svg', 'icone-192.png', 'icone-512.png',
   'js/arte.js', 'js/audio.js', 'js/motor.js', 'js/avaliacao.js', 'js/figuras.js', 'js/estudo.js', 'js/dados/estudo-abraao.js', 'js/dados/estudo-abraao2.js', 'js/dados/estudo-jaco-jose.js',
-  'js/dados/eras.js', 'js/dados/abraao.js', 'js/dados/abraao2.js', 'js/dados/abraao3.js', 'js/dados/abraao4.js', 'js/dados/isaque.js', 'js/dados/jaco.js', 'js/dados/jose.js', 'js/dados/jose2.js', 'js/dados/revisao.js'];
+  'js/dados/eras.js', 'js/dados/abraao.js', 'js/dados/abraao2.js', 'js/dados/abraao3.js', 'js/dados/abraao4.js', 'js/dados/isaque.js', 'js/dados/jaco.js', 'js/dados/jose.js', 'js/dados/jose2.js', 'js/dados/revisao.js', 'js/dados/exodo.js'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll(FILES))); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys()
   .then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k))))

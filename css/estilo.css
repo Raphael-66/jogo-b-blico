@@ -297,3 +297,4 @@ details.reg .mini svg,details.reg .figg svg{width:100%;height:100%;display:block
 details.reg .rt{flex:1}
 details.reg .figg{border-radius:12px;overflow:hidden;margin:4px 0 8px;aspect-ratio:16/9}
 details.reg[open] .mini{display:none}
+.chama{animation:chama 1.4s ease-in-out infinite;transform-origin:center bottom}@keyframes chama{50%{transform:scaleY(1.12)}}.calm .chama,.grav .chama,.hero .chama{animation:none}

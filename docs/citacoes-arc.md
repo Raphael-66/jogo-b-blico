@@ -26,6 +26,11 @@ O jogo segue a Almeida Revista e Corrigida de perto, mas só estas linhas preten
 - [ ] Gn 45:8 — “Assim, não fostes vós que me enviastes para cá, senão Deus” (capítulo 20, José e seus irmãos)
 - [ ] Gn 49:10 — “O cetro não se arredará de Judá” (capítulo 21, Israel no Egito)
 - [ ] Gn 22:18 — “E em tua semente serão benditas todas as nações da terra” (capítulo 22, Revisão: a promessa a caminho)
+- [ ] Êx 2:24 — “E ouviu Deus o seu gemido, e lembrou-se Deus do seu concerto” (estudo 23)
+- [ ] Êx 3:14 — “EU SOU O QUE SOU” (estudo 24)
+- [ ] Êx 7:5 — “os egípcios saberão que eu sou o Senhor” (estudo 25)
+- [ ] Êx 12:13 — “vendo eu sangue, passarei por cima de vós” (estudo 26)
+- [ ] Êx 14:14 — “O Senhor pelejará por vós, e vos calareis” (estudo 27)
 
 
 ## Linhas marcadas “(ARC)” nas cenas

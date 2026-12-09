@@ -23,6 +23,10 @@ function abrirEstudo(id){
 }
 
 /* ---------- montagem ---------- */
+/* cada gravura é um svg separado na mesma página: os ids (gradientes, filtros) ganham sufixo para não se misturarem */
+let nGrav = 0;
+function idsUnicos(svg){ const n = ++nGrav, ids = [...new Set([...svg.matchAll(/id="([^"]+)"/g)].map(m => m[1]))];
+  for(const id of ids){ svg = svg.split(`id="${id}"`).join(`id="${id}-g${n}"`).split(`url(#${id})`).join(`url(#${id}-g${n})`); } return svg; }
 function htmlEstudo(c){
   const e = c.estudo || {}, lido = (S.lido || {})[c.id];
   const min = Math.max(8, Math.round(palavrasCap(c) / 160 + 6));
@@ -32,15 +36,15 @@ function htmlEstudo(c){
     <label class="lido"><input type="checkbox" id="eLido"${lido ? ' checked' : ''}> Já li o texto</label></div>
     <nav class="passos"><a href="#p-obs">1 Observar</a><a href="#p-int">2 Interpretar</a><a href="#p-cri">3 Cristo</a><a href="#p-apl">4 Aplicar</a></nav></header>`;
 
-  { const sc = c.scenes.find(x => ARTE.BG[x.bg]) || c.scenes[0]; let f = {...(sc.flags || {})}; const b0 = sc.beats.find(b => b.set); if(b0) Object.assign(f, b0.set);
-    let svg = ''; try { svg = ARTE.BG[sc.bg](f); } catch(err){}
+  { const sc = c.scenes.find(x => ARTE.BG[x.bg]) || c.scenes[0]; let f = {...(sc.flags || {})}; const b0 = sc.beats.find(b => b.set); if(b0 && sc.beats.indexOf(b0) < 2) Object.assign(f, b0.set);
+    let svg = ''; try { svg = idsUnicos(ARTE.BG[sc.bg](f)); } catch(err){}
     if(svg) h = h.replace('<header class="ehead">', `<div class="hero"><svg viewBox="0 120 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${ARTE.DEFS}${svg}</svg></div><header class="ehead">`); }
   h += `<section class="passo" id="p-obs"><h3 class="ph"><span>1</span> Observar: o que o texto diz</h3>`;
   c.scenes.forEach((sc, si) => {
     const falas = sc.beats.filter(b => b.nar || b.t);
     if(!falas.length) return;
     let flags = {...(sc.flags || {})}; const b0 = sc.beats.find(b => b.set); if(b0 && sc.beats.indexOf(b0) < 2) Object.assign(flags, b0.set);
-    let svg = ''; try { svg = ARTE.BG[sc.bg] ? ARTE.BG[sc.bg](flags) : ''; } catch(err){ svg = ''; }
+    let svg = ''; try { svg = ARTE.BG[sc.bg] ? idsUnicos(ARTE.BG[sc.bg](flags)) : ''; } catch(err){ svg = ''; }
     h += `<article class="cena"><div class="grav"><svg viewBox="0 255 400 205" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${ARTE.DEFS}${svg}</svg></div>
       <h4 class="serif">${esc(sc.place)} <span class="refv">${esc(sc.ref)}</span></h4>`;
     sc.beats.forEach((b, bi) => {
@@ -50,7 +54,7 @@ function htmlEstudo(c){
     });
     const ks = [...new Set([...(sc.hot || []).map(x => x.n), ...sc.beats.filter(b => b.note).map(b => b.note)])].filter(k => c.notes[k]);
     ks.forEach(k => { const m = c.notes[k], teo = m.tipo === 'teo';
-      const fig = (typeof FIG !== 'undefined' && !teo) ? FIG.de(k) : '';
+      const fig = (typeof FIG !== 'undefined') ? FIG.de(k) : '';
       h += `<details class="reg${teo ? ' teo' : ''}${fig ? ' comfig' : ''}" data-note="${esc(k)}"><summary>${fig ? `<span class="mini" aria-hidden="true">${fig}</span>` : ''}<span class="rt"><span class="rk">${teo ? 'Teologia' : (m.estudo ? 'Pergunta de estudo' : 'História')}</span> ${esc(m.t)}</span></summary>${fig ? `<div class="figg">${fig}</div>` : ''}${m.p.map(x => `<p>${esc(x)}</p>`).join('')}<div class="src">${esc(m.src)}</div></details>`; });
     h += `</article>`;
   });

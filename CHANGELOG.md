@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.13.0 — 08/12/2026 (era 2, lote A: de Moisés ao mar Vermelho)
+- Cinco estudos novos, em teste: 23 A opressão e o nascimento de Moisés (Êx 1–2), 24 A sarça ardente: EU SOU (Êx 3–4), 25 As pragas (Êx 5–11), 26 A Páscoa (Êx 12–13), 27 O mar Vermelho (Êx 13:17 – 15:21). Cada um com os quatro passos, 3 a 6 registros, 12 a 16 decisões e linha do tempo.
+- Arte nova: a olaria (barro e tijolos), a margem do Nilo com a arca de juncos, a sarça no Horebe, as portas com o sangue na noite da Páscoa, o mar aberto e as águas voltando; Moisés, Arão, Miriã, as parteiras, a filha de Faraó. Mapa do Êxodo (Gósen, Sucote, mar Vermelho, Sinai, Midiã). Figuras: tijolos, a arca de juncos, a porta com sangue, o mar aberto.
+- Deus nunca é desenhado: a sarça, a coluna de nuvem e de fogo e o mar aparecem como o texto descreve.
+- Os testes deixam de exigir textos do modo Criança, que saiu na versão 0.10.0.
+
 ## 0.12.0 — 08/12/2026
 - Desenhos de objetos e lugares do texto nos registros de história: zigurate de Ur, ídolos, tenda, altar, rebanho, poço, cova, túnica, prata, caravana, copo, anel, carro, trigo, coluna, sal, Macpela, os ossos de José, pão e vinho, betume, carneiro, monte Moriá, vau do Jaboque, o Nilo. Miniatura no título do registro e o desenho grande ao abrir.
 

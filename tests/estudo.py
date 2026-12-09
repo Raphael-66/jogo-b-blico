@@ -30,7 +30,7 @@ with sync_playwright() as p:
     for cid in caps:
         pg.evaluate(f"__E.abrirEstudo('{cid}')"); nfig += pg.evaluate("document.querySelectorAll('details.reg .figg svg').length")
     assert nfig >= 40, nfig
-    print('22 estudos abrem, todos com os quatro passos; desenhos nos registros:', nfig)
+    print(len(caps), 'estudos abrem, todos com os quatro passos; desenhos nos registros:', nfig)
     # estudo completo do capítulo 2
     pg.evaluate("__E.abrirEstudo('chamado')"); pg.wait_for_timeout(50)
     exs = pg.evaluate("[...document.querySelectorAll('#estBody .ex:not(.ordem):not(.aberta):not(.comparar)')].map(e => e.dataset.ex)")
