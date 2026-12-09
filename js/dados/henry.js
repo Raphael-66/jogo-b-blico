@@ -3,6 +3,14 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'ex-01':{t:'Não há visão mais odiosa para o homem mau do que a prosperidade do justo.', cap:'Êxodo 1', en:'There is no sight more hateful to a wicked man than the prosperity of the righteous.'},
+  'ex-02':[{t:'O dever é nosso; os acontecimentos são de Deus. A fé em Deus nos põe acima do medo dos homens.', cap:'Êxodo 2', en:'Duty is ours, events are God\'s. Faith in God will set us above the fear of man.'},
+    {t:'Quando parecemos mais esquecidos e desamparados, Deus está mais presente conosco.', cap:'Êxodo 2', en:'When we seem most neglected and forlorn, God is most present with us.'}],
+  'ex-03':{t:'Ele estava pronto a ajudar as filhas de Reuel a dar água aos seus rebanhos, embora criado no estudo e na corte.', cap:'Êxodo 2', en:'He was ready to help Reuel\'s daughters to water their flocks, although bred in learning and at court.'},
+  'ex-04':[{t:'Satanás gosta de nos achar ociosos; Deus se agrada quando nos acha ocupados.', cap:'Êxodo 3', en:'Satan loves to find us idle; God is pleased when he finds us employed.'},
+    {t:'Todas as objeções são respondidas em: Certamente eu serei contigo. Isso basta.', cap:'Êxodo 3', en:'All objections are answered in, Certainly I will be with thee. That is enough.'}],
+  'ex-05':[{t:'Não devemos julgar os homens pela facilidade de falar. Muita sabedoria e verdadeiro valor podem estar numa língua lenta.', cap:'Êxodo 4', en:'We must not judge of men by the readiness of their discourse. A great deal of wisdom and true worth may be with a slow tongue.'},
+    {t:'Sem a ajuda constante da graça divina, os melhores dons falham.', cap:'Êxodo 4', en:'Without the constant aid of Divine grace, the best gifts will fail.'}],
   'f-sabado':{t:'O sábado do Senhor nas nossas casas será a sua beleza, força e segurança; ele as santificará, edificará e glorificará.', cap:'Levítico 23', en:'The sabbath of the Lord in our dwellings will be their beauty, strength, and safety; it will sanctify, edify, and glorify them.'},
   'f-asmos':{t:'A festa durava sete dias; não dias ociosos, gastos em brincadeiras, como muitos que se chamam cristãos passam os seus feriados.', cap:'Levítico 23', en:'The feast of the Passover was to continue seven days; not idle days, spent in sport, as many that are called Christians spend their holy-days.'},
   'f-primicias':{t:'O nosso Senhor Jesus ressuscitou dentre os mortos no mesmo dia em que as primícias eram oferecidas.', cap:'Levítico 23', en:'Our Lord Jesus rose from the dead on the very day that the first-fruits were offered.'},

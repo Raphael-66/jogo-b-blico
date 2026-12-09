@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 0.30.0 — Êxodo capítulo por capítulo, lote 1
+- Cinco módulos novos: Êxodo 1 (quanto mais os afligiam), 2:1-10 (o menino salvo das águas), 2:11-25 (a fuga para Midiã), 3 (a sarça ardente, EU SOU) e 4:1-17 (os sinais e as desculpas de Moisés).
+- Cada módulo fica logo depois do estudo de visão geral do mesmo trecho e traz Mackintosh e Matthew Henry.
+
 ## 0.29.0 — Plano de Êxodo
 - 45 módulos planejados de Êxodo, capítulo por capítulo (do Egito à glória que enche o tabernáculo), na gaveta "em produção" da era do Egito ao Jordão, antes de Levítico.
 

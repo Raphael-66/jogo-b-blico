@@ -3,6 +3,10 @@
    Texto original: stempublishing.com/authors/mackintosh/Pent/ e gutenberg.org/ebooks/40596.
    Conferir as traduções em docs/mackintosh.md antes de publicar na loja. */
 window.MACKINTOSH = {
+  'ex-01':{t:'O conselho de Deus permanecerá, e ele fará toda a sua vontade.', cap:'Êxodo 1', en:'God\'s counsel shall stand, and He will do all His pleasure.', url:'EXODUS1.html'},
+  'ex-02':{t:'Satanás podia agir, e a natureza podia chorar; mas o Vivificador dos mortos estava atrás da nuvem escura, e a fé o viu ali.', cap:'Êxodo 2', en:'Satan might act, and nature might weep; but the Quickener of the dead was behind the dark cloud, and faith beheld Him there.', url:'EXODUS1.html'},
+  'ex-03':{t:'Ele evidentemente correu antes do tempo; e, quando alguém faz isso, o fracasso é o resultado.', cap:'Êxodo 2', en:'He evidently ran before the time, and when one does this, failure must be the issue.', url:'EXODUS1.html'},
+  'ex-04':{t:'O lado de trás do deserto: aquele lugar sagrado onde a natureza é posta no pó, e só Deus é exaltado.', cap:'Êxodo 3', en:'The backside of the desert, that sacred spot where nature is laid in the dust, and God alone exalted.', url:'EXODUS1.html'},
   ofertas:{t:'O Senhor começa pelo holocausto e termina com a oferta pela culpa. Quer dizer: ele termina onde nós começamos.', cap:'Levítico 1', en:'The Lord begins with the burnt offering, and ends with the trespass offering. That is to say, He leaves off where we begin.', url:'LEVITIC1.html'},
   santos:{t:'É, de todos os modos, digno de Deus que o seu povo seja santo.', cap:'Levítico 11', en:'It is, in every way, worthy of God that His people should be holy.', url:'LEVITIC2.html'},
   festas:{t:'Olhando as festas separadamente, temos o sábado, a páscoa, a festa dos pães asmos, as primícias, o Pentecostes, a festa das trombetas, o Dia da Expiação e a festa dos tabernáculos.', cap:'Levítico 23', en:'Looking at the feasts separately, we have the sabbath, the passover, the feast of unleavened bread, the first-fruits, Pentecost, the feast of trumpets, the day of atonement, and the feast of tabernacles.', url:'LEVITIC3.html'},
