@@ -92,6 +92,12 @@ html,body{font-family:var(--f-ui);font-feature-settings:"kern","lnum"}
 .vistas .chip.sel{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
 .secao-h{font-family:var(--f-livro);color:var(--tinta);border-bottom:1px solid var(--filete);font-size:28px}
 .era{background:var(--folha);border:1px solid var(--filete);border-radius:var(--r-l);box-shadow:var(--sombra-folha);padding:14px 12px 8px}
+.emprod{margin:4px 0 6px}
+.emprod>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 8px;border-radius:var(--r-m,10px);color:var(--candeia-borda);font-weight:600;font-size:.92rem}
+.emprod>summary::-webkit-details-marker{display:none}
+.emprod>summary::before{content:'';width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .2s;margin:0 4px}
+.emprod[open]>summary::before{transform:rotate(45deg)}
+.emprod>summary:focus-visible{outline:2px solid var(--candeia);outline-offset:2px}
 .era h3{color:var(--tinta);font-size:23px}
 .era-p{color:var(--tinta-2)}
 .refv{color:var(--rubrica)}

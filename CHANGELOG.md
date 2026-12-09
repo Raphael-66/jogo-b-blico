@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## 0.28.0 — Plano de Levítico, Números, Deuteronômio e Josué
+- 107 módulos planejados, capítulo por capítulo, visíveis como "em produção" depois dos estudos já prontos: Levítico (23), Números (33), Deuteronômio (28) e Josué (23).
+- Os módulos planejados numeram dentro de cada livro e ficam numa gaveta "N módulos em produção" em cada era e em cada livro: a lista abre mais rápido no celular e o que está pronto aparece primeiro.
+- Teste de jogo: o envio de avaliação não sai mais para a rede durante o teste.
+
 ## 0.27.0 — Plano de Samuel e Reis
 - Nova divisão das eras históricas: "O reino: Samuel, Saul e Davi" (1–2 Samuel, 36 módulos planejados) e "Os reis: de Salomão ao exílio" (1–2 Reis, 31 módulos planejados), já visíveis na lista como "em produção".
 - Elias e a queda de Samaria passam para a era dos reis; a era seguinte fica com os profetas, o exílio e o retorno.

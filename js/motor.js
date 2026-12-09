@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.27.0';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.28.0';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -77,16 +77,23 @@ function openMenu(){
     if(c){ const done = !!S.done[c.id], L = livroDe(c.ref);
       return `<button class="capcard${done?' done':''}${c === prox ? ' prox' : ''}" data-cap="${c.id}"><span class="num">${done ? (typeof seloSVG === 'function' ? seloSVG(c) : '✓') : c.num}</span><span><b>${esc(c.title)}</b><small>${esc(c.ref)}${c === prox ? ' · próximo' : ''}</small></span></button>`; }
     const L = livroDe(p[1]), prof = vista === 'historia' && L && L.secao === 'Profetas';
-    return `<div class="capcard soon"><span class="num">${vista === 'historia' ? (p[2] || '·') : '·'}</span><span><b>${esc(p[0])}</b><small>${prof ? '<i class="tagp">Profetas</i> ' : ''}${esc(p[1])} · em produção</small></span></div>`;
+    return `<div class="capcard soon"><span class="num">${vista === 'historia' ? (p[3] || p[2] || '·') : '·'}</span><span><b>${esc(p[0])}</b><small>${prof ? '<i class="tagp">Profetas</i> ' : ''}${esc(p[1])} · em produção</small></span></div>`;
   };
+  /* os módulos ainda em produção ficam numa gaveta: a lista fica leve e o que está pronto aparece primeiro */
+  const lista = its => { const prontos = its.filter(it => it.c), plan = its.filter(it => !it.c);
+    let s = prontos.map(cartao).join('');
+    if(plan.length) s += prontos.length || plan.length > 8
+      ? `<details class="emprod"><summary><span>${plan.length} ${plan.length === 1 ? 'módulo' : 'módulos'} em produção</span></summary>${plan.map(cartao).join('')}</details>`
+      : plan.map(cartao).join('');
+    return s; };
   if(vista === 'historia'){
     let secAtual = null;
     for(const era of ERAS){
       if(era.secao !== secAtual){ if(secAtual) h += `</div>`; secAtual = era.secao; h += `<div class="secao"><h2 class="secao-h serif">${esc(era.secao)}</h2>`; }
       const caps = CAPS.filter(c => c.era === era.id);
       h += `<section class="era"><div class="era-h"><h3 class="serif">${esc(era.t)}</h3><span class="refv">${esc(era.ref)}</span></div>${era.intro ? `<p class="era-p">${esc(era.intro)}</p>` : ''}`;
-      const lista = [...caps.map(c => ({n:c.num, c})), ...(era.planned||[]).map(p => ({n:p[2] || 999, p}))].sort((x, y) => x.n - y.n);
-      lista.forEach(it => { h += cartao(it); });
+      const itensEra = [...caps.map(c => ({n:c.num, c})), ...(era.planned||[]).map(p => ({n:p[2] || 999, p}))].sort((x, y) => x.n - y.n);
+      h += lista(itensEra);
       h += `</section>`;
     }
     if(secAtual) h += `</div>`;
@@ -99,7 +106,7 @@ function openMenu(){
       for(const o of livros){
         const doLivro = doSec.filter(x => x.L.ordem === o).sort((x, y) => x.n - y.n), feitosL = doLivro.filter(x => x.c && S.done[x.c.id]).length, prontos = doLivro.filter(x => x.c).length;
         h += `<section class="era"><div class="era-h"><h3 class="serif">${esc(LIVROS[o][1])}</h3><span class="refv">${prontos ? `${feitosL} de ${prontos} feitos` : 'em produção'}</span></div>`;
-        doLivro.forEach(it => { h += cartao(it); });
+        h += lista(doLivro);
         h += `</section>`;
       }
       h += `</div>`;
