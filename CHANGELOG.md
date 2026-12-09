@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## 0.25.0 — Rute, capítulo por capítulo
+- Rute agora tem quatro estudos, um por capítulo: o teu Deus é o meu Deus (Rt 1), no campo de Boaz (Rt 2), na eira: estende a tua aba (Rt 3) e à porta: o remidor e o rei (Rt 4).
+- Notas novas: a lei das espigas, quase um efa, descanso, a aba e a asa, o remidor mais chegado, o sapato, Belém cidade do rei, cheia e vazia.
+- Mais citações: os estudos de Rute trazem duas ou três frases de Matthew Henry cada; Hubbard e Block (incluindo Ruth: The King is Coming) em paráfrase.
+
 ## 0.24.0 — Um estudo para cada juiz
 - Juízes agora tem um estudo para cada juiz, na ordem do livro: o ciclo e Otniel (Jz 2–3), Eúde e Sangar (Jz 3), Débora (Jz 4–5), Gideão (Jz 6–8, agora só dele, com o altar de Baal, o velo e o éfode), Abimeleque e a fábula de Jotão (Jz 9), Jefté (Jz 10–12), os juízes menores Tola, Jair, Ibsã, Elom e Abdom (Jz 10; 12) e Sansão (Jz 13–16).
 - Jefté: a alma do Senhor angustiada, o filho rejeitado, o voto precipitado e as duas leituras sobre a filha (Block e Matthew Henry), sem esconder o debate.

@@ -368,5 +368,5 @@ CAPS.push({...ERA, id:'jefte', title:'Jefté e o voto', ref:'Jz 10:6 – 12:7',
  }});
 
 /* a era da terra na ordem do texto: Josué, Juízes (com o apêndice de 17–21), Rute */
-window.ORDEM_ESTUDOS = (window.ORDEM_ESTUDOS || []).concat(['jerico','aca','gibeom','terra-repartida','otniel','eude','debora','juizes','abimeleque','jefte','juizes-menores','sansao','sem-rei','rute','terra-revisao']);
+window.ORDEM_ESTUDOS = (window.ORDEM_ESTUDOS || []).concat(['jerico','aca','gibeom','terra-repartida','otniel','eude','debora','juizes','abimeleque','jefte','juizes-menores','sansao','sem-rei','rute','rute-campo','rute-eira','rute-porta','terra-revisao']);
 })();

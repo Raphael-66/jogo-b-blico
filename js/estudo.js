@@ -72,7 +72,7 @@ function htmlEstudo(c){
   { const mk = (typeof MACKINTOSH !== 'undefined') && MACKINTOSH[c.id];
     if(mk) h += `<figure class="mack"><blockquote class="serif">“${esc(mk.t)}”</blockquote><figcaption>C. H. Mackintosh, <i>Notas sobre o Pentateuco</i>, ${esc(mk.cap)} (tradução livre)</figcaption></figure>`;
     const mh = (typeof HENRY !== 'undefined') && HENRY[c.id];
-    if(mh) h += `<figure class="mack"><blockquote class="serif">“${esc(mh.t)}”</blockquote><figcaption>Matthew Henry, <i>Comentário bíblico</i>, ${esc(mh.cap)} (tradução livre)</figcaption></figure>`; }
+    if(mh) (Array.isArray(mh) ? mh : [mh]).forEach(q => { h += `<figure class="mack"><blockquote class="serif">“${esc(q.t)}”</blockquote><figcaption>Matthew Henry, <i>Comentário bíblico</i>, ${esc(q.cap)} (tradução livre)</figcaption></figure>`; }); }
   if(c.promessa) h += `<div class="prom1"><b>A linha da promessa:</b> ${esc(c.promessa.t)} <span class="refv">${esc(c.promessa.ref)}</span></div>`;
   h += `<ul class="ntl">${c.nt.p.map(x => `<li>${esc(x[0])} <span class="refv">${esc(x[1])}</span></li>`).join('')}</ul></section>`;
 

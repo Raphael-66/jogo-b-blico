@@ -228,3 +228,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 ## 0.24.0 — Jefté (conferir com a ARC)
 - Jz 10:6-8,14,16; 11:1-7,27,29-40
 - Jz 2:10-23; 3:5-31; 6:12,15,24-40; 7:2; 8:23-34; 9:2-57; 10:1-5; 12:8-15 (estudos de cada juiz)
+
+## 0.25.0 — Rute (conferir com a ARC)
+- Rt 1:1-22; 2:1-23; 3:1-18; 4:1-22 (falas e narrações dos quatro estudos)
