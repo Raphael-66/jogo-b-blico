@@ -244,7 +244,7 @@ const MAPS = {
   canaa: { proj:(lat,lon)=>[(lon-34.3)*200,(33.0-lat)*230+60], places:{
       hebrom:{n:'Hebrom', ll:[31.53,35.10]}, siquem:{n:'Siquém', ll:[32.21,35.28]}, dota:{n:'Dotã', ll:[32.42,35.24]},
       betel:{n:'Betel', ll:[31.93,35.22], side:'l'}, ai:{n:'Ai', ll:[31.92,35.26], minor:true}, jerusalem:{n:'Salém', ll:[31.78,35.23]},
-      neguebe:{n:'Sul (Neguebe)', ll:[31.0,34.85]}, gileade:{n:'Gileade', ll:[32.30,35.78], region:true}, campina:{n:'Campina', ll:[31.9,35.48]}},
+      neguebe:{n:'Sul (Neguebe)', ll:[31.0,34.85]}, jerico:{n:'Jericó', ll:[31.84,35.45]}, belem:{n:'Belém', ll:[31.65,35.17], side:'l'}, silo:{n:'Siló', ll:[32.06,35.29]}, gaza:{n:'Gaza', ll:[31.50,34.46]}, zora:{n:'Zorá', ll:[31.77,34.98], side:'l'}, moabe:{n:'Moabe', ll:[31.45,35.80]}, gileade:{n:'Gileade', ll:[32.30,35.78], region:true}, campina:{n:'Campina', ll:[32.0,35.64]}},
     draw(P){ let s=''; const coast=[[33.1,35.10],[32.83,35.0],[32.5,34.9],[32.05,34.74],[31.6,34.52],[31.25,34.27],[30.8,34.0]].map(p=>P(...p));
       s += `<path d="M0 0H${coast[0][0]} ${coast.map(p=>'L'+p[0].toFixed(0)+' '+p[1].toFixed(0)).join(' ')} L0 700Z" fill="#9DB7C4"/><text x="70" y="420" font-size="13" fill="#3e5866" font-family="system-ui" transform="rotate(-68 70 420)">Mar Grande (Mediterrâneo)</text>`;
       const j=[[32.7,35.57],[32.4,35.56],[32.1,35.53],[31.77,35.55]].map(p=>P(...p)); s += `<path d="${j.map((p,i)=>(i?'L':'M')+p[0].toFixed(0)+' '+p[1].toFixed(0)).join('')}" stroke="#7fa3b6" stroke-width="4" fill="none"/><text x="${j[2][0]+8}" y="${j[2][1]+20}" font-size="12" fill="#3e5866" font-family="system-ui">Jordão</text>`;
@@ -358,6 +358,37 @@ Object.assign(BG, {
   /* o redemoinho: o Senhor responde a Jó do meio de um redemoinho (Jó 38:1). Deus não é desenhado. */
   redemoinho(f){ let s = sky('#4a4f58','#7a7a78','#a89a80') + `<path d="M210 40Q300 60 250 110Q190 150 260 190Q320 230 240 270Q190 300 230 340" stroke="#d9d3c4" stroke-width="22" fill="none" opacity=".45" stroke-linecap="round"/><path d="M210 40Q300 60 250 110Q190 150 260 190Q320 230 240 270Q190 300 230 340" stroke="#fff" stroke-width="6" fill="none" opacity=".5" stroke-linecap="round"/><path d="M120 60L134 96L124 98L140 134" stroke="#FFE28A" stroke-width="3" fill="none"/>` + `<rect y="380" width="400" height="320" fill="#9c8a70"/><path d="M0 380Q100 360 200 380T400 372V392H0Z" fill="#8a7a62"/>`;
     if(f.cinza) s += `<ellipse cx="120" cy="446" rx="50" ry="10" fill="#6b6460"/>`;
+    return s + gente(f); },
+  /* Jericó: a cidade murada, a janela de Raabe com o fio de escarlata; e os muros caídos (Js 2; 6) */
+  jerico(f){ let s = sky('#F2DFB0','#E6C48A','#D6A86C') + palm(30,392,.8) + palm(370,390,.7) + `<rect y="388" width="400" height="312" fill="#cfae74"/>`;
+    if(!f.caidos){ s += `<path d="M60 388V280H340V388Z" fill="#b38a5a"/><path d="M60 280h280" stroke="#8a6a42" stroke-width="4"/>` + [70,110,150,190,230,270,310].map(x => `<rect x="${x}" y="268" width="20" height="14" fill="#b38a5a"/>`).join('') + `<rect x="250" y="300" width="40" height="34" fill="#c99a68"/><rect x="262" y="310" width="14" height="14" fill="#2a1d14"/>`;
+      if(f.cordao) s += `<path d="M270 324Q268 360 274 392" stroke="#b0222a" stroke-width="4" fill="none"/>`; }
+    else { s += `<path d="M40 388L80 340L120 360L170 330L220 356L270 330L330 352L370 388Z" fill="#a07a50"/>` + Array.from({length: 14}, (_, i) => `<rect x="${50 + i * 22}" y="${360 + (i % 3) * 8}" width="16" height="10" rx="2" fill="#b38a5a" transform="rotate(${(i * 23) % 40 - 20} ${58 + i * 22} ${365 + (i % 3) * 8})"/>`).join('') + `<rect x="250" y="300" width="40" height="40" fill="#c99a68"/><rect x="262" y="310" width="14" height="14" fill="#2a1d14"/><path d="M270 324Q268 340 272 352" stroke="#b0222a" stroke-width="4" fill="none"/>`; }
+    if(f.arca) s += `<g transform="translate(110 440)"><path d="M-46 -18H46" stroke="#6b4a22" stroke-width="4"/><rect x="-18" y="-30" width="36" height="16" fill="#D9A441" stroke="#8a5f14"/><path d="M-14 -30q4 -10 10 0M4 -30q4 -10 10 0" stroke="#D9A441" stroke-width="2.5" fill="none"/></g>`;
+    return s + gente(f); },
+  /* o Jordão: as águas param, o povo passa em seco, doze pedras de memória (Js 3–4) */
+  jordao(f){ let s = sky('#F2E2B8','#E3CB92','#CDB27A') + `<rect y="380" width="400" height="320" fill="#a9b36a"/>`;
+    s += f.seco ? `<path d="M140 380Q160 540 120 700H280Q240 540 260 380Z" fill="#c9b27e"/><path d="M120 380Q135 540 95 700H120Q160 540 140 380Z" fill="#6F9DB0"/><path d="M260 380Q240 540 280 700H305Q265 540 285 380Z" fill="#6F9DB0"/>` : `<path d="M120 380Q140 540 100 700H300Q260 540 280 380Z" fill="#6F9DB0"/><path d="M150 420Q200 410 250 422M140 480Q200 470 260 484" stroke="#BFDCE8" stroke-width="4" fill="none"/>`;
+    if(f.arca) s += `<g transform="translate(200 452)"><path d="M-46 -18H46" stroke="#6b4a22" stroke-width="4"/><rect x="-18" y="-30" width="36" height="16" fill="#D9A441" stroke="#8a5f14"/><path d="M-14 -30q4 -10 10 0M4 -30q4 -10 10 0" stroke="#D9A441" stroke-width="2.5" fill="none"/></g>`;
+    if(f.pedras) s += `<g transform="translate(330 452)">` + Array.from({length: 12}, (_, i) => `<ellipse cx="${(i % 4) * 14 - 21 + (Math.floor(i / 4) % 2) * 7}" cy="${-Math.floor(i / 4) * 10}" rx="7" ry="5" fill="${i % 2 ? '#9c8a70' : '#b9a58a'}"/>`).join('') + `</g>`;
+    return s + gente(f); },
+  /* a eira e o lagar de Gideão; de noite, os cântaros e as tochas (Jz 6–7) */
+  eira(f){ let s = sky(f.noite ? '#121628' : '#F0DFB4', f.noite ? '#1e2440' : '#E2C58C', f.noite ? '#2a2a38' : '#CDA86E') + `<path d="M0 360Q100 330 200 350T400 340V400H0Z" fill="${f.noite ? '#2a2a24' : '#9fae62'}"/><rect y="390" width="400" height="310" fill="${f.noite ? '#3a3226' : '#c9ab72'}"/>`;
+    if(!f.noite) s += `<g transform="translate(300 440)"><ellipse cx="0" cy="0" rx="40" ry="12" fill="#9c8a70"/><ellipse cx="0" cy="-2" rx="30" ry="7" fill="#6b2c3a"/></g>` + oak(80,380,.8);
+    if(f.velo) s += `<path d="M170 452q30 -12 60 0q-6 10 -30 12q-24 -2 -30 -12z" fill="#f2eee2" stroke="#c9c0a8"/>`;
+    if(f.tochas){ const r = rng(21); for(let i=0;i<16;i++){ const x = 20 + i*24, y = 300 + r()*40; s += `<path d="M${x} ${y}v-14" stroke="#6b4a22" stroke-width="3"/><path d="M${x-4} ${y-14}q4 -14 8 0z" fill="#F4C64A" class="chama"/>`; } s += [60,150,240,330].map(x => `<path d="M${x} 452l10 -12h12l10 12z" fill="#a8673f" opacity=".85"/>`).join(''); }
+    return s + gente(f); },
+  /* o templo de Dagom com as duas colunas do meio (Jz 16:25-30) */
+  dagom(f){ let s = sky('#2a2018','#3a2c20','#4a3828') + `<rect y="300" width="400" height="400" fill="#5a4632"/><rect x="0" y="120" width="400" height="40" fill="#7a5f42"/>`;
+    const cols = f.caido ? `<g transform="rotate(-14 140 470)"><rect x="128" y="150" width="24" height="320" fill="#9c8a70"/></g><g transform="rotate(14 260 470)"><rect x="248" y="150" width="24" height="320" fill="#9c8a70"/></g><path d="M0 120L180 200L220 160L400 230V300H0Z" fill="#6b5236" opacity=".8"/>` : `<rect x="128" y="160" width="24" height="310" fill="#9c8a70"/><rect x="248" y="160" width="24" height="310" fill="#9c8a70"/>`;
+    s += cols + [20,60,320,360].map(x => `<rect x="${x}" y="160" width="18" height="310" fill="#7a6a54"/>`).join('');
+    return s + gente(f); },
+  /* os campos de cevada de Belém; a eira; a porta da cidade (Rt 2–4) */
+  cevada(f){ let s = sky('#F4E4BA','#EBCF92','#DDB676') + `<path d="M0 330Q120 300 240 320T400 300V380H0Z" fill="#b9a05e"/>`;
+    if(f.belem) s += `<g transform="translate(300 300)"><rect x="-60" y="-20" width="120" height="30" fill="#c9a878"/>` + [-50,-30,-10,10,30].map(x => `<rect x="${x}" y="-34" width="16" height="16" fill="#c9a878"/>`).join('') + `<rect x="-10" y="-8" width="20" height="18" fill="#3a2a1c"/></g>`;
+    s += `<rect y="380" width="400" height="320" fill="#d9bf6e"/>` + Array.from({length: 40}, (_, i) => `<path d="M${(i * 37) % 400} ${400 + (i * 13) % 50}q2 -16 0 -26" stroke="#b08f3e" stroke-width="2" fill="none"/>`).join('');
+    if(f.feixes) s += [[90,446],[140,452],[330,448]].map(([x,y]) => `<g transform="translate(${x} ${y})"><path d="M-8 0l8 -28l8 28z" fill="#c9a24a"/><path d="M-8 -12h16" stroke="#8a6a2a" stroke-width="2"/></g>`).join('');
+    if(f.porta) s += `<g transform="translate(200 380)"><rect x="-110" y="-110" width="220" height="110" fill="#b38a5a"/><path d="M-30 0V-70Q0 -96 30 -70V0Z" fill="#3a2a1c"/></g>`;
     return s + gente(f); },
   /* o vale de Escol: os espias voltam com o cacho de uvas numa vara (Nm 13:23) */
   escol(f){ let s = sky('#EFE2BC','#DCCB92','#C8B57A') + `<path d="M0 330Q100 280 200 320T400 300V400H0Z" fill="#8fa35a"/><rect y="390" width="400" height="310" fill="#a9b36a"/>`;

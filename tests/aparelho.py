@@ -35,7 +35,7 @@ with sync_playwright() as p:
     pg.goto(html); t_load = pg.evaluate("performance.now()")
     pg.wait_for_selector('#bNew', state='visible'); t_vis = pg.evaluate("performance.now()")
     pg.evaluate("localStorage.clear()")
-    t0 = pg.evaluate("performance.now()"); pg.tap('#bNew'); pg.wait_for_function("document.querySelector('#estudo.on') && document.querySelectorAll('#estBody .ln').length > 3")
+    t0 = pg.evaluate("performance.now()"); pg.tap('#bNew'); pg.wait_for_selector('#menu.on'); pg.tap('#eras .capcard.prox'); pg.wait_for_function("document.querySelector('#estudo.on') && document.querySelectorAll('#estBody .ln').length > 3")
     t_jogo = pg.evaluate("performance.now()") - t0
     # 2. quadros por segundo durante a animação da cena e de um minijogo
     def quadros(ms):

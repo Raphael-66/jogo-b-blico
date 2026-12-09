@@ -174,3 +174,44 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 - Gn 11:4 (Os homens): “Eia, edifiquemos nós uma cidade e uma torre cujo cume toque nos céus, e façamo-nos um nome.”
 - Gn 11:7 (O Senhor): “Eia, desçamos e confundamos ali a sua língua, para que não entenda um a língua do outro.”
 - Versículo para guardar, Gn 11:9: “Ali confundiu o Senhor a língua de toda a terra”
+
+## Era A terra e os juízes — Josué, Juízes e Rute — conferir na ARC
+
+### Raabe e Jericó
+- Js 1:9 (O Senhor): “Esforça-te e tem bom ânimo; não pasmes, nem te espantes, porque o Senhor, teu Deus, é contigo por onde quer que andares.”
+- Js 2:9,11 (Raabe): “Bem sei que o Senhor vos deu esta terra; porque o Senhor, vosso Deus, é Deus em cima nos céus e embaixo na terra.”
+- Js 4:21-22 (Josué): “Quando vossos filhos perguntarem: Que vos significam estas pedras? direis: Israel passou em seco este Jordão.”
+- Js 6:2 (O Senhor): “Olha, tenho dado na tua mão a Jericó, e ao seu rei, e aos seus homens valentes.”
+- Versículo para guardar, Js 1:9: “Esforça-te e tem bom ânimo; o Senhor, teu Deus, é contigo por onde quer que andares”
+
+### Dá-me este monte: a terra repartida
+- Js 14:7-8 (Calebe): “Quarenta anos tinha eu quando Moisés me enviou a espiar a terra; e eu perseverei em seguir o Senhor, meu Deus.”
+- Js 14:12 (Calebe): “Agora, pois, dá-me este monte de que o Senhor falou naquele dia.”
+- Js 24:15 (Josué): “Escolhei hoje a quem sirvais; porém eu e a minha casa serviremos ao Senhor.”
+- Js 24:16 (O povo): “Nunca nos aconteça que deixemos o Senhor para servirmos a outros deuses.”
+- Versículo para guardar, Js 24:15: “Porém eu e a minha casa serviremos ao Senhor”
+
+### O ciclo dos juízes e Gideão
+- Jz 6:12 (O Anjo do Senhor): “O Senhor é contigo, varão valoroso.”
+- Jz 6:15 (Gideão): “Ai, Senhor meu, com que livrarei a Israel? Eis que a minha família é a mais pobre em Manassés, e eu, o menor na casa de meu pai.”
+- Jz 7:2 (O Senhor): “Muito é o povo que está contigo, para eu dar os midianitas em sua mão; a fim de que Israel se não glorie contra mim, dizendo: A minha mão me livrou.”
+- Jz 8:23 (Gideão): “Sobre vós eu não dominarei, nem tampouco meu filho; o Senhor sobre vós dominará.”
+- Versículo para guardar, Jz 2:16: “E levantou o Senhor juízes, que os livraram da mão dos que os despojaram”
+
+### Sansão
+- Jz 13:5 (O Anjo do Senhor): “Conceberás e terás um filho, sobre cuja cabeça não passará navalha; porque o menino será nazireu de Deus desde o ventre; e ele começará a livrar a Israel da mão dos filisteus.”
+- Jz 13:18 (O Anjo do Senhor): “Por que perguntas assim pelo meu nome, visto que é maravilhoso?”
+- Jz 16:17 (Sansão): “Nunca subiu navalha à minha cabeça, porque sou nazireu de Deus desde o ventre de minha mãe.”
+- Jz 16:28 (Sansão): “Senhor Jeová, peço-te que te lembres de mim e esforça-me, agora, só esta vez, ó Deus.”
+- Versículo para guardar, Jz 16:28: “Senhor Jeová, peço-te que te lembres de mim e esforça-me, agora, só esta vez”
+
+### Rute e Boaz
+- Rt 1:16 (Rute): “Aonde quer que tu fores irei eu, e onde quer que pousares, ali pousarei eu; o teu povo é o meu povo, o teu Deus é o meu Deus.”
+- Rt 1:20-21 (Noemi): “Não me chameis Noemi; chamai-me Mara, porque grande amargura me tem dado o Todo-poderoso. Cheia parti, porém vazia o Senhor me fez tornar.”
+- Rt 2:12 (Boaz): “O Senhor galardoe o teu feito, e seja cumprido o teu galardão do Senhor, Deus de Israel, sob cujas asas te vieste abrigar.”
+- Rt 3:9 (Rute): “Estende, pois, tua aba sobre a tua serva, porque tu és o remidor.”
+- Versículo para guardar, Rt 1:16: “O teu povo é o meu povo, o teu Deus é o meu Deus”
+
+### Revisão: a terra e os juízes
+- Rt 4:14 (As mulheres): “Bendito seja o Senhor, que não deixou hoje de te dar remidor.”
+- Versículo para guardar, Js 21:45: “Palavra alguma falhou de todas as boas palavras que o Senhor falara”

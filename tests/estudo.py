@@ -12,7 +12,9 @@ with sync_playwright() as p:
     pg.goto((root / 'index.html').as_uri()); pg.evaluate("localStorage.clear(); window.__ex = null; navigator.share = async (o) => { window.__ex = o.text; }; 0")
     pg.reload(); pg.evaluate("window.__ex = null; navigator.share = async (o) => { window.__ex = o.text; }; window.fetch = async () => ({ok:true,status:200,json:async()=>({success:'true'})}); 0")
     if shots: pg.screenshot(path=f'{shots}/inicio.png')
-    pg.click('#bNew'); pg.wait_for_selector('#estudo.on')
+    pg.click('#bNew'); pg.wait_for_selector('#menu.on'); assert pg.is_visible('#eras .capcard.prox'), 'menu sem o próximo estudo'
+    assert pg.evaluate("document.querySelector('meta[name=versao]').content === __T.VERSAO"), 'meta versao diferente de VERSAO_JOGO'
+    pg.click('#eras .capcard.prox'); pg.wait_for_selector('#estudo.on')
     assert pg.evaluate("__T.CAP.id") == 'criacao'
     if shots: pg.screenshot(path=f'{shots}/estudo-topo.png')
     caps = pg.evaluate("__T.CAPS.map(c => c.id)")

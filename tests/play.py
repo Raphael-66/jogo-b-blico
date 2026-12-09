@@ -7,7 +7,7 @@ out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
 shots = (sys.argv[3] != '0') if len(sys.argv) > 3 else True
 html = (root / 'index.html').as_uri()
 errors = []
-FALANTES = ['A irmã do menino','Os egípcios','Moisés','Arão','Miriã','A filha de Faraó','Os oficiais','Os filhos de Israel','O povo','As parteiras','Moisés e Arão','Os magos','O hebreu','O copeiro','Labão','Lia','O homem','Rebeca','Esaú','O servo','Labão e Betuel','Deus','O Anjo do Senhor','O Anjo de Deus','Agar','Abraão','Sara','Isaque','Os anjos','O Senhor','Abrão','Sarai','Ló','Faraó','José','Jacó','Israel','Os irmãos','Rúben','Judá','Um homem','Melquisedeque','O rei de Sodoma','Os espias','Calebe','Josué e Calebe','O Senhor Deus','A serpente','Adão','Eva','Caim','Jó','Eliú','Os homens']
+FALANTES = ['A irmã do menino','Os egípcios','Moisés','Arão','Miriã','A filha de Faraó','Os oficiais','Os filhos de Israel','O povo','As parteiras','Moisés e Arão','Os magos','O hebreu','O copeiro','Labão','Lia','O homem','Rebeca','Esaú','O servo','Labão e Betuel','Deus','O Anjo do Senhor','O Anjo de Deus','Agar','Abraão','Sara','Isaque','Os anjos','O Senhor','Abrão','Sarai','Ló','Faraó','José','Jacó','Israel','Os irmãos','Rúben','Judá','Um homem','Melquisedeque','O rei de Sodoma','Os espias','Calebe','Josué e Calebe','O Senhor Deus','A serpente','Adão','Eva','Caim','Jó','Eliú','Os homens','Raabe','Josué','Gideão','Sansão','Rute','Noemi','Boaz','As mulheres']
 
 AUDIT = """(ok) => { const bad=[]; const okS=new Set(ok); const refRe=/^(\\d?[A-ZÊa-zçãõéó]+) \\d+:\\d+/;
   for(const c of __T.CAPS){ for(const sc of c.scenes){ for(const b of sc.beats){
@@ -157,7 +157,8 @@ def play_all(pg, modo, prints):
                     pg.click('#modal [data-close]')
                 pg.click('#bGo')
             elif mode == 'game':
-                play_game(pg, cid)
+                try: play_game(pg, cid)
+                except Exception: print("FALHOU no jogo de", cid, pg.evaluate("__T.game.kind"), pg.evaluate("JSON.stringify(__T.game.b).slice(0,160)")); raise
             else:
                 pg.click('#dlg'); pg.wait_for_timeout(8)
                 if pg.evaluate("__T.mode") == 'say' and pg.evaluate("document.querySelector('#next').style.display") == 'block':
@@ -190,7 +191,8 @@ with sync_playwright() as p:
     audit = pg.evaluate(AUDIT, FALANTES); assert not audit, audit
     # primeira vez: 1 toque até jogar, com dica de toque; versículo do dia na tela inicial
     assert pg.inner_text('#vDia').strip(), 'sem versículo do dia'
-    pg.click('#bNew'); pg.wait_for_timeout(150)
+    pg.click('#bNew'); pg.wait_for_timeout(150); assert pg.is_visible('#menu'), 'Estudos não abriu a lista'
+    pg.click('#eras .capcard.prox'); pg.wait_for_timeout(150)
     assert pg.evaluate("__T.CAP && __T.CAP.id") == 'criacao' and pg.is_visible('#estudo'), 'primeira vez não abriu o estudo 1'
     pg.evaluate("localStorage.clear()"); pg.reload()
     pg.evaluate("__T.S.opts.calm = true; __T.S.opts._calm = true; document.querySelector('#app').classList.add('calm')")

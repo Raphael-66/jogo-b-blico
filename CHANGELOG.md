@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.21.0 — A terra e os juízes; botão Estudos; correção de cópias misturadas
+- Nova era "A terra e os juízes", com 6 estudos: Raabe e Jericó (Js 1–6), Dá-me este monte (Js 13–24), o ciclo dos juízes e Gideão (Jz 2; 6–8), Sansão (Jz 13–16), Rute e Boaz (Rt 1–4) e a revisão da era.
+- Figura de Rute a Davi para tocar (Rute, Boaz, Obede, Jessé, Davi); gravuras novas: Jericó, o Jordão, a eira de Gideão (de dia e com as tochas), o templo de Dagom, os campos de Belém. Jericó, Belém, Siló, Gaza, Zorá e Moabe no mapa, com cartões.
+- O botão principal da tela inicial agora é **Estudos**: abre a lista (o caminho), com o próximo estudo destacado.
+- Correção: a lista de estudos podia aparecer vazia quando o celular misturava um index.html antigo com scripts novos. Agora o service worker sempre confere com o servidor, e o app recarrega sozinho se perceber versões diferentes.
+
 ## 0.20.0 — Plenitude: da Criação a Belém
 - Novo nome: **Plenitude** ("vindo a plenitude dos tempos, Deus enviou seu Filho", Gl 4:4). O app agora vai da criação até o nascimento de Cristo. A estrada passa a ir do Éden a Belém.
 - Nova era "O princípio", antes de Ur, com 7 estudos:

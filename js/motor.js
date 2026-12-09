@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.20.0';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.21.0';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -19,7 +19,7 @@ let CAP = null, SC = null, Q = [], bi = 0, flags = {}, mode = 'idle', typing = n
 
 const WHO = {'O Senhor':'#9A6B00','José':'#9E3324','Jacó':'#6B4E2E','Israel':'#6B4E2E','Os irmãos':'#5A4A3A','Rúben':'#3F6E9E','Judá':'#8A5A2B','Um homem':'#5E6B3A',
   'Abrão':'#7A3B20','Sarai':'#3F6E9E','Ló':'#5E7A3E','Faraó':'#8A6A2A','Estêvão':'#4A4A6A',
-  'Melquisedeque':'#6A3F8A','O rei de Sodoma':'#5A4A3A','Agar':'#7A5A2E','O Anjo do Senhor':'#9A6B00','Sara':'#3F6E9E','Abraão':'#7A3B20','Isaque':'#4A6A3A','Os homens de Sodoma':'#5A4A3A','Os anjos':'#4A4A6A','Deus':'#9A6B00','O Anjo de Deus':'#9A6B00','Rebeca':'#3F6E9E','Esaú':'#8A3B20','O servo':'#5E6B3A','Labão e Betuel':'#5A4A3A','Labão':'#5A6B3A','Lia':'#6A4A7A','O homem':'#4A4A6A','O copeiro':'#5E6B3A','Os espias':'#5A4A3A','Calebe':'#5E6B3A','Josué e Calebe':'#5E6B3A','O Senhor Deus':'#9A6B00','A serpente':'#4E5A3A','Adão':'#7A3B20','Eva':'#3F6E9E','Caim':'#8A3B20','Jó':'#6B4E2E','Eliú':'#4A4A6A','Os homens':'#5A4A3A'};
+  'Melquisedeque':'#6A3F8A','O rei de Sodoma':'#5A4A3A','Agar':'#7A5A2E','O Anjo do Senhor':'#9A6B00','Sara':'#3F6E9E','Abraão':'#7A3B20','Isaque':'#4A6A3A','Os homens de Sodoma':'#5A4A3A','Os anjos':'#4A4A6A','Deus':'#9A6B00','O Anjo de Deus':'#9A6B00','Rebeca':'#3F6E9E','Esaú':'#8A3B20','O servo':'#5E6B3A','Labão e Betuel':'#5A4A3A','Labão':'#5A6B3A','Lia':'#6A4A7A','O homem':'#4A4A6A','O copeiro':'#5E6B3A','Os espias':'#5A4A3A','Calebe':'#5E6B3A','Josué e Calebe':'#5E6B3A','O Senhor Deus':'#9A6B00','A serpente':'#4E5A3A','Adão':'#7A3B20','Eva':'#3F6E9E','Caim':'#8A3B20','Jó':'#6B4E2E','Eliú':'#4A4A6A','Os homens':'#5A4A3A','Raabe':'#9E3324','Josué':'#5E6B3A','Gideão':'#6B4E2E','Sansão':'#8A5A2B','Rute':'#3F6E9E','Noemi':'#6A4A7A','Boaz':'#7A3B20','As mulheres':'#5A4A3A'};
 const kid = () => S.opts.modo === 'crianca';
 const tipN = () => kid() ? 1 : 2;
 const noteOn = k => { const n = CAP && CAP.notes[k]; return !!n && !(kid() && n.estudo); };
@@ -72,7 +72,7 @@ function openMenu(){
   h += `<div class="vistas" role="tablist"><button class="chip${vista === 'historia' ? ' sel' : ''}" data-vista="historia" role="tab" aria-selected="${vista === 'historia'}">Ordem da história</button><button class="chip${vista === 'livros' ? ' sel' : ''}" data-vista="livros" role="tab" aria-selected="${vista === 'livros'}">Por livro</button></div>`;
   const cartao = ({c, p}) => {
     if(c){ const done = !!S.done[c.id], L = livroDe(c.ref);
-      return `<button class="capcard${done?' done':''}${c === prox ? ' prox' : ''}" data-cap="${c.id}"><span class="num">${done ? seloSVG(c) : c.num}</span><span><b>${esc(c.title)}</b><small>${esc(c.ref)}${c === prox ? ' · próximo' : ''}</small></span></button>`; }
+      return `<button class="capcard${done?' done':''}${c === prox ? ' prox' : ''}" data-cap="${c.id}"><span class="num">${done ? (typeof seloSVG === 'function' ? seloSVG(c) : '✓') : c.num}</span><span><b>${esc(c.title)}</b><small>${esc(c.ref)}${c === prox ? ' · próximo' : ''}</small></span></button>`; }
     const L = livroDe(p[1]), prof = vista === 'historia' && L && L.secao === 'Profetas';
     return `<div class="capcard soon"><span class="num">${vista === 'historia' ? (p[2] || '·') : '·'}</span><span><b>${esc(p[0])}</b><small>${prof ? '<i class="tagp">Profetas</i> ' : ''}${esc(p[1])} · em produção</small></span></div>`;
   };
@@ -557,9 +557,8 @@ function openHow(){
 $('#bMenu').onclick = e => { e.stopPropagation(); openOptions(true); };
 $('#bOpts').onclick = () => { initAudio(); openOptions(false); };
 $('#bHow').onclick = () => openHow();
-$('#bNew').onclick = () => { initAudio(); let ja = false; try { ja = !!JSON.parse(localStorage.getItem(SAVE_KEY) || 'null')?.cap; } catch(e){}
-  if(ja || Object.keys(S.done).length) return openMenu();
-  goCap(CAPS[0].id, 0); $('#scene').classList.add('primeira'); };
+/* o botão principal leva à lista de estudos (o caminho), onde o próximo estudo já aparece destacado */
+$('#bNew').onclick = () => { initAudio(); openMenu(); };
 $('#bContinue').onclick = () => { initAudio(); if(S.cap && capById(S.cap) && !S.done[S.cap]) goCap(S.cap, S.scene); else openMenu(); };
 $('#bMenuBack').onclick = () => toTitle();
 $('#bModo').onclick = () => { S.opts.modo = kid() ? 'estudo' : 'crianca'; saveOpts(); refreshTitle(); sfx('tap'); };
@@ -594,7 +593,7 @@ function refreshTitle(){
       try { if(navigator.share) await navigator.share({text: t}); else { await navigator.clipboard.writeText(t); $('#vShare').textContent = 'Copiado'; } } catch(e){} }; }
   $('#bModo').textContent = 'Modo: ' + (kid() ? 'Criança' : 'Estudo');
   let has = false; try{ const d = JSON.parse(localStorage.getItem(SAVE_KEY)||'null'); has = !!(d && d.started && d.cap); }catch(e){}
-  $('#bContinue').hidden = !has; $('#bNew').textContent = has ? 'Capítulos' : 'Começar';
+  $('#bContinue').hidden = !has; $('#bNew').textContent = 'Estudos';
   $('#bNew').className = has ? 'btn ghost' : 'btn'; $('#bNew').style.color = has ? 'var(--la2)' : '';
 }
 let ptVoice = null;
@@ -610,6 +609,10 @@ function speak(text){
 function decisoes(c){ let n = 0; for(const sc of c.scenes) for(const b of sc.beats){ const g = b.game; if(!g) continue;
   if(['texto','versiculo','objetos','map','achar','lacuna'].includes(g)) n++; else if(g === 'quem' || g === 'classificar') n += b.items.length; else if(g === 'ordem') n += b.items.length - 1; else if(g === 'rota') n += b.stops.length; else if(g === 'arvore') n += b.nodes.filter(x => !x.fixed).length; } return n; }
 if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+/* se o index.html veio de uma cópia antiga e os scripts são novos (ou o contrário), recarrega uma vez da rede */
+{ const mv = document.querySelector('meta[name="versao"]'), v = mv && mv.content;
+  if(v !== VERSAO_JOGO && navigator.onLine && location.protocol.startsWith('http')){
+    try { if(sessionStorage.getItem('recarregou') !== VERSAO_JOGO){ sessionStorage.setItem('recarregou', VERSAO_JOGO); location.replace(location.pathname + '?v=' + VERSAO_JOGO); } } catch(e){} } }
 /* ---------- juice: o retorno de cada toque (calmo desliga partículas e vibração) ---------- */
 let lastPt = {x: innerWidth / 2, y: innerHeight * .7};
 document.addEventListener('pointerdown', e => { lastPt = {x: e.clientX, y: e.clientY}; }, true);
@@ -645,5 +648,5 @@ function versDoDia(dia){
   const ord = pool.map((c, i) => i); for(let i = ord.length - 1; i > 0; i--){ const j = Math.floor(rnd() * (i + 1)); [ord[i], ord[j]] = [ord[j], ord[i]]; }
   return pool[ord[n % pool.length]];
 }
-window.__T = { get trilha(){return trilha}, textoAvaliacao: a => textoAvaliacao(a), fonteLacuna, voltar, S, CAPS, decisoes, marcaDia, versDoDia, get corrida(){return corrida}, versDue, treinar, get CAP(){return CAP}, get mode(){return mode}, get bi(){return bi}, get flags(){return flags}, get game(){return gameState}, goCap, openMenu };
+window.__T = { VERSAO: VERSAO_JOGO, get trilha(){return trilha}, textoAvaliacao: a => textoAvaliacao(a), fonteLacuna, voltar, S, CAPS, decisoes, marcaDia, versDoDia, get corrida(){return corrida}, versDue, treinar, get CAP(){return CAP}, get mode(){return mode}, get bi(){return bi}, get flags(){return flags}, get game(){return gameState}, goCap, openMenu };
 load(); applyOpts(); $('#titleArt').innerHTML = ARTE.titleArt(); refreshTitle(); cueName = 'titulo';
