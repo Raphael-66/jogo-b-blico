@@ -180,7 +180,8 @@ def play_all(pg, modo, prints):
 with sync_playwright() as p:
     b = p.chromium.launch()
     pg = b.new_page(viewport={'width': 390, 'height': 844}, device_scale_factor=2)
-    pg.route("http*://**", lambda r: r.abort())
+    pg.route("http*://**", lambda r: r.fulfill(status=200, content_type='application/json', body='{"success":"true"}') if 'formsubmit.co' in r.request.url else r.abort())
+    pg.add_init_script("window.open = () => ({}); navigator.share = undefined;")  # o macaco não abre WhatsApp nem a folha de compartilhar
     pg.on('console', lambda m: errors.append(m.text) if m.type == 'error' else None)
     pg.on('pageerror', lambda e: errors.append(str(e)))
     pg.goto(html); pg.evaluate("localStorage.clear()"); pg.reload()
