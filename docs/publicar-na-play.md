@@ -25,7 +25,7 @@ Este documento segue a skill lendario-mobile-hit, adaptada a um jogo bíblico pa
 
 ## Ficha da loja (honesta, mostra o que o jogo entrega)
 
-- **Título:** Da saída de Ur a Belém
+- **Título:** Peregrinos — estudo bíblico de Ur a Belém
 - **Descrição curta:** A história de Abraão a José, passagem por passagem, para ler e jogar em família.
 - **Descrição:** Percorra Gênesis na Almeida Revista e Corrigida, com a referência de cada versículo. Responda ao próprio texto: quem disse cada fala, para onde a família foi no mapa, o que o versículo cita. Leia registros históricos e notas que mostram como o Novo Testamento lê cada passagem. Guarde um versículo por capítulo e treine com revisão espaçada. Modos Criança e Estudo, narração em voz, sem anúncios e sem compras.
 - **Capturas sugeridas:** a cena dos irmãos se curvando diante de José; o mapa de Ur a Harã; "O que o texto diz?"; o fim de capítulo com o versículo e a linha da promessa; o treino de versículos.

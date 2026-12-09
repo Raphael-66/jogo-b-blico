@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.13.0';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.13.1';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -531,7 +531,8 @@ function applyOpts(){
   $('#app').classList.toggle('calm', calm); S.opts._calm = calm;
 }
 function openHow(){
-  openModal(`<div class="kick">Como estudar</div><h2 class="serif">Da saída de Ur a Belém</h2>
+  openModal(`<div class="kick">Como estudar</div><h2 class="serif">Peregrinos</h2>
+  <p><i>Os que morreram na fé foram "confessando que eram estrangeiros e peregrinos na terra" (Hb 11:13, ARC). Abraão saiu de Ur sem saber para onde ia; o povo de Deus caminhou pela promessa até Belém.</i></p>
   <p><b>Para que serve:</b> estudar a história do povo de Deus como a Escritura a conta, de Abraão até o nascimento de Cristo. A Bíblia é a medida: cada linha traz o seu versículo.</p>
   <p><b>Antes de cada estudo:</b> leia o trecho indicado na sua Bíblia (Almeida Revista e Corrigida).</p>
   <p><b>1. Observar:</b> o texto cena por cena, com registros de história e de teologia e exercícios sobre o que o texto diz.</p>

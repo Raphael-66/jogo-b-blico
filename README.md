@@ -1,4 +1,4 @@
-# Da saída de Ur a Belém
+# Peregrinos — estudo bíblico de Ur a Belém
 
 Estudo bíblico interativo, para celular e navegador, da história do povo de Deus: da saída de Abrão de Ur até o nascimento de Cristo. Para adolescentes e adultos, sozinhos, em dupla, em família ou em grupo. A medida de tudo é a Escritura; o texto de referência é a Almeida Revista e Corrigida (ARC).
 

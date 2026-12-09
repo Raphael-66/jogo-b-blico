@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.13.1 — 08/12/2026
+- Novo nome: Peregrinos — estudo bíblico de Ur a Belém (Hb 11:13). Tela inicial, título, ícone instalado, "Como estudar", avaliações e ficha da loja.
+
 ## 0.13.0 — 08/12/2026 (era 2, lote A: de Moisés ao mar Vermelho)
 - Cinco estudos novos, em teste: 23 A opressão e o nascimento de Moisés (Êx 1–2), 24 A sarça ardente: EU SOU (Êx 3–4), 25 As pragas (Êx 5–11), 26 A Páscoa (Êx 12–13), 27 O mar Vermelho (Êx 13:17 – 15:21). Cada um com os quatro passos, 3 a 6 registros, 12 a 16 decisões e linha do tempo.
 - Arte nova: a olaria (barro e tijolos), a margem do Nilo com a arca de juncos, a sarça no Horebe, as portas com o sangue na noite da Páscoa, o mar aberto e as águas voltando; Moisés, Arão, Miriã, as parteiras, a filha de Faraó. Mapa do Êxodo (Gósen, Sucote, mar Vermelho, Sinai, Midiã). Figuras: tijolos, a arca de juncos, a porta com sangue, o mar aberto.
