@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.35.0 — Êxodo capítulo por capítulo, lote 6
+- Cinco módulos: a primeira tábua (20:1-11), a segunda tábua (20:12-21), o livro da aliança (21–23), o sangue da aliança e a refeição no monte (24) e a arca e o propiciatório (25:10-22). Gravura do interior do santuário em uso.
+
 ## 0.34.0 — Êxodo capítulo por capítulo, lote 5
 - Cinco módulos: maná e codornizes (16), a rocha ferida em Refidim (17:1-7), Amaleque e as mãos de Moisés (17:8-16), Jetro e os juízes do povo (18) e o Sinai, um reino de sacerdotes (19).
 

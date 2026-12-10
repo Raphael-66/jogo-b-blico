@@ -3,6 +3,13 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'ex-26':{t:"Era justo que os mandamentos sobre Deus viessem primeiro, porque o homem tinha um Criador para amar antes de ter um próximo para amar.", cap:"Êxodo 20", en:"It was fit that those should be put first, because man had a Maker to love, before he had a neighbour to love."},
+  'ex-27':{t:"O décimo mandamento vai à raiz: não cobiçarás.", cap:"Êxodo 20", en:"The tenth commandment strikes at the root; Thou shalt not covet."},
+  'ex-28':[{t:"Se é errado não evitar o prejuízo do nosso inimigo, quanto pior é causar dano a ele ou ao que é dele.", cap:"Êxodo 23", en:"If it be wrong not to prevent our enemy's loss and damage, how much worse is it to occasion harm and loss to him, or any thing he has."},
+    {t:"O nosso maior perigo vem dos que querem nos levar a pecar contra Deus.", cap:"Êxodo 23", en:"Our greatest danger is from those who would make us sin against God."}],
+  'ex-29':{t:"Foi uma aliança muito solene, figura da aliança da graça entre Deus e os crentes, por meio de Cristo.", cap:"Êxodo 24", en:"Very solemn it was, typifying the covenant of grace between God and believers, through Christ."},
+  'ex-30':[{t:"As tábuas guardadas na arca nos ensinam a dar valor à palavra de Deus e a escondê-la no coração.", cap:"Êxodo 25", en:"To teach us to make much of the word of God, and to hide it in our hearts."},
+    {t:"Aonde formos, devemos levar a nossa religião conosco.", cap:"Êxodo 25", en:"Wherever we go, we should take our religion along with us."}],
   'ex-21':[{t:"A bondade de Deus deixa espaço para o dever do homem: mesmo quando choveu maná, era preciso colher antes de comer.", cap:"Êxodo 16", en:"God's bounty leaves room for man's duty; it did so even when manna was rained; they must not eat till they have gathered."},
     {t:"Que durmam em paz, mesmo sem pão nas tendas, confiando que Deus, com o novo dia, lhes trará o pão de cada dia.", cap:"Êxodo 16", en:"Let them sleep quietly, though they have no bread in their tents... trusting that God, with the following day, would bring them in their daily bread."}],
   'ex-22':{t:"Enquanto a maldição de Deus poderia justamente cair sobre as nossas almas culpadas, eis que o Filho de Deus é ferido por nós.", cap:"Êxodo 17", en:"While the curse of God might justly have been executed upon our guilty souls, behold the Son of God is smitten for us."},
