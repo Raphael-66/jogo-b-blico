@@ -249,8 +249,8 @@ CAPS.push({...ERA, id:'ex-14', title:'Êxodo 12: o sangue nos umbrais', ref:'Êx
   {place:'Que culto é este?', ref:'Êx 12:21-28', bg:'tendas', cue:'abraao', flags:{gente:[{...MOI, x:120},...HEB.map((h,i) => ({...h, x:220 + i*60}))]},
    hot:[{n:'que-culto',x:300,y:240,label:'Quando os filhos perguntarem'}], beats:[
     {who:'Moisés', t:'Tomai um molho de hissopo, e molhai-o no sangue que estiver na bacia, e lançai na verga da porta e em ambas as ombreiras; e nenhum de vós saia da porta da sua casa até à manhã.', ref:'Êx 12:22'},
-    {who:'Moisés', t:'E acontecerá que, quando vossos filhos vos disserem: Que culto é este vosso? Então direis: Este é o sacrifício da Páscoa ao Senhor, que passou as casas dos filhos de Israel no Egito.', ref:'Êx 12:26-27'},
     {game:'lacuna', w:'hissopo', ops:['ramo de oliveira','cajado']},
+    {who:'Moisés', t:'E acontecerá que, quando vossos filhos vos disserem: Que culto é este vosso? Então direis: Este é o sacrifício da Páscoa ao Senhor, que passou as casas dos filhos de Israel no Egito.', ref:'Êx 12:26-27'},
     {nar:'Então o povo inclinou-se e adorou. E foram os filhos de Israel e fizeram isso; como o Senhor ordenara a Moisés e a Arão, assim fizeram.', ref:'Êx 12:27-28'},
     {game:'ordem', prompt:'Ponha os passos da Páscoa em ordem.', items:['Escolher o cordeiro no dia dez','Guardá-lo até o dia catorze','Sacrificá-lo à tarde','Pôr o sangue na porta com hissopo','Comer apressadamente, prontos para sair'], ref:'Êx 12:3-11,22', done:'Israel obedeceu passo a passo, e a fé virou ação: o sangue na porta.'},
     {explore:'Toque no ponto para ler o registro.', minHot:1},

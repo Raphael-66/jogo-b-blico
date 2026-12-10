@@ -154,8 +154,8 @@ CAPS.push({...ERA, id:'ex-08', title:'Êxodo 6: eu sou o Senhor, as promessas', 
   {place:'Eu vos tirarei, livrarei, resgatarei, tomarei', ref:'Êx 6:6-9', bg:'olaria', cue:'abraao', flags:{gente:[...HEB,{...MOI, x:290}]},
    hot:[{n:'sete-eus',x:110,y:260,label:'Os sete "eu farei"'}], beats:[
     {who:'O Senhor', t:'Eu vos tirarei de debaixo das cargas dos egípcios, e vos livrarei da sua servidão, e vos resgatarei com braço estendido e com juízos grandes.', ref:'Êx 6:6'},
-    {who:'O Senhor', t:'E eu vos tomarei por meu povo, e serei vosso Deus; e sabereis que eu sou o Senhor, vosso Deus. E eu vos levarei à terra.', ref:'Êx 6:7-8'},
     {game:'lacuna', w:'resgatarei', ops:['esquecerei','venderei']},
+    {who:'O Senhor', t:'E eu vos tomarei por meu povo, e serei vosso Deus; e sabereis que eu sou o Senhor, vosso Deus. E eu vos levarei à terra.', ref:'Êx 6:7-8'},
     {nar:'Moisés falou assim aos filhos de Israel, mas eles não ouviram a Moisés, por causa da ânsia do espírito e da dura servidão.', ref:'Êx 6:9'},
     {game:'classificar', prompt:'O que Deus prometeu fazer?', cats:['Tirar do Egito','Ter um povo','Dar a terra'], ref:'Êx 6:6-8', done:'Libertação, relação e herança: a salvação inteira está em Êxodo 6.', items:[
       {t:'Tirarei de debaixo das cargas', c:'Tirar do Egito', ref:'Êx 6:6'},

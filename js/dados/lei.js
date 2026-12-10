@@ -621,5 +621,5 @@ CAPS.push({...ERA, id:'deut-rocha', title:'A Rocha: bênçãos e o cântico de M
  }});
 
 /* ordem dos estudos da era do Egito ao Jordão (usada pelo motor antes de numerar) */
-window.ORDEM_ESTUDOS = ['moises-nasce','ex-01','ex-02','ex-03','sarca','ex-04','ex-05','ex-06','pragas','ex-07','ex-08','ex-09','ex-10','ex-11','ex-12','ex-13','pascoa','ex-14','ex-15','ex-16','mar-vermelho','ex-17','ex-18','ex-19','mana','ex-20','sinai','tabernaculo','bezerro','ofertas','santos','expiacao','festas','f-sabado','f-pascoa','f-asmos','f-primicias','f-pentecostes','f-trombetas','f-expiacao','f-tabernaculos','acampamento','espias','core','meriba','balaao','deut-caminho','deut-rocha','moises-morte','exodo-revisao'];
+window.ORDEM_ESTUDOS = ['moises-nasce','ex-01','ex-02','ex-03','sarca','ex-04','ex-05','ex-06','pragas','ex-07','ex-08','ex-09','ex-10','ex-11','ex-12','ex-13','pascoa','ex-14','ex-15','ex-16','mar-vermelho','ex-17','ex-18','ex-19','mana','ex-20','ex-21','ex-22','ex-23','ex-24','sinai','ex-25','tabernaculo','bezerro','ofertas','santos','expiacao','festas','f-sabado','f-pascoa','f-asmos','f-primicias','f-pentecostes','f-trombetas','f-expiacao','f-tabernaculos','acampamento','espias','core','meriba','balaao','deut-caminho','deut-rocha','moises-morte','exodo-revisao'];
 })();

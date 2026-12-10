@@ -97,8 +97,8 @@ CAPS.push({...ERA, id:'ex-17', title:'Êxodo 13: a coluna de nuvem e de fogo', r
   {place:'De dia e de noite', ref:'Êx 13:21-22', bg:'deserto', cue:'alianca', flags:{poco:false, agar:false, coluna:true, gente:[{...MOI, x:170},...HEB.map((h,i) => ({...h, x:230 + i*55}))]},
    hot:[{n:'coluna',x:90,y:220,label:'A coluna que nunca saiu'}], beats:[
     {set:{coluna:true}, nar:'E o Senhor ia adiante deles, de dia numa coluna de nuvem, para os guiar pelo caminho, e de noite numa coluna de fogo, para os alumiar, para que caminhassem de dia e de noite.', ref:'Êx 13:21'},
-    {nar:'Nunca tirou de diante do povo a coluna de nuvem, de dia, nem a coluna de fogo, de noite.', ref:'Êx 13:22'},
     {game:'lacuna', w:'adiante', ops:['atrás','longe']},
+    {nar:'Nunca tirou de diante do povo a coluna de nuvem, de dia, nem a coluna de fogo, de noite.', ref:'Êx 13:22'},
     {game:'classificar', prompt:'O que a coluna fazia de dia e de noite?', cats:['De dia','De noite'], ref:'Êx 13:21', done:'De dia, nuvem para guiar e fazer sombra; de noite, fogo para alumiar. Deus não deixou o povo sozinho em nenhuma hora.', items:[
       {t:'Coluna de nuvem', c:'De dia', ref:'Êx 13:21'},
       {t:'Para os guiar pelo caminho', c:'De dia', ref:'Êx 13:21'},
@@ -248,8 +248,8 @@ CAPS.push({...ERA, id:'ex-19', title:'Êxodo 15: o cântico de Moisés e de Miri
   {place:'O tamboril de Miriã', ref:'Êx 15:19-21', bg:'mar', cue:'alianca', flags:{gente:[{...MIRIA, x:150},{id:'mulher',nm:'Mulher',k:'woman',r:'laB',x:220},{id:'mulher',nm:'Mulher',k:'woman',r:'laD',x:280}]},
    hot:[{n:'miria',x:90,y:260,label:'Miriã, a profetisa'}], beats:[
     {nar:'Então, Miriã, a profetisa, a irmã de Arão, tomou o tamboril na sua mão, e todas as mulheres saíram atrás dela com tamboris e com danças.', ref:'Êx 15:20'},
-    {who:'Miriã', t:'Cantai ao Senhor, porque sumamente se exaltou; e lançou no mar o cavalo com o seu cavaleiro.', ref:'Êx 15:21'},
     {game:'lacuna', w:'tamboril', ops:['cajado','cântaro']},
+    {who:'Miriã', t:'Cantai ao Senhor, porque sumamente se exaltou; e lançou no mar o cavalo com o seu cavaleiro.', ref:'Êx 15:21'},
     {game:'quem', ops:['Moisés','Miriã'], ref:'Êx 15', done:'Moisés compôs o cântico e Miriã conduziu as mulheres a responder. O povo inteiro louvou.', items:[
       {t:'O Senhor é a minha força e o meu cântico.', who:'Moisés', ref:'Êx 15:2'},
       {t:'Quem é como tu entre os deuses?', who:'Moisés', ref:'Êx 15:11'},
@@ -307,7 +307,7 @@ CAPS.push({...ERA, id:'ex-20', title:'Êxodo 15: Mara, o Senhor que te sara', re
     {explore:'Toque no ponto para ler o registro.', minHot:1}
   ]},
   {place:'A árvore nas águas', ref:'Êx 15:25-26', bg:'deserto', cue:'alianca', flags:{agar:false, gente:[{...MOI, x:180}]},
-   hot:[{n:'arvore',x:300,y:240,label:'Uma árvore lançada nas águas'},{n:'que-te-sara',x:100,y:260,label:'Eu sou o Senhor que te sara'}], beats:[
+   hot:[{n:'arvore',x:300,y:310,label:'Uma árvore lançada nas águas'},{n:'que-te-sara',x:100,y:210,label:'Eu sou o Senhor que te sara'}], beats:[
     {nar:'E ele clamou ao Senhor, e o Senhor mostrou-lhe uma árvore, que lançou nas águas, e as águas se tornaram doces. Ali lhes deu estatutos e uma ordenação, e ali os provou.', ref:'Êx 15:25'},
     {game:'lacuna', w:'árvore', ops:['pedra','vara']},
     {who:'O Senhor', t:'Se ouvires atento a voz do Senhor, teu Deus, e fizeres o que é reto diante de seus olhos, nenhuma das enfermidades porei sobre ti, que pus sobre o Egito; porque eu sou o Senhor, que te sara.', ref:'Êx 15:26'},

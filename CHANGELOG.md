@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.34.0 — Êxodo capítulo por capítulo, lote 5
+- Cinco módulos: maná e codornizes (16), a rocha ferida em Refidim (17:1-7), Amaleque e as mãos de Moisés (17:8-16), Jetro e os juízes do povo (18) e o Sinai, um reino de sacerdotes (19).
+
 ## 0.33.0 — Êxodo capítulo por capítulo, lote 4
 - Cinco módulos: os primogênitos consagrados (13:1-16), a coluna de nuvem e de fogo (13:17-22), o Senhor pelejará por vós (14), o cântico de Moisés e de Miriã (15:1-21) e Mara, o Senhor que te sara (15:22-27). Gravura do deserto com a coluna e a arca dos ossos de José.
 
