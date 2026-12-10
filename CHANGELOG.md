@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.37.0 — Êxodo capítulo por capítulo, lote 8
+- Cinco módulos: o altar do incenso, a pia e o óleo (30), Bezalel e o sábado como sinal (31), o bezerro de ouro (32:1-29), risca-me do teu livro (32:30-35) e a tenda fora do arraial (33:1-11).
+
 ## 0.36.0 — Êxodo capítulo por capítulo, lote 7
 - Cinco módulos: a mesa e o castiçal (25:23-40), as cortinas, as tábuas e o véu (26), o altar do holocausto e o átrio (27), as vestes do sumo sacerdote (28) e a consagração dos sacerdotes (29).
 
