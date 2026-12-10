@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.38.0 — Êxodo capítulo por capítulo, lote 9 (Êxodo completo)
+- Cinco módulos: mostra-me a tua glória (33:12-23), misericordioso e piedoso (34), mais do que bastante (35–36), a construção do tabernáculo (37–39) e a glória enche o tabernáculo (40). Com isso, os 40 capítulos de Êxodo têm estudo próprio.
+
 ## 0.37.0 — Êxodo capítulo por capítulo, lote 8
 - Cinco módulos: o altar do incenso, a pia e o óleo (30), Bezalel e o sábado como sinal (31), o bezerro de ouro (32:1-29), risca-me do teu livro (32:30-35) e a tenda fora do arraial (33:1-11).
 

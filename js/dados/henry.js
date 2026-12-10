@@ -3,6 +3,14 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'ex-41':[{t:"A rocha em Horebe era figura de Cristo, a Rocha de refúgio, salvação e força. A fenda pode ser emblema de Cristo ferido, crucificado e morto.", cap:"Êxodo 33", en:"The rock in Horeb was typical of Christ the Rock; the Rock of refuge, salvation, and strength... The cleft may be an emblem of Christ, as smitten, crucified, wounded, and slain."},
+    {t:"A direção de Deus é uma das melhores provas do seu favor.", cap:"Êxodo 33", en:"Divine direction is one of the best evidences of divine favour."}],
+  'ex-42':[{t:"Muitas palavras são reunidas aqui para nos fazer conhecer a bondade de Deus e mostrar quanto a sua bondade é a sua glória e a sua delícia.", cap:"Êxodo 34", en:"Many words are here heaped up, to acquaint us with, and convince us of, God's goodness, and to show how much his goodness is both his glory and his delight."},
+    {t:"Não tenhamos pensamentos duros sobre Deus, nem coração duro para com os irmãos.", cap:"Êxodo 34", en:"Let us not then have either hard thoughts of God or hard hearts towards our brethren."}],
+  'ex-43':{t:"Deus olha mais para o coração de quem dá do que para o valor da oferta.", cap:"Êxodo 35", en:"God has an eye to the heart of the giver more than to the value of the gift."},
+  'ex-44':{t:"A obra avança quando uns ajudam com a bolsa, outros com as mãos, e todos com o coração disposto.", cap:"Êxodo 35", en:"The work was likely to go on when some helped with their purses, others with their hands, and both with a willing heart."},
+  'ex-45':[{t:"Bendito seja Deus pelo evangelho de Cristo, no qual todos, com cara descoberta, contemplamos como num espelho, não numa nuvem, a glória do Senhor.", cap:"Êxodo 40", en:"Blessed be God for the gospel of Christ, in which we all with open face behold as in a glass, not in a cloud, the glory of the Lord."},
+    {t:"Quando começa um novo ano, devemos pensar em servir a Deus mais e melhor do que no ano anterior.", cap:"Êxodo 40", en:"When a new year begins, we should think of serving God more and better than we did the year before."}],
   'ex-36':[{t:"O altar de cobre no pátio era figura de Cristo morrendo na terra; o altar de ouro no santuário, figura de Cristo intercedendo no céu.", cap:"Êxodo 30", en:"The brazen altar in the court was a type of Christ dying on earth; the golden altar in the sanctuary was a type of Christ interceding in heaven."},
     {t:"As almas de todos têm o mesmo valor, correm o mesmo perigo, e todas precisam igualmente de resgate.", cap:"Êxodo 30", en:"The souls of all are of equal value, equally in danger, and all equally need a ransom."}],
   'ex-37':[{t:"Toda sabedoria que alguém tenha, foi o Senhor que a pôs no coração.", cap:"Êxodo 31", en:"Whatever wisdom any one possesses, the Lord put it in the heart."},
