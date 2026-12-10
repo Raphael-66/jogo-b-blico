@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.39.0 — Juízes capítulo por capítulo: planejamento
+- 23 módulos de Juízes em produção, do capítulo 1 ao 21, para aprofundar os estudos gerais de cada juiz. Rute já está completa capítulo por capítulo.
+
 ## 0.38.0 — Êxodo capítulo por capítulo, lote 9 (Êxodo completo)
 - Cinco módulos: mostra-me a tua glória (33:12-23), misericordioso e piedoso (34), mais do que bastante (35–36), a construção do tabernáculo (37–39) e a glória enche o tabernáculo (40). Com isso, os 40 capítulos de Êxodo têm estudo próprio.
 
