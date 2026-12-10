@@ -3,6 +3,14 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'lv-01':[{t:"Cristo se ofereceu voluntariamente por nós.", cap:"Levítico 1", en:"Christ willingly offered himself for us."},
+    {t:"Sejamos dedicados de corpo e alma ao seu serviço, seja o que for que ele nos chame a dar, arriscar, fazer ou sofrer por amor dele.", cap:"Levítico 1", en:"Let us be devoted in body and soul to his service, whatever he may call us to give, venture, do, or suffer for his sake."}],
+  'lv-02':{t:"Todo serviço religioso deve ser temperado com graça.", cap:"Levítico 2", en:"All religious services must be seasoned with grace."},
+  'lv-03':[{t:"Chamavam-se ofertas pacíficas porque nelas Deus e o seu povo como que festejavam juntos, em sinal de amizade.", cap:"Levítico 3", en:"They were called peace-offering, because in them God and his people did, as it were, feast together, in token of friendship."},
+    {t:"Cristo é a nossa paz, a nossa oferta pacífica.", cap:"Levítico 3", en:"Christ is our Peace, our Peace-offering."}],
+  'lv-04':{t:"Para nós, errar com a Bíblia nas mãos é efeito de orgulho, preguiça e descuido.", cap:"Levítico 4", en:"For us to err, with the Bible in our hands, is the effect of pride, sloth, and carelessness."},
+  'lv-05':[{t:"Embora todos os casos digam respeito ao próximo, são chamados transgressão contra o Senhor.", cap:"Levítico 6", en:"Though all the instances relate to our neighbour, yet it is called a trespass against the Lord."},
+    {t:"Quem quiser escapar da vingança de Deus deve fazer ampla restituição, conforme o seu poder.", cap:"Levítico 6", en:"If the offender would escape the vengeance of God, he must make ample restitution, according to his power."}],
   'ex-41':[{t:"A rocha em Horebe era figura de Cristo, a Rocha de refúgio, salvação e força. A fenda pode ser emblema de Cristo ferido, crucificado e morto.", cap:"Êxodo 33", en:"The rock in Horeb was typical of Christ the Rock; the Rock of refuge, salvation, and strength... The cleft may be an emblem of Christ, as smitten, crucified, wounded, and slain."},
     {t:"A direção de Deus é uma das melhores provas do seu favor.", cap:"Êxodo 33", en:"Divine direction is one of the best evidences of divine favour."}],
   'ex-42':[{t:"Muitas palavras são reunidas aqui para nos fazer conhecer a bondade de Deus e mostrar quanto a sua bondade é a sua glória e a sua delícia.", cap:"Êxodo 34", en:"Many words are here heaped up, to acquaint us with, and convince us of, God's goodness, and to show how much his goodness is both his glory and his delight."},

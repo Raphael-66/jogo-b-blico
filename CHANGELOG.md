@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.40.0 — Levítico capítulo por capítulo, lote 1
+- Cinco módulos: o holocausto (1), a oferta de manjares (2), a oferta pacífica (3; 7:11-34), a oferta pelo pecado (4:1 – 5:13) e a oferta pela culpa (5:14 – 6:7).
+
 ## 0.39.0 — Juízes capítulo por capítulo: planejamento
 - 23 módulos de Juízes em produção, do capítulo 1 ao 21, para aprofundar os estudos gerais de cada juiz. Rute já está completa capítulo por capítulo.
 

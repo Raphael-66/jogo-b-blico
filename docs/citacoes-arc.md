@@ -262,3 +262,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.38.0 — Êxodo capítulo por capítulo, lote 9 (Êxodo completo) (conferir com a ARC)
 - Êx 33:12-23; 34:1-35; 35:1-35; 36:1-7; 37:1-29; 38:1-31; 39:32-43; 40:1-38
+
+## 0.40.0 — Levítico capítulo por capítulo, lote 1 (conferir com a ARC)
+- Lv 1:1-17; 2:1-16; 3:1-17; 4:1-35; 5:1-19; 6:1-7; 7:11-34

@@ -3,6 +3,10 @@
    Texto original: stempublishing.com/authors/mackintosh/Pent/ e gutenberg.org/ebooks/40596.
    Conferir as traduções em docs/mackintosh.md antes de publicar na loja. */
 window.MACKINTOSH = {
+  'lv-01':{t:"No holocausto reconhecemos uma figura de Deus, o Filho, cumprindo, por Deus, o Espírito, a vontade de Deus, o Pai.", cap:"Levítico 1", en:"In the burnt offering, we recognise a type of God the Son, accomplishing, by God the Spirit, the will of God the Father.", url:'LEVITIC1.html'},
+  'lv-02':{t:"Assim como o holocausto é figura de Cristo na morte, a oferta de manjares é figura dele na vida.", cap:"Levítico 2", en:"As the Burnt offering typifies Christ in death, the meat offering typifies Him in life.", url:'LEVITIC1.html'},
+  'lv-03':{t:"Podemos nos alimentar dele mesmo, como base da nossa paz e da nossa alegria na presença de Deus.", cap:"Levítico 3", en:"We can feed upon Himself as the ground of our peace and joy, in the presence of God.", url:'LEVITIC1.html'},
+  'lv-04':{t:"As cinzas da oferta pelo pecado declaravam o juízo do pecado.", cap:"Levítico 4", en:"The ashes of the sin offering declared the judgement of the sin.", url:'LEVITIC1.html'},
   'ex-01':{t:'O conselho de Deus permanecerá, e ele fará toda a sua vontade.', cap:'Êxodo 1', en:'God\'s counsel shall stand, and He will do all His pleasure.', url:'EXODUS1.html'},
   'ex-02':{t:'Satanás podia agir, e a natureza podia chorar; mas o Vivificador dos mortos estava atrás da nuvem escura, e a fé o viu ali.', cap:'Êxodo 2', en:'Satan might act, and nature might weep; but the Quickener of the dead was behind the dark cloud, and faith beheld Him there.', url:'EXODUS1.html'},
   'ex-03':{t:'Ele evidentemente correu antes do tempo; e, quando alguém faz isso, o fracasso é o resultado.', cap:'Êxodo 2', en:'He evidently ran before the time, and when one does this, failure must be the issue.', url:'EXODUS1.html'},
