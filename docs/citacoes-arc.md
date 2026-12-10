@@ -253,3 +253,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.35.0 — Êxodo capítulo por capítulo, lote 6 (conferir com a ARC)
 - Êx 20:1-26; 21:1-36; 22:1-31; 23:1-33; 24:1-18; 25:1-22
+
+## 0.36.0 — Êxodo capítulo por capítulo, lote 7 (conferir com a ARC)
+- Êx 25:23-40; 26:1-37; 27:1-21; 28:1-43; 29:1-46

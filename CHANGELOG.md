@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.36.0 — Êxodo capítulo por capítulo, lote 7
+- Cinco módulos: a mesa e o castiçal (25:23-40), as cortinas, as tábuas e o véu (26), o altar do holocausto e o átrio (27), as vestes do sumo sacerdote (28) e a consagração dos sacerdotes (29).
+
 ## 0.35.0 — Êxodo capítulo por capítulo, lote 6
 - Cinco módulos: a primeira tábua (20:1-11), a segunda tábua (20:12-21), o livro da aliança (21–23), o sangue da aliança e a refeição no monte (24) e a arca e o propiciatório (25:10-22). Gravura do interior do santuário em uso.
 
