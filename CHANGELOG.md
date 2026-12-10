@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.41.0 — Levítico capítulo por capítulo, lote 2
+- Cinco módulos: a lei das ofertas (6:8 – 7:38), a consagração dos sacerdotes (8), o primeiro culto (9), Nadabe e Abiú (10) e limpo e imundo (11).
+
 ## 0.40.0 — Levítico capítulo por capítulo, lote 1
 - Cinco módulos: o holocausto (1), a oferta de manjares (2), a oferta pacífica (3; 7:11-34), a oferta pelo pecado (4:1 – 5:13) e a oferta pela culpa (5:14 – 6:7).
 

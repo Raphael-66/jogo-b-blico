@@ -3,6 +3,16 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'lv-06':[{t:"Assim deve ser o fogo dos nossos santos afetos, o exercício da nossa fé e amor, da oração e do louvor: sem cessar.", cap:"Levítico 6", en:"Thus should the fire of our holy affections, the exercise of our faith and love, of prayer and praise, be without ceasing."},
+    {t:"A obediência às leis de Cristo não pode ser menos necessária que às leis de Moisés.", cap:"Levítico 7", en:"An observance of the laws of Christ cannot be less necessary than of the laws of Moses."}],
+  'lv-07':[{t:"A unção de Arão era figura da unção de Cristo com o Espírito, que não lhe foi dado por medida.", cap:"Levítico 8", en:"The anointing of Aaron was to typify the anointing of Christ with the Spirit, which was not given by measure to him."},
+    {t:"Todos os verdadeiros cristãos são consagrados para ser sacerdotes espirituais.", cap:"Levítico 8", en:"All true Christians are consecrated to be spiritual priests."}],
+  'lv-08':[{t:"Arão só podia pedir a bênção; só Deus pode ordená-la.", cap:"Levítico 9", en:"Aaron could but crave a blessing, God alone can command it."},
+    {t:"Nada sobe a Deus senão o que vem dele.", cap:"Levítico 9", en:"Nothing goes to God, but what comes from him."}],
+  'lv-09':[{t:"Morreram no próprio ato do seu pecado.", cap:"Levítico 10", en:"They died in the very act of their sin."},
+    {t:"Com submissão silenciosa, ele reverenciou a justiça do golpe.", cap:"Levítico 10", en:"With silent submission he revered the justice of the stroke."}],
+  'lv-10':[{t:"O Senhor redimiu e chamou o seu povo para que seja santo, como ele é santo.", cap:"Levítico 11", en:"For the Lord hath redeemed and called his people, that they may be holy, even as he is holy."},
+    {t:"Quem quer ser guardado de um pecado deve evitar as tentações e a aproximação dele.", cap:"Levítico 11", en:"Those who would be kept from any sin, must be careful to avoid all temptations to it, or coming near it."}],
   'lv-01':[{t:"Cristo se ofereceu voluntariamente por nós.", cap:"Levítico 1", en:"Christ willingly offered himself for us."},
     {t:"Sejamos dedicados de corpo e alma ao seu serviço, seja o que for que ele nos chame a dar, arriscar, fazer ou sofrer por amor dele.", cap:"Levítico 1", en:"Let us be devoted in body and soul to his service, whatever he may call us to give, venture, do, or suffer for his sake."}],
   'lv-02':{t:"Todo serviço religioso deve ser temperado com graça.", cap:"Levítico 2", en:"All religious services must be seasoned with grace."},
