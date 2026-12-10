@@ -3,6 +3,11 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'lv-11':{t:"O homem transmite aos filhos a sua natureza depravada.", cap:"Levítico 12", en:"Man imparts his depraved nature to his offspring."},
+  'lv-12':{t:"Não só suja a consciência do pecador, mas mancha tudo o que ele tem e tudo o que ele faz.", cap:"Levítico 13", en:"It not only defiles the sinner's conscience, but it brings a stain upon all he has and all that he does."},
+  'lv-13':{t:"As duas aves, uma morta e a outra molhada no sangue da que foi morta e depois solta, podem significar Cristo derramando o seu sangue pelos pecadores, e ressuscitando e subindo ao céu.", cap:"Levítico 14", en:"The two birds, one killed, and the other dipped in the blood of the bird that was killed, and then let loose, may signify Christ shedding his blood for sinners, and rising and ascending into heaven."},
+  'lv-14':{t:"Estas leis nos lembram que Deus vê todas as coisas, mesmo as que escapam aos olhos dos homens.", cap:"Levítico 15", en:"These laws remind us that God sees all things, even those which escape the notice of men."},
+  'lv-15':{t:"Agora o sangue de Cristo faz expiação de verdade e eficazmente.", cap:"Levítico 17", en:"Now the blood of Christ makes atonement really and effectually."},
   'lv-06':[{t:"Assim deve ser o fogo dos nossos santos afetos, o exercício da nossa fé e amor, da oração e do louvor: sem cessar.", cap:"Levítico 6", en:"Thus should the fire of our holy affections, the exercise of our faith and love, of prayer and praise, be without ceasing."},
     {t:"A obediência às leis de Cristo não pode ser menos necessária que às leis de Moisés.", cap:"Levítico 7", en:"An observance of the laws of Christ cannot be less necessary than of the laws of Moses."}],
   'lv-07':[{t:"A unção de Arão era figura da unção de Cristo com o Espírito, que não lhe foi dado por medida.", cap:"Levítico 8", en:"The anointing of Aaron was to typify the anointing of Christ with the Spirit, which was not given by measure to him."},

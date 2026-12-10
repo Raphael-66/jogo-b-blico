@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.42.0 — Levítico capítulo por capítulo, lote 3
+- Cinco módulos: o parto e a purificação (12), a lepra (13), a purificação do leproso e as duas aves (14), as impurezas do corpo (15) e o sangue é a vida (17).
+
 ## 0.41.0 — Levítico capítulo por capítulo, lote 2
 - Cinco módulos: a lei das ofertas (6:8 – 7:38), a consagração dos sacerdotes (8), o primeiro culto (9), Nadabe e Abiú (10) e limpo e imundo (11).
 
