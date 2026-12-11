@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.52.0 — Deuteronômio capítulo por capítulo, lote 1 (Dt 1 – 5)
+- Cinco módulos: onze dias, quarenta anos (1), Seom e Ogue (2:1 – 3:22), Moisés vê a terra mas não entra (3:23-29), guarda-te, não esqueças (4) e os Dez Mandamentos repetidos (5).
+
 ## 0.51.0 — Atlas bíblico
 - Novo módulo separado, aberto pelo menu: a geografia da história da salvação em nove eras (patriarcas; Egito e Êxodo; conquista e juízes; reino unido; os dois reinos e a Assíria; exílio na Babilônia; a volta sob a Pérsia; gregos e Macabeus; Roma e o nascimento de Cristo).
 - Dois mapas desenhados à mão: o mundo antigo (do Mediterrâneo à Pérsia, da Ásia Menor a Sabá) e a terra de Canaã. Cada era mostra os impérios da época, as rotas (Abraão, Êxodo, deportações, volta, Alexandre, os magos), os lugares com o que a Bíblia e a história dizem, a linha do tempo, o mundo naquele tempo, Cristo nesta era e um desafio de encontrar no mapa.

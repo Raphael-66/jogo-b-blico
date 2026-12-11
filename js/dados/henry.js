@@ -3,6 +3,16 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'dt-01':[{t:"Não estamos limitados no poder e na bondade de Deus; por que haveríamos de nos limitar na nossa fé e esperança?", cap:"Deuteronômio 1", en:"We are not straitened in the power and goodness of God; why should we be straitened in our own faith and hope?"},
+    {t:"Ninguém jamais olhou para a terra santa sem ter de reconhecer que era uma boa terra.", cap:"Deuteronômio 1", en:"Never any looked into the Holy Land, but they must own it to be a good land."}],
+  'dt-02':[{t:"O domínio não se funda na graça.", cap:"Deuteronômio 2", en:"Dominion is not founded in grace."},
+    {t:"A religião nunca deve ser usada como capa para a injustiça.", cap:"Deuteronômio 2", en:"Religion must never be made a cloak for injustice."}],
+  'dt-03':[{t:"Moisés orou para que, se fosse da vontade de Deus, pudesse ir adiante de Israel, além do Jordão, até Canaã.", cap:"Deuteronômio 3", en:"Moses prayed, that, if it were God's will, he might go before Israel, over Jordan into Canaan."},
+    {t:"Deus acha bom negar muitas coisas que desejamos.", cap:"Deuteronômio 3", en:"God sees it good to deny many things we desire."}],
+  'dt-04':[{t:"Os que invocam a Deus certamente o acharão ao alcance, pronto a dar resposta de paz a toda oração feita com fé.", cap:"Deuteronômio 4", en:"Those who call upon God, shall certainly find him within call, ready to give an answer of peace to every prayer of faith."},
+    {t:"Ninguém rejeita o governo do seu Deus sem antes abandonar o entendimento de um homem.", cap:"Deuteronômio 4", en:"None cast off the government of their God, but those who first abandon the understanding of a man."}],
+  'dt-05':[{t:"O único caminho para ser feliz é ser santo.", cap:"Deuteronômio 5", en:"The only way to be happy, is to be holy."},
+    {t:"Que os crentes façam disto, cada vez mais, o seu estudo e a sua alegria: fazer como o Senhor Deus mandou.", cap:"Deuteronômio 5", en:"Let believers make it more and more their study and delight, to do as the Lord God hath commanded."}],
   'nm-27':[{t:"Isto nos ensina a dobrar as nossas devoções nos dias de descanso, como o dever do dia exige.", cap:"Números 28", en:"This teaches us to double our devotions on sabbath days, for so the duty of the day requires."},
     {t:"Cristo pode suprir as necessidades de cada dia, cada semana, cada mês, cada ano, cada ordenança, cada caso.", cap:"Números 28", en:"Christ is able to supply the wants of every day, every week, every month, every year, every ordinance, every case."}],
   'nm-29':[{t:"De tudo o que temos, Deus justamente reclama uma parte.", cap:"Números 31", en:"Whatever we have, God justly claims a part."},

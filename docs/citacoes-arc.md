@@ -295,3 +295,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.50.0 — Números capítulo por capítulo, lote 6 (Nm 28 – 36) (conferir com a ARC)
 - Nm 28:1 – 36:13
+
+## 0.52.0 — Deuteronômio capítulo por capítulo, lote 1 (Dt 1 – 5) (conferir com a ARC)
+- Dt 1:1 – 5:33
