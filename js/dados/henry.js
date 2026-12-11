@@ -3,6 +3,15 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'nm-01':[{t:"Serviços singulares serão recompensados com honras singulares.", cap:"Números 1", en:"Singular services shall be recompensed by singular honours."},
+    {t:"É preciso grande cuidado para prevenir o pecado, porque prevenir o pecado é prevenir a ira.", cap:"Números 1", en:"Great care must be taken to prevent sin, for preventing sin is preventing wrath."}],
+  'nm-02':{t:"Era um sinal da presença graciosa de Deus.", cap:"Números 2", en:"It was a token of God's gracious presence."},
+  'nm-03':[{t:"A quem Deus dá trabalho, ele dá também ajuda.", cap:"Números 3", en:"Those whom God finds work for, he will find help for."},
+    {t:"Todos os homens são do Senhor pela criação, e todos os verdadeiros cristãos são dele pela redenção.", cap:"Números 3", en:"All men are the Lord's by creation, and all true Christians are his by redemption."}],
+  'nm-04':[{t:"A palavra nazireu significa separação.", cap:"Números 6", en:"The word Nazarite signifies separation."},
+    {t:"Os que se separam para Deus não devem satisfazer os desejos do corpo, mas mantê-lo sob controle.", cap:"Números 6", en:"Those who separate themselves to God, must not gratify the desires of the body, but keep it under."}],
+  'nm-05':{t:"Os sacerdotes deviam abençoar solenemente o povo em nome do Senhor.", cap:"Números 6", en:"The priests were solemnly to bless the people in the name of the Lord."},
+  'nm-06':{t:"As obrigações necessárias devem sempre vir antes das ofertas voluntárias.", cap:"Números 7", en:"Necessary observances must always take place of free-will offerings."},
   'lv-21':{t:"Isto era figura da redenção por Cristo da escravidão do pecado e de Satanás.", cap:"Levítico 25", en:"This was typical of redemption by Christ from the slavery of sin and Satan."},
   'lv-22':{t:"Cedo ou tarde, o pecado será a ruína, e não só a vergonha, de todo povo.", cap:"Levítico 26", en:"Sooner or later, sin will be the ruin, as well as the reproach, of every people."},
   'lv-23':[{t:"As coisas consagradas eram santíssimas ao Senhor e não podiam ser tomadas de volta nem usadas para outros fins.", cap:"Levítico 27", en:"Devoted things were most holy to the Lord, and could neither be taken back nor applied to other purposes."},

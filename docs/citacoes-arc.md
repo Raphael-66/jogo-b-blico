@@ -277,3 +277,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.44.0 — Levítico capítulo por capítulo, lote 5 (Levítico completo) (conferir com a ARC)
 - Lv 25:23-55; 26:1-46; 27:1-34
+
+## 0.45.0 — Números capítulo por capítulo, lote 1 (Nm 1 – 7) (conferir com a ARC)
+- Nm 1:1-54; 2:1-34; 3:5-51; 4:1-49; 5:1-31; 6:1-27; 7:1-89

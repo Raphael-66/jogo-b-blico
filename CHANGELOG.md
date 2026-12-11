@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.45.0 — Números capítulo por capítulo, lote 1 (Nm 1 – 7)
+- Seis módulos: o censo (1), as bandeiras ao redor da tenda (2), os levitas no lugar dos primogênitos (3–4), a pureza do arraial e o nazireu (5:1 – 6:21), a bênção sacerdotal (6:22-27) e as ofertas dos príncipes (7).
+
 ## 0.44.0 — Levítico capítulo por capítulo, lote 5 (Levítico completo)
 - Três módulos: o resgatador (25:23-55), andarei no meio de vós (26) e votos, primogênitos e dízimos (27). Com isso, todo o livro de Levítico tem estudo próprio.
 
