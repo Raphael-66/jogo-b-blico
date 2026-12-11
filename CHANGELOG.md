@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.47.0 — Números capítulo por capítulo, lote 3 (Nm 13 – 17)
+- Cinco módulos: os doze espias e o cacho de Escol (13), a revolta e os quarenta anos (14), quando entrardes na terra (15), a rebelião de Corá (16) e a vara de Arão que floresceu (17).
+
 ## 0.46.0 — Números capítulo por capítulo, lote 2 (Nm 8 – 12)
 - Cinco módulos: as lâmpadas e os levitas (8), a nuvem, as trombetas e a partida do Sinai (9:15 – 10:36), a queixa e as codornizes (11), os setenta anciãos e o Espírito (11:16-30) e Miriã, Arão e o servo fiel (12).
 

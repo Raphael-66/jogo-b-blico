@@ -3,6 +3,16 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'nm-12':[{t:"Andamos por vista, e não por fé.", cap:"Números 13", en:"We walk by sight not by faith."},
+    {t:"A coragem, em tais circunstâncias, só pode nascer de uma fé forte, que só Calebe e Josué possuíam.", cap:"Números 13", en:"Courage in such circumstances can only spring from strong faith, which Caleb and Joshua alone possessed."}],
+  'nm-13':[{t:"Moisés fez humilde intercessão por Israel.", cap:"Números 14", en:"Moses made humble intercession for Israel."},
+    {t:"Deus fez do pecado deles a sua ruína, tomou-os pela palavra, e os seus corpos caíram no deserto.", cap:"Números 14", en:"God made their sin their ruin, took them at their word, and their carcases fell in the wilderness."}],
+  'nm-14':[{t:"Devem ser tidos por pecadores presunçosos os que pecam de propósito contra a vontade e a glória de Deus.", cap:"Números 15", en:"Those are to be reckoned presumptuous sinners, who sin designedly against God's will and glory."},
+    {t:"Deus zela pela honra dos seus sábados, e não terá por inocente quem os profana, seja o que for que os homens façam.", cap:"Números 15", en:"God is jealous for the honour of his sabbaths, and will not hold him guiltless who profanes them, whatever men may do."}],
+  'nm-15':[{t:"O orgulho e a ambição causam grande estrago, tanto nas igrejas quanto nos Estados.", cap:"Números 16", en:"Pride and ambition occasion a great deal of mischief both in churches and states."},
+    {t:"Ele está entre os mortos e os vivos; entre o Juiz eterno e as almas condenadas.", cap:"Números 16", en:"He stands between the dead and the living; between the eternal Judge and the souls under condemnation."}],
+  'nm-16':[{t:"A vara de Arão tornou-se um ramo vivo.", cap:"Números 17", en:"Aaron's rod became a living branch."},
+    {t:"Em alguns pontos havia brotos, em outros flores, em outros frutos, ao mesmo tempo; tudo isso foi milagroso.", cap:"Números 17", en:"In some places there were buds, in others blossoms, in others fruit, at the same time; all this was miraculous."}],
   'nm-07':[{t:"Primeiro devemos nos dar ao Senhor, e depois os nossos serviços.", cap:"Números 8", en:"We must first give ourselves unto the Lord, and then our services."},
     {t:"O próprio Arão acendia as lâmpadas, representando assim o seu divino Mestre.", cap:"Números 8", en:"Aaron himself lighted the lamps, thus representing his Divine Master."}],
   'nm-08':[{t:"Quando a nuvem se levantava, eles partiam, por mais confortáveis que estivessem acampados.", cap:"Números 9", en:"When the cloud was taken up, they removed, however comfortably they were encamped."},
