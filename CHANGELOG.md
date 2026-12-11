@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.54.0 — Deuteronômio capítulo por capítulo, lote 3 (Dt 12 – 18)
+- Seis módulos: o lugar que o Senhor escolher (12), o falso profeta e a sedução (13), dízimos e o ano da remissão (14–15), as três festas de peregrinação (16:1-17), juízes, sacerdotes e o rei segundo a lei (16:18 – 17:20) e um profeta como eu (18).
+
 ## 0.53.0 — Deuteronômio capítulo por capítulo, lote 2 (Dt 6 – 11)
 - Seis módulos: ouve, Israel (6), um povo santo escolhido por amor (7), não só de pão (8), não por causa da tua justiça (9:1 – 10:11), que é que o Senhor pede de ti (10:12-22) e a terra que bebe a chuva do céu (11).
 

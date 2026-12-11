@@ -3,6 +3,15 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'dt-12':[{t:"A obra para Deus deve ser feita com santa alegria e boa disposição.", cap:"Deuteronômio 12", en:"Work for God should be done with holy joy and cheerfulness."},
+    {t:"Quer comamos, quer bebamos, ou façamos outra coisa, somos mandados a fazer tudo para a glória de Deus.", cap:"Deuteronômio 12", en:"Whether we eat or drink, or whatever we do, we are commanded to do all to the glory of God."}],
+  'dt-13':{t:"Não devemos, para agradar aos nossos amigos, quebrar a lei de Deus.", cap:"Deuteronômio 13", en:"We must not, to please our friends, break God's law."},
+  'dt-14':[{t:"É coisa terrível ter contra nós, com razão, o clamor do pobre.", cap:"Deuteronômio 15", en:"It is a dreadful thing to have the cry of the poor justly against us."},
+    {t:"Devemos lembrar que somos devedores à justiça divina e não temos com que pagar.", cap:"Deuteronômio 15", en:"We are to remember that we are debtors to Divine justice, and have nothing to pay with."}],
+  'dt-15':{t:"O nosso dever deve ser o nosso prazer, assim como o nosso deleite.", cap:"Deuteronômio 16", en:"Our duty must be our delight, as well as our enjoyment."},
+  'dt-16':[{t:"Todo favoritismo pessoal deve ser deixado de lado, para que se faça justiça a todos e injustiça a ninguém.", cap:"Deuteronômio 16", en:"All personal regards must be laid aside, so that right is done to all, and wrong to none."},
+    {t:"O escrever e o ler do rei não seriam nada se ele não praticasse o que escrevia e lia.", cap:"Deuteronômio 17", en:"The king's writing and reading were as nothing, if he did not practise what he wrote and read."}],
+  'dt-17':{t:"Ele seria semelhante a Moisés, porém acima dele.", cap:"Deuteronômio 18", en:"He should be like unto Moses, only above him."},
   'dt-06':[{t:"É melhor ter uma fonte do que mil cisternas; um Deus todo-suficiente do que mil amigos insuficientes.", cap:"Deuteronômio 6", en:"It is better to have one fountain than a thousand cisterns; one all-sufficient God than a thousand insufficient friends."},
     {t:"Aqui estão os meios para manter viva a religião no coração e na casa.", cap:"Deuteronômio 6", en:"Here are means for maintaining and keeping up religion in our hearts and houses."}],
   'dt-07':[{t:"Tudo o que nos leva a uma armadilha nos traz debaixo de maldição.", cap:"Deuteronômio 7", en:"Whatever brings us into a snare, brings us under a curse."},
