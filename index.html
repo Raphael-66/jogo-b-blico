@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#1A1512">
-<meta name="versao" content="0.50.0">
+<meta name="versao" content="0.51.0">
 <title>Plenitude — estudo bíblico da Criação a Belém</title>
 <link rel="stylesheet" href="css/estilo.css">
 <link rel="stylesheet" href="css/peregrino.css">
@@ -35,10 +35,17 @@
     <div id="estBody"></div>
   </section>
 
+  <section id="atlas" class="screen" aria-label="Atlas bíblico">
+    <div class="ebar"><button class="chip" id="bAtlVolta">‹ Estudos</button><span id="estTitA" class="serif">Atlas bíblico</span></div>
+    <div id="atlBody"></div>
+  </section>
+
   <section id="menu" class="screen" aria-label="Capítulos">
     <div class="wrap">
       <div><span class="kick">Do Éden a Belém</span><h2 class="serif">O caminho</h2></div>
+      <button class="atl-entra" id="bAtlas"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 15q12 6 24 0M8 25q12-6 24 0M20 3v34" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span><b>Atlas bíblico</b><small>A geografia de cada era, dos patriarcas a Cristo</small></span></button>
       <div id="eras"></div>
+      
       <div class="row"><button class="btn" id="bVers">Meus versículos</button><button class="btn ghost" id="bMenuBack" style="color:var(--la2)">Tela inicial</button></div>
     </div>
   </section>
@@ -138,6 +145,8 @@
 <script src="js/dados/estudo-abraao2.js"></script>
 <script src="js/dados/estudo-jaco-jose.js"></script>
 <script src="js/lugares.js"></script>
+<script src="js/dados/atlas.js"></script>
+<script src="js/atlas.js"></script>
 <script src="js/selo.js"></script>
 <script src="js/figuras.js"></script>
 <script src="js/estudo.js"></script>

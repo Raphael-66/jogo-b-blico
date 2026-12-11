@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## 0.51.0 — Atlas bíblico
+- Novo módulo separado, aberto pelo menu: a geografia da história da salvação em nove eras (patriarcas; Egito e Êxodo; conquista e juízes; reino unido; os dois reinos e a Assíria; exílio na Babilônia; a volta sob a Pérsia; gregos e Macabeus; Roma e o nascimento de Cristo).
+- Dois mapas desenhados à mão: o mundo antigo (do Mediterrâneo à Pérsia, da Ásia Menor a Sabá) e a terra de Canaã. Cada era mostra os impérios da época, as rotas (Abraão, Êxodo, deportações, volta, Alexandre, os magos), os lugares com o que a Bíblia e a história dizem, a linha do tempo, o mundo naquele tempo, Cristo nesta era e um desafio de encontrar no mapa.
+- Teste novo: tests/atlas.py.
+
 ## 0.50.0 — Números capítulo por capítulo, lote 6 (Nm 28 – 36)
 - Sete módulos: as ofertas de cada dia e de cada festa (28–29), os votos (30), a guerra contra Midiã (31), Rúben e Gade (32), as jornadas no deserto, com a rota no mapa (33), as fronteiras e as cidades de refúgio (34–35) e a herança das filhas (36). Com isso, todo o livro de Números tem estudo próprio.
 

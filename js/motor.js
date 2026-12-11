@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.50.0';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.51.0';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -44,6 +44,7 @@ function load(){
     S.caderno = d.caderno && typeof d.caderno==='object' ? d.caderno : {};
     S.lido = d.lido && typeof d.lido==='object' ? d.lido : {};
     S.aval = Array.isArray(d.aval) ? d.aval.slice(-60) : [];
+    S.atlas = d.atlas && typeof d.atlas==='object' ? d.atlas : {};
   }catch(e){}
 }
 function save(){ try{ localStorage.setItem(SAVE_KEY, JSON.stringify({...S, started:true})); }catch(e){} }
@@ -57,7 +58,7 @@ function show(id){ document.querySelectorAll('.screen').forEach(e => { const on 
 function voltar(){
   if($('#modal').classList.contains('on')){ closeModal(); return true; }
   const on = document.querySelector('.screen.on'), id = on && on.id;
-  if(id === 'scene' || id === 'end' || id === 'estudo'){ stopType(); openMenu(); return true; }
+  if(id === 'scene' || id === 'end' || id === 'estudo' || id === 'atlas'){ stopType(); openMenu(); return true; }
   if(id === 'menu'){ toTitle(); return false; }
   return false;
 }
@@ -582,6 +583,8 @@ $('#bHow').onclick = () => openHow();
 $('#bNew').onclick = () => { initAudio(); openMenu(); };
 $('#bContinue').onclick = () => { initAudio(); if(S.cap && capById(S.cap) && !S.done[S.cap]) goCap(S.cap, S.scene); else openMenu(); };
 $('#bMenuBack').onclick = () => toTitle();
+$('#bAtlas').onclick = () => abrirAtlas(0);
+$('#bAtlVolta').onclick = () => openMenu();
 $('#bModo').onclick = () => { S.opts.modo = kid() ? 'estudo' : 'crianca'; saveOpts(); refreshTitle(); sfx('tap'); };
 const DIA = 864e5;
 const versDue = () => CAPS.filter(c => S.done[c.id] && c.versiculo).filter(c => { const r = S.rev[c.id]; return !r || Date.now() - r.t >= Math.pow(2, r.n) * DIA; });

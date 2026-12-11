@@ -205,3 +205,76 @@ details.reg summary::after{color:var(--tinta-3)}
 .mack{border-left:3px solid var(--terra)}
 .mack blockquote{margin:6px 0 6px;font-size:1.02em;font-style:italic;color:var(--tinta)}
 .mack figcaption{font:13px/1.4 var(--f-ui);color:var(--tinta-3)}
+
+/* ===== atlas bíblico ===== */
+#atlas{background:var(--papel);color:var(--tinta);overflow-y:auto;overflow-x:hidden}
+#atlas .ebar{max-width:100%;box-sizing:border-box}
+#atlas .ebar #estTitA{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#atlas .ebar #estTitA{flex:1;font-size:17px;color:var(--estrela)}
+#atlBody{max-width:680px;margin:0 auto;padding:12px 14px calc(env(safe-area-inset-bottom) + 40px);font-family:var(--f-livro);font-size:calc(var(--txt) + 1px);line-height:1.6}
+#atlas .kick{font:600 12px var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+#atlas .ehead h2{margin:2px 0;font-size:28px;font-weight:400;line-height:1.2}
+#atlas .refv{color:var(--rubrica);font-family:var(--f-ui);font-weight:600;font-size:.78em}
+.atl-strip{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin:0 -14px 4px;padding-left:14px;scroll-snap-type:x proximity;scrollbar-width:none}
+.atl-strip::-webkit-scrollbar{display:none}
+.atl-era{flex:none;scroll-snap-align:center;display:grid;grid-template-columns:auto 1fr;column-gap:8px;align-items:center;text-align:left;min-width:132px;min-height:52px;padding:7px 12px 7px 8px;border-radius:var(--r-m);background:var(--folha);border:1.5px solid var(--filete);font-family:var(--f-ui);color:var(--tinta);box-shadow:var(--sombra-folha)}
+.atl-era b{grid-row:span 2;position:relative;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--noite-2);color:var(--estrela);font-size:14px}
+.atl-era span{font-weight:600;font-size:14px;white-space:nowrap}
+.atl-era small{font-size:11.5px;color:var(--terra);white-space:nowrap}
+.atl-era.sel{background:var(--noite-2);border-color:var(--noite-2);color:var(--papel)}
+.atl-era.sel b{background:var(--candeia,#D9932B);color:var(--tinta)}
+.atl-era.sel small{color:#E6CF9E}
+.atl-era.feito b::after{content:'✓';position:absolute;right:-5px;top:-5px;font-size:11px;color:#2E6B4E;background:var(--folha);border-radius:50%;width:15px;height:15px;display:grid;place-items:center;line-height:1}
+.atl-resumo{margin:6px 0 12px}
+.atl-mapa{margin:0 -6px 12px}
+.atl-tabs{display:flex;gap:6px;margin:0 6px 8px}
+.atl-tabs .chip{flex:1;min-height:40px;border-radius:20px;background:var(--folha);border:1.5px solid var(--filete);color:var(--tinta);font:600 14px var(--f-ui)}
+.atl-tabs .chip.sel{background:var(--noite-2);color:var(--estrela);border-color:var(--noite-2)}
+.atl-svgbox{border-radius:var(--r-m);overflow:hidden;background:#E6D3A6;box-shadow:0 0 0 1px #2b21181a,var(--sombra-folha)}
+.atl-svg{display:block;width:100%;height:auto;max-height:72vh}
+.atl-svg .place-pt{cursor:pointer;outline:none}
+.atl-svg .place-pt:focus-visible rect{stroke:#9E3324;stroke-width:2}
+.atl-svg .rota{animation:atlRota 1.8s ease-out backwards}
+@keyframes atlRota{from{stroke-dashoffset:400;opacity:0}to{stroke-dashoffset:0;opacity:1}}
+.atl-svg .reg{animation:atlReg .9s ease-out backwards}
+@keyframes atlReg{from{fill-opacity:0;stroke-opacity:0}}
+.calm .atl-svg .rota,.calm .atl-svg .reg{animation:none}
+@media (prefers-reduced-motion:reduce){.atl-svg .rota,.atl-svg .reg{animation:none}}
+.atl-leg{display:flex;flex-wrap:wrap;gap:4px 12px;margin:8px 6px 0;font:13px var(--f-ui);color:#5b4630}
+.atl-leg span{display:inline-flex;align-items:center;gap:6px}
+.atl-leg i{display:inline-block;width:14px;height:10px;border-radius:3px;opacity:.6}
+.atl-leg i.rt{width:18px;height:0;border-top:3px dashed;border-radius:0;opacity:1}
+.atl-mapa .lugar-info{margin:10px 6px 0;padding:10px 14px;font-size:15.5px;line-height:1.5}
+.atl-mapa .lugar-info .src{font-size:13px;color:var(--terra)}
+.atl-mapa .lugar-info.abre{animation:atlAbre .25s ease-out}
+@keyframes atlAbre{from{opacity:0;transform:translateY(6px)}}
+#atlDesBox{margin:10px 6px 0}
+.atl-desbtn{width:100%;min-height:46px;color:var(--tinta)!important;border:1.5px solid var(--filete)!important;background:var(--folha)!important}
+.atl-desafio{background:var(--noite-2);color:var(--papel);border-radius:var(--r-m);padding:10px 14px}
+.atl-desafio .kick{color:#E6CF9E!important}
+.atl-desafio p{margin:4px 0}
+.atl-desafio .serif{font-size:19px;line-height:1.35}
+.atl-desafio .hint{color:#E6CF9E;font-family:var(--f-ui);font-size:14px}
+.atl-desafio.ok{background:#2E6B4E;font-family:var(--f-ui)}
+.atl-desafio .btn.ghost{color:var(--papel)!important;border-color:#E6CF9E}
+.atl-dica{margin:8px 6px 0;font:13px var(--f-ui);color:#6b5436}
+.atl-nota{font:14px/1.5 var(--f-ui);color:#6b5436;background:#efe2c4;border-radius:var(--r-s);padding:8px 12px}
+.atl-sec{margin:22px 0 0}
+.atl-sec h3{font-size:22px;font-weight:400;margin:0 0 8px;border-bottom:2px solid var(--filete);padding-bottom:6px}
+.atl-tl{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--filete)}
+.atl-tl li{position:relative;margin:0 0 10px;padding-left:4px}
+.atl-tl li::before{content:'';position:absolute;left:-21px;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--rubrica);box-shadow:0 0 0 3px var(--papel)}
+.atl-tl b{display:block;font:600 13px var(--f-ui);color:var(--terra);letter-spacing:.02em}
+.atl-fat{margin:0;padding-left:20px}
+.atl-fat li{margin:0 0 9px}
+.atl-cristo{padding:14px 16px;margin-top:22px}
+.atl-cristo .kick{color:var(--estrela)!important}
+.atl-cristo p{margin:6px 0 0}
+#atlas .read{font-style:italic;margin:16px 0}
+.atl-nav{justify-content:space-between;gap:10px}
+.atl-nav .btn{flex:1}
+.atl-nav .btn.ghost{color:var(--tinta)!important;border-color:var(--filete)}
+.atl-entra{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:0 0 12px;padding:12px 14px;border-radius:var(--r-l);background:linear-gradient(160deg,var(--noite-2),var(--noite));color:var(--estrela);border:0;box-shadow:var(--sombra-folha);font-family:var(--f-ui);min-height:64px}
+.atl-entra svg{width:38px;height:38px;flex:none}
+.atl-entra b{display:block;font:400 20px var(--f-livro);color:var(--papel)}
+.atl-entra small{display:block;font-size:13px;color:#E6CF9E}
