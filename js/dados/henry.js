@@ -3,6 +3,16 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'dt-06':[{t:"É melhor ter uma fonte do que mil cisternas; um Deus todo-suficiente do que mil amigos insuficientes.", cap:"Deuteronômio 6", en:"It is better to have one fountain than a thousand cisterns; one all-sufficient God than a thousand insufficient friends."},
+    {t:"Aqui estão os meios para manter viva a religião no coração e na casa.", cap:"Deuteronômio 6", en:"Here are means for maintaining and keeping up religion in our hearts and houses."}],
+  'dt-07':[{t:"Tudo o que nos leva a uma armadilha nos traz debaixo de maldição.", cap:"Deuteronômio 7", en:"Whatever brings us into a snare, brings us under a curse."},
+    {t:"A obra da santificação avança aos poucos; mas no fim haverá vitória completa.", cap:"Deuteronômio 7", en:"The work of sanctification is carried on gradually; but at length there will be a complete victory."}],
+  'dt-09':[{t:"É pela maldade dessas nações que Deus as expulsa.", cap:"Deuteronômio 9", en:"It is for the wickedness of these nations that God drives them out."},
+    {t:"Atribuamos toda a vitória, toda a glória e todo o louvor àquele que é o único que traz a salvação.", cap:"Deuteronômio 9", en:"Let us refer all the victory, all the glory, and all the praise, to Him who alone bringeth salvation."}],
+  'dt-10':[{t:"Devemos temer ao Senhor nosso Deus.", cap:"Deuteronômio 10", en:"We must fear the Lord our God."},
+    {t:"Há verdadeira honra e prazer na obediência.", cap:"Deuteronômio 10", en:"There is true honour and pleasure in obedience."}],
+  'dt-11':[{t:"O amor se manifesta na obediência, e só é aceitável a obediência que nasce do amor.", cap:"Deuteronômio 11", en:"Love will work in obedience, and that only is acceptable obedience which flows from a principle of love."},
+    {t:"O pecado tende a encurtar os dias de todos os homens e os dias de prosperidade de um povo.", cap:"Deuteronômio 11", en:"Sin tends to shorten the days of all men, and to shorten the days of a people's prosperity."}],
   'dt-01':[{t:"Não estamos limitados no poder e na bondade de Deus; por que haveríamos de nos limitar na nossa fé e esperança?", cap:"Deuteronômio 1", en:"We are not straitened in the power and goodness of God; why should we be straitened in our own faith and hope?"},
     {t:"Ninguém jamais olhou para a terra santa sem ter de reconhecer que era uma boa terra.", cap:"Deuteronômio 1", en:"Never any looked into the Holy Land, but they must own it to be a good land."}],
   'dt-02':[{t:"O domínio não se funda na graça.", cap:"Deuteronômio 2", en:"Dominion is not founded in grace."},

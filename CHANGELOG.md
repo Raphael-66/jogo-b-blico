@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.53.0 — Deuteronômio capítulo por capítulo, lote 2 (Dt 6 – 11)
+- Seis módulos: ouve, Israel (6), um povo santo escolhido por amor (7), não só de pão (8), não por causa da tua justiça (9:1 – 10:11), que é que o Senhor pede de ti (10:12-22) e a terra que bebe a chuva do céu (11).
+
 ## 0.52.0 — Deuteronômio capítulo por capítulo, lote 1 (Dt 1 – 5)
 - Cinco módulos: onze dias, quarenta anos (1), Seom e Ogue (2:1 – 3:22), Moisés vê a terra mas não entra (3:23-29), guarda-te, não esqueças (4) e os Dez Mandamentos repetidos (5).
 
