@@ -3,6 +3,15 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'nm-17':[{t:"Sustento escandaloso faz ministros escandalosos.", cap:"Números 18", en:"Scandalous maintenance makes scandalous ministers."},
+    {t:"Quanto maior a obra e o poder confiados a nós, maior o perigo de trairmos essa confiança.", cap:"Números 18", en:"The greater the trust of work and power that is committed to us, the greater danger there is of betraying that trust."}],
+  'nm-18':[{t:"A novilha devia ser queimada por inteiro.", cap:"Números 19", en:"The heifer was to be wholly burned."},
+    {t:"Não podemos ser purificados pela cinza a não ser na água corrente.", cap:"Números 19", en:"We cannot be purified by the ashes, otherwise than in the running water."}],
+  'nm-19':[{t:"Deviam falar à rocha, mas a feriram.", cap:"Números 20", en:"They were to speak to the rock, but they smote it."},
+    {t:"Arão, embora morra por sua transgressão, morre em paz e com honra.", cap:"Números 20", en:"Aaron, though he dies for his transgression, dies with ease, and in honour."}],
+  'nm-20':{t:"O pecado morde como serpente e pica como víbora.", cap:"Números 21", en:"Sin bites like a serpent, and stings like an adder."},
+  'nm-21':[{t:"Deus abençoou o seu povo com uma provisão de água.", cap:"Números 21", en:"God blessed his people with a supply of water."},
+    {t:"Os inimigos da igreja de Deus muitas vezes perecem pelos conselhos que julgam mais sábios.", cap:"Números 21", en:"The enemies of God's church often perish by the counsels they think most wisely taken."}],
   'nm-12':[{t:"Andamos por vista, e não por fé.", cap:"Números 13", en:"We walk by sight not by faith."},
     {t:"A coragem, em tais circunstâncias, só pode nascer de uma fé forte, que só Calebe e Josué possuíam.", cap:"Números 13", en:"Courage in such circumstances can only spring from strong faith, which Caleb and Joshua alone possessed."}],
   'nm-13':[{t:"Moisés fez humilde intercessão por Israel.", cap:"Números 14", en:"Moses made humble intercession for Israel."},

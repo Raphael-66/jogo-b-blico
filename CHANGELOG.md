@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.48.0 — Números capítulo por capítulo, lote 4 (Nm 18 – 21)
+- Cinco módulos: eu sou a tua parte (18), a novilha vermelha (19), a rocha ferida e a morte de Arão (20), a serpente de bronze (21:4-9) e o poço, Seom e Ogue (21:10-35).
+
 ## 0.47.0 — Números capítulo por capítulo, lote 3 (Nm 13 – 17)
 - Cinco módulos: os doze espias e o cacho de Escol (13), a revolta e os quarenta anos (14), quando entrardes na terra (15), a rebelião de Corá (16) e a vara de Arão que floresceu (17).
 
