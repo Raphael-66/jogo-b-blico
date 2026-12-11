@@ -3,6 +3,15 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'nm-07':[{t:"Primeiro devemos nos dar ao Senhor, e depois os nossos serviços.", cap:"Números 8", en:"We must first give ourselves unto the Lord, and then our services."},
+    {t:"O próprio Arão acendia as lâmpadas, representando assim o seu divino Mestre.", cap:"Números 8", en:"Aaron himself lighted the lamps, thus representing his Divine Master."}],
+  'nm-08':[{t:"Quando a nuvem se levantava, eles partiam, por mais confortáveis que estivessem acampados.", cap:"Números 9", en:"When the cloud was taken up, they removed, however comfortably they were encamped."},
+    {t:"É muito seguro e agradável andar quando vemos Deus à nossa frente, e descansar onde ele nos manda descansar.", cap:"Números 9", en:"It is very safe and pleasant going when we see God before us, and resting where he appoints us to rest."}],
+  'nm-09':[{t:"Estavam cansados da provisão que Deus tinha feito para eles, embora fosse alimento saudável e nutritivo.", cap:"Números 11", en:"They were weary of the provision God had made for them, although wholesome food and nourishing."},
+    {t:"Deus muitas vezes concede, em ira, os desejos dos pecadores, enquanto nega, em amor, os desejos do seu povo.", cap:"Números 11", en:"God often grants the desires of sinners in wrath, while he denies the desires of his own people in love."}],
+  'nm-10':{t:"O Espírito de Deus não está preso ao tabernáculo, mas, como o vento, sopra onde quer.", cap:"Números 11", en:"The Spirit of God is not confined to the tabernacle, but, like the wind, blows where He listeth."},
+  'nm-11':[{t:"Quando Deus se vai, o mal vem: não espere nada de bom quando Deus se retira.", cap:"Números 12", en:"When God goes, evil comes: expect no good when God departs."},
+    {t:"Muitas coisas se opõem a nós, mas nada nos atrapalha tanto no caminho do céu quanto o pecado.", cap:"Números 12", en:"Many things oppose us, but nothing so hinders us in the way to heaven, as sin."}],
   'nm-01':[{t:"Serviços singulares serão recompensados com honras singulares.", cap:"Números 1", en:"Singular services shall be recompensed by singular honours."},
     {t:"É preciso grande cuidado para prevenir o pecado, porque prevenir o pecado é prevenir a ira.", cap:"Números 1", en:"Great care must be taken to prevent sin, for preventing sin is preventing wrath."}],
   'nm-02':{t:"Era um sinal da presença graciosa de Deus.", cap:"Números 2", en:"It was a token of God's gracious presence."},

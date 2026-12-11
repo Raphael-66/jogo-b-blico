@@ -280,3 +280,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.45.0 — Números capítulo por capítulo, lote 1 (Nm 1 – 7) (conferir com a ARC)
 - Nm 1:1-54; 2:1-34; 3:5-51; 4:1-49; 5:1-31; 6:1-27; 7:1-89
+
+## 0.46.0 — Números capítulo por capítulo, lote 2 (Nm 8 – 12) (conferir com a ARC)
+- Nm 8:1-26; 9:15-23; 10:1-36; 11:1-35; 12:1-16

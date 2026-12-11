@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.46.0 — Números capítulo por capítulo, lote 2 (Nm 8 – 12)
+- Cinco módulos: as lâmpadas e os levitas (8), a nuvem, as trombetas e a partida do Sinai (9:15 – 10:36), a queixa e as codornizes (11), os setenta anciãos e o Espírito (11:16-30) e Miriã, Arão e o servo fiel (12).
+
 ## 0.45.0 — Números capítulo por capítulo, lote 1 (Nm 1 – 7)
 - Seis módulos: o censo (1), as bandeiras ao redor da tenda (2), os levitas no lugar dos primogênitos (3–4), a pureza do arraial e o nazireu (5:1 – 6:21), a bênção sacerdotal (6:22-27) e as ofertas dos príncipes (7).
 
