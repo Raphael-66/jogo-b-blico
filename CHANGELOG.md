@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.50.0 — Números capítulo por capítulo, lote 6 (Nm 28 – 36)
+- Sete módulos: as ofertas de cada dia e de cada festa (28–29), os votos (30), a guerra contra Midiã (31), Rúben e Gade (32), as jornadas no deserto, com a rota no mapa (33), as fronteiras e as cidades de refúgio (34–35) e a herança das filhas (36). Com isso, todo o livro de Números tem estudo próprio.
+
 ## 0.49.0 — Números capítulo por capítulo, lote 5 (Nm 22 – 27)
 - Cinco módulos: Balaque, Balaão e a jumenta (22), as quatro profecias e a estrela de Jacó (23–24), Baal-Peor e o zelo de Fineias (25), o segundo censo e as filhas de Zelofeade (26:1 – 27:11) e Josué no lugar de Moisés (27:12-23).
 

@@ -3,6 +3,16 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'nm-27':[{t:"Isto nos ensina a dobrar as nossas devoções nos dias de descanso, como o dever do dia exige.", cap:"Números 28", en:"This teaches us to double our devotions on sabbath days, for so the duty of the day requires."},
+    {t:"Cristo pode suprir as necessidades de cada dia, cada semana, cada mês, cada ano, cada ordenança, cada caso.", cap:"Números 28", en:"Christ is able to supply the wants of every day, every week, every month, every year, every ordinance, every case."}],
+  'nm-29':[{t:"De tudo o que temos, Deus justamente reclama uma parte.", cap:"Números 31", en:"Whatever we have, God justly claims a part."},
+    {t:"O homem faz pouco caso do mal do pecado, mas Deus o abomina.", cap:"Números 31", en:"Man makes light of the evil of sin, but God abhors it."}],
+  'nm-30':{t:"Sabei que o vosso pecado vos há de achar.", cap:"Números 32", en:"Be sure your sin will find you out."},
+  'nm-31':[{t:"Se não expulsarmos o pecado, o pecado nos expulsará.", cap:"Números 33", en:"If we do not drive out sin, sin will drive us out."},
+    {t:"Se não formos a morte das nossas paixões, as nossas paixões serão a morte da nossa alma.", cap:"Números 33", en:"If we are not the death of our lusts, our lusts will be the death of our souls."}],
+  'nm-32':[{t:"Havia seis cidades de refúgio; de qualquer parte da terra se podia chegar a uma delas em menos de um dia de viagem.", cap:"Números 35", en:"There were six cities of refuge; one or other might be reached in less than a day's journey from any part of the land."},
+    {t:"A porta da cidade ficava aberta noite e dia.", cap:"Números 35", en:"The gate of the city stood open night and day."}],
+  'nm-33':{t:"Deus não queria que uma tribo fosse enriquecida à custa de outra.", cap:"Números 36", en:"God would not have one tribe enriched at the expense of another."},
   'nm-22':[{t:"O Senhor abriu a boca da jumenta.", cap:"Números 22", en:"The Lord opened the mouth of the ass."},
     {t:"Este Anjo era adversário de Balaão, porque Balaão o tinha por seu adversário.", cap:"Números 22", en:"This angel was an adversary to Balaam, because Balaam counted him his adversary."}],
   'nm-23':[{t:"Querem ser santos no céu, mas não santos na terra.", cap:"Números 23", en:"They would be saints in heaven, but not saints on earth."},
