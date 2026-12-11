@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.56.0 — Deuteronômio capítulo por capítulo, lote 5 (Dt 29 – 34)
+- Seis módulos: as coisas encobertas e as reveladas (29), escolhe a vida (30), esforça-te e tem bom ânimo (31), o cântico de Moisés, a Rocha (32), a bênção das tribos (33) e a morte de Moisés no Nebo (34). Com isso, todo o Pentateuco tem estudo capítulo por capítulo.
+
 ## 0.55.0 — Deuteronômio capítulo por capítulo, lote 4 (Dt 19 – 28)
 - Cinco módulos: as cidades de refúgio e as leis da guerra (19–20), o pendurado no madeiro (21), leis de misericórdia (22–25), as primícias e a confissão (26) e Ebal e Gerizim, a bênção e a maldição (27–28).
 

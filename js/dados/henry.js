@@ -3,6 +3,16 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'dt-23':[{t:"Somos proibidos de investigar por curiosidade os conselhos secretos de Deus e de decidir a respeito deles.", cap:"Deuteronômio 29", en:"We are forbidden curiously to inquire into the secret counsels of God, and to determine concerning them."},
+    {t:"Ele não nos negou nada que nos seja proveitoso, mas só aquilo que é bom ignorarmos.", cap:"Deuteronômio 29", en:"He has kept back nothing that is profitable for us, but only that of which it is good for us to be ignorant."}],
+  'dt-24':[{t:"Se eles e os seus amassem a Deus e o servissem, viveriam e seriam felizes.", cap:"Deuteronômio 30", en:"If they and theirs would love God, and serve him, they should live and be happy."},
+    {t:"Mas a palavra está perto de nós, e Cristo nessa palavra.", cap:"Deuteronômio 30", en:"But the word is nigh us, and Christ in that word."}],
+  'dt-25':[{t:"Josué recebe de bom grado a exortação de Moisés para ser forte e corajoso.", cap:"Deuteronômio 31", en:"Joshua is well pleased to be admonished by Moses to be strong and of good courage."},
+    {t:"Esta leitura solene da lei devia ser feita no ano da remissão.", cap:"Deuteronômio 31", en:"This solemn reading of the law must be done in the year of release."}],
+  'dt-27':[{t:"Por mais baixo que o povo de Deus seja levado, os braços eternos estão por baixo dele.", cap:"Deuteronômio 33", en:"How low soever the people of God are at any time brought, everlasting arms are underneath them."},
+    {t:"Em perigo de qualquer mal, ou na falta de qualquer bem, tinham um Deus eterno a quem recorrer.", cap:"Deuteronômio 33", en:"If in danger of any harm, or in want of any good, they had an eternal God to go to."}],
+  'dt-28':[{t:"Moisés morreu muito serenamente; morreu \"pela boca do Senhor\", segundo a vontade de Deus.", cap:"Deuteronômio 34", en:"Moses died very easily; he died \"at the mouth of the Lord,\" according to the will of God."},
+    {t:"O lugar da sua sepultura não foi conhecido.", cap:"Deuteronômio 34", en:"The place of his burial was not known."}],
   'dt-18':[{t:"Dão-se instruções para fixar os marcos em Canaã.", cap:"Deuteronômio 19", en:"Direction is given to fix landmarks in Canaan."},
     {t:"Que cada um se contente com a sua porção e seja justo com o vizinho em todas as coisas.", cap:"Deuteronômio 19", en:"Let every man be content with his own lot, and be just to his neighbours in all things."}],
   'dt-20':[{t:"Deixa o pobre devedor dormir na sua própria roupa e louvar a Deus pela tua bondade para com ele.", cap:"Deuteronômio 24", en:"Let the poor debtor sleep in his own raiment, and praise God for thy kindness to him."},
