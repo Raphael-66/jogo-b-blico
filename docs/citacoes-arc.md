@@ -304,3 +304,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.54.0 — Deuteronômio capítulo por capítulo, lote 3 (Dt 12 – 18) (conferir com a ARC)
 - Dt 12:1 – 18:22
+
+## 0.55.0 — Deuteronômio capítulo por capítulo, lote 4 (Dt 19 – 28) (conferir com a ARC)
+- Dt 19:1 – 28:68

@@ -3,6 +3,12 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'dt-18':[{t:"Dão-se instruções para fixar os marcos em Canaã.", cap:"Deuteronômio 19", en:"Direction is given to fix landmarks in Canaan."},
+    {t:"Que cada um se contente com a sua porção e seja justo com o vizinho em todas as coisas.", cap:"Deuteronômio 19", en:"Let every man be content with his own lot, and be just to his neighbours in all things."}],
+  'dt-20':[{t:"Deixa o pobre devedor dormir na sua própria roupa e louvar a Deus pela tua bondade para com ele.", cap:"Deuteronômio 24", en:"Let the poor debtor sleep in his own raiment, and praise God for thy kindness to him."},
+    {t:"A dificuldade é praticar isso no andar e no trato de cada dia.", cap:"Deuteronômio 24", en:"The difficulty is to attend to them in our daily walk and conversation."}],
+  'dt-22':[{t:"Deus é tardio em irar-se, mas rápido em mostrar misericórdia.", cap:"Deuteronômio 28", en:"God is slow to anger, but swift to show mercy."},
+    {t:"Aonde quer que o pecador vá, a maldição de Deus o segue; onde quer que esteja, ela repousa sobre ele.", cap:"Deuteronômio 28", en:"Wherever the sinner goes, the curse of God follows; wherever he is, it rests upon him."}],
   'dt-12':[{t:"A obra para Deus deve ser feita com santa alegria e boa disposição.", cap:"Deuteronômio 12", en:"Work for God should be done with holy joy and cheerfulness."},
     {t:"Quer comamos, quer bebamos, ou façamos outra coisa, somos mandados a fazer tudo para a glória de Deus.", cap:"Deuteronômio 12", en:"Whether we eat or drink, or whatever we do, we are commanded to do all to the glory of God."}],
   'dt-13':{t:"Não devemos, para agradar aos nossos amigos, quebrar a lei de Deus.", cap:"Deuteronômio 13", en:"We must not, to please our friends, break God's law."},

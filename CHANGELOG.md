@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.55.0 — Deuteronômio capítulo por capítulo, lote 4 (Dt 19 – 28)
+- Cinco módulos: as cidades de refúgio e as leis da guerra (19–20), o pendurado no madeiro (21), leis de misericórdia (22–25), as primícias e a confissão (26) e Ebal e Gerizim, a bênção e a maldição (27–28).
+
 ## 0.54.0 — Deuteronômio capítulo por capítulo, lote 3 (Dt 12 – 18)
 - Seis módulos: o lugar que o Senhor escolher (12), o falso profeta e a sedução (13), dízimos e o ano da remissão (14–15), as três festas de peregrinação (16:1-17), juízes, sacerdotes e o rei segundo a lei (16:18 – 17:20) e um profeta como eu (18).
 
