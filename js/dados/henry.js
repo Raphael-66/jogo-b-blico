@@ -3,6 +3,19 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'lv-21':{t:"Isto era figura da redenção por Cristo da escravidão do pecado e de Satanás.", cap:"Levítico 25", en:"This was typical of redemption by Christ from the slavery of sin and Satan."},
+  'lv-22':{t:"Cedo ou tarde, o pecado será a ruína, e não só a vergonha, de todo povo.", cap:"Levítico 26", en:"Sooner or later, sin will be the ruin, as well as the reproach, of every people."},
+  'lv-23':[{t:"As coisas consagradas eram santíssimas ao Senhor e não podiam ser tomadas de volta nem usadas para outros fins.", cap:"Levítico 27", en:"Devoted things were most holy to the Lord, and could neither be taken back nor applied to other purposes."},
+    {t:"Mas Deus não aprovava um zelo tão grande que arruinasse a família de alguém.", cap:"Levítico 27", en:"But God would not approve such a degree of zeal as ruined a man's family."}],
+  'lv-16':[{t:"A aderência firme e constante às ordenanças de Deus é a proteção mais eficaz contra os pecados graves.", cap:"Levítico 18", en:"Close and constant adherence to God's ordinances is the most effectual preservative from gross sin."},
+    {t:"Só a graça de Deus nos guardará; e essa graça deve ser esperada no uso dos meios da graça.", cap:"Levítico 18", en:"The grace of God only will secure us; that grace is to be expected only in the use of the means of grace."}],
+  'lv-17':[{t:"Muitas vezes temos de negar a nós mesmos pelo bem do nosso próximo.", cap:"Levítico 19", en:"We must in many cases deny ourselves for the good of our neighbour."},
+    {t:"Os estrangeiros, as viúvas e os órfãos estão sob o cuidado especial de Deus.", cap:"Levítico 19", en:"Strangers, and the widows and fatherless, are God's particular care."}],
+  'lv-18':[{t:"Muitas almas sãs e belas moram em corpos fracos e deformados.", cap:"Levítico 21", en:"Many a healthful, beautiful soul is lodged in a feeble, deformed body."},
+    {t:"Sem mancha e separado dos pecadores, ele exerceu o seu ofício sacerdotal na terra.", cap:"Levítico 21", en:"Without blemish, and separate from sinners, He executed his priestly office on earth."}],
+  'lv-19':[{t:"Ele é a luz da sua igreja, a luz do mundo; na sua palavra e por meio dela, essa luz brilha.", cap:"Levítico 24", en:"He is the Light of his church, the Light of the world; in and through his word this light shines."},
+    {t:"Que inimizade contra Deus deve haver no coração do homem, quando blasfêmias contra Deus saem da sua boca.", cap:"Levítico 24", en:"What enmity against God must be in the heart of man, when blasphemies against God proceed out of his mouth."}],
+  'lv-20':{t:"Este ano de descanso era figura do descanso espiritual em que todos os crentes entram por meio de Cristo.", cap:"Levítico 25", en:"This year of rest typified the spiritual rest which all believers enter into through Christ."},
   'lv-11':{t:"O homem transmite aos filhos a sua natureza depravada.", cap:"Levítico 12", en:"Man imparts his depraved nature to his offspring."},
   'lv-12':{t:"Não só suja a consciência do pecador, mas mancha tudo o que ele tem e tudo o que ele faz.", cap:"Levítico 13", en:"It not only defiles the sinner's conscience, but it brings a stain upon all he has and all that he does."},
   'lv-13':{t:"As duas aves, uma morta e a outra molhada no sangue da que foi morta e depois solta, podem significar Cristo derramando o seu sangue pelos pecadores, e ressuscitando e subindo ao céu.", cap:"Levítico 14", en:"The two birds, one killed, and the other dipped in the blood of the bird that was killed, and then let loose, may signify Christ shedding his blood for sinners, and rising and ascending into heaven."},

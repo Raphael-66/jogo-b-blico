@@ -271,3 +271,9 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.42.0 — Levítico capítulo por capítulo, lote 3 (conferir com a ARC)
 - Lv 12:1-8; 13:1-59; 14:1-57; 15:1-33; 17:1-16
+
+## 0.43.0 — Levítico capítulo por capítulo, lote 4 (conferir com a ARC)
+- Lv 18:1-30; 19:1-37; 20:1-27; 21:1-24; 22:1-33; 24:1-23; 25:1-22
+
+## 0.44.0 — Levítico capítulo por capítulo, lote 5 (Levítico completo) (conferir com a ARC)
+- Lv 25:23-55; 26:1-46; 27:1-34

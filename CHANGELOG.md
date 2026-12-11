@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.44.0 — Levítico capítulo por capítulo, lote 5 (Levítico completo)
+- Três módulos: o resgatador (25:23-55), andarei no meio de vós (26) e votos, primogênitos e dízimos (27). Com isso, todo o livro de Levítico tem estudo próprio.
+
+## 0.43.0 — Levítico capítulo por capítulo, lote 4
+- Cinco módulos: a santidade da família (18; 20), amarás o teu próximo (19), a santidade dos sacerdotes (21–22), o castiçal, os pães e a blasfêmia (24) e o ano sabático e o jubileu (25:1-22).
+
 ## 0.42.0 — Levítico capítulo por capítulo, lote 3
 - Cinco módulos: o parto e a purificação (12), a lepra (13), a purificação do leproso e as duas aves (14), as impurezas do corpo (15) e o sangue é a vida (17).
 
