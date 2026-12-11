@@ -3,6 +3,17 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'nm-22':[{t:"O Senhor abriu a boca da jumenta.", cap:"Números 22", en:"The Lord opened the mouth of the ass."},
+    {t:"Este Anjo era adversário de Balaão, porque Balaão o tinha por seu adversário.", cap:"Números 22", en:"This angel was an adversary to Balaam, because Balaam counted him his adversary."}],
+  'nm-23':[{t:"Querem ser santos no céu, mas não santos na terra.", cap:"Números 23", en:"They would be saints in heaven, but not saints on earth."},
+    {t:"Deus nunca muda de ideia, e por isso nunca retira a sua promessa.", cap:"Números 23", en:"God never changes his mind, and therefore never recalls his promise."},
+    {t:"Cristo será Rei, não só de Jacó e de Israel, mas do mundo inteiro.", cap:"Números 24", en:"Christ shall be King, not only of Jacob and Israel, but of all the world."}],
+  'nm-24':[{t:"Fineias, com a coragem do zelo e da fé, executou o juízo sobre Zinri e Cosbi.", cap:"Números 25", en:"Phinehas, in the courage of zeal and faith, executed vengeance on Zimri and Cozbi."},
+    {t:"Este ato nunca pode servir de exemplo para vingança particular, perseguição religiosa ou vingança pública irregular.", cap:"Números 25", en:"This act can never be an example for private revenge, or religious persecution, or for irregular public vengeance."}],
+  'nm-25':[{t:"Se não participarmos dos pecados dos pecadores, não participaremos das suas pragas.", cap:"Números 26", en:"If we partake not of the sins of sinners, we shall not partake of their plagues."},
+    {t:"O pedido foi atendido.", cap:"Números 27", en:"The petition is granted."}],
+  'nm-26':[{t:"Deus aponta um sucessor, Josué.", cap:"Números 27", en:"God appoints a successor, even Joshua."},
+    {t:"Moisés deve morrer, mas terá a satisfação de ver a terra prometida.", cap:"Números 27", en:"Moses must die, but he shall have the satisfaction of seeing the land of promise."}],
   'nm-17':[{t:"Sustento escandaloso faz ministros escandalosos.", cap:"Números 18", en:"Scandalous maintenance makes scandalous ministers."},
     {t:"Quanto maior a obra e o poder confiados a nós, maior o perigo de trairmos essa confiança.", cap:"Números 18", en:"The greater the trust of work and power that is committed to us, the greater danger there is of betraying that trust."}],
   'nm-18':[{t:"A novilha devia ser queimada por inteiro.", cap:"Números 19", en:"The heifer was to be wholly burned."},

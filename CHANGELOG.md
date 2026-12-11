@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.49.0 — Números capítulo por capítulo, lote 5 (Nm 22 – 27)
+- Cinco módulos: Balaque, Balaão e a jumenta (22), as quatro profecias e a estrela de Jacó (23–24), Baal-Peor e o zelo de Fineias (25), o segundo censo e as filhas de Zelofeade (26:1 – 27:11) e Josué no lugar de Moisés (27:12-23).
+
 ## 0.48.0 — Números capítulo por capítulo, lote 4 (Nm 18 – 21)
 - Cinco módulos: eu sou a tua parte (18), a novilha vermelha (19), a rocha ferida e a morte de Arão (20), a serpente de bronze (21:4-9) e o poço, Seom e Ogue (21:10-35).
 

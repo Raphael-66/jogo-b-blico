@@ -289,3 +289,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.48.0 — Números capítulo por capítulo, lote 4 (Nm 18 – 21) (conferir com a ARC)
 - Nm 18:1-32; 19:1-22; 20:1-29; 21:4-35
+
+## 0.49.0 — Números capítulo por capítulo, lote 5 (Nm 22 – 27) (conferir com a ARC)
+- Nm 22:1-41; 23:1-30; 24:1-25; 25:1-18; 26:1-65; 27:1-23
