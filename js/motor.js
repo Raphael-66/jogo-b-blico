@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.61.0';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.62.0';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -93,7 +93,7 @@ function openMenu(){
   const gavetas = [];
   const lista = its => { const prontos = its.filter(it => it.c), plan = its.filter(it => !it.c);
     let s = prontos.map(cartao).join('');
-    if(plan.length) s += prontos.length || plan.length > 8
+    if(plan.length) s += prontos.length
       ? `<details class="emprod" data-g="${gavetas.push(plan.map(cartao).join('')) - 1}"><summary><span>${plan.length} ${plan.length === 1 ? 'módulo' : 'módulos'} em produção</span></summary></details>`
       : plan.map(cartao).join('');
     return s; };
@@ -119,7 +119,9 @@ function openMenu(){
     }
     if(secAtual) h += `</div>`;
   } else {
-    const itens = [...CAPS.map(c => ({c, L: livroDe(c.ref), n: c.num})), ...ERAS.flatMap(e => (e.planned || []).map(p => ({p, L: livroDe(p[1]), n: 100 + (p[2] || 0)})))].filter(x => x.L);
+    /* dentro de cada livro, a ordem é a dos capítulos (Sl 1 antes de Sl 23), venha o estudo de que era vier */
+    const posRef = r => { const m = String(r).replace(/^\d?\s*[A-Za-zÀ-ú]+\s*/, '').match(/^(\d+)(?::(\d+))?/); return m ? +m[1] * 1000 + (+m[2] || 0) : 0; };
+    const itens = [...CAPS.map(c => ({c, L: livroDe(c.ref), n: posRef(c.ref) + c.num / 1e4 + (/^Revisão/.test(c.title) ? 1e6 : 0)})), ...ERAS.flatMap(e => (e.planned || []).map(p => ({p, L: livroDe(p[1]), n: posRef(p[1]) + .5 + (/^Revisão/.test(p[0]) ? 1e6 : 0)})))].filter(x => x.L);
     for(const sec of SECOES){
       const doSec = itens.filter(x => x.L.secao === sec); if(!doSec.length) continue;
       h += `<div class="secao"><h2 class="secao-h serif">${esc(sec)}</h2>`;

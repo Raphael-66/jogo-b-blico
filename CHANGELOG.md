@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.62.0 — Os 39 livros do Antigo Testamento no menu
+- "Por livro" mostra agora os 39 livros do AT; cada livro sem estudo traz o planejamento completo, cobrindo todos os capítulos (os 150 salmos incluídos), marcado como "em produção".
+- Planejamento novo de Jó 1–36, 1 e 2 Crônicas, Esdras, Neemias, Ester, Salmos, Provérbios, Eclesiastes, Cantares e dos 17 profetas; 1 e 2 Reis ganharam os capítulos que faltavam.
+- Na "Ordem da história", cada livro entra na sua época: Jó com os patriarcas, o Salmo 90 no deserto, os salmos de Davi nos momentos da vida dele, a sabedoria com Salomão e cada profeta no reinado em que pregou. Eras novas: Salomão; o reino dividido; Judá sozinho; o exílio; o retorno e a espera.
+- Dentro de cada livro, os estudos aparecem na ordem dos capítulos.
+
 ## 0.61.0 — Josué capítulo por capítulo, lote 4 (Js 20 – 24)
 - Cinco módulos: as cidades de refúgio (20), as cidades dos levitas e nenhuma palavra falhou (21), o altar do testemunho junto ao Jordão (22), a despedida de Josué (23) e eu e a minha casa serviremos ao Senhor (24). Josué inteiro agora está capítulo por capítulo.
 
