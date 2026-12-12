@@ -3,6 +3,16 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'js-13':[{t:"Deus proporciona as nossas provas à nossa força, e a nossa força às nossas provas.", cap:"Josué 11", en:"God proportions our trials to our strength, and our strength to our trials."},
+    {t:"Não terminou numa paz com os cananeus, que era proibida, mas numa paz livre deles.", cap:"Josué 11", en:"It ended not in a peace with the Canaanites, that was forbidden, but in a peace from them."}],
+  'js-14':{t:"Deus prometeu que faria os israelitas senhores de todas as regiões ainda não conquistadas.", cap:"Josué 13", en:"God promise that he would make the Israelites masters of all the countries yet unsubdued."},
+  'js-15':[{t:"Calebe fez jus ao seu nome, que significa \"todo coração\".", cap:"Josué 14", en:"Caleb answered to his name, which signifies \"all heart.\""},
+    {t:"Hebrom foi dada a Calebe e aos seus herdeiros, porque ele seguiu inteiramente o Senhor, Deus de Israel.", cap:"Josué 14", en:"Hebron was settled on Caleb and his heirs, because he wholly followed the Lord God of Israel."}],
+  'js-16':[{t:"Terra, sim, mas terra do sul, seca e sujeita a ressecar.", cap:"Josué 15", en:"Land indeed, but a south land, dry and apt to be parched."},
+    {t:"Ela obteve mais, a seu pedido: ele lhe deu as fontes de cima e as de baixo.", cap:"Josué 15", en:"She obtained more, on her request, and he gave the upper and the nether springs."}],
+  'js-17':{t:"A regra é: não comerá quem não quiser trabalhar.", cap:"Josué 17", en:"The rule is, They shall not eat who will not work."},
+  'js-18':[{t:"Até quando será assim conosco?", cap:"Josué 18", en:"How long shall it be thus with us?"},
+    {t:"Ele está pronto a fazer a sua parte, se eles fizerem a deles.", cap:"Josué 18", en:"He is ready to do his part, if they will do theirs."}],
   'js-07':[{t:"Por fim o povo devia gritar; gritou, e os muros caíram.", cap:"Josué 6", en:"At last the people were to shout: they did so, and the walls fell."},
     {t:"Toda a sua parentela foi salva com ela.", cap:"Josué 6", en:"All her kindred were saved with her."}],
   'js-08':[{t:"O pecado de Acã começou nos olhos.", cap:"Josué 7", en:"Achan's sin began in the eye."},

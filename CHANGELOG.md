@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.60.0 — Josué capítulo por capítulo, lote 3 (Js 11 – 19)
+- Seis módulos: as vitórias no norte e Hazor (11–12), a terra que ainda resta (13), Calebe, dá-me este monte (14), a herança de Judá, Acsa e as fontes (15), José, Efraim, Manassés e as filhas de Zelofeade (16–17) e Siló, até quando sereis negligentes? (18–19).
+
 ## 0.59.0 — Josué capítulo por capítulo, lote 2 (Js 6 – 10)
 - Seis módulos: os muros de Jericó (6), o pecado de Acã (7), a conquista de Ai (8:1-29), o altar no monte Ebal (8:30-35), o engano dos gibeonitas (9) e o dia em que o sol parou (10).
 
