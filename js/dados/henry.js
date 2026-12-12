@@ -3,6 +3,13 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'js-03':[{t:"Jesus, figurado pela arca, foi adiante, e atravessou o rio quando ele mais inundava a terra ao redor.", cap:"Josué 3", en:"Jesus, typified by the ark, hath gone before, and he crossed the river when it most flooded the country around."},
+    {t:"A cheia do Jordão não pode impedir Israel de entrar, nem a força de Canaã pode expulsá-lo de novo.", cap:"Josué 3", en:"Jordan's flood cannot keep out Israel, Canaan's force cannot turn them out again."}],
+  'js-04':[{t:"Deus deu ordens para preparar este memorial.", cap:"Josué 4", en:"God gave orders for preparing this memorial."},
+    {t:"Não levantaremos uma coluna ao nosso Deus, que nos tirou de perigos e aflições de modo tão maravilhoso?", cap:"Josué 4", en:"Shall we not raise a pillar to our God, who has brought us through dangers and distresses in so wonderful a way?"}],
+  'js-05':[{t:"A circuncisão rolou para longe o opróbrio do Egito.", cap:"Josué 5", en:"Circumcision rolled away the reproach of Egypt."},
+    {t:"Assim como veio exatamente quando precisavam, continuou enquanto precisaram dele.", cap:"Josué 5", en:"For as it came just when they needed, so it continued as long as they needed it."}],
+  'js-06':{t:"Cristo tinha a espada desembainhada, o que animou Josué a levar a guerra adiante com vigor.", cap:"Josué 5", en:"Christ had his sword drawn, which encouraged Joshua to carry on the war with vigour."},
   'dt-23':[{t:"Somos proibidos de investigar por curiosidade os conselhos secretos de Deus e de decidir a respeito deles.", cap:"Deuteronômio 29", en:"We are forbidden curiously to inquire into the secret counsels of God, and to determine concerning them."},
     {t:"Ele não nos negou nada que nos seja proveitoso, mas só aquilo que é bom ignorarmos.", cap:"Deuteronômio 29", en:"He has kept back nothing that is profitable for us, but only that of which it is good for us to be ignorant."}],
   'dt-24':[{t:"Se eles e os seus amassem a Deus e o servissem, viveriam e seriam felizes.", cap:"Deuteronômio 30", en:"If they and theirs would love God, and serve him, they should live and be happy."},

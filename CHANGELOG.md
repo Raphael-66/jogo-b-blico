@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.58.0 — Josué capítulo por capítulo, lote 1 (Js 1 – 5)
+- Seis módulos: esforça-te e tem bom ânimo (1), Raabe e o cordão de escarlata (2), a travessia do Jordão (3), as doze pedras de Gilgal (4), a circuncisão e o fim do maná (5:1-12) e o Príncipe do exército do Senhor (5:13-15).
+
 ## 0.57.0 — Menu em gavetas
 - Nas duas organizações do menu (ordem da história e por livro), cada era ou livro virou uma gaveta que abre e fecha, com título, referência, progresso e uma barrinha. A gaveta do próximo estudo abre sozinha, e o app lembra quais você deixou abertas. O conteúdo de cada gaveta só entra na página quando ela abre, o que deixa o menu mais leve no celular.
 

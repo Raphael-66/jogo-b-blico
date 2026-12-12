@@ -310,3 +310,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.56.0 — Deuteronômio capítulo por capítulo, lote 5 (Dt 29 – 34) (conferir com a ARC)
 - Dt 29:1 – 34:12
+
+## 0.58.0 — Josué capítulo por capítulo, lote 1 (Js 1 – 5) (conferir com a ARC)
+- Js 1:1 – 5:15
