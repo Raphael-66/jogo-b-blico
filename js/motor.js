@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.56.0';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.57.0';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -97,15 +97,25 @@ function openMenu(){
       ? `<details class="emprod" data-g="${gavetas.push(plan.map(cartao).join('')) - 1}"><summary><span>${plan.length} ${plan.length === 1 ? 'módulo' : 'módulos'} em produção</span></summary></details>`
       : plan.map(cartao).join('');
     return s; };
+  /* cada era (ou livro) é uma gaveta: fechada, mostra só o título e o progresso; a do próximo estudo abre sozinha */
+  const abertos = S.opts.abertos || {};
+  const gaveta = (k, titulo, sub, its, intro) => {
+    const prontos = its.filter(it => it.c), fe = prontos.filter(it => S.done[it.c.id]).length, temProx = prontos.some(it => it.c === prox);
+    const aberto = temProx || abertos[k], corpo = (intro ? `<p class="era-p">${esc(intro)}</p>` : '') + lista(its);
+    const pct = prontos.length ? Math.round(fe / prontos.length * 100) : 0;
+    const prog = prontos.length ? `${fe} de ${prontos.length} feitos` : 'em produção';
+    return `<details class="era${fe && fe === prontos.length ? ' completa' : ''}" data-k="${esc(k)}" data-ids=",${prontos.map(it => it.c.id).join(',')},"${aberto ? ' open' : ` data-g="${gavetas.push(corpo) - 1}"`}>`
+      + `<summary class="era-h"><span class="era-t"><h3 class="serif">${esc(titulo)}</h3><small><span class="refv">${esc(sub)}</span>${sub ? ' · ' : ''}<span class="era-prog">${prog}</span></small>`
+      + (prontos.length ? `<i class="era-bar" style="--p:${pct}%"></i>` : '') + `</span><span class="era-seta" aria-hidden="true"></span></summary>`
+      + (aberto ? corpo : '') + `</details>`;
+  };
   if(vista === 'historia'){
     let secAtual = null;
     for(const era of ERAS){
       if(era.secao !== secAtual){ if(secAtual) h += `</div>`; secAtual = era.secao; h += `<div class="secao"><h2 class="secao-h serif">${esc(era.secao)}</h2>`; }
       const caps = CAPS.filter(c => c.era === era.id);
-      h += `<section class="era"><div class="era-h"><h3 class="serif">${esc(era.t)}</h3><span class="refv">${esc(era.ref)}</span></div>${era.intro ? `<p class="era-p">${esc(era.intro)}</p>` : ''}`;
       const itensEra = [...caps.map(c => ({n:c.num, c})), ...(era.planned||[]).map(p => ({n:p[2] || 999, p}))].sort((x, y) => x.n - y.n);
-      h += lista(itensEra);
-      h += `</section>`;
+      h += gaveta('h:' + era.id, era.t, era.ref, itensEra, era.intro);
     }
     if(secAtual) h += `</div>`;
   } else {
@@ -115,16 +125,20 @@ function openMenu(){
       h += `<div class="secao"><h2 class="secao-h serif">${esc(sec)}</h2>`;
       const livros = [...new Set(doSec.map(x => x.L.ordem))].sort((a, b) => a - b);
       for(const o of livros){
-        const doLivro = doSec.filter(x => x.L.ordem === o).sort((x, y) => x.n - y.n), feitosL = doLivro.filter(x => x.c && S.done[x.c.id]).length, prontos = doLivro.filter(x => x.c).length;
-        h += `<section class="era"><div class="era-h"><h3 class="serif">${esc(LIVROS[o][1])}</h3><span class="refv">${prontos ? `${feitosL} de ${prontos} feitos` : 'em produção'}</span></div>`;
-        h += lista(doLivro);
-        h += `</section>`;
+        const doLivro = doSec.filter(x => x.L.ordem === o).sort((x, y) => x.n - y.n);
+        h += gaveta('l:' + o, LIVROS[o][1], '', doLivro);
       }
       h += `</div>`;
     }
   }
   cont.innerHTML = h; treinoBtn();
-  cont.querySelectorAll('details.emprod').forEach(d => d.addEventListener('toggle', () => { if(d.open && d.dataset.g){ d.insertAdjacentHTML('beforeend', gavetas[+d.dataset.g]); delete d.dataset.g; } }));
+  const liga = raiz => raiz.querySelectorAll('[data-cap]').forEach(b => b.onclick = () => { initAudio(); goCap(b.dataset.cap, 0); });
+  const ligaProd = raiz => raiz.querySelectorAll('details.emprod').forEach(d => d.addEventListener('toggle', () => { if(d.open && d.dataset.g){ d.insertAdjacentHTML('beforeend', gavetas[+d.dataset.g]); delete d.dataset.g; } }));
+  ligaProd(cont);
+  cont.querySelectorAll('details.era').forEach(d => d.addEventListener('toggle', () => {
+    if(d.open && d.dataset.g){ d.insertAdjacentHTML('beforeend', gavetas[+d.dataset.g]); delete d.dataset.g; liga(d); ligaProd(d); }
+    const ab = {...(S.opts.abertos || {})}; if(d.open) ab[d.dataset.k] = 1; else delete ab[d.dataset.k]; S.opts.abertos = ab; save();
+    if(d.open) sfx('pagina'); }));
   { const e0 = cont.querySelector('.estrada .e0'), pin = cont.querySelector('.estrada .pin');
     if(e0 && pin){ const pos = f => { const q = pontoEstrada(f); pin.setAttribute('transform', `translate(${q.x.toFixed(1)} ${q.y.toFixed(1)})`); };
       pos(+pin.dataset.p);
@@ -134,7 +148,7 @@ function openMenu(){
         const passo = t => { const k = Math.min(1, Math.max(0, (t - t0) / dur)), e = k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; pos(alvo * e); if(k < 1) requestAnimationFrame(passo); };
         pos(0); requestAnimationFrame(passo); } } }
   setTimeout(() => { const p = cont.querySelector('.prox'); if(p && feitos) p.scrollIntoView({block:'center'}); }, 30);
-  cont.querySelectorAll('[data-cap]').forEach(b => b.onclick = () => { initAudio(); goCap(b.dataset.cap, 0); });
+  liga(cont);
   cont.querySelectorAll('[data-vista]').forEach(b => b.onclick = () => { S.opts.vista = b.dataset.vista; save(); openMenu(); $('#menu').scrollTop = 0; });
 }
 

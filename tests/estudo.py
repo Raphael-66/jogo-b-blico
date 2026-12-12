@@ -87,6 +87,7 @@ with sync_playwright() as p:
     pg.click('#bContinue'); pg.wait_for_selector('#menu.on, #estudo.on')
     pg.evaluate("__E.abrirEstudo('ur')"); pg.go_back(); pg.wait_for_timeout(200)
     assert pg.evaluate("!!document.querySelector('#menu.on')"), 'voltar no estudo não foi ao menu'
+    pg.evaluate("(() => { const d = document.querySelector('#menu details.era[data-ids*=\",lo,\"]'); if(d && !d.open) d.querySelector('summary').click(); })()"); pg.wait_for_timeout(100)
     pg.click('#menu .capcard[data-cap="lo"]'); pg.wait_for_selector('#estudo.on'); assert pg.evaluate("__T.CAP.id") == 'lo'
     assert not errs, errs
     print('ESTUDO OK'); b.close()

@@ -278,3 +278,28 @@ details.reg summary::after{color:var(--tinta-3)}
 .atl-entra svg{width:38px;height:38px;flex:none}
 .atl-entra b{display:block;font:400 20px var(--f-livro);color:var(--papel)}
 .atl-entra small{display:block;font-size:13px;color:#E6CF9E}
+
+/* ===== gavetas do menu: cada era ou livro abre e fecha ===== */
+details.era{padding:0;overflow:hidden}
+details.era>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:64px;padding:12px 14px;-webkit-tap-highlight-color:transparent}
+details.era>summary::-webkit-details-marker{display:none}
+details.era>summary:focus-visible{outline:2px solid var(--candeia);outline-offset:-2px;border-radius:var(--r-l)}
+details.era .era-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+details.era .era-t h3{margin:0;line-height:1.15}
+details.era .era-t small{font:13px var(--f-ui);color:var(--terra)}
+details.era .era-prog{color:var(--rubrica);font-weight:600}
+details.era .era-bar{display:block;height:4px;border-radius:2px;background:var(--filete);margin-top:4px;position:relative;overflow:hidden;max-width:220px}
+details.era .era-bar::after{content:'';position:absolute;inset:0 auto 0 0;width:var(--p);background:var(--candeia,#D9932B);border-radius:2px}
+details.era.completa .era-bar::after{background:#2E6B4E}
+details.era .era-seta{flex:none;width:34px;height:34px;border-radius:50%;background:var(--papel);border:1px solid var(--filete);position:relative}
+details.era .era-seta::before{content:'';position:absolute;left:12px;top:10px;width:8px;height:8px;border-right:2px solid var(--tinta);border-bottom:2px solid var(--tinta);transform:rotate(45deg);transition:transform .22s}
+details.era[open] .era-seta::before{transform:rotate(-135deg);top:14px}
+details.era[open]>summary{border-bottom:1px solid var(--filete)}
+details.era>:not(summary){margin-left:12px;margin-right:12px}
+details.era>.capcard:first-of-type,details.era>.era-p{margin-top:10px}
+details.era[open]{padding-bottom:8px}
+details.era[open]>*:not(summary){animation:eraAbre .25s ease-out}
+@keyframes eraAbre{from{opacity:0;transform:translateY(-4px)}}
+.calm details.era[open]>*:not(summary){animation:none}
+@media (prefers-reduced-motion:reduce){details.era[open]>*:not(summary){animation:none}}
+details.era>.capcard,details.era>.emprod{width:auto;box-sizing:border-box}
