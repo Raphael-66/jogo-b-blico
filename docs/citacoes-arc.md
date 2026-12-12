@@ -331,3 +331,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.65.0 — Juízes capítulo por capítulo, lote 3 (Jz 11:29 – 16:31) (conferir com a ARC)
 - Jz 11:29 – 16:31
+
+## 0.66.0 — Juízes capítulo por capítulo, lote 4 (Jz 17 – 21) (conferir com a ARC)
+- Jz 17:1 – 21:25

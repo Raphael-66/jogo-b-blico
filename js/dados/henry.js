@@ -3,6 +3,14 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'jz-19':{t:"A prata dessa mulher já era o seu deus antes de virar imagem esculpida ou fundida.", cap:"Juízes 17", en:"This woman's silver was her god, before it was made into a graven or a molten image."},
+  'jz-20':[{t:"Os danitas resolveram levar consigo os deuses de Mica.", cap:"Juízes 18", en:"The Danites determined to take Micah's gods with them."},
+    {t:"Como imaginaram que esses deuses os protegeriam, se não puderam guardar-se de ser roubados!", cap:"Juízes 18", en:"How could they imagine those gods should protect them, that could not keep themselves from being stolen!"}],
+  'jz-21':[{t:"O Senhor justo permite que pecadores executem justa vingança uns sobre os outros.", cap:"Juízes 19", en:"The righteous Lord permits sinners to execute just vengeance on one another."},
+    {t:"Se a cena aqui descrita é horrível, o que serão as revelações do dia do juízo!", cap:"Juízes 19", en:"If the scene here described is horrible, what will the discoveries of the day of judgment be!"}],
+  'jz-22':{t:"A ruína eterna das almas será pior e mais terrível que estas desolações de uma tribo.", cap:"Juízes 20", en:"The eternal ruin of souls will be worse, and more fearful, than these desolations of a tribe."},
+  'jz-23':[{t:"Os israelitas lamentam pelos benjamitas.", cap:"Juízes 21", en:"The Israelites lament for the Benjamites."},
+    {t:"Os homens são mais zelosos em sustentar a própria autoridade do que a de Deus.", cap:"Juízes 21", en:"Men are more zealous to support their own authority than that of God."}],
   'jz-13':[{t:"Pode haver restos de desconfiança e dúvida mesmo no coração de crentes verdadeiros e grandes.", cap:"Juízes 11", en:"There may be remainders of distrust and doubting, even in the hearts of true and great believers."},
     {t:"Precisamos de muito cuidado ao fazer votos, para não nos enredarmos.", cap:"Juízes 11", en:"We need to be very well-advised in making vows, lest we entangle ourselves."}],
   'jz-14':[{t:"O orgulho estava no fundo da briga; só dele vem a contenda.", cap:"Juízes 12", en:"Pride was at the bottom of the quarrel; only by that comes contention."},

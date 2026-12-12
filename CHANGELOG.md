@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.66.0 — Juízes capítulo por capítulo, lote 4 (Jz 17 – 21)
+- Cinco módulos: Mica e o ídolo de prata (17), Dã toma o levita e o ídolo (18), o levita e a concubina em Gibeá (19), Israel contra Benjamim (20) e mulheres para Benjamim, cada um fazia o que parecia reto (21). Juízes inteiro agora está capítulo por capítulo; o capítulo 19 tem texto próprio no modo criança.
+
 ## 0.65.0 — Juízes capítulo por capítulo, lote 3 (Jz 11:29 – 16:31)
 - Seis módulos: o voto de Jefté e a sua filha (11:29-40), Chibolete (12:1-7), o Anjo anuncia Sansão (13), o leão e o enigma (14), as raposas e a queixada (15) e Dalila e a morte de Sansão em Gaza (16).
 
