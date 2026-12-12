@@ -368,5 +368,5 @@ CAPS.push({...ERA, id:'jefte', title:'Jefté e o voto', ref:'Jz 10:6 – 12:7',
  }});
 
 /* a era da terra na ordem do texto: Josué, Juízes (com o apêndice de 17–21), Rute */
-window.ORDEM_ESTUDOS = (window.ORDEM_ESTUDOS || []).concat(['jerico','js-01','js-02','js-03','js-04','js-05','js-06','js-07','aca','js-08','js-09','js-10','gibeom','js-11','js-12','js-13','terra-repartida','js-14','js-15','js-16','js-17','js-18','js-19','js-20','js-21','js-22','js-23','jz-01','jz-02','jz-03','otniel','eude','debora','jz-04','jz-05','juizes','jz-06','jz-07','jz-08','jz-09','jz-10','abimeleque','jz-11','jefte','jz-12','juizes-menores','sansao','sem-rei','rute','rute-campo','rute-eira','rute-porta','terra-revisao']);
+window.ORDEM_ESTUDOS = (window.ORDEM_ESTUDOS || []).concat(['jerico','js-01','js-02','js-03','js-04','js-05','js-06','js-07','aca','js-08','js-09','js-10','gibeom','js-11','js-12','js-13','terra-repartida','js-14','js-15','js-16','js-17','js-18','js-19','js-20','js-21','js-22','js-23','jz-01','jz-02','jz-03','otniel','eude','debora','jz-04','jz-05','juizes','jz-06','jz-07','jz-08','jz-09','jz-10','abimeleque','jz-11','jefte','jz-12','jz-13','jz-14','juizes-menores','sansao','jz-15','jz-16','jz-17','jz-18','sem-rei','rute','rute-campo','rute-eira','rute-porta','terra-revisao']);
 })();

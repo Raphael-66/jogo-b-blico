@@ -328,3 +328,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.64.0 — Juízes capítulo por capítulo, lote 2 (Jz 6:25 – 11:28) (conferir com a ARC)
 - Jz 6:25 – 11:28
+
+## 0.65.0 — Juízes capítulo por capítulo, lote 3 (Jz 11:29 – 16:31) (conferir com a ARC)
+- Jz 11:29 – 16:31

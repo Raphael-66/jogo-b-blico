@@ -3,6 +3,19 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'jz-13':[{t:"Pode haver restos de desconfiança e dúvida mesmo no coração de crentes verdadeiros e grandes.", cap:"Juízes 11", en:"There may be remainders of distrust and doubting, even in the hearts of true and great believers."},
+    {t:"Precisamos de muito cuidado ao fazer votos, para não nos enredarmos.", cap:"Juízes 11", en:"We need to be very well-advised in making vows, lest we entangle ourselves."}],
+  'jz-14':[{t:"O orgulho estava no fundo da briga; só dele vem a contenda.", cap:"Juízes 12", en:"Pride was at the bottom of the quarrel; only by that comes contention."},
+    {t:"Nenhuma contenda é tão amarga quanto a que há entre irmãos ou rivais por honra.", cap:"Juízes 12", en:"No contentions are so bitter as those between brethren or rivals for honour."}],
+  'jz-15':[{t:"Quando Israel estava nessa aflição, nasceu Sansão.", cap:"Juízes 13", en:"When Israel was in this distress, Samson was born."},
+    {t:"A oração é a subida da alma a Deus.", cap:"Juízes 13", en:"Prayer is the ascent of the soul to God."}],
+  'jz-16':[{t:"Os filhos não devem casar, nem caminhar para isso, sem o conselho e o consentimento dos pais.", cap:"Juízes 14", en:"Children ought not to marry, nor to move towards it, without the advice and consent of their parents."},
+    {t:"Os homens não consideram que leões se escondem nas vinhas, as vinhas do vinho tinto.", cap:"Juízes 14", en:"Nor do men consider what lions lurk in the vineyards, the vineyards of red wines."}],
+  'jz-17':[{t:"O lugar, por causa da queixada, se chamou Leí.", cap:"Juízes 15", en:"The place of this action was, from the jaw-bone, called Lehi."},
+    {t:"Seríamos mais gratos pela misericórdia da água se pensássemos em como mal podemos passar sem ela.", cap:"Juízes 15", en:"We should be more thankful for the mercy of water, did we consider how ill we can spare it."}],
+  'jz-18':[{t:"Ele não buscou a própria morte, mas o livramento de Israel e a destruição dos inimigos.", cap:"Juízes 16", en:"He sought not his own death, but Israel's deliverance, and the destruction of their enemies."},
+    {t:"A casa caiu, não pela força natural de Sansão, mas pelo poder do Deus Todo-Poderoso.", cap:"Juízes 16", en:"The house was pulled down, not by the natural strength of Samson, but by the almighty power of God."},
+    {t:"Assim Sansão morreu preso e entre os filisteus, como terrível repreensão aos seus pecados; mas morreu arrependido.", cap:"Juízes 16", en:"Thus Samson died in bonds, and among the Philistines, as an awful rebuke for his sins; but he died repentant."}],
   'jz-07':{t:"Era preciso que ele fizesse paz com Deus antes de fazer guerra contra Midiã.", cap:"Juízes 6", en:"It was needful he should make peace with God, before he made war on Midian."},
   'jz-08':{t:"Deus providencia que o louvor da vitória seja todo dele.", cap:"Juízes 7", en:"God provides that the praise of victory may be wholly to himself."},
   'jz-09':{t:"O evangelho é uma espada, não na mão, mas na boca.", cap:"Juízes 7", en:"The gospel is a sword, not in the hand, but in the mouth."},

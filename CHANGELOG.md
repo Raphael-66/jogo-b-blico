@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.65.0 — Juízes capítulo por capítulo, lote 3 (Jz 11:29 – 16:31)
+- Seis módulos: o voto de Jefté e a sua filha (11:29-40), Chibolete (12:1-7), o Anjo anuncia Sansão (13), o leão e o enigma (14), as raposas e a queixada (15) e Dalila e a morte de Sansão em Gaza (16).
+
 ## 0.64.0 — Juízes capítulo por capítulo, lote 2 (Jz 6:25 – 11:28)
 - Seis módulos: o altar de Baal e o velo de lã (6:25-40), os trezentos (7:1-8), cântaros e tochas (7:9-25), Sucote, Penuel e o éfode de Gideão (8), Abimeleque e a fábula das árvores (9) e Israel clama; Jefté, o filho rejeitado (10:6 – 11:28).
 
