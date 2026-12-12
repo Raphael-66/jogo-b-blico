@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.59.0 — Josué capítulo por capítulo, lote 2 (Js 6 – 10)
+- Seis módulos: os muros de Jericó (6), o pecado de Acã (7), a conquista de Ai (8:1-29), o altar no monte Ebal (8:30-35), o engano dos gibeonitas (9) e o dia em que o sol parou (10).
+
 ## 0.58.0 — Josué capítulo por capítulo, lote 1 (Js 1 – 5)
 - Seis módulos: esforça-te e tem bom ânimo (1), Raabe e o cordão de escarlata (2), a travessia do Jordão (3), as doze pedras de Gilgal (4), a circuncisão e o fim do maná (5:1-12) e o Príncipe do exército do Senhor (5:13-15).
 

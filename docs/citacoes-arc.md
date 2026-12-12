@@ -313,3 +313,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.58.0 — Josué capítulo por capítulo, lote 1 (Js 1 – 5) (conferir com a ARC)
 - Js 1:1 – 5:15
+
+## 0.59.0 — Josué capítulo por capítulo, lote 2 (Js 6 – 10) (conferir com a ARC)
+- Js 6:1 – 10:43

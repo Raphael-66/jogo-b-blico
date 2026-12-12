@@ -3,6 +3,16 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'js-07':[{t:"Por fim o povo devia gritar; gritou, e os muros caíram.", cap:"Josué 6", en:"At last the people were to shout: they did so, and the walls fell."},
+    {t:"Toda a sua parentela foi salva com ela.", cap:"Josué 6", en:"All her kindred were saved with her."}],
+  'js-08':[{t:"O pecado de Acã começou nos olhos.", cap:"Josué 7", en:"Achan's sin began in the eye."},
+    {t:"Depois de cometer o pecado, ele tentou escondê-lo.", cap:"Josué 7", en:"When he had committed the sin, he tried to hide it."}],
+  'js-09':{t:"Ele nunca recuou até que a obra estivesse feita.", cap:"Josué 8", en:"He never drew back till the work was done."},
+  'js-10':{t:"Edificaram um altar e ofereceram sacrifício a Deus, em sinal de se consagrarem a ele.", cap:"Josué 8", en:"They built an altar, and offered sacrifice to God, in token of their dedicating themselves to God."},
+  'js-11':[{t:"A falsidade dos gibeonitas não pode ser justificada.", cap:"Josué 9", en:"The falsehood of the Gibeonites cannot be justified."},
+    {t:"Uma mentira puxa outra, e essa uma terceira, e assim por diante.", cap:"Josué 9", en:"One lie brings on another, and that a third, and so on."}],
+  'js-12':[{t:"Josué agiu nesta ocasião por impulso do Espírito de Deus sobre a sua mente.", cap:"Josué 10", en:"Joshua acted on this occasion by impulse on his mind from the Spirit of God."},
+    {t:"Não era necessário que Josué falasse, ou que o milagre fosse registrado, nos termos da astronomia moderna.", cap:"Josué 10", en:"It was not necessary that Joshua should speak, or the miracle be recorded, according to the modern terms of astronomy."}],
   'js-03':[{t:"Jesus, figurado pela arca, foi adiante, e atravessou o rio quando ele mais inundava a terra ao redor.", cap:"Josué 3", en:"Jesus, typified by the ark, hath gone before, and he crossed the river when it most flooded the country around."},
     {t:"A cheia do Jordão não pode impedir Israel de entrar, nem a força de Canaã pode expulsá-lo de novo.", cap:"Josué 3", en:"Jordan's flood cannot keep out Israel, Canaan's force cannot turn them out again."}],
   'js-04':[{t:"Deus deu ordens para preparar este memorial.", cap:"Josué 4", en:"God gave orders for preparing this memorial."},
