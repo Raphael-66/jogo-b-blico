@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.63.0 — Juízes capítulo por capítulo, lote 1 (Jz 1 – 6:24)
+- Seis módulos: a conquista incompleta (1), Boquim e a geração que não conhecia o Senhor (2), as nações que ficaram para provar Israel (3:1-6), Débora e Baraque (4), o cântico de Débora (5) e Gideão no lagar, o Senhor é paz (6:1-24).
+
 ## 0.62.0 — Os 39 livros do Antigo Testamento no menu
 - "Por livro" mostra agora os 39 livros do AT; cada livro sem estudo traz o planejamento completo, cobrindo todos os capítulos (os 150 salmos incluídos), marcado como "em produção".
 - Planejamento novo de Jó 1–36, 1 e 2 Crônicas, Esdras, Neemias, Ester, Salmos, Provérbios, Eclesiastes, Cantares e dos 17 profetas; 1 e 2 Reis ganharam os capítulos que faltavam.

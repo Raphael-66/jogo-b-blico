@@ -322,3 +322,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.61.0 — Josué capítulo por capítulo, lote 4 (Js 20 – 24) (conferir com a ARC)
 - Js 20:1 – 24:33
+
+## 0.63.0 — Juízes capítulo por capítulo, lote 1 (Jz 1 – 6:24) (conferir com a ARC)
+- Jz 1:1 – 6:24

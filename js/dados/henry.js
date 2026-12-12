@@ -3,6 +3,17 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'jz-01':[{t:"Deus dá a tarefa conforme a força que ele mesmo deu.", cap:"Juízes 1", en:"God appoints service according to the strength he has given."},
+    {t:"Os que não molestavam ninguém não eram molestados por ninguém.", cap:"Juízes 1", en:"They that molested none, were molested by none."}],
+  'jz-02':[{t:"É de admirar que pecadores consigam ler a Bíblia de olhos secos.", cap:"Juízes 2", en:"It is a wonder sinners can ever read the Bible with dry eyes."},
+    {t:"Declaremos guerra a todo pecado e sigamos a santidade todos os nossos dias.", cap:"Juízes 2", en:"Let us declare war against every sin, and follow after holiness all our days."}],
+  'jz-03':[{t:"Devem viver neste mundo, mas não são dele, e é-lhes proibido conformar-se com ele.", cap:"Juízes 3", en:"They must live in this world, but they are not of it, and are forbidden to conform to it."},
+    {t:"Isto marca a diferença entre os seguidores de Cristo e os que apenas professam.", cap:"Juízes 3", en:"This marks the difference between the followers of Christ and mere professors."}],
+  'jz-04':[{t:"Quem despreza Deus na prosperidade se verá obrigado a buscá-lo na angústia.", cap:"Juízes 4", en:"Those who slight God in prosperity, will find themselves under a necessity of seeking him in trouble."},
+    {t:"Assim as coisas fracas do mundo confundem as fortes.", cap:"Juízes 4", en:"Thus the weak things of the world confound the mighty."}],
+  'jz-05':[{t:"Fosse o que fosse que Débora, Baraque ou o exército fizeram, o Senhor devia ter todo o louvor.", cap:"Juízes 5", en:"Whatever Deborah, Barak, or the army had done, the Lord must have all the praise."},
+    {t:"Débora foi mãe para Israel, promovendo com diligência a salvação das almas.", cap:"Juízes 5", en:"Deborah was a mother to Israel, by diligently promoting the salvation of their souls."}],
+  'jz-06':{t:"Deus se deleita em exaltar os humildes.", cap:"Juízes 6", en:"God delights to advance the humble."},
   'js-19':[{t:"Deus é sempre um refúgio à mão.", cap:"Josué 20", en:"God is ever a Refuge at hand."},
     {t:"Quedes significa santo, e o nosso refúgio é o santo Jesus.", cap:"Josué 20", en:"Kedesh signifies holy, and our Refuge is the holy Jesus."}],
   'js-20':[{t:"Os que pregam o evangelho devem viver do evangelho, e viver com dignidade.", cap:"Josué 21", en:"They which preach the gospel should live by the gospel, and should live comfortably."},
