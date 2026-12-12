@@ -3,6 +3,16 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'js-19':[{t:"Deus é sempre um refúgio à mão.", cap:"Josué 20", en:"God is ever a Refuge at hand."},
+    {t:"Quedes significa santo, e o nosso refúgio é o santo Jesus.", cap:"Josué 20", en:"Kedesh signifies holy, and our Refuge is the holy Jesus."}],
+  'js-20':[{t:"Os que pregam o evangelho devem viver do evangelho, e viver com dignidade.", cap:"Josué 21", en:"They which preach the gospel should live by the gospel, and should live comfortably."},
+    {t:"Não faltou nenhuma das boas coisas que o Senhor falara à casa de Israel.", cap:"Josué 21", en:"There failed not aught of any good thing, which the Lord had spoken to the house of Israel."}],
+  'js-21':[{t:"Falemos sempre de Deus com seriedade, e mencionemos o seu nome com uma pausa solene.", cap:"Josué 22", en:"Let us always speak of God with seriousness, and mention his name with a solemn pause."},
+    {t:"As corrupções na religião se tratam melhor logo no começo.", cap:"Josué 22", en:"Corruptions in religion are best dealt with at first."}],
+  'js-22':[{t:"O modo de tornar as pessoas melhores é tirar o melhor delas.", cap:"Josué 23", en:"The way to make people better, is to make the best of them."},
+    {t:"Vigiemos e oremos contra a tentação.", cap:"Josué 23", en:"Let us watch and pray against temptation."}],
+  'js-23':[{t:"Nunca devemos achar que o nosso trabalho para Deus terminou antes de terminar a nossa vida.", cap:"Josué 24", en:"We must never think our work for God done, till our life is done."},
+    {t:"Os que vão para o céu devem estar dispostos a nadar contra a corrente.", cap:"Josué 24", en:"Those that are bound for heaven, must be willing to swim against the stream."}],
   'js-13':[{t:"Deus proporciona as nossas provas à nossa força, e a nossa força às nossas provas.", cap:"Josué 11", en:"God proportions our trials to our strength, and our strength to our trials."},
     {t:"Não terminou numa paz com os cananeus, que era proibida, mas numa paz livre deles.", cap:"Josué 11", en:"It ended not in a peace with the Canaanites, that was forbidden, but in a peace from them."}],
   'js-14':{t:"Deus prometeu que faria os israelitas senhores de todas as regiões ainda não conquistadas.", cap:"Josué 13", en:"God promise that he would make the Israelites masters of all the countries yet unsubdued."},

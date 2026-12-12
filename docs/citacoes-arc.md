@@ -319,3 +319,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.60.0 — Josué capítulo por capítulo, lote 3 (Js 11 – 19) (conferir com a ARC)
 - Js 11:1 – 19:51
+
+## 0.61.0 — Josué capítulo por capítulo, lote 4 (Js 20 – 24) (conferir com a ARC)
+- Js 20:1 – 24:33

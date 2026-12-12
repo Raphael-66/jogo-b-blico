@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.61.0 — Josué capítulo por capítulo, lote 4 (Js 20 – 24)
+- Cinco módulos: as cidades de refúgio (20), as cidades dos levitas e nenhuma palavra falhou (21), o altar do testemunho junto ao Jordão (22), a despedida de Josué (23) e eu e a minha casa serviremos ao Senhor (24). Josué inteiro agora está capítulo por capítulo.
+
 ## 0.60.0 — Josué capítulo por capítulo, lote 3 (Js 11 – 19)
 - Seis módulos: as vitórias no norte e Hazor (11–12), a terra que ainda resta (13), Calebe, dá-me este monte (14), a herança de Judá, Acsa e as fontes (15), José, Efraim, Manassés e as filhas de Zelofeade (16–17) e Siló, até quando sereis negligentes? (18–19).
 
