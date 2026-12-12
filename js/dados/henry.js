@@ -3,6 +3,16 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'jz-07':{t:"Era preciso que ele fizesse paz com Deus antes de fazer guerra contra Midiã.", cap:"Juízes 6", en:"It was needful he should make peace with God, before he made war on Midian."},
+  'jz-08':{t:"Deus providencia que o louvor da vitória seja todo dele.", cap:"Juízes 7", en:"God provides that the praise of victory may be wholly to himself."},
+  'jz-09':{t:"O evangelho é uma espada, não na mão, mas na boca.", cap:"Juízes 7", en:"The gospel is a sword, not in the hand, but in the mouth."},
+  'jz-10':[{t:"Gideão recusou o governo que o povo lhe ofereceu.", cap:"Juízes 8", en:"Gideon refused the government the people offered him."},
+    {t:"Provavelmente esse éfode tinha, como de costume, um terafim ligado a ele.", cap:"Juízes 8", en:"But probably this ephod had, as usual, a teraphim annexed to it."}],
+  'jz-11':[{t:"Jotão compara Abimeleque ao espinheiro, planta inútil cujo fim é ser queimada.", cap:"Juízes 9", en:"Jotham compares Abimelech to the bramble or thistle, a worthless plant, whose end is to be burned."},
+    {t:"Governar envolve o homem em muito trabalho e cuidado.", cap:"Juízes 9", en:"To rule, involves a man in a great deal both of toil and care."}],
+  'jz-12':[{t:"O arrependimento verdadeiro não é só pelo pecado, mas é deixar o pecado.", cap:"Juízes 10", en:"True repentance is not only for sin, but from sin."},
+    {t:"Dele nunca se busca em vão a misericórdia.", cap:"Juízes 10", en:"From him mercy never can be sought in vain."},
+    {t:"Ninguém deve ser culpado pela sua origem.", cap:"Juízes 11", en:"Men ought not to be blamed for their parentage."}],
   'jz-01':[{t:"Deus dá a tarefa conforme a força que ele mesmo deu.", cap:"Juízes 1", en:"God appoints service according to the strength he has given."},
     {t:"Os que não molestavam ninguém não eram molestados por ninguém.", cap:"Juízes 1", en:"They that molested none, were molested by none."}],
   'jz-02':[{t:"É de admirar que pecadores consigam ler a Bíblia de olhos secos.", cap:"Juízes 2", en:"It is a wonder sinners can ever read the Bible with dry eyes."},

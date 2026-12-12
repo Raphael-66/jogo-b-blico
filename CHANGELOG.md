@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.64.0 — Juízes capítulo por capítulo, lote 2 (Jz 6:25 – 11:28)
+- Seis módulos: o altar de Baal e o velo de lã (6:25-40), os trezentos (7:1-8), cântaros e tochas (7:9-25), Sucote, Penuel e o éfode de Gideão (8), Abimeleque e a fábula das árvores (9) e Israel clama; Jefté, o filho rejeitado (10:6 – 11:28).
+
 ## 0.63.0 — Juízes capítulo por capítulo, lote 1 (Jz 1 – 6:24)
 - Seis módulos: a conquista incompleta (1), Boquim e a geração que não conhecia o Senhor (2), as nações que ficaram para provar Israel (3:1-6), Débora e Baraque (4), o cântico de Débora (5) e Gideão no lagar, o Senhor é paz (6:1-24).
 
