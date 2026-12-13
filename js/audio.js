@@ -11,7 +11,7 @@ function initAudio(){
     const comp = AC.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 3;
     master.connect(comp); comp.connect(AC.destination);
     musBus = AC.createGain(); sfxBus = AC.createGain(); musBus.connect(master); sfxBus.connect(master);
-    applyVol(); setInterval(tick, 50);
+    applyVol(); setInterval(tick, 50); try { aqueceVozes(); } catch(e){}
     const want = cueName; cueName = undefined; setCue(want === undefined ? 'titulo' : want);
   }catch(e){ AC = null; }
 }
@@ -212,9 +212,22 @@ const SONS = {
   shofar: t => voz(t, {f:[220,233,233,247], dur:1.1, bp:900, q:.9, lp:1800, vol:.55, att:.12, vib:5, vibD:3}),
   osso: t => { toque(t, 1250, .05, .4, 'triangle'); toque(t + .09, 1050, .05, .35, 'triangle'); }
 };
+/* vozes e batidas calculadas em amostras (vozes.js): tocam com pequena variação de altura */
+const VOZ_BUF = {}, VOZ_ULT = {};
+function tocaVoz(k, t){
+  const {s: v, a} = VOZES.amostras(k, 22050, VOZ_ULT[k]); VOZ_ULT[k] = v;
+  const ch = k + v, b = VOZ_BUF[ch] ||= (() => { const x = AC.createBuffer(1, a.length, 22050); x.getChannelData(0).set(a); return x; })();
+  const src = AC.createBufferSource(), g = AC.createGain(); src.buffer = b; src.playbackRate.value = 1 + (Math.random() - .5) * .06;
+  g.gain.value = .9; src.connect(g); g.connect(sfxBus); src.start(t);
+}
+let vozesProntas = false;
+function aqueceVozes(){ if(vozesProntas || typeof VOZES === 'undefined') return; vozesProntas = true;
+  const fila = ['ovelha', 'madeira', 'pedra', 'jumento', 'camelo', 'cabra', 'carneiro', 'boi', 'cavalo', 'metal', 'barro', 'osso'];
+  const passo = () => { const k = fila.shift(); if(!k) return; try { VOZES.amostras(k, 22050, -1); } catch(e){} (window.requestIdleCallback || (f => setTimeout(f, 60)))(passo); };
+  setTimeout(passo, 1500); }
 function somDe(k){
-  if(!SONS[k]) return;
+  if(!SONS[k] && !(typeof VOZES !== 'undefined' && VOZES.tem(k))) return;
   initAudio(); if(!AC) return;
   const agora = performance.now(); if(SOM_ULT[k] && agora - SOM_ULT[k] < 350) return; SOM_ULT[k] = agora;
-  try { SONS[k](AC.currentTime + .02); } catch(e){}
+  try { if(typeof VOZES !== 'undefined' && VOZES.tem(k)) tocaVoz(k, AC.currentTime + .02); else SONS[k](AC.currentTime + .02); } catch(e){}
 }
