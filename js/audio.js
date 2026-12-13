@@ -11,7 +11,7 @@ function initAudio(){
     const comp = AC.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 3;
     master.connect(comp); comp.connect(AC.destination);
     musBus = AC.createGain(); sfxBus = AC.createGain(); musBus.connect(master); sfxBus.connect(master);
-    applyVol(); setInterval(tick, 50); try { aqueceVozes(); } catch(e){}
+    applyVol(); setInterval(tick, 50);
     const want = cueName; cueName = undefined; setCue(want === undefined ? 'titulo' : want);
   }catch(e){ AC = null; }
 }
@@ -220,11 +220,6 @@ function tocaVoz(k, t){
   const src = AC.createBufferSource(), g = AC.createGain(); src.buffer = b; src.playbackRate.value = 1 + (Math.random() - .5) * .06;
   g.gain.value = .9; src.connect(g); g.connect(sfxBus); src.start(t);
 }
-let vozesProntas = false;
-function aqueceVozes(){ if(vozesProntas || typeof VOZES === 'undefined') return; vozesProntas = true;
-  const fila = ['ovelha', 'madeira', 'pedra', 'jumento', 'camelo', 'cabra', 'carneiro', 'boi', 'cavalo', 'metal', 'barro', 'osso'];
-  const passo = () => { const k = fila.shift(); if(!k) return; try { VOZES.amostras(k, 22050, -1); } catch(e){} (window.requestIdleCallback || (f => setTimeout(f, 60)))(passo); };
-  setTimeout(passo, 1500); }
 function somDe(k){
   if(!SONS[k] && !(typeof VOZES !== 'undefined' && VOZES.tem(k))) return;
   initAudio(); if(!AC) return;

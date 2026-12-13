@@ -3,7 +3,7 @@
 ## 0.68.0 — Vozes dos bichos por síntese de voz
 - Novo js/vozes.js: os animais agora usam o mesmo princípio da voz humana (fonte glotal com tremor, irregularidade e aspereza passando por formantes que mudam no tempo). A ovelha diz "mééé" começando fechado, com o tremor do balido; cabra e carneiro têm vozes próprias; o jumento faz "ii-ó" puxando e soltando o ar; o camelo geme grave e áspero; o boi faz "mmm-uuó"; o cavalo relincha descendo e bufa no fim.
 - Madeira, pedra, metal, barro e osso agora são batidas por modos de vibração, com dois toques e variação.
-- Cada som tem variações que não se repetem em seguida e pequena mudança de altura a cada toque; as amostras são calculadas uma vez, em segundo plano, depois que o áudio liga.
+- Cada som tem variações que não se repetem em seguida e pequena mudança de altura a cada toque; as amostras são calculadas no primeiro toque de cada bicho e guardadas (calcular tudo de antemão travava a tela).
 
 ## 0.67.1 — Balido de verdade
 - O som da ovelha (e da cabra e do carneiro) foi refeito: em vez de um tom quase puro, agora é uma voz rica com formantes de "é", começando fechada como um "m" e com o tremor típico do balido.
