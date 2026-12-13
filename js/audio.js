@@ -143,3 +143,54 @@ function sfx(kind, c, n){
 }
 document.addEventListener('visibilitychange', () => { if(!AC) return; if(document.hidden) AC.suspend(); else AC.resume(); });
 
+
+/* SONS DOS DESENHOS — tocar num animal ou objeto das gravuras faz o seu som (sintetizado, sem arquivos).
+   Cada desenho marca o que é com data-som; motor.js liga o toque. */
+const SOM_ULT = {};
+function voz(t, {tipo='sawtooth', f=[400], dur=.6, vib=0, vibD=0, trem=0, tremD=0, bp=0, q=1.5, lp=3000, vol=.5, att=.04}){
+  const o = AC.createOscillator(), g = AC.createGain(), lpf = AC.createBiquadFilter();
+  o.type = tipo; o.frequency.setValueAtTime(f[0], t);
+  f.slice(1).forEach((x, i) => o.frequency.linearRampToValueAtTime(x, t + dur * (i + 1) / (f.length - 1)));
+  lpf.type = 'lowpass'; lpf.frequency.value = lp; let ult = lpf;
+  o.connect(lpf);
+  if(bp){ const b = AC.createBiquadFilter(); b.type = 'bandpass'; b.frequency.value = bp; b.Q.value = q; lpf.connect(b); ult = b; }
+  const ga = AC.createGain(); ga.gain.value = 1; ult.connect(ga); ga.connect(g);
+  if(trem){ const l = AC.createOscillator(), lg = AC.createGain(); l.frequency.value = trem; lg.gain.value = tremD; l.connect(lg); lg.connect(ga.gain); ga.gain.value = 1 - tremD; l.start(t); l.stop(t + dur + .1); }
+  if(vib){ const l = AC.createOscillator(), lg = AC.createGain(); l.frequency.value = vib; lg.gain.value = vibD; l.connect(lg); lg.connect(o.frequency); l.start(t); l.stop(t + dur + .1); }
+  g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + att); g.gain.setValueAtTime(vol, t + dur * .7); g.gain.linearRampToValueAtTime(0, t + dur);
+  g.connect(sfxBus); o.start(t); o.stop(t + dur + .05);
+}
+function toque(t, f, dur, vol=.5, tipo='sine'){
+  const o = AC.createOscillator(), g = AC.createGain(); o.type = tipo; o.frequency.setValueAtTime(f, t); o.frequency.exponentialRampToValueAtTime(f * .8, t + dur);
+  g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.0001, t + dur); o.connect(g); g.connect(sfxBus); o.start(t); o.stop(t + dur + .02);
+}
+const SONS = {
+  ovelha: t => voz(t, {f:[430,470,400], dur:.75, trem:21, tremD:.55, bp:1150, q:1.2, vol:.55}),
+  cabra: t => voz(t, {f:[560,600,520], dur:.55, trem:30, tremD:.7, bp:1400, q:1.4, vol:.5}),
+  carneiro: t => voz(t, {f:[300,330,270], dur:.85, trem:17, tremD:.5, bp:900, q:1.2, vol:.6}),
+  camelo: t => { voz(t, {f:[110,95,80], dur:1.1, trem:11, tremD:.6, bp:450, q:1, lp:900, vol:.7}); noise(t, 1, .08, 500, sfxBus, 'lowpass'); },
+  jumento: t => { [0,.75].forEach(d => { voz(t + d, {f:[820,900], dur:.32, vib:8, vibD:20, bp:1300, q:1.5, vol:.45}); voz(t + d + .34, {f:[330,280], dur:.38, bp:700, q:1.2, vol:.55}); }); },
+  boi: t => voz(t, {f:[135,128,105], dur:1.3, bp:600, q:.8, lp:1200, vol:.7, att:.15}),
+  cavalo: t => { voz(t, {f:[950,1050,700,500], dur:.9, vib:13, vibD:70, bp:1500, q:1.3, vol:.45}); noise(t + .95, .25, .12, 700, sfxBus, 'bandpass'); },
+  serpente: t => noise(t, .9, .22, 5200, sfxBus, 'highpass'),
+  pomba: t => [0,.45].forEach((d,i) => voz(t + d, {tipo:'sine', f:[430,440,370], dur:i ? .45 : .28, trem:6, tremD:.3, vol:.4, att:.08})),
+  passaro: t => [0,.12,.24].forEach(d => voz(t + d, {tipo:'sine', f:[1900,2700], dur:.07, vol:.25, att:.01})),
+  madeira: t => { toque(t, 880, .09, .5); toque(t + .14, 700, .1, .45); noise(t, .03, .15, 1800, sfxBus); noise(t + .14, .03, .12, 1600, sfxBus); },
+  pedra: t => { [0,.11].forEach((d,i) => { noise(t + d, .05, .35, 1100 - i * 200, sfxBus); toque(t + d, 190 - i * 30, .07, .4); }); },
+  metal: t => { bell(t, 86, .7, sfxBus); bell(t + .05, 93, .35, sfxBus); },
+  ouro: t => [88,92,95,100].forEach((m,i) => bell(t + i * .07, m, .45, sfxBus)),
+  moedas: t => [0,.06,.15,.21,.3].forEach((d,i) => bell(t + d, 96 + (i % 3) * 2, .35, sfxBus)),
+  agua: t => { noise(t, .7, .06, 700, sfxBus, 'lowpass'); for(let i = 0; i < 7; i++){ const d = i * .09 + Math.random() * .05, f = 380 + Math.random() * 500; voz(t + d, {tipo:'sine', f:[f, f * 2.2], dur:.07, vol:.22, att:.005}); } },
+  fogo: t => { noise(t, .8, .1, 300, sfxBus, 'lowpass'); for(let i = 0; i < 12; i++) noise(t + Math.random() * .75, .012, .4, 2500 + Math.random() * 2000, sfxBus); },
+  barro: t => { toque(t, 340, .16, .55); noise(t, .04, .2, 700, sfxBus); toque(t + .18, 300, .14, .4); },
+  pano: t => noise(t, .35, .12, 1600, sfxBus),
+  palha: t => { for(let i = 0; i < 5; i++) noise(t + i * .06, .08, .12, 5500, sfxBus, 'highpass'); },
+  shofar: t => voz(t, {f:[220,233,233,247], dur:1.1, bp:900, q:.9, lp:1800, vol:.55, att:.12, vib:5, vibD:3}),
+  osso: t => { toque(t, 1250, .05, .4, 'triangle'); toque(t + .09, 1050, .05, .35, 'triangle'); }
+};
+function somDe(k){
+  if(!SONS[k]) return;
+  initAudio(); if(!AC) return;
+  const agora = performance.now(); if(SOM_ULT[k] && agora - SOM_ULT[k] < 350) return; SOM_ULT[k] = agora;
+  try { SONS[k](AC.currentTime + .02); } catch(e){}
+}

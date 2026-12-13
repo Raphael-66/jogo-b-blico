@@ -412,3 +412,9 @@ details.reg summary:active{transform:scale(.98)}
 .figg.viva [data-info]{animation:convida 2.4s ease-in-out 2}
 @keyframes convida{50%{transform:translateY(-3px)}}
 .calm .atlas .place-pt .pr,.calm .figg.viva [data-info]{animation:none}
+/* desenhos que fazem som ao toque (audio.js: SONS) */
+.som{cursor:pointer}
+.som.soa{transform-box:fill-box;transform-origin:50% 100%;animation:soa .45s ease-out}
+@keyframes soa{0%{transform:none}30%{transform:translateY(-6%) scale(1.08,.95)}60%{transform:translateY(0) scale(.97,1.03)}100%{transform:none}}
+@media (prefers-reduced-motion:reduce){.som.soa{animation:none}}
+.fig [data-som]{cursor:pointer}

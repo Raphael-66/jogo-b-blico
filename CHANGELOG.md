@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.67.0 — Os desenhos fazem som
+- Tocar num animal ou objeto das gravuras faz o seu som, sintetizado na hora (sem arquivos de áudio): ovelha, cabra, carneiro, camelo, jumento, serpente, pomba, codornizes; o cajado e a madeira batem, a pedra estala, o bronze e o ouro tilintam, a prata soa como moedas, a água borbulha, o fogo crepita, o barro faz "toc", o pano e a palha farfalham.
+- O desenho dá um pulinho ao ser tocado (desligado com "reduzir movimento").
+- Vale nas cenas e nos desenhos dos registros. Na cena, durante a narração, tocar no desenho não avança o texto.
+- O volume segue o controle de efeitos das opções.
+
 ## 0.66.0 — Juízes capítulo por capítulo, lote 4 (Jz 17 – 21)
 - Cinco módulos: Mica e o ídolo de prata (17), Dã toma o levita e o ídolo (18), o levita e a concubina em Gibeá (19), Israel contra Benjamim (20) e mulheres para Benjamim, cada um fazia o que parecia reto (21). Juízes inteiro agora está capítulo por capítulo; o capítulo 19 tem texto próprio no modo criança.
 

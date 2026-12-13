@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.66.0';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.67.0';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -690,3 +690,13 @@ function versDoDia(dia){
 }
 window.__T = { VERSAO: VERSAO_JOGO, get trilha(){return trilha}, textoAvaliacao: a => textoAvaliacao(a), fonteLacuna, voltar, S, CAPS, decisoes, marcaDia, versDoDia, get corrida(){return corrida}, versDue, treinar, get CAP(){return CAP}, get mode(){return mode}, get bi(){return bi}, get flags(){return flags}, get game(){return gameState}, goCap, openMenu };
 load(); applyOpts(); $('#titleArt').innerHTML = ARTE.titleArt(); refreshTitle(); cueName = 'titulo';
+
+/* Tocar num animal ou objeto das gravuras: ele faz o seu som (audio.js: somDe) e dá um pulinho.
+   Na cena, durante a narração, o toque no desenho não avança o texto. */
+document.addEventListener('click', e => {
+  const alvo = e.target, g = alvo && alvo.closest && alvo.closest('[data-som]');
+  if(!g || (alvo.classList && alvo.classList.contains('fundo')) || alvo.closest('summary, [data-hot], button, a')) return;
+  try { somDe(g.dataset.som); } catch(err){}
+  if(g.classList.contains('som')){ g.classList.remove('soa'); g.getBoundingClientRect(); g.classList.add('soa'); setTimeout(() => g.classList.remove('soa'), 500); }
+  if(g.closest('#scene') && typeof mode !== 'undefined' && mode === 'say') e.stopPropagation();
+}, true);
