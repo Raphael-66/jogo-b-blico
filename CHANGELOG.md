@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.69.0 — 1 Samuel capítulo por capítulo, lote 1 (1Sm 1 – 8)
+- Seis módulos que abrem a era do reino: Ana e o voto (1:1 – 2:11), os filhos de Eli e o chamado de Samuel (2:12 – 3:21), a arca tomada e Icabode (4), Dagom caído e a arca em Bete-Semes (5–6), Ebenézer (7) e dá-nos um rei (8).
+
 ## 0.68.0 — Vozes dos bichos por síntese de voz
 - Novo js/vozes.js: os animais agora usam o mesmo princípio da voz humana (fonte glotal com tremor, irregularidade e aspereza passando por formantes que mudam no tempo). A ovelha diz "mééé" começando fechado, com o tremor do balido; cabra e carneiro têm vozes próprias; o jumento faz "ii-ó" puxando e soltando o ar; o camelo geme grave e áspero; o boi faz "mmm-uuó"; o cavalo relincha descendo e bufa no fim.
 - Madeira, pedra, metal, barro e osso agora são batidas por modos de vibração, com dois toques e variação.

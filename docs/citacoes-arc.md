@@ -334,3 +334,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.66.0 — Juízes capítulo por capítulo, lote 4 (Jz 17 – 21) (conferir com a ARC)
 - Jz 17:1 – 21:25
+
+## 0.69.0 — 1 Samuel capítulo por capítulo, lote 1 (1Sm 1 – 8) (conferir com a ARC)
+- 1Sm 1:1 – 8:22

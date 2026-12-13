@@ -3,6 +3,21 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'sm-01':[{t:"Ana misturou lágrimas às suas orações; considerou a misericórdia do nosso Deus, que conhece a alma aflita.", cap:"1 Samuel 1", en:"Hannah mingled tears with her prayers; she considered the mercy of our God, who knows the troubled soul."},
+    {t:"Ela mesma tinha entregado a sua causa a Deus pela oração, e Eli orara por ela.", cap:"1 Samuel 1", en:"She had herself by prayer committed her case to God, and Eli had prayed for her."},
+    {t:"Ana apresentou o filho ao Senhor com gratidão pela bondade dele em resposta à oração.", cap:"1 Samuel 1", en:"Hannah presented her child to the Lord with a grateful acknowledgment of his goodness in answer to prayer."},
+    {t:"O coração de Ana se alegrou, não em Samuel, mas no Senhor.", cap:"1 Samuel 2", en:"Hannah's heart rejoiced, not in Samuel, but in the Lord."}],
+  'sm-02':[{t:"A repreensão de Eli foi branda demais.", cap:"1 Samuel 2", en:"Eli's reproof was far too mild and gentle."},
+    {t:"Isso o levou a mimar os filhos, sem usar a autoridade de pai para os conter e corrigir quando pequenos.", cap:"1 Samuel 2", en:"This led him to indulge his children, without using parental authority to restrain and correct them when young."},
+    {t:"Eli, percebendo que era a voz de Deus que Samuel ouvia, ensinou-lhe o que dizer.", cap:"1 Samuel 3", en:"Eli, perceiving that it was the voice of God that Samuel heard, instructed him what to say."}],
+  'sm-03':[{t:"A tomada da arca foi um grande juízo sobre Israel e um sinal certo do desagrado de Deus.", cap:"1 Samuel 4", en:"The taking of the ark was a great judgment upon Israel, and a certain token of God's displeasure."},
+    {t:"A dor dela no fim foi pela perda da arca e pela partida da glória de Israel.", cap:"1 Samuel 4", en:"Her dying regret was for the loss of the ark, and the departure of the glory from Israel."}],
+  'sm-04':[{t:"Dagom é quebrado diante da arca.", cap:"1 Samuel 5", en:"Dagon is broken before the ark."},
+    {t:"Veja o triunfo da arca sobre Dagom.", cap:"1 Samuel 5", en:"See the ark's triumph over Dagon."}],
+  'sm-05':[{t:"Israel tirou água e a derramou perante o Senhor, significando a sua humilhação e tristeza pelo pecado.", cap:"1 Samuel 7", en:"Israel drew water and poured it out before the Lord; signifying their humiliation and sorrow for sin."},
+    {t:"Samuel ergueu um memorial desta vitória, para a glória de Deus e para animar Israel.", cap:"1 Samuel 7", en:"Samuel erected a memorial of this victory, to the glory of God, and to encourage Israel."}],
+  'sm-06':[{t:"Os israelitas pedem um rei.", cap:"1 Samuel 8", en:"The Israelites ask for a king."},
+    {t:"O povo foi teimoso e insistente no seu pedido.", cap:"1 Samuel 8", en:"The people were obstinate and urgent in their demand."}],
   'jz-19':{t:"A prata dessa mulher já era o seu deus antes de virar imagem esculpida ou fundida.", cap:"Juízes 17", en:"This woman's silver was her god, before it was made into a graven or a molten image."},
   'jz-20':[{t:"Os danitas resolveram levar consigo os deuses de Mica.", cap:"Juízes 18", en:"The Danites determined to take Micah's gods with them."},
     {t:"Como imaginaram que esses deuses os protegeriam, se não puderam guardar-se de ser roubados!", cap:"Juízes 18", en:"How could they imagine those gods should protect them, that could not keep themselves from being stolen!"}],
