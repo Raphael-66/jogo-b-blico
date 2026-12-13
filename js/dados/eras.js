@@ -66,7 +66,7 @@ window.ERAS = [
   ['Bendize, ó minha alma, ao Senhor','Sl 101–103',65,65],
   ['Senhor, tu me sondaste e me conheces','Sl 138–145',66,66],
   ['Tua é, Senhor, a magnificência','1Cr 28–29',67,67],
-  ['Revisão: de Samuel a Davi','1Sm 1 – 2Sm 24',68,68]]},
+  ['Revisão: 2 Samuel, o reino de Davi','2Sm 1 – 24',68,68]]},
  {id:'salomao', secao:'Livros históricos', t:'Salomão: sabedoria e templo', ref:'1Rs 1–11; 2Cr 1–9; Pv; Ec; Ct', intro:'Em produção. O rei que pediu sabedoria, o templo cheio da glória, os provérbios, o Cântico dos Cânticos e, no fim, o coração que se desviou e a lição de Eclesiastes: teme a Deus e guarda os seus mandamentos.', planned:[['Salomão no trono','1Rs 1–2',1,1],
   ['Salomão pede sabedoria','1Rs 3:1-15',2,2],
   ['Salomão pede sabedoria, segundo Crônicas','2Cr 1',3,3],

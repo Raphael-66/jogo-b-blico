@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## 0.72.0 — Revisão de 1 Samuel
+- Novo módulo de revisão de 1 Samuel (de Ana a Saul): o caminho Siló, Belém e Jabes no mapa, Saul ou Davi, quem disse e a ordem da história.
+- A revisão planejada de 1 e 2 Samuel passa a ser só de 2 Samuel, para quando esse livro estiver pronto.
+
 ## 0.71.0 — 1 Samuel capítulo por capítulo, lote 3 (1Sm 17 – 31): o livro completo
 - Nove módulos: Davi e Golias (17), Davi e Jônatas (18–20), Nobe, Gate e Adulão (21–22), Davi poupa Saul na caverna (23–24), Abigail (25), Davi poupa Saul de novo e foge para os filisteus (26–27), a necromante de En-Dor (28), Ziclague (29–30) e a morte de Saul no Gilboa (31). 1 Samuel inteiro agora está capítulo por capítulo; En-Dor e o Gilboa têm texto próprio no modo criança.
 

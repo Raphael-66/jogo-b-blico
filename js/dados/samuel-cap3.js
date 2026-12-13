@@ -580,3 +580,74 @@ CAPS.push({...ERA, id:'sm-21', title:'1 Samuel 31: a morte de Saul no Gilboa', r
  }});
 
 })();
+
+/* ===================== Revisão: 1 Samuel ===================== */
+(function(){
+const SAMV = {id:'samuel', nm:'Samuel', k:'old', r:'laA'}, SAUL = {id:'saul', nm:'Saul', s:1.12, r:'laB'}, DAVI = {id:'davi', nm:'Davi', s:.85, b:false, r:'laE'};
+const ANA = {id:'ana', nm:'Ana', k:'woman', r:'laE'};
+CAPS.push({era:'reino', eraName:'O reino: Samuel, Saul e Davi', id:'sm-revisao', title:'Revisão: 1 Samuel, de Ana a Saul', ref:'1Sm 1 – 31',
+ scenes:[
+  {place:'O profeta e o rei pedido', ref:'1Sm 1 – 15', bg:'santuario', cue:'alianca', flags:{candelabro:true, gente:[{...ANA, x:130},{...SAMV, x:210},{...SAUL, x:290}]},
+   hot:[{n:'rei-pedido',x:300,y:240,label:'Como as nações'}], beats:[
+    {nar:'Deus ouviu a oração de Ana e deu Samuel, o profeta que falou a Israel quando a palavra do Senhor era rara. O povo, porém, pediu um rei como o das nações, e Deus lhes deu Saul.', ref:'1Sm 1:20; 3:19-21; 8:5; 10:1'},
+    {game:'rota', map:'canaa', at:'silo', stops:['belem','gileade'], prompt:'Lembre o caminho do livro: de Siló, onde Ana orou, a Belém, onde Davi foi ungido, e a Jabes, em Gileade, que sepultou Saul.', ref:'1Sm 1 – 31',
+     legs:['Depois do rei pedido, Deus escolheu o filho de Jessé.'], refs:['1Sm 16:1','1Sm 31:11-13'], tips:['A cidade de Jessé.','Além do Jordão.'],
+     done:'Siló, Belém e Jabes: de uma mulher orando ao fim do primeiro rei.'},
+    {nar:'Saul começou humilde, mas não esperou Samuel em Gilgal e poupou o melhor de Amaleque. Samuel disse: o obedecer é melhor do que o sacrificar.', ref:'1Sm 13:13; 15:22'},
+    {game:'classificar', prompt:'Isto mostra o caminho de Saul ou o de Davi?', cats:['Saul','Davi'], ref:'1Sm 9 – 31', done:'Saul olhava para o povo e para si; Davi, mesmo falhando, voltava ao Senhor.', items:[
+      {t:'Forcei-me e ofereci holocausto', c:'Saul', ref:'1Sm 13:12'},
+      {t:'Pouparam o melhor das ovelhas', c:'Saul', ref:'1Sm 15:9'},
+      {t:'Buscou uma mulher em En-Dor', c:'Saul', ref:'1Sm 28:7'},
+      {t:'Eu vou a ti em nome do Senhor', c:'Davi', ref:'1Sm 17:45'},
+      {t:'Não tocarei no ungido do Senhor', c:'Davi', ref:'1Sm 24:6'},
+      {t:'Esforçou-se no Senhor, seu Deus', c:'Davi', ref:'1Sm 30:6'}]},
+    {explore:'Toque no ponto para ler o registro.', minHot:1}
+  ]},
+  {place:'O rei segundo o coração de Deus', ref:'1Sm 16 – 31', bg:'cevada', cue:'abraao', flags:{belem:true, gente:[{...SAMV, x:160},{...DAVI, x:240}]},
+   hot:[{n:'coracao-rei',x:300,y:240,label:'O Senhor olha o coração'}], beats:[
+    {nar:'Deus mandou Samuel a Belém e ungiu o menor dos filhos de Jessé, porque o Senhor olha para o coração. Davi venceu Golias, foi perseguido por Saul e o poupou duas vezes; Saul caiu no Gilboa.', ref:'1Sm 16:7,13; 17:50; 24:6; 31:6'},
+    {game:'quem', ops:['Ana','Samuel','Saul','Davi','Jônatas'], ref:'1Sm', done:'Uma mãe que orou, um profeta que ouviu, um rei que desobedeceu, um pastor ungido e um amigo fiel.', items:[
+      {t:'Não há santo como é o Senhor.', who:'Ana', ref:'1Sm 2:2'},
+      {t:'Fala, porque o teu servo ouve.', who:'Samuel', ref:'1Sm 3:10'},
+      {t:'Executei a palavra do Senhor.', who:'Saul', ref:'1Sm 15:13'},
+      {t:'O Senhor me livrou da mão do leão e da do urso.', who:'Davi', ref:'1Sm 17:37'},
+      {t:'Tu reinarás sobre Israel, e eu serei contigo o segundo.', who:'Jônatas', ref:'1Sm 23:17'}]},
+    {nar:'Quando tudo desabou em Ziclague e o povo falava de apedrejá-lo, Davi se esforçou no Senhor, seu Deus. E os homens de Jabes, que Saul salvara no começo, deram-lhe sepultura no fim.', ref:'1Sm 30:6; 31:11-13'},
+    {game:'ordem', prompt:'Ponha a história em ordem.', items:['Ana ora em Siló','A arca é tomada','Ebenézer','Saul é ungido','Davi vence Golias','Saul morre no Gilboa'], ref:'1Sm 1 – 31', done:'De Siló ao Gilboa: Deus cumpriu cada palavra e preparou o seu rei.'},
+    {explore:'Toque no ponto para ler o registro.', minHot:1},
+    {game:'versiculo', v:'O homem vê o que está diante dos olhos, porém o Senhor olha para o coração', ref:'1Sm 16:7'}
+  ]}
+ ],
+ notes:{
+  'rei-pedido':{tipo:'teo', t:'Como as nações', p:['1 Samuel começa com uma mulher estéril que ora e termina com um rei morto num monte. No meio, Deus fala por Samuel quando a palavra era rara, e o povo pede um rei para ser como as nações (1Sm 3:1; 8:5,20).','Saul teve tudo para dar certo: foi ungido, recebeu outro coração e o Espírito (1Sm 10:6-9). Caiu porque não ouviu a palavra do Senhor (1Sm 15:23). O livro ensina que o problema de Israel não era a falta de um rei, mas a falta de obediência.'], src:'1Sm 1:1 – 15:35; Os 13:11.'},
+  'coracao-rei':{tipo:'teo', t:'O Senhor olha o coração', p:['Deus escolheu Davi, o menor, que estava com as ovelhas (1Sm 16:11-13). Ele venceu em nome do Senhor, poupou o seu perseguidor e, quando tudo desabou em Ziclague, esforçou-se no Senhor (1Sm 17:45; 24:6; 30:6).','Davi não era perfeito: mentiu em Nobe e foi viver entre os filisteus (1Sm 21:2; 27:1). Mas voltava a buscar a Deus. O livro termina deixando o trono vazio e o leitor esperando o rei segundo o coração de Deus, que aponta para o Filho de Davi.'], src:'1Sm 16 – 31; At 13:22-23.'}
+ },
+ endTitle:'De Ana a Saul', endText:'Deus ouviu Ana e deu Samuel, o profeta que falou quando a palavra era rara. O povo pediu um rei como as nações e recebeu Saul, que começou bem, mas não obedeceu. Deus então escolheu Davi, o menor, porque olha o coração. Davi venceu Golias em nome do Senhor, poupou Saul e se fortaleceu em Deus nas piores horas. Saul caiu no Gilboa, e o trono ficou pronto para o rei escolhido por Deus.',
+ events:[['Ana ora em Siló','1Sm 1:10'],['Fala, que o teu servo ouve','1Sm 3:10'],['Dá-nos um rei','1Sm 8:5'],['Obedecer é melhor','1Sm 15:22'],['Davi ungido em Belém','1Sm 16:13'],['Saul cai no Gilboa','1Sm 31:6']],
+ nt:{t:'O que o Novo Testamento diz sobre este ponto', p:[['Achei a Davi, filho de Jessé, varão conforme o meu coração.','At 13:22'],['Da descendência deste... levantou Deus a Israel o Salvador, que é Jesus.','At 13:23'],['Depôs dos tronos os poderosos e elevou os humildes.','Lc 1:52']]},
+ promessa:{t:'Deus levanta o rei segundo o seu coração', ref:'1Sm 13:14; At 13:22-23'},
+ versiculo:{v:'O homem vê o que está diante dos olhos, porém o Senhor olha para o coração', ref:'1Sm 16:7'},
+ conversa:['Como começa e como termina 1 Samuel? (1Sm 1:10; 31:6)','Por que Saul perdeu o reino? (1Sm 15:23)','Por que Deus escolheu Davi? (1Sm 16:7)'],
+ read:'Leiam 1 Samuel 2:1-10, 15:22-23 e 16:7. Perguntem: o que este livro ensina sobre o coração que Deus procura?',
+ estudo:{
+  leitura:'1 Samuel 2:1-10; 8:4-9; 15:22-23; 16:1-13; 17:45-47; 30:6; Lucas 1:46-55; Atos 13:21-23',
+  interpretar:[
+   {q:'Qual é a grande diferença entre Saul e Davi?',
+    ops:['Saul não se submetia à palavra de Deus; Davi, mesmo falhando, voltava ao Senhor','Davi era mais alto','Saul nunca venceu batalhas'],
+    com:'Rejeitaste a palavra do Senhor (1Sm 15:23); Davi se esforçou no Senhor (1Sm 30:6).', refs:'1Sm 15:23; 24:6; 30:6'},
+   {q:'Como o cântico de Ana resume o livro?',
+    com:'O Senhor abaixa e exalta (1Sm 2:7-8): Eli e Saul caíram; Samuel e Davi, que eram pequenos, foram levantados. E Ana já falava do "ungido" do Senhor (1Sm 2:10).', refs:'1Sm 2:1-10'},
+   {q:'Para onde 1 Samuel aponta?',
+    ops:['Para o Rei ungido da casa de Davi, Jesus','Para a volta ao Egito','Para o fim de Israel'],
+    com:'Da descendência deste... levantou Deus a Israel o Salvador, que é Jesus (At 13:23).', refs:'1Sm 2:10; 16:13; At 13:22-23'}
+  ],
+  comparar:{t:'o Senhor abaixa e exalta', passagens:[
+    {ref:'1Sm 2:7', t:'O Senhor empobrece e enriquece; abaixa e também exalta.'},
+    {ref:'1Sm 16:7', t:'O Senhor olha para o coração.'},
+    {ref:'Lc 1:52', t:'Depôs dos tronos os poderosos e elevou os humildes.'}],
+   q:'O que essas passagens mostram?',
+   com:'O livro inteiro é o cântico de Ana acontecendo: Deus derruba os soberbos e levanta os humildes.'},
+  cristo:'1 Samuel começa com Ana cantando o "ungido" do Senhor e termina com o trono pronto para Davi. O Ungido verdadeiro é Jesus, o Filho de Davi: o profeta que fala a palavra de Deus, como Samuel; o Rei segundo o coração do Pai, como Davi nunca foi por completo; e o campeão que venceu o gigante por nós (Lc 1:32-33; Cl 2:15).',
+  aplicar:['Que personagem de 1 Samuel mais falou com você: Ana, Samuel, Saul, Davi, Jônatas ou Abigail? Por quê?','Que área do seu coração Deus está olhando hoje?']
+ }});
+})();
