@@ -92,6 +92,7 @@ const cobra = (x,y,s=1) => SOM('serpente', `<path transform="translate(${x} ${y}
 const BG = {
   // ---------- José (Gn 37) ----------
   hebrom(f){ let s = sky('#E9D3A6','#E2BE86','#D6A86A') + hills('#B98E5A','#A07A48','#AE8C58') + oak(80,344,.8) + tent(304,372,1) + flock(150,350,3);
+    if(f.gente) return s + gente(f);
     if(f.bros !== false) s += person({x:252,y:420,robe:'url(#laB)',flip:true,id:'irmaos',nm:'Irmão'}) + person({x:296,y:426,robe:'url(#laA)',flip:true,id:'irmaos',nm:'Irmão'}) + person({x:338,y:420,robe:'url(#laC)',flip:true,id:'irmaos',nm:'Irmão'});
     return s + person({x:112,y:422,kind:'jaco'}) + person({x:176,y:426,kind:'jose',beard:false,tunic:!!f.tunic}); },
   sonho(){ let s = sky('#151c33','#2a3553','#4a4a5a'); const r = rng(9); for(let i=0;i<26;i++) s += `<circle cx="${(r()*400).toFixed(0)}" cy="${(r()*260).toFixed(0)}" r="${(r()*1.3+.5).toFixed(1)}" fill="#fff" opacity=".6"/>`;
@@ -110,7 +111,9 @@ const BG = {
     if(f.gone) s += `<path d="M290 386q50 -6 110 -2" stroke="#e9d2a6" stroke-width="10" opacity=".7" fill="none" filter="url(#soft)"/>`; return s; },
   cisternaVazia(){ return sky('#E6C392','#D9A36C','#C2875A') + hills('#A8673F','#94583A','#8a5234') + `<ellipse cx="200" cy="420" rx="90" ry="28" fill="#6e6255"/><ellipse cx="200" cy="416" rx="70" ry="18" fill="#120c08"/>` + person({x:300,y:420,robe:'url(#laA)',flip:true,id:'ruben',nm:'Rúben'}); },
   luto(f){ let s = `<rect width="400" height="700" fill="#5d5650"/>`; for(let x=-20;x<420;x+=40) s += `<rect x="${x}" y="0" width="18" height="420" fill="#4f4842"/>`;
-    s += `<rect y="420" width="400" height="280" fill="#3e3833"/>` + person({x:200,y:432,s:1.15,kind:'mourn',id:'jaco',nm:'Jacó'});
+    s += `<rect y="420" width="400" height="280" fill="#3e3833"/>`;
+    if(f.gente) return s + gente(f);
+    s += person({x:200,y:432,s:1.15,kind:'mourn',id:'jaco',nm:'Jacó'});
     if(f.cloth) s += `<g transform="translate(140 424)"><path d="M0 0q30 -14 60 0t40 4l-8 18q-30 -8 -56 0t-44 -6z" fill="url(#tunica)"/><path d="M20 4q10 6 22 2t14 6" fill="#3a0e0a" opacity=".6"/></g>`;
     if(f.bros) s += person({x:330,y:426,robe:'url(#laB)',flip:true,id:'irmaos',nm:'Irmão'}) + person({x:370,y:420,robe:'url(#laC)',flip:true,id:'irmaos',nm:'Irmão'}); return s; },
   egito(f){ let s = sky('#F2DFAE','#E8C98A','#D9B06A') + `<rect x="40" y="200" width="320" height="180" fill="#E6D2A2"/><rect x="40" y="190" width="320" height="16" fill="#cdb27a"/>`;
@@ -124,6 +127,15 @@ const BG = {
     if(f.gente) return s + gente(f);
     return s + person({x:270,y:428,kind:'egy',beard:false,id:'potifar',nm:'Potifar'}) + person({x:150,y:426,s:.92,kind:'jose',beard:false}); },
   /* o cárcere (Gn 39:20 – 41:14) */
+  /* caverna: rocha escura por dentro, com a boca iluminada ao fundo (Adulão, En-Gedi) */
+  caverna(f){ let s = `<rect width="400" height="700" fill="#2b231c"/>`;
+    s += `<path d="M0 0H400V700H0Z" fill="#2b231c"/><path d="M-20 0Q60 120 40 260Q30 360 80 430H-20Z" fill="#3a2f25"/><path d="M420 0Q340 140 360 280Q372 380 320 430H420Z" fill="#3a2f25"/>`;
+    s += `<path d="M150 120Q200 60 270 110Q300 170 280 240Q240 270 190 250Q140 210 150 120Z" fill="#E9D3A0"/><path d="M160 130Q205 80 262 118Q284 170 270 228Q236 250 196 236Q156 204 160 130Z" fill="#F3E4B8"/>`;
+    s += `<path d="M190 250L110 430H330L270 240Z" fill="#F3E4B8" opacity=".14"/>`;
+    s += `<path d="M0 20Q120 70 200 40T400 30V0H0Z" fill="#221b15"/><path d="M0 430Q200 404 400 430V700H0Z" fill="#30271f"/>`;
+    s += [[60,180,26],[340,210,22],[100,330,18],[320,350,20]].map(([x,y,r]) => `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*.6}" fill="#463a2e" opacity=".7"/>`).join('');
+    if(f.ovelhas) s += flock(250,262,3,.32);
+    return s + gente(f); },
   prisao(f){ let s = `<rect width="400" height="700" fill="#3a2f26"/>` + [0,1,2,3,4,5,6].map(r => [0,1,2,3,4].map(c => `<rect x="${c*84 + (r%2)*42 - 20}" y="${r*58 + 20}" width="80" height="54" rx="4" fill="#4a3d31" stroke="#2c241d" stroke-width="3"/>`).join('')).join('');
     s += `<rect x="160" y="70" width="80" height="60" fill="#d9c08a"/>` + [176,196,216].map(x => `<rect x="${x}" y="70" width="6" height="60" fill="#2c241d"/>`).join('') + `<path d="M160 130L120 420H280L240 130Z" fill="#d9c08a" opacity=".12"/><rect y="420" width="400" height="280" fill="#2e251e"/>`;
     return s + gente(f); },
@@ -190,6 +202,7 @@ const BG = {
   campina(f){ let s = sky('#E9D7AE','#DCBF8A','#CDA46C');
     s += `<path d="M180 300Q300 270 400 290V380H180Z" fill="#7E9B52"/><path d="M200 340Q300 326 400 334" stroke="#7FA6B4" stroke-width="8" fill="none"/>` + palm(330,330,.6) + palm(270,336,.55);
     s += `<path d="M0 260Q80 230 170 300L190 380H0Z" fill="#B09060"/><rect y="380" width="400" height="320" fill="#9C7F4B"/>`;
+    if(f.gente){ if(f.gloria) s += gloria(); return s + gente(f); }
     s += `<text x="300" y="278" font-size="12" fill="#2f3a1e" font-family="Georgia,serif" text-anchor="middle">campina do Jordão</text>`;
     if(f.gloria) s += gloria();
     if(f.lo !== false) s += person({x:250,y:430,robe:'url(#laC)',flip:true,id:'lo',nm:'Ló'});
@@ -239,6 +252,7 @@ const BG = {
     return s; },
   ceu(f){ let s = sky('#0f1428','#1d2747','#3a3a4a'); const r = rng(4); for(let i=0;i<120;i++) s += `<circle cx="${(r()*400).toFixed(0)}" cy="${(r()*330).toFixed(0)}" r="${(r()*1.4+.4).toFixed(1)}" fill="#fff" opacity="${(.4+r()*.6).toFixed(2)}"/>`;
     if(f.escada) s += `<defs><linearGradient id="esc" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFE9A8" stop-opacity=".9"/><stop offset="1" stop-color="#FFF6D8" stop-opacity="0"/></linearGradient></defs><g opacity=".9"><path d="M230 380L262 0M282 380L300 0" stroke="url(#esc)" stroke-width="5"/>${Array.from({length:14},(_, i) => { const y = 370 - i * 27, t = (380 - y) / 380; return `<path d="M${230 + 32*t} ${y}H${282 + 18*t}" stroke="url(#esc)" stroke-width="4"/>`; }).join('')}</g>`;
+    if(f.gente) return s + `<path d="M0 370Q200 340 400 370V700H0Z" fill="#2a2218"/>` + gente(f);
     if(f.dormindo) return s + `<path d="M0 370Q200 340 400 370V700H0Z" fill="#2a2218"/><g transform="translate(200 410)"><ellipse cx="0" cy="0" rx="46" ry="10" fill="#14100c"/><ellipse cx="-44" cy="-6" rx="12" ry="9" fill="#5a5048"/><circle cx="-36" cy="-12" r="8" fill="#14100c"/></g>`;
     return s + `<path d="M0 370Q200 340 400 370V700H0Z" fill="#2a2218"/>` + `<g transform="translate(200 420)"><path d="M-14 0C-16 -30 -14 -54 -10 -62Q0 -68 10 -62C14 -54 16 -30 14 0Z" fill="#14100c"/><circle cx="0" cy="-72" r="8" fill="#14100c"/></g>`; }
 };

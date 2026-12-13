@@ -3,6 +3,22 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'sm-13':[{t:"Davi respondeu ao medo de Saul com fé.", cap:"1 Samuel 17", en:"David answered Saul's fear with faith."},
+    {t:"Nada supera a humildade, a fé e a piedade que aparecem nas palavras de Davi.", cap:"1 Samuel 17", en:"Nothing can excel the humility, faith, and piety which appear in David's words."}],
+  'sm-14':[{t:"A amizade de Davi e Jônatas foi efeito da graça divina.", cap:"1 Samuel 18", en:"The friendship of David and Jonathan was the effect of Divine grace."},
+    {t:"Como Saul, são irritadiços, invejosos, desconfiados e mal-humorados.", cap:"1 Samuel 18", en:"Like Saul, they are peevish, envious, suspicious, and ill-natured."}],
+  'sm-15':[{t:"O Filho de Davi está pronto a receber as almas aflitas que se deixam governar por ele.", cap:"1 Samuel 22", en:"The Son of David is ready to receive distressed souls, who will be commanded by him."},
+    {t:"Doegue, depois de matar os sacerdotes, foi à cidade de Nobe e passou todos a fio de espada.", cap:"1 Samuel 22", en:"Doeg, having murdered the priests, went to the city, Nob, and put all to the sword there."}],
+  'sm-16':[{t:"Deus entregou Saul na mão de Davi.", cap:"1 Samuel 24", en:"God delivered Saul into David's hand."},
+    {t:"Ele tinha a promessa do reino, mas nenhuma ordem para matar o rei.", cap:"1 Samuel 24", en:"He had a promise of the kingdom, but no command to slay the king."}],
+  'sm-17':[{t:"Ela não podia desculpar a conduta do marido.", cap:"1 Samuel 25", en:"She could not excuse her husband's conduct."},
+    {t:"Ele estava muito embriagado.", cap:"1 Samuel 25", en:"He was very drunk."}],
+  'sm-18':[{t:"Estão todos como desarmados e acorrentados, e nada lhes é feito; só estão dormindo.", cap:"1 Samuel 26", en:"All as though disarmed and chained, yet nothing is done to them; they are only asleep."},
+    {t:"Ele continuou decidido a esperar até que Deus julgasse conveniente vingá-lo de Saul.", cap:"1 Samuel 26", en:"He still resolved to wait till God thought fit to avenge him on Saul."}],
+  'sm-19':[{t:"Saul pede à mulher que faça subir um dos mortos, com quem queria falar; isso era expressamente proibido.", cap:"1 Samuel 28", en:"Saul desires the woman to bring one from the dead, with whom he wished to speak; this was expressly forbidden."},
+    {t:"A surpresa e o terror da mulher mostram que foi uma aparição incomum e inesperada.", cap:"1 Samuel 28", en:"The woman's surprise and terror proved that it was an unusual and unexpected appearance."}],
+  'sm-20':[{t:"Davi se esforçou no Senhor, seu Deus.", cap:"1 Samuel 30", en:"David encouraged himself in the Lord his God."},
+    {t:"Ao repartir o despojo, Davi foi justo e bondoso.", cap:"1 Samuel 30", en:"In distributing the spoil, David was just and kind."}],
   'sm-07':[{t:"A sua unção foi mantida em segredo.", cap:"1 Samuel 10", en:"His being anointed was kept private."},
     {t:"Ele percebeu que Deus lhe tinha dado outro coração.", cap:"1 Samuel 10", en:"He found that God had given him another heart."}],
   'sm-08':[{t:"Samuel não só limpou o próprio nome, mas deu um exemplo a Saul.", cap:"1 Samuel 12", en:"Samuel not only cleared his own character, but set an example before Saul."},

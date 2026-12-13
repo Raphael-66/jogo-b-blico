@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.71.0 — 1 Samuel capítulo por capítulo, lote 3 (1Sm 17 – 31): o livro completo
+- Nove módulos: Davi e Golias (17), Davi e Jônatas (18–20), Nobe, Gate e Adulão (21–22), Davi poupa Saul na caverna (23–24), Abigail (25), Davi poupa Saul de novo e foge para os filisteus (26–27), a necromante de En-Dor (28), Ziclague (29–30) e a morte de Saul no Gilboa (31). 1 Samuel inteiro agora está capítulo por capítulo; En-Dor e o Gilboa têm texto próprio no modo criança.
+
+- Novo cenário: a caverna (Adulão e En-Gedi), com a boca iluminada ao fundo.
+- Correção: os cenários da campina, de Hebrom, do luto e do céu noturno ignoravam os personagens de cada estudo e mostravam sempre os mesmos (Abrão e Ló, Jacó e os filhos). Agora mostram quem o estudo pede, com o tamanho certo (Golias grande, Davi moço). Isso corrige cenas de Deuteronômio, Josué, Juízes, Levítico e 1 Samuel.
+
 ## 0.70.0 — 1 Samuel capítulo por capítulo, lote 2 (1Sm 9 – 16)
 - Seis módulos: Saul ungido rei (9–10), Saul vence Amom e Samuel se despede (11–12), o sacrifício precipitado (13), Jônatas e o escudeiro em Micmás (14), obedecer é melhor do que sacrificar (15) e Davi ungido em Belém (16).
 - Correção: no cenário da estrada, a família de Abrão aparecia junto com os personagens de outros estudos (Números, Deuteronômio, Josué, Juízes, Rute). Agora ela só aparece quando o estudo não define quem está em cena.
