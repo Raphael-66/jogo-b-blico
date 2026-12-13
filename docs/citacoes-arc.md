@@ -349,3 +349,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.74.0 — 2 Samuel capítulo por capítulo, lote 2 (2Sm 10 – 24) e revisão: o livro completo (conferir com a ARC)
 - 2Sm 10:1 – 24:25
+
+## 0.75.0 — 1 Reis capítulo por capítulo, lote 1 (1Rs 1 – 11): Salomão (conferir com a ARC)
+- 1Rs 1:1 – 11:43

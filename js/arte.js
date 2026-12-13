@@ -105,10 +105,10 @@ const BG = {
     if(f.jose) s += person({x:50,y:404,s:.6,kind:'jose',beard:false,tunic:true});
     if(f.cloth) s += `<path d="M150 432q20 -12 40 0t40 0l-6 16q-20 -8 -34 0t-34 0z" fill="url(#tunica)"/>`; return s; },
   caravana(f){ let s = sky('#EFDDB8','#E3C696','#D2A86C') + hills('#C7A06A','#B48C58','#AD8653') + `<path d="M0 404Q200 384 400 404" stroke="#d6bc8a" stroke-width="22" fill="none" opacity=".7"/>`;
-    if(f.caravan !== false) s += camel(258,402,.95) + camel(350,398,.8) + person({x:196,y:420,kind:'trader',robe:'url(#laC)',flip:true});
-    if(f.bros !== false) s += person({x:56,y:420,robe:'url(#laB)',id:'juda',nm:'Judá'}) + person({x:100,y:424,robe:'url(#laC)',id:'irmaos',nm:'Irmão'});
+    if(f.caravan !== false) s += camel(258,402,.95) + camel(350,398,.8) + (f.gente ? '' : person({x:196,y:420,kind:'trader',robe:'url(#laC)',flip:true}));
+    if(f.bros !== false && !f.gente) s += person({x:56,y:420,robe:'url(#laB)',id:'juda',nm:'Judá'}) + person({x:100,y:424,robe:'url(#laC)',id:'irmaos',nm:'Irmão'});
     if(f.jose) s += person({x:148,y:422,s:.9,kind:'jose',beard:false});
-    if(f.gone) s += `<path d="M290 386q50 -6 110 -2" stroke="#e9d2a6" stroke-width="10" opacity=".7" fill="none" filter="url(#soft)"/>`; return s; },
+    if(f.gone) s += `<path d="M290 386q50 -6 110 -2" stroke="#e9d2a6" stroke-width="10" opacity=".7" fill="none" filter="url(#soft)"/>`; return f.gente ? s + gente(f) : s; },
   cisternaVazia(){ return sky('#E6C392','#D9A36C','#C2875A') + hills('#A8673F','#94583A','#8a5234') + `<ellipse cx="200" cy="420" rx="90" ry="28" fill="#6e6255"/><ellipse cx="200" cy="416" rx="70" ry="18" fill="#120c08"/>` + person({x:300,y:420,robe:'url(#laA)',flip:true,id:'ruben',nm:'Rúben'}); },
   luto(f){ let s = `<rect width="400" height="700" fill="#5d5650"/>`; for(let x=-20;x<420;x+=40) s += `<rect x="${x}" y="0" width="18" height="420" fill="#4f4842"/>`;
     s += `<rect y="420" width="400" height="280" fill="#3e3833"/>`;
@@ -478,6 +478,36 @@ Object.assign(BG, {
     if(f.incenso) s += `<g transform="translate(${f.incX || 200} 448)"><rect x="-18" y="-50" width="36" height="52" fill="${ouro}" stroke="${ouro2}" stroke-width="2"/><rect x="-22" y="-56" width="44" height="7" fill="#E9C25A"/><path d="M-22 -56l-4 -6h8zM22 -56l4 -6h-8z" fill="${ouro}"/><path d="M0 -60Q-14 -90 4 -110Q18 -130 -2 -156" stroke="#d9d3c4" stroke-width="8" fill="none" opacity=".5" stroke-linecap="round"/></g>`;
     if(f.pia) s += `<g transform="translate(${f.piaX || 300} 448)"><path d="M-10 0h20l-4 -30h-12z" fill="#B87333"/><path d="M-34 -30Q0 -6 34 -30Z" fill="#C98A4A" stroke="#8a5a2a" stroke-width="2"/><ellipse cx="0" cy="-30" rx="34" ry="7" fill="#8DB7C6"/></g>`;
     if(f.oleo) s += `<g transform="translate(${f.oleoX || 120} 446)"><path d="M-12 0Q-16 -20 -8 -30V-40H8V-30Q16 -20 12 0Z" fill="#c9a86e" stroke="#8a6d44" stroke-width="2"/><rect x="-6" y="-46" width="12" height="6" fill="#6b4a22"/></g>`;
+    return s + gente(f); },
+  templo(f){ const n = f.noite; let s = sky(n ? '#121628' : '#F2E0B8', n ? '#1e2440' : '#E6C894', n ? '#3a3a4a' : '#D6AE76') + `<path d="M0 300Q100 270 200 290T400 285V700H0Z" fill="${n ? '#3a3a44' : '#C8A872'}"/>`;
+    s += `<rect y="378" width="400" height="322" fill="${n ? '#5a5248' : '#D9C79C'}"/>` + [410,450,500,560,630].map(y => `<path d="M0 ${y}H400" stroke="#0001" stroke-width="2"/>`).join('');
+    const pedra = n ? '#8a8270' : '#E9DCB8', sombra = n ? '#6e6658' : '#CDBB90', ouro = '#D4A93A', bronze = '#B87333';
+    if(f.construcao){
+      s += `<rect x="110" y="268" width="180" height="112" fill="${pedra}"/>` + [288,308,328,348,368].map(y => `<path d="M110 ${y}H290" stroke="${sombra}" stroke-width="2"/>`).join('') + [130,170,210,250].map((x,i) => `<path d="M${x + (i%2)*10} 268V380" stroke="${sombra}" stroke-width="1.5" opacity=".6"/>`).join('');
+      s += `<path d="M100 380V210M300 380V210M100 230H300M100 290H300" stroke="#8a6a42" stroke-width="5"/><path d="M100 230L160 290M240 230L300 290" stroke="#8a6a42" stroke-width="3"/>`;
+      s += [[46,404],[76,410],[60,388],[330,408],[358,400]].map(([x,y]) => `<rect x="${x-14}" y="${y-10}" width="28" height="18" fill="${pedra}" stroke="${sombra}" stroke-width="2"/>`).join('');
+      s += `<g transform="translate(350 440)"><rect x="-30" y="-8" width="60" height="9" fill="#9a6a3a"/><rect x="-28" y="-17" width="56" height="9" fill="#8a5a2e"/></g>`;
+    } else {
+      s += `<rect x="96" y="190" width="208" height="190" fill="${pedra}"/><path d="M96 190H304" stroke="${sombra}" stroke-width="6"/>` + [222,256,290,324,358].map(y => `<path d="M96 ${y}H304" stroke="${sombra}" stroke-width="1.5" opacity=".7"/>`).join('');
+      s += [116,136,264,284].map(x => `<rect x="${x-5}" y="214" width="10" height="26" fill="${n ? '#2a2418' : '#6e5a3a'}"/>`).join('');
+      s += `<rect x="150" y="140" width="100" height="240" fill="${pedra}" stroke="${sombra}" stroke-width="2"/><path d="M146 140H254" stroke="${sombra}" stroke-width="7"/><rect x="178" y="282" width="44" height="98" fill="${ouro}" stroke="#8a6a1e" stroke-width="2"/><path d="M200 282V380" stroke="#8a6a1e" stroke-width="2"/>` + [300,330,358].map(y => `<path d="M184 ${y}h10M206 ${y}h10" stroke="#8a6a1e" stroke-width="2"/>`).join('');
+      for(const x of [130,270]) s += `<g transform="translate(${x} 380)"><rect x="-9" y="-170" width="18" height="170" fill="${bronze}"/><rect x="-9" y="-170" width="5" height="170" fill="#d59a5a" opacity=".6"/><path d="M-16 -170Q0 -206 16 -170Z" fill="${bronze}"/>` + [-12,-4,4,12].map(dx => `<circle cx="${dx}" cy="-176" r="3.4" fill="#9E3324"/>`).join('') + `<rect x="-14" y="-4" width="28" height="6" fill="#8a5a2a"/></g>`;
+    }
+    if(f.altar !== false){ const x = f.altarX || 64; s += `<g transform="translate(${x} 410)"><rect x="-34" y="-36" width="68" height="40" fill="${bronze}" stroke="#7a4a1e" stroke-width="2"/><rect x="-38" y="-42" width="76" height="8" fill="#a8683a"/>${(f.fogo || f.sacrificio) ? `<path d="M-20 -42q6 -26 14 -8q8 -30 16 -2q6 -18 10 10z" fill="#E0812A" class="chama"/><path d="M-8 -42q4 -14 8 -4q4 -12 8 4z" fill="#F4C64A" class="chama"/>` : ''}</g>`; }
+    if(f.mar !== false && !f.construcao){ const x = f.marX || 340; s += `<g transform="translate(${x} 412)">` + [-24,-8,8,24].map(dx => `<g transform="translate(${dx} 0)"><rect x="-6" y="-14" width="12" height="14" fill="#9a6a3a"/><circle cx="0" cy="-16" r="5" fill="#8a5a2e"/></g>`).join('') + `<path d="M-40 -18Q0 6 40 -18Z" fill="${bronze}" stroke="#7a4a1e" stroke-width="2"/><ellipse cx="0" cy="-18" rx="40" ry="8" fill="#8DB7C6"/></g>`; }
+    if(f.fogo) s += `<path d="M64 368Q58 200 72 0" stroke="#F4C64A" stroke-width="26" stroke-linecap="round" fill="none" opacity=".55"/><path d="M64 368Q60 220 70 0" stroke="#FFF3C8" stroke-width="10" fill="none" opacity=".8"/>`;
+    if(f.gloria) s += `<ellipse cx="200" cy="250" rx="170" ry="120" fill="#FFF6D8" opacity=".55"/><ellipse cx="200" cy="230" rx="110" ry="80" fill="#fff" opacity=".7"/><ellipse cx="160" cy="300" rx="90" ry="40" fill="#FFE7A8" opacity=".4"/>`;
+    return s + gente(f); },
+  palacio(f){ let s = `<rect width="400" height="700" fill="#3a2618"/>`;
+    for(let x=0;x<400;x+=50) s += `<rect x="${x}" y="0" width="48" height="380" fill="#6b4428"/><rect x="${x+6}" y="20" width="36" height="340" fill="none" stroke="#8a5a34" stroke-width="2"/>`;
+    s += [40,360].map(x => `<rect x="${x-14}" y="0" width="28" height="380" fill="#7a5030"/><rect x="${x-18}" y="0" width="36" height="16" fill="#D4A93A"/><rect x="${x-18}" y="364" width="36" height="16" fill="#D4A93A"/>`).join('');
+    s += `<rect y="380" width="400" height="320" fill="#8a6a44"/><path d="M0 380H400" stroke="#D4A93A" stroke-width="3"/>` + [420,470,540].map(y => `<path d="M0 ${y}H400" stroke="#0002" stroke-width="2"/>`).join('');
+    if(f.trono !== false){
+      s += `<g transform="translate(200 380)">` + [0,1,2,3,4,5].map(i => `<rect x="${-80 + i*7}" y="${-8 - i*8}" width="${160 - i*14}" height="8" fill="${i%2 ? '#E8DCC0' : '#D4A93A'}"/>`).join('');
+      s += [0,1,2,3,4,5].map(i => `<g transform="translate(${-84 + i*7} ${-12 - i*8}) scale(.5)"><path d="M-8 0Q-10 -18 0 -22Q10 -18 8 0Z" fill="#C9962E"/><circle cy="-24" r="7" fill="#B8862A"/></g><g transform="translate(${84 - i*7} ${-12 - i*8}) scale(.5)"><path d="M-8 0Q-10 -18 0 -22Q10 -18 8 0Z" fill="#C9962E"/><circle cy="-24" r="7" fill="#B8862A"/></g>`).join('');
+      s += `<rect x="-36" y="-150" width="72" height="104" rx="6" fill="#F1E6CC" stroke="#D4A93A" stroke-width="5"/><path d="M-36 -150Q0 -178 36 -150" fill="#F1E6CC" stroke="#D4A93A" stroke-width="5"/><rect x="-46" y="-96" width="10" height="44" fill="#D4A93A"/><rect x="36" y="-96" width="10" height="44" fill="#D4A93A"/></g>`;
+    }
+    if(f.tesouro) s += `<g transform="translate(330 440)"><rect x="-30" y="-24" width="60" height="26" fill="#7a4a24" stroke="#D4A93A" stroke-width="2"/>` + [-18,-6,6,18].map(dx => `<circle cx="${dx}" cy="-28" r="6" fill="#E9C25A"/>`).join('') + `</g><g transform="translate(70 444)"><path d="M-14 0Q-18 -22 -6 -30V-38H6V-30Q18 -22 14 0Z" fill="#c9a86e" stroke="#8a6d44" stroke-width="2"/></g>`;
     return s + gente(f); },
   tabernaculo(f){ let s = sky(f.noite ? '#1d2440' : '#F2E0B8', f.noite ? '#2e3858' : '#E8CA94', f.noite ? '#4a4a58' : '#D9B07A') + `<rect y="380" width="400" height="320" fill="#D7B77C"/>`;
     for(const [x,y,k] of [[30,372,.35],[370,372,.35]]) s += tent(x,y,k);

@@ -3,6 +3,20 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'rs-01':[{t:"Pais indulgentes muitas vezes são castigados com filhos desobedientes, ansiosos por possuir a herança.", cap:"1 Reis 1", en:"Indulgent parents are often chastised with disobedient children, who are anxious to possess their estates."},
+    {t:"Todo verdadeiro israelita se alegra com a exaltação do Filho de Davi.", cap:"1 Reis 1", en:"Every true Israelite rejoices in the exaltation of the Son of David."}],
+  'rs-02':[{t:"Salomão fazer tal escolha dormindo, quando a razão está menos ativa, mostrou que ela veio da graça de Deus.", cap:"1 Reis 3", en:"Solomon's making such a choice when asleep, and the powers of reason least active, showed it came from the grace of God."},
+    {t:"Salomão recebeu sabedoria porque a pediu, e riquezas porque não as pediu.", cap:"1 Reis 3", en:"Solomon has wisdom given him, because he did ask it, and wealth, because he did not."}],
+  'rs-03':{t:"A sinceridade da mãe será provada quando o filho estiver em perigo.", cap:"1 Reis 3", en:"The mother's sincerity will be tried, when the child is in danger."},
+  'rs-04':[{t:"A obra de Deus deve ser feita com muito cuidado e pouco barulho.", cap:"1 Reis 6", en:"God's work should be done with much care and little noise."},
+    {t:"Assim o Reino de Deus cresce em silêncio no coração do homem.", cap:"1 Reis 6", en:"Thus the kingdom of God in the heart of man grows up in silence."}],
+  'rs-05':[{t:"Nesta excelente oração, Salomão faz o que devemos fazer em toda oração: dá glória a Deus.", cap:"1 Reis 8", en:"In this excellent prayer, Solomon does as we should do in every prayer; he gives glory to God."},
+    {t:"Numa só palavra, \"perdoa\", Salomão expressou tudo o que podia pedir pelo seu povo.", cap:"1 Reis 8", en:"Under one word, \"forgive,\" Solomon expressed all that he could ask in behalf of his people."}],
+  'rs-06':[{t:"Depois de todo o serviço que possamos prestar, continuamos nos mesmos termos diante do Senhor.", cap:"1 Reis 9", en:"After all the services we can perform, we stand upon the same terms with the Lord as before."},
+    {t:"Nada pode comprar para nós licença para pecar.", cap:"1 Reis 9", en:"Nothing can purchase for us liberty to sin, nor would the true believer desire such a licence."}],
+  'rs-07':[{t:"A rainha de Sabá veio a Salomão para ouvir a sua sabedoria e assim aumentar a sua própria.", cap:"1 Reis 10", en:"The queen of Sheba came to Solomon to hear his wisdom, thereby to improve her own."},
+    {t:"O que apresentamos a Cristo ele não precisa, mas quer que o façamos para expressar a nossa gratidão.", cap:"1 Reis 10", en:"What we present to Christ, he needs not, but will have us do so to express our gratitude."}],
+  'rs-08':{t:"Provavelmente ele cedeu pouco a pouco ao orgulho e ao luxo, e assim perdeu o gosto pela verdadeira sabedoria.", cap:"1 Reis 11", en:"Probably he by degrees gave way to pride and luxury, and thus lost his relish for true wisdom."},
   's2-07':[{t:"O amor ao conforto: a ociosidade dá grande vantagem ao tentador.", cap:"2 Samuel 11", en:"Love of ease: idleness gives great advantage to the tempter."},
     {t:"Ele não tinha, como Jó, feito uma aliança com os seus olhos, ou naquele momento a esquecera.", cap:"2 Samuel 11", en:"He had not, like Job, made a covenant with his eyes, or, at this time, he had forgotten it."}],
   's2-08':[{t:"Por essa parábola, Natã arrancou de Davi uma sentença contra si mesmo.", cap:"2 Samuel 12", en:"By this parable Nathan drew from David a sentence against himself."},
