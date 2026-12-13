@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.67.1 — Balido de verdade
+- O som da ovelha (e da cabra e do carneiro) foi refeito: em vez de um tom quase puro, agora é uma voz rica com formantes de "é", começando fechada como um "m" e com o tremor típico do balido.
+
 ## 0.67.0 — Os desenhos fazem som
 - Tocar num animal ou objeto das gravuras faz o seu som, sintetizado na hora (sem arquivos de áudio): ovelha, cabra, carneiro, camelo, jumento, serpente, pomba, codornizes; o cajado e a madeira batem, a pedra estala, o bronze e o ouro tilintam, a prata soa como moedas, a água borbulha, o fogo crepita, o barro faz "toc", o pano e a palha farfalham.
 - O desenho dá um pulinho ao ser tocado (desligado com "reduzir movimento").

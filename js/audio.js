@@ -164,10 +164,34 @@ function toque(t, f, dur, vol=.5, tipo='sine'){
   const o = AC.createOscillator(), g = AC.createGain(); o.type = tipo; o.frequency.setValueAtTime(f, t); o.frequency.exponentialRampToValueAtTime(f * .8, t + dur);
   g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.0001, t + dur); o.connect(g); g.connect(sfxBus); o.start(t); o.stop(t + dur + .02);
 }
+/* balido: fonte rica (dente de serra) em formantes de "é", começando fechado como um "m",
+   com o tremor característico (altura e volume oscilando juntos, ~8 vezes por segundo) */
+function balido(t, {f0=270, dur=.95, ritmo=8, prof=.07, f1=650, f2=1750, f3=2650, vol=.6, queda=.85}){
+  const o = AC.createOscillator(), o2 = AC.createOscillator(); o.type = 'sawtooth'; o2.type = 'sawtooth';
+  o.frequency.setValueAtTime(f0 * .88, t); o.frequency.linearRampToValueAtTime(f0, t + .09);
+  o.frequency.setValueAtTime(f0, t + dur * .6); o.frequency.linearRampToValueAtTime(f0 * queda, t + dur);
+  o2.frequency.setValueAtTime(f0 * .88 * 1.006, t); o2.frequency.linearRampToValueAtTime(f0 * 1.006, t + .09);
+  o2.frequency.setValueAtTime(f0 * 1.006, t + dur * .6); o2.frequency.linearRampToValueAtTime(f0 * queda * 1.006, t + dur);
+  const lfo = AC.createOscillator(), lp = AC.createGain(), la = AC.createGain(); lfo.frequency.setValueAtTime(ritmo * .8, t); lfo.frequency.linearRampToValueAtTime(ritmo, t + .3);
+  lp.gain.value = f0 * prof; lfo.connect(lp); lp.connect(o.frequency); lp.connect(o2.frequency);
+  const mix = AC.createGain(); mix.gain.value = .5; o.connect(mix); o2.connect(mix);
+  const boca = AC.createBiquadFilter(); boca.type = 'lowpass'; boca.Q.value = .7;
+  boca.frequency.setValueAtTime(350, t); boca.frequency.linearRampToValueAtTime(5000, t + .12); boca.frequency.setValueAtTime(5000, t + dur * .75); boca.frequency.linearRampToValueAtTime(1200, t + dur);
+  mix.connect(boca);
+  const trem = AC.createGain(); trem.gain.value = .62; la.gain.value = .38; lfo.connect(la); la.connect(trem.gain);
+  [[f1, 4, 1], [f2, 7, .55], [f3, 9, .3], [f0 * 1.02, 2, .35]].forEach(([f, q, g]) => {
+    const b = AC.createBiquadFilter(), bg = AC.createGain(); b.type = 'bandpass'; b.frequency.value = f; b.Q.value = q; bg.gain.value = g * 2.2;
+    boca.connect(b); b.connect(bg); bg.connect(trem);
+  });
+  const env = AC.createGain(); env.gain.setValueAtTime(0, t); env.gain.linearRampToValueAtTime(vol, t + .06); env.gain.setValueAtTime(vol, t + dur - .22); env.gain.linearRampToValueAtTime(0, t + dur);
+  trem.connect(env); env.connect(sfxBus);
+  noise(t + .04, dur * .8, vol * .05, f2, sfxBus);
+  [o, o2, lfo].forEach(x => { x.start(t); x.stop(t + dur + .05); });
+}
 const SONS = {
-  ovelha: t => voz(t, {f:[430,470,400], dur:.75, trem:21, tremD:.55, bp:1150, q:1.2, vol:.55}),
-  cabra: t => voz(t, {f:[560,600,520], dur:.55, trem:30, tremD:.7, bp:1400, q:1.4, vol:.5}),
-  carneiro: t => voz(t, {f:[300,330,270], dur:.85, trem:17, tremD:.5, bp:900, q:1.2, vol:.6}),
+  ovelha: t => balido(t, {}),
+  cabra: t => balido(t, {f0:340, dur:.7, ritmo:11, prof:.1, f1:750, f2:1900, vol:.5}),
+  carneiro: t => balido(t, {f0:190, dur:1.05, ritmo:6.5, prof:.06, f1:560, f2:1550, vol:.7}),
   camelo: t => { voz(t, {f:[110,95,80], dur:1.1, trem:11, tremD:.6, bp:450, q:1, lp:900, vol:.7}); noise(t, 1, .08, 500, sfxBus, 'lowpass'); },
   jumento: t => { [0,.75].forEach(d => { voz(t + d, {f:[820,900], dur:.32, vib:8, vibD:20, bp:1300, q:1.5, vol:.45}); voz(t + d + .34, {f:[330,280], dur:.38, bp:700, q:1.2, vol:.55}); }); },
   boi: t => voz(t, {f:[135,128,105], dur:1.3, bp:600, q:.8, lp:1200, vol:.7, att:.15}),
