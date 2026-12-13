@@ -2,8 +2,8 @@
 
 ## 0.70.0 — 1 Samuel capítulo por capítulo, lote 2 (1Sm 9 – 16)
 - Seis módulos: Saul ungido rei (9–10), Saul vence Amom e Samuel se despede (11–12), o sacrifício precipitado (13), Jônatas e o escudeiro em Micmás (14), obedecer é melhor do que sacrificar (15) e Davi ungido em Belém (16).
-
 - Correção: no cenário da estrada, a família de Abrão aparecia junto com os personagens de outros estudos (Números, Deuteronômio, Josué, Juízes, Rute). Agora ela só aparece quando o estudo não define quem está em cena.
+
 ## 0.69.0 — 1 Samuel capítulo por capítulo, lote 1 (1Sm 1 – 8)
 - Seis módulos que abrem a era do reino: Ana e o voto (1:1 – 2:11), os filhos de Eli e o chamado de Samuel (2:12 – 3:21), a arca tomada e Icabode (4), Dagom caído e a arca em Bete-Semes (5–6), Ebenézer (7) e dá-nos um rei (8).
 
