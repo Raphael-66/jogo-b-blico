@@ -142,7 +142,7 @@ const BG = {
   estrada(f){ let s = sky('#EFE0BC','#E4C996','#D6AE72') + hills('#C8A46C','#B8925A','#AE8A55');
     s += `<path d="M-10 420Q200 392 410 410" stroke="#d9c08c" stroke-width="26" fill="none" opacity=".75"/><path d="M0 352Q200 340 400 350" stroke="#7FA6B4" stroke-width="10" fill="none" opacity=".85"/>`;
     s += donkey(300,414,.9) + flock(40,410,3,.5);
-    if(f.familia !== false) s += person({x:120,y:426,kind:'old',robe:'url(#laD)',id:'tera',nm:'Tera'}) + person({x:170,y:428,robe:'url(#laA)',id:'abrao',nm:'Abrão'}) + person({x:208,y:426,kind:'woman',robe:'url(#laE)',id:'sarai',nm:'Sarai'}) + person({x:246,y:430,s:.92,robe:'url(#laC)',id:'lo',nm:'Ló'});
+    if(f.familia !== false && !f.gente) s += person({x:120,y:426,kind:'old',robe:'url(#laD)',id:'tera',nm:'Tera'}) + person({x:170,y:428,robe:'url(#laA)',id:'abrao',nm:'Abrão'}) + person({x:208,y:426,kind:'woman',robe:'url(#laE)',id:'sarai',nm:'Sarai'}) + person({x:246,y:430,s:.92,robe:'url(#laC)',id:'lo',nm:'Ló'});
     if(f.partida) s += person({x:150,y:428,robe:'url(#laA)',id:'abrao',nm:'Abrão'}) + person({x:192,y:426,kind:'woman',robe:'url(#laE)',id:'sarai',nm:'Sarai'}) + person({x:236,y:430,s:.92,robe:'url(#laC)',id:'lo',nm:'Ló'});
     if(f.gente) s += gente(f);
     if(f.melq) s += person({x:140,y:428,robe:'url(#laA)',id:'abrao',nm:'Abrão'}) + person({x:250,y:426,kind:'old',robe:'url(#laE)',flip:true,id:'melq',nm:'Melquisedeque'});

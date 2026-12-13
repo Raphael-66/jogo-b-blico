@@ -3,6 +3,19 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'sm-07':[{t:"A sua unção foi mantida em segredo.", cap:"1 Samuel 10", en:"His being anointed was kept private."},
+    {t:"Ele percebeu que Deus lhe tinha dado outro coração.", cap:"1 Samuel 10", en:"He found that God had given him another heart."}],
+  'sm-08':[{t:"Samuel não só limpou o próprio nome, mas deu um exemplo a Saul.", cap:"1 Samuel 12", en:"Samuel not only cleared his own character, but set an example before Saul."},
+    {t:"Pecamos se deixamos de orar, e em especial se deixamos de orar pela igreja.", cap:"1 Samuel 12", en:"We sin if we restrain prayer, and in particular if we cease praying for the church."}],
+  'sm-09':[{t:"Saul ofereceu sacrifício sem Samuel, e o fez ele mesmo, embora não fosse sacerdote nem profeta.", cap:"1 Samuel 13", en:"Saul offered sacrifice without Samuel, and did it himself, though he was neither priest nor prophet."},
+    {t:"Samuel acusa Saul de ser inimigo de si mesmo.", cap:"1 Samuel 13", en:"Samuel charges Saul with being an enemy to himself."}],
+  'sm-10':[{t:"Jônatas sentiu um impulso divino que o levou a essa ousada aventura.", cap:"1 Samuel 14", en:"Jonathan felt a Divine impulse and impression, putting him upon this bold adventure."},
+    {t:"A ordem severa de Saul foi muito imprudente; se ganhou tempo, perdeu força para a perseguição.", cap:"1 Samuel 14", en:"Saul's severe order was very unwise; if it gained time, it lost strength for the pursuit."}],
+  'sm-11':[{t:"Deus é mais glorificado, e o eu mais negado, pela obediência do que pelo sacrifício.", cap:"1 Samuel 15", en:"God is more glorified and self more denied, by obedience than by sacrifice."},
+    {t:"Samuel chora por ele dia e noite.", cap:"1 Samuel 15", en:"Samuel mourns day and night for him."}],
+  'sm-12':[{t:"O Espírito do Senhor veio sobre Davi daquele dia em diante.", cap:"1 Samuel 16", en:"But the Spirit of the Lord came upon David from that day forward."},
+    {t:"Ele julga os homens pelo coração.", cap:"1 Samuel 16", en:"He judges of men by the heart."},
+    {t:"Música, distrações, companhia ou trabalho muitas vezes foram usados, por um tempo, para acalmar a consciência ferida.", cap:"1 Samuel 16", en:"Music, diversions, company, or business, have for a time often been employed to quiet the wounded conscience."}],
   'sm-01':[{t:"Ana misturou lágrimas às suas orações; considerou a misericórdia do nosso Deus, que conhece a alma aflita.", cap:"1 Samuel 1", en:"Hannah mingled tears with her prayers; she considered the mercy of our God, who knows the troubled soul."},
     {t:"Ela mesma tinha entregado a sua causa a Deus pela oração, e Eli orara por ela.", cap:"1 Samuel 1", en:"She had herself by prayer committed her case to God, and Eli had prayed for her."},
     {t:"Ana apresentou o filho ao Senhor com gratidão pela bondade dele em resposta à oração.", cap:"1 Samuel 1", en:"Hannah presented her child to the Lord with a grateful acknowledgment of his goodness in answer to prayer."},

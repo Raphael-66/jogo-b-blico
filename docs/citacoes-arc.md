@@ -337,3 +337,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.69.0 — 1 Samuel capítulo por capítulo, lote 1 (1Sm 1 – 8) (conferir com a ARC)
 - 1Sm 1:1 – 8:22
+
+## 0.70.0 — 1 Samuel capítulo por capítulo, lote 2 (1Sm 9 – 16) (conferir com a ARC)
+- 1Sm 9:1 – 16:23
