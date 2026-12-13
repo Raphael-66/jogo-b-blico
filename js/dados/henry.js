@@ -3,6 +3,19 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  's2-07':[{t:"O amor ao conforto: a ociosidade dá grande vantagem ao tentador.", cap:"2 Samuel 11", en:"Love of ease: idleness gives great advantage to the tempter."},
+    {t:"Ele não tinha, como Jó, feito uma aliança com os seus olhos, ou naquele momento a esquecera.", cap:"2 Samuel 11", en:"He had not, like Job, made a covenant with his eyes, or, at this time, he had forgotten it."}],
+  's2-08':[{t:"Por essa parábola, Natã arrancou de Davi uma sentença contra si mesmo.", cap:"2 Samuel 12", en:"By this parable Nathan drew from David a sentence against himself."},
+    {t:"Davi não diz uma palavra para se desculpar ou diminuir o pecado, mas o confessa livremente.", cap:"2 Samuel 12", en:"David says not a word to excuse himself or make light of his sin, but freely owns it."}],
+  's2-10':[{t:"Davi decidiu deixar Jerusalém.", cap:"2 Samuel 15", en:"David determined to quit Jerusalem."},
+    {t:"Tomou essa decisão como um penitente que se submete à vara.", cap:"2 Samuel 15", en:"He took this resolve, as a penitent submitting to the rod."}],
+  's2-11':[{t:"Que os jovens olhem para Absalão, pendurado na árvore, amaldiçoado, abandonado pelo céu e pela terra.", cap:"2 Samuel 18", en:"Let young people look upon Absalom, hanging on a tree, accursed, forsaken of heaven and earth."},
+    {t:"Nem sempre os melhores estão no melhor estado; costumamos chorar demais pelo que amamos demais.", cap:"2 Samuel 18", en:"The best men are not always in a good frame; we are apt to over-grieve for what we over-loved."}],
+  's2-13':[{t:"No dia em que Deus livrou Davi, ele cantou este cântico.", cap:"2 Samuel 22", en:"In the day that God delivered David, he sang this song."},
+    {t:"Os que recebem misericórdias especiais de Deus devem dar-lhe a glória.", cap:"2 Samuel 22", en:"Those who receive signal mercies from God, ought to give him the glory."}],
+  's2-14':[{t:"O orgulho do coração de Davi foi o seu pecado ao contar o povo.", cap:"2 Samuel 24", en:"The pride of David's heart, was his sin in numbering of the people."},
+    {t:"Davi comprou o terreno para edificar o altar.", cap:"2 Samuel 24", en:"David purchased the ground to build the altar."},
+    {t:"Deus odeia o roubo para o holocausto.", cap:"2 Samuel 24", en:"God hates robbery for burnt-offering."}],
   's2-01':[{t:"Jônatas era um filho obediente, e Saul um pai afetuoso; por isso eram queridos um ao outro.", cap:"2 Samuel 1", en:"Jonathan was a dutiful son, Saul an affectionate father, therefore dear to each other."},
     {t:"Davi tinha razão em dizer que o amor de Jônatas por ele era maravilhoso.", cap:"2 Samuel 1", en:"David had reason to say, that Jonathan's love to him was wonderful."}],
   's2-02':[{t:"Davi sentiu profundamente o assassinato de Abner e mostrou de muitas formas a sua repulsa.", cap:"2 Samuel 3", en:"David laid Abner's murder deeply to heart, and in many ways expressed his detestation of it."},

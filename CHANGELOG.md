@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.74.0 — 2 Samuel capítulo por capítulo, lote 2 (2Sm 10 – 24) e revisão: o livro completo
+- Nove módulos: Davi e Bate-Seba (10–11), Natã, tu és este homem (12), Amnom, Tamar e Absalão (13–14), a rebelião de Absalão (15–17), Absalão, meu filho (18–19), Seba, a fome e os gibeonitas (20–21), o cântico de Davi e as últimas palavras (22–23), o censo e a eira de Araúna (24) e a revisão de 2 Samuel. 2 Samuel inteiro agora está capítulo por capítulo; as cenas de Bate-Seba, Tamar, Absalão e Rispa têm texto próprio no modo criança.
+
 ## 0.73.0 — 2 Samuel capítulo por capítulo, lote 1 (2Sm 1 – 9)
 - Seis módulos: o cântico do arco (1), Davi rei em Hebrom, Abner e Isbosete (2–4), Davi rei de todo Israel e Jerusalém (5), a arca sobe a Jerusalém (6), a aliança com Davi (7) e as vitórias de Davi e Mefibosete (8–9).
 
