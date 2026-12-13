@@ -3,6 +3,17 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  's2-01':[{t:"Jônatas era um filho obediente, e Saul um pai afetuoso; por isso eram queridos um ao outro.", cap:"2 Samuel 1", en:"Jonathan was a dutiful son, Saul an affectionate father, therefore dear to each other."},
+    {t:"Davi tinha razão em dizer que o amor de Jônatas por ele era maravilhoso.", cap:"2 Samuel 1", en:"David had reason to say, that Jonathan's love to him was wonderful."}],
+  's2-02':[{t:"Davi sentiu profundamente o assassinato de Abner e mostrou de muitas formas a sua repulsa.", cap:"2 Samuel 3", en:"David laid Abner's murder deeply to heart, and in many ways expressed his detestation of it."},
+    {t:"Joabe, no que fez, agiu com maldade.", cap:"2 Samuel 3", en:"But Joab, in what he did, acted wickedly."}],
+  's2-03':[{t:"O orgulho e a insolência dos jebuseus animaram Davi, e o Senhor Deus dos Exércitos estava com ele.", cap:"2 Samuel 5", en:"But the pride and insolence of the Jebusites animated David, and the Lord God of hosts was with him."},
+    {t:"Davi esperou até que Deus se movesse; agiu então, e não antes.", cap:"2 Samuel 5", en:"David waited till God moved; he stirred then, but not till then."}],
+  's2-04':[{t:"Uzá foi morto por tocar na arca.", cap:"2 Samuel 6", en:"Uzzah was struck dead for touching the ark."},
+    {t:"Davi acompanhou com grandes expressões de alegria.", cap:"2 Samuel 6", en:"David attended with high expressions of joy."}],
+  's2-05':[{t:"Deus fará como disse.", cap:"2 Samuel 7", en:"God will do as he hath said."},
+    {t:"Ele tinha pensamentos humildes sobre os próprios méritos.", cap:"2 Samuel 7", en:"He had low thoughts of his own merits."}],
+  's2-06':{t:"Jônatas era amigo jurado de Davi; por isso ele mostra bondade ao seu filho Mefibosete.", cap:"2 Samuel 9", en:"Jonathan was David's sworn friend, therefore he shows kindness to his son Mephibosheth."},
   'sm-13':[{t:"Davi respondeu ao medo de Saul com fé.", cap:"1 Samuel 17", en:"David answered Saul's fear with faith."},
     {t:"Nada supera a humildade, a fé e a piedade que aparecem nas palavras de Davi.", cap:"1 Samuel 17", en:"Nothing can excel the humility, faith, and piety which appear in David's words."}],
   'sm-14':[{t:"A amizade de Davi e Jônatas foi efeito da graça divina.", cap:"1 Samuel 18", en:"The friendship of David and Jonathan was the effect of Divine grace."},

@@ -343,3 +343,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.71.0 — 1 Samuel capítulo por capítulo, lote 3 (1Sm 17 – 31): o livro completo (conferir com a ARC)
 - 1Sm 17:1 – 31:13
+
+## 0.73.0 — 2 Samuel capítulo por capítulo, lote 1 (2Sm 1 – 9) (conferir com a ARC)
+- 2Sm 1:1 – 9:13

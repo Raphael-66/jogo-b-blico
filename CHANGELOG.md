@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.73.0 — 2 Samuel capítulo por capítulo, lote 1 (2Sm 1 – 9)
+- Seis módulos: o cântico do arco (1), Davi rei em Hebrom, Abner e Isbosete (2–4), Davi rei de todo Israel e Jerusalém (5), a arca sobe a Jerusalém (6), a aliança com Davi (7) e as vitórias de Davi e Mefibosete (8–9).
+
 ## 0.72.0 — Revisão de 1 Samuel
 - Novo módulo de revisão de 1 Samuel (de Ana a Saul): o caminho Siló, Belém e Jabes no mapa, Saul ou Davi, quem disse e a ordem da história.
 - A revisão planejada de 1 e 2 Samuel passa a ser só de 2 Samuel, para quando esse livro estiver pronto.
