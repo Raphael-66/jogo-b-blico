@@ -520,9 +520,9 @@ CAPS.push({...ERA, id:'s2-revisao', title:'Revisão: 2 Samuel, o reino de Davi',
   {place:'O trono para sempre', ref:'2Sm 1 – 10', bg:'santuario', cue:'alianca', flags:{arca:true, gente:[{...DAVI, x:150},{...NATA, x:240}]},
    hot:[{n:'reino-davi',x:300,y:240,label:'Uma casa para sempre'}], beats:[
     {nar:'Davi chorou por Saul e Jônatas, foi ungido em Hebrom e depois sobre todo Israel, tomou Jerusalém e levou a arca com alegria. E Deus lhe prometeu: o teu trono será firme para sempre.', ref:'2Sm 1:19; 5:3,7; 6:14; 7:16'},
-    {game:'rota', map:'canaa', at:'hebrom', stops:['jerusalem','gileade'], prompt:'Lembre o caminho de Davi: de Hebrom, onde foi ungido, a Jerusalém, a cidade de Davi, e a Gileade, para onde fugiu de Absalão.', ref:'2Sm 2 – 19',
-     legs:['A fortaleza de Sião, tomada dos jebuseus.'], refs:['2Sm 5:7','2Sm 17:24'], tips:['A cidade de Davi.','Além do Jordão (Maanaim).'],
-     done:'Hebrom, Jerusalém e Gileade: o reino ganho, a cidade escolhida e a fuga no tempo da disciplina.'},
+    {game:'rota', map:'canaa', at:'hebrom', stops:['jerusalem','campina'], prompt:'Lembre o caminho de Davi: de Hebrom, onde foi ungido, a Jerusalém, a cidade de Davi, e às campinas do Jordão, por onde fugiu de Absalão.', ref:'2Sm 2 – 19',
+     legs:['A fortaleza de Sião, tomada dos jebuseus.'], refs:['2Sm 5:7','2Sm 17:16'], tips:['A cidade de Davi.','As campinas junto ao Jordão.'],
+     done:'Hebrom, Jerusalém e as campinas do Jordão: o reino ganho, a cidade escolhida e a fuga no tempo da disciplina.'},
     {nar:'Davi governou com juízo e justiça e pôs à sua mesa Mefibosete, filho de Jônatas, por amor do amigo.', ref:'2Sm 8:15; 9:7'},
     {game:'classificar', prompt:'Isto aconteceu antes ou depois do pecado com Bate-Seba?', cats:['Antes','Depois'], ref:'2Sm', done:'Antes, Davi subia; depois do pecado, mesmo perdoado, a espada entrou na sua casa.', items:[
       {t:'A arca sobe a Jerusalém', c:'Antes', ref:'2Sm 6'},

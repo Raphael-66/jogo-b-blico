@@ -590,9 +590,9 @@ CAPS.push({era:'reino', eraName:'O reino: Samuel, Saul e Davi', id:'sm-revisao',
   {place:'O profeta e o rei pedido', ref:'1Sm 1 – 15', bg:'santuario', cue:'alianca', flags:{candelabro:true, gente:[{...ANA, x:130},{...SAMV, x:210},{...SAUL, x:290}]},
    hot:[{n:'rei-pedido',x:300,y:240,label:'Como as nações'}], beats:[
     {nar:'Deus ouviu a oração de Ana e deu Samuel, o profeta que falou a Israel quando a palavra do Senhor era rara. O povo, porém, pediu um rei como o das nações, e Deus lhes deu Saul.', ref:'1Sm 1:20; 3:19-21; 8:5; 10:1'},
-    {game:'rota', map:'canaa', at:'silo', stops:['belem','gileade'], prompt:'Lembre o caminho do livro: de Siló, onde Ana orou, a Belém, onde Davi foi ungido, e a Jabes, em Gileade, que sepultou Saul.', ref:'1Sm 1 – 31',
-     legs:['Depois do rei pedido, Deus escolheu o filho de Jessé.'], refs:['1Sm 16:1','1Sm 31:11-13'], tips:['A cidade de Jessé.','Além do Jordão.'],
-     done:'Siló, Belém e Jabes: de uma mulher orando ao fim do primeiro rei.'},
+    {game:'rota', map:'canaa', at:'silo', stops:['belem','moabe'], prompt:'Lembre o caminho do livro: de Siló, onde Ana orou, a Belém, onde Davi foi ungido, e a Moabe, onde Davi abrigou os pais na fuga de Saul.', ref:'1Sm 1 – 31',
+     legs:['Depois do rei pedido, Deus escolheu o filho de Jessé.'], refs:['1Sm 16:1','1Sm 22:3-4'], tips:['A cidade de Jessé.','A terra de Rute, bisavó de Davi.'],
+     done:'Siló, Belém e Moabe: de uma mulher orando ao ungido perseguido.'},
     {nar:'Saul começou humilde, mas não esperou Samuel em Gilgal e poupou o melhor de Amaleque. Samuel disse: o obedecer é melhor do que o sacrificar.', ref:'1Sm 13:13; 15:22'},
     {game:'classificar', prompt:'Isto mostra o caminho de Saul ou o de Davi?', cats:['Saul','Davi'], ref:'1Sm 9 – 31', done:'Saul olhava para o povo e para si; Davi, mesmo falhando, voltava ao Senhor.', items:[
       {t:'Forcei-me e ofereci holocausto', c:'Saul', ref:'1Sm 13:12'},
