@@ -479,6 +479,25 @@ Object.assign(BG, {
     if(f.pia) s += `<g transform="translate(${f.piaX || 300} 448)"><path d="M-10 0h20l-4 -30h-12z" fill="#B87333"/><path d="M-34 -30Q0 -6 34 -30Z" fill="#C98A4A" stroke="#8a5a2a" stroke-width="2"/><ellipse cx="0" cy="-30" rx="34" ry="7" fill="#8DB7C6"/></g>`;
     if(f.oleo) s += `<g transform="translate(${f.oleoX || 120} 446)"><path d="M-12 0Q-16 -20 -8 -30V-40H8V-30Q16 -20 12 0Z" fill="#c9a86e" stroke="#8a6d44" stroke-width="2"/><rect x="-6" y="-46" width="12" height="6" fill="#6b4a22"/></g>`;
     return s + gente(f); },
+  /* bezerros: o alto de Betel com o bezerro de ouro de Jeroboão (1Rs 12–13) */
+  bezerros(f){ let s = sky('#EFDDB4','#E2C28C','#D2A66E') + hills('#BC9860','#A8854F','#A07E4C');
+    s += `<rect x="70" y="372" width="260" height="22" fill="#9c8a70"/><rect x="90" y="354" width="220" height="20" fill="#b3a083"/>`;
+    s += SOM('ouro', `<g transform="translate(${f.bezX || 290} 352) scale(1.5)"><rect x="-26" y="0" width="52" height="10" fill="#8f7c60"/><g fill="#D9A441" stroke="#8a5f14" stroke-width="1.5"><ellipse cx="0" cy="-14" rx="20" ry="11"/><circle cx="20" cy="-22" r="7"/><path d="M15 -28q2 -8 6 -4M23 -28q4 -6 6 -1"/><rect x="-14" y="-6" width="4" height="8"/><rect x="10" y="-6" width="4" height="8"/></g></g>`);
+    const ax = f.altarX || 140;
+    if(f.rachado) s += `<g transform="translate(${ax} 354)"><path d="M-30 0V-34H-3L-8 -16L0 0Z" fill="#8a7a62" stroke="#5e5040" stroke-width="2"/><path d="M30 0V-34H4L10 -18L3 0Z" fill="#8a7a62" stroke="#5e5040" stroke-width="2"/><path d="M-26 6q10 8 26 2q14 -4 24 4" stroke="#5a5048" stroke-width="7" fill="none" opacity=".6"/></g>`;
+    else s += `<g transform="translate(${ax} 354)"><rect x="-30" y="-34" width="60" height="34" fill="#8a7a62" stroke="#5e5040" stroke-width="2"/><rect x="-34" y="-40" width="68" height="7" fill="#9e8e74"/><path d="M-16 -40q6 -22 12 -6q6 -24 12 -2q4 -14 8 8z" fill="#E0812A" class="chama"/></g>`;
+    return s + gente(f); },
+  /* carmelo: o cume do Carmelo com o mar ao fundo, o altar de Baal e o altar de doze pedras (1Rs 18) */
+  carmelo(f){ const ch = f.chuva; let s = sky(ch ? '#4e5562' : '#F2DFB2', ch ? '#6e7480' : '#E6C690', ch ? '#8a8a88' : '#D4AC74');
+    s += `<rect y="250" width="400" height="60" fill="${ch ? '#4a5a6a' : '#7FA8B8'}"/><path d="M0 250H400" stroke="#ffffff55" stroke-width="2"/>`;
+    if(f.nuvem) s += `<g transform="translate(70 232)"><ellipse rx="16" ry="7" fill="#d8d6d0"/><ellipse cx="-8" cy="-4" rx="8" ry="6" fill="#e8e6e0"/></g>`;
+    s += `<path d="M0 300Q120 270 220 292T400 300V700H0Z" fill="${ch ? '#5c5a44' : '#9C9A5A'}"/><path d="M0 340Q140 316 260 336T400 338V700H0Z" fill="${ch ? '#6a5e44' : '#B59A62'}"/><rect y="380" width="400" height="320" fill="${ch ? '#7a6a4e' : '#C9AA72'}"/>`;
+    s += `<g transform="translate(${f.baalX || 92} 400)"><rect x="-32" y="-30" width="64" height="30" fill="#8a7a62" stroke="#5e5040" stroke-width="2"/><path d="M-22 -30h44l-4 -6h-36z" fill="#7a5a3a"/><ellipse cx="0" cy="-40" rx="22" ry="9" fill="#8a4a2a"/></g>`;
+    const ex = f.eliasX || 300;
+    s += `<g transform="translate(${ex} 402)">` + (f.agua ? `<ellipse cx="0" cy="2" rx="52" ry="12" fill="#7FB0C4" stroke="#5a7a8a" stroke-width="2"/>` : `<ellipse cx="0" cy="2" rx="52" ry="12" fill="#a8946a"/>`) + [[-22,-6],[-8,-6],[6,-6],[20,-6],[-15,-18],[-1,-18],[13,-18],[-22,-30],[-8,-30],[6,-30],[20,-30],[-1,-42]].map(([x,y]) => `<rect x="${x-7}" y="${y-6}" width="14" height="12" rx="2" fill="#9e9078" stroke="#6e6250" stroke-width="1.5"/>`).join('') + (f.fogo ? '' : `<path d="M-22 -48h44" stroke="#6b4a22" stroke-width="5"/><ellipse cx="0" cy="-56" rx="22" ry="9" fill="#8a4a2a"/>`) + `</g>`;
+    if(f.fogo) s += `<path d="M${ex} 360Q${ex-10} 180 ${ex+8} 0" stroke="#F4C64A" stroke-width="40" stroke-linecap="round" fill="none" opacity=".6"/><path d="M${ex} 360Q${ex-4} 200 ${ex+6} 0" stroke="#FFF3C8" stroke-width="14" fill="none" opacity=".85"/><path d="M${ex-40} 380q20 -60 40 -20q20 -60 40 20z" fill="#E0812A" class="chama"/>`;
+    if(ch) s += Array.from({length: 40}, (_, i) => `<path d="M${(i*37)%400} ${(i*53)%300}l-6 18" stroke="#c8d4dc" stroke-width="1.5" opacity=".6"/>`).join('');
+    return s + gente(f); },
   templo(f){ const n = f.noite; let s = sky(n ? '#121628' : '#F2E0B8', n ? '#1e2440' : '#E6C894', n ? '#3a3a4a' : '#D6AE76') + `<path d="M0 300Q100 270 200 290T400 285V700H0Z" fill="${n ? '#3a3a44' : '#C8A872'}"/>`;
     s += `<rect y="378" width="400" height="322" fill="${n ? '#5a5248' : '#D9C79C'}"/>` + [410,450,500,560,630].map(y => `<path d="M0 ${y}H400" stroke="#0001" stroke-width="2"/>`).join('');
     const pedra = n ? '#8a8270' : '#E9DCB8', sombra = n ? '#6e6658' : '#CDBB90', ouro = '#D4A93A', bronze = '#B87333';

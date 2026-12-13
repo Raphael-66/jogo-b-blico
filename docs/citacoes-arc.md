@@ -352,3 +352,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.75.0 — 1 Reis capítulo por capítulo, lote 1 (1Rs 1 – 11): Salomão (conferir com a ARC)
 - 1Rs 1:1 – 11:43
+
+## 0.76.0 — 1 Reis capítulo por capítulo, lote 2 (1Rs 12 – 22) e revisão: o livro completo (conferir com a ARC)
+- 1Rs 12:1 – 22:53

@@ -3,6 +3,18 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'rs-09':{t:"Roboão respondeu ao povo segundo o conselho dos jovens.", cap:"1 Reis 12", en:"Rehoboam answered the people according to the counsel of the young men."},
+  'rs-10':[{t:"Jeroboão desconfiou da providência de Deus; quis inventar meios, e meios pecaminosos, para a própria segurança.", cap:"1 Reis 12", en:"Jeroboam distrusted the providence of God; he would contrive ways and means, and sinful ones too, for his own safety."},
+    {t:"Nada pode desculpar um ato de desobediência deliberada.", cap:"1 Reis 13", en:"Nothing can excuse any act of wilful disobedience."}],
+  'rs-11':{t:"Asa honra e respeita a mãe; ama-a muito, mas ama mais a Deus.", cap:"1 Reis 15", en:"Asa honours and respects his mother; he loves her well, but he loves God better."},
+  'rs-12':[{t:"Elias recebeu ordem de se esconder.", cap:"1 Reis 17", en:"Elijah was commanded to hide himself."},
+    {t:"Os corvos foram designados para levar-lhe comida, e o fizeram.", cap:"1 Reis 17", en:"The ravens were appointed to bring him meat, and did so."}],
+  'rs-14':[{t:"O vento, o terremoto e o fogo não o fizeram cobrir o rosto, mas a voz suave sim.", cap:"1 Reis 19", en:"The wind, and earthquake, and fire, did not make him cover his face, but the still voice did."},
+    {t:"Almas graciosas são mais tocadas pelas ternas misericórdias do Senhor do que pelos seus terrores.", cap:"1 Reis 19", en:"Gracious souls are more affected by the tender mercies of the Lord, than by his terrors."}],
+  'rs-15':{t:"Ben-Hadade mandou a Acabe uma exigência muito insolente.", cap:"1 Reis 20", en:"Benhadad sent Ahab a very insolent demand."},
+  'rs-16':[{t:"O descontentamento é um pecado que é o seu próprio castigo e faz os homens se atormentarem.", cap:"1 Reis 21", en:"Discontent is a sin that is its own punishment, and makes men torment themselves."},
+    {t:"Acabe vestiu o traje e a aparência de um penitente, mas o seu coração continuou sem humildade e sem mudança.", cap:"1 Reis 21", en:"Ahab put on the garb and guise of a penitent, yet his heart was unhumbled and unchanged."}],
+  'rs-17':{t:"Deus dirigiu a flecha para atingir Acabe; não escapam com vida aqueles que Deus destinou à morte.", cap:"1 Reis 22", en:"God directed the arrow to hit Ahab; those cannot escape with life, whom God has doomed to death."},
   'rs-01':[{t:"Pais indulgentes muitas vezes são castigados com filhos desobedientes, ansiosos por possuir a herança.", cap:"1 Reis 1", en:"Indulgent parents are often chastised with disobedient children, who are anxious to possess their estates."},
     {t:"Todo verdadeiro israelita se alegra com a exaltação do Filho de Davi.", cap:"1 Reis 1", en:"Every true Israelite rejoices in the exaltation of the Son of David."}],
   'rs-02':[{t:"Salomão fazer tal escolha dormindo, quando a razão está menos ativa, mostrou que ela veio da graça de Deus.", cap:"1 Reis 3", en:"Solomon's making such a choice when asleep, and the powers of reason least active, showed it came from the grace of God."},

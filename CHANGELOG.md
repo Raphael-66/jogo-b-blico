@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.76.0 — 1 Reis capítulo por capítulo, lote 2 (1Rs 12 – 22) e revisão: o livro completo
+- Dez módulos: Roboão e a divisão do reino (12), Jeroboão e os bezerros de Betel (12–14), de Roboão a Acabe (14–16), Elias e a viúva de Sarepta (17), Elias no Carmelo (18), Elias no Horebe (19), Ben-Hadade cerca Samaria (20), a vinha de Nabote (21), Micaías e a morte de Acabe (22) e a revisão de 1 Reis. Novos cenários: o alto de Betel com o bezerro de ouro (e o altar rachado) e o monte Carmelo com os dois altares, o fogo, a pequena nuvem e a chuva. 1 Reis inteiro agora está capítulo por capítulo.
+
 ## 0.75.0 — 1 Reis capítulo por capítulo, lote 1 (1Rs 1 – 11): Salomão
 - Oito módulos: Salomão no trono (1–2), Salomão pede sabedoria (3:1-15), o juízo de Salomão e a glória do reino (3:16 – 4:34), a construção do templo (5–7), a glória enche a casa (8), o Senhor aparece de novo (9), a rainha de Sabá (10) e o coração de Salomão se desvia (11). Novos cenários: o templo de Jerusalém (em obras, pronto, com a nuvem da glória e o fogo no altar) e o palácio com o trono de marfim. A caravana agora aceita outras pessoas no lugar dos irmãos de José.
 
