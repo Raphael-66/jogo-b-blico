@@ -100,19 +100,14 @@ function exercicio(b, sc, bi, c){
   if(b.game === 'classificar') return b.items.map((it, j) => { const cats = [it.c, ...b.cats.filter(x => x !== it.c)]; return mcCard(`${b.prompt || 'Classifique'}: “${it.t}”`, cats, 0, '', it.tip, it.ref, `${id}c${j}`); }).join('');
   if(b.game === 'ordem') return ordemCard(b, id);
   if(b.game === 'map' && b.to){ const P = ARTE.MAPS[b.map].places, outros = Object.keys(P).filter(k => k !== b.to && !P[k].region && !P[k].minor).slice(0, 2).map(k => P[k].n);
-    return `<div class="atlas">${mapaRecortado(b.map, {at: b.at, route: b.route || [b.at]})}<p class="dicamapa">Toque nas cidades para conhecer cada uma.</p><div class="lugar-info" hidden></div></div>` + mcCard(b.prompt, [P[b.to].n, ...outros], 0, b.ok || '', b.tip, b.ref, id); }
+    return `<div class="atlas">${mapaRecortado(b.map, {at: b.at, route: b.route || [b.at]})}<p class="dicamapa">Toque nas cidades para conhecer cada uma. Arraste e use dois dedos para aproximar.</p><div class="lugar-info" hidden></div></div>` + mcCard(b.prompt, [P[b.to].n, ...outros], 0, b.ok || '', b.tip, b.ref, id); }
   if(b.game === 'rota'){ const P = ARTE.MAPS[b.map].places;
-    return `<div class="atlas">${mapaRecortado(b.map, {at: b.stops[b.stops.length - 1], route: [b.at, ...b.stops]})}<p class="hint">${[b.at, ...b.stops].map(k => esc(P[k].n)).join(' → ')} <span class="refv">${esc(b.ref)}</span></p><p class="dicamapa">Toque nas cidades para conhecer cada uma.</p><div class="lugar-info" hidden></div></div>`; }
+    return `<div class="atlas">${mapaRecortado(b.map, {at: b.stops[b.stops.length - 1], route: [b.at, ...b.stops]})}<p class="hint">${[b.at, ...b.stops].map(k => esc(P[k].n)).join(' → ')} <span class="refv">${esc(b.ref)}</span></p><p class="dicamapa">Toque nas cidades para conhecer cada uma. Arraste e use dois dedos para aproximar.</p><div class="lugar-info" hidden></div></div>`; }
   return '';
 }
 
 /* o mapa do jogo ocupa a tela inteira; no estudo, recorta em volta dos lugares */
-function mapaRecortado(key, o){
-  const M = ARTE.MAPS[key], xs = [], ys = [];
-  for(const k in M.places){ const [x, y] = M.proj(...M.places[k].ll); xs.push(x); ys.push(y); }
-  const pad = 64, x0 = Math.max(0, Math.min(...xs) - pad), y0 = Math.max(0, Math.min(...ys) - pad), x1 = Math.min(400, Math.max(...xs) + pad), y1 = Math.min(700, Math.max(...ys) + pad);
-  return ARTE.mapSVG(key, {...o, todos: true}).replace('class="full" viewBox="0 0 400 700" preserveAspectRatio="xMidYMid slice"', `class="mapa-est" viewBox="${x0.toFixed(0)} ${y0.toFixed(0)} ${(x1 - x0).toFixed(0)} ${(y1 - y0).toFixed(0)}" preserveAspectRatio="xMidYMid meet"`);
-}
+function mapaRecortado(key, o){ return MAPA.marca(key, o); }
 
 /* só o livro e o capítulo (Gn 11:27-32 → Gn 11), para não entregar a ordem pelos versículos */
 function livroCap(ref){ const m = String(ref).match(/^(\d?\s?[A-Za-zÀ-ú]+)\s*(\d+)/); return m ? `${m[1]} ${m[2]}` : ref; }
@@ -203,10 +198,10 @@ function vidaEstudo(body){
   /* cidades do mapa e figuras dos deuses: tocar mostra o que a Bíblia diz e o que a história sabe */
   const cartao = (box, d) => { box.hidden = false; box.innerHTML = `<h5 class="serif">${esc(d.n)}</h5><p><b>Na Bíblia:</b> ${esc(d.biblia)}</p><p><b>Na história:</b> ${esc(d.hist)}</p><div class="src">${esc(d.src)}</div>`;
     box.classList.remove('abre'); void box.offsetWidth; box.classList.add('abre'); };
-  body.querySelectorAll('.atlas').forEach(at => at.addEventListener('click', ev => { const pt = ev.target.closest('.place-pt'); if(!pt) return;
-    const d = (typeof LUGARES !== 'undefined') && LUGARES[pt.dataset.p]; if(!d) return;
-    at.querySelectorAll('.place-pt.sel').forEach(x => x.classList.remove('sel')); pt.classList.add('sel');
-    cartao(at.querySelector('.lugar-info'), d); sfx('tap'); vib(10); }));
+  const fichaEm = (host, k) => { const box = host.closest('.atlas').querySelector('.lugar-info'), h = FICHA.html(k); if(!box || !h) return;
+    box.hidden = false; box.innerHTML = h; FICHA.liga(box); box.classList.remove('abre'); void box.offsetWidth; box.classList.add('abre'); sfx('tap'); vib(10); };
+  MAPA.monta(body, (k, el, host) => { const c = host._mv, pts = MAPA.cfgDoJogo(host.dataset.mapa, {...JSON.parse(host.dataset.o || '{}'), todos: true, semAnel: true}).pontos;
+    c.set({pontos: pts.map(p => ({...p, sel: p.k === k}))}); fichaEm(host, k); }, (k, host) => fichaEm(host, k));
   body.querySelectorAll('.figg.viva').forEach(fg => fg.addEventListener('click', ev => { const g = ev.target.closest('[data-info]'); if(!g) return;
     const k = g.dataset.info, d = (typeof DEUSES !== 'undefined' && DEUSES[k]) || (typeof OBJETOS !== 'undefined' && OBJETOS[k]); if(!d) return;
     fg.querySelectorAll('.sel').forEach(x => x.classList.remove('sel')); g.classList.add('sel');

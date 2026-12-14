@@ -303,3 +303,49 @@ details.era[open]>*:not(summary){animation:eraAbre .25s ease-out}
 .calm details.era[open]>*:not(summary){animation:none}
 @media (prefers-reduced-motion:reduce){details.era[open]>*:not(summary){animation:none}}
 details.era>.capcard,details.era>.emprod{width:auto;box-sizing:border-box}
+
+/* ---------- visor de mapas com zoom (js/mapa.js) ---------- */
+.mv{position:relative;width:100%;height:100%;overflow:hidden;background:#E9D9AE;touch-action:none;-webkit-user-select:none;user-select:none}
+.mv-svg{display:block;width:100%;height:100%;max-height:none!important;touch-action:none;cursor:grab}
+.mv.mv-mexe .mv-svg{cursor:grabbing}
+.mv-t{paint-order:stroke;stroke:#F1E6C8;stroke-linejoin:round;pointer-events:none}
+.mv [data-f]{pointer-events:auto;cursor:pointer}
+.mv .bg-pt{cursor:pointer}
+.mv .place-pt{cursor:pointer;outline:none}
+.mv .place-pt:focus-visible rect{stroke:#9E3324;stroke-width:2px;vector-effect:non-scaling-stroke}
+.mv .place-pt .pr{vector-effect:non-scaling-stroke;stroke-width:3px}
+.mv .place-pt .pr.forte{stroke-width:6px}
+.mv.mv-mexe .mv-lb{opacity:.92}
+.mv-ctl{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px;z-index:2}
+.mv-ctl button{width:40px;height:40px;border-radius:12px;border:1px solid #2b211833;background:#F6ECD3ee;color:#2A1E17;font:600 22px/1 var(--f-ui,system-ui);box-shadow:0 2px 6px #2b211826;display:grid;place-items:center;padding:0}
+.mv-ctl button[data-z="0"],.mv-ctl button[data-z="c"]{font-size:18px}
+.mv-ctl button:active{transform:scale(.94)}
+.mv-cam{position:absolute;right:56px;top:8px;z-index:3;display:flex;flex-direction:column;gap:4px;padding:8px;border-radius:12px;background:#F6ECD3f5;box-shadow:0 4px 14px #2b211833;border:1px solid #2b211826}
+.mv-cam button{min-height:38px;padding:0 12px;border-radius:10px;border:1.5px solid #2b211826;background:transparent;font:600 14px var(--f-ui,system-ui);color:#2A1E17;text-align:left}
+.mv-cam button[aria-pressed="true"]{background:#2A1E17;color:#F6ECD3;border-color:#2A1E17}
+.mv-cam button[aria-pressed="true"]::before{content:'✓ '}
+.mv-esc{position:absolute;left:10px;bottom:10px;z-index:2;font:600 11px var(--f-ui,system-ui);color:#2A1E17;pointer-events:none;text-shadow:0 0 3px #F1E6C8}
+.mv-esc i{display:block;height:5px;border:1.5px solid #2A1E17;border-top:0;margin-bottom:2px}
+.mv-cheio{position:absolute;inset:0}
+.mv-cheio .mv-ctl{top:72px;right:10px}
+.mv-cheio .mv-cam{top:72px;right:58px}
+.mv-cheio .mv-esc{top:76px;left:12px;bottom:auto}
+.atl-svgbox{height:min(68vh,580px);min-height:340px;touch-action:none}
+.atlas .mv-host{height:320px;border-radius:12px;overflow:hidden}
+.atlas svg.mv-svg{max-height:none;height:100%}
+.mv-dica{font-size:13px;color:var(--terra,#6b5436);margin:6px 8px 0}
+.mv .rota{animation:atlRota 1.8s ease-out backwards}
+.calm .mv .rota,.calm .mv .place-pt .pr{animation:none}
+/* ficha do lugar */
+.ficha-sec{margin:10px 0 0;padding-top:8px;border-top:1px dashed #2b211826}
+.ficha-sec h6{margin:0 0 4px;font:700 12px var(--f-ui,system-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--terra,#6b5436)}
+.ficha-dados{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 6px}
+.ficha-dados span{background:#2b21180d;border-radius:8px;padding:3px 8px;font-size:13.5px}
+.ficha-tl{list-style:none;margin:0;padding:0 0 0 12px;border-left:2px solid #d9c49a}
+.ficha-tl li{position:relative;margin:0 0 6px;font-size:14.5px}
+.ficha-tl li::before{content:'';position:absolute;left:-18px;top:7px;width:8px;height:8px;border-radius:50%;background:#9E3324}
+.ficha-tl b{display:block;font-size:12.5px;color:var(--terra,#6b5436)}
+.ficha-est{display:flex;flex-wrap:wrap;gap:6px}
+.ficha-est button{min-height:36px;padding:4px 10px;border-radius:18px;border:1.5px solid #2b211833;background:#fffaf0;font:600 13.5px var(--f-ui,system-ui);color:#2A1E17;text-align:left}
+.ficha-est button small{display:block;font-weight:400;font-size:11.5px;color:var(--terra,#6b5436)}
+.ficha-mais{background:none;border:0;color:#9E3324;font:600 13.5px var(--f-ui,system-ui);padding:6px 0;text-decoration:underline}

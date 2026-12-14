@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.76.0';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.77.0';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -281,15 +281,12 @@ const GAMES = {
   /* mapa genérico: tocar no destino */
   map(b){
     gameState.tip = b.tip || '';
-    const draw = () => {
-      G.innerHTML = ARTE.mapSVG(b.map, {at:b.at, route:b.route||[b.at], hint: gameState.err >= tipN() ? b.to : null});
-      G.querySelectorAll('.place-pt').forEach(el => el.addEventListener('click', e => { e.stopPropagation(); pick(el.dataset.p); }));
-    };
+    const draw = () => { MAPA.jogo(G, b.map, {at:b.at, route:b.route||[b.at], hint: gameState.err >= tipN() ? b.to : null}, k => pick(k)); };
     const pick = k => {
       if(gameState.done) return;
       if(k === b.to){
         gameState.done = true; sfx('choice');
-        G.innerHTML = ARTE.mapSVG(b.map, {at:b.to, route:[...(b.route||[b.at]), b.to]});
+        MAPA.jogo(G, b.map, {at:b.to, route:[...(b.route||[b.at]), b.to]}, () => {});
         $('#txt').innerHTML = esc(b.ok) + ` <span class="refv">${esc(b.ref)}</span>`;
         let h = `<div class="row">`; if(b.note){ addNote(b.note); h += `<button class="btn" id="bRead">Ler o registro</button>`; }
         $('#extra').innerHTML = h + `<button class="btn dark" id="bOn">Continuar</button></div>`;
@@ -476,10 +473,7 @@ const GAMES = {
   /* traçar a viagem inteira no mapa, parada por parada */
   rota(b){
     const route = [b.at], P = ARTE.MAPS[b.map].places; let pos = 0;
-    const draw = () => {
-      G.innerHTML = ARTE.mapSVG(b.map, {at: route[route.length - 1], route, hint: pos < b.stops.length && gameState.err >= tipN() ? b.stops[pos] : null});
-      if(pos < b.stops.length) G.querySelectorAll('.place-pt').forEach(el => el.addEventListener('click', e => { e.stopPropagation(); pick(el.dataset.p); }));
-    };
+    const draw = () => { MAPA.jogo(G, b.map, {at: route[route.length - 1], route, hint: pos < b.stops.length && gameState.err >= tipN() ? b.stops[pos] : null}, k => pick(k)); };
     const pick = k => {
       if(pos >= b.stops.length) return;
       if(k === b.stops[pos]){ route.push(k); pos++; gameState.err = 0; sfx('rota', null, pos); draw();

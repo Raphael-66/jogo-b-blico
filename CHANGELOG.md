@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.77.0 — Mapas com zoom e muito mais detalhe
+- Todos os mapas (Atlas, jogos de rota e mapas dentro dos estudos) agora usam um só mapa desenhado, com zoom: arrastar, pinçar com dois dedos, roda do mouse, duplo toque e botões +, − e "ver tudo", com escala em km.
+- A base mostra relevo, terras férteis, desertos, mares, lagos e rios (Jordão, Jaboque, Arnom, Quisom, Jarmuque, Nilo, Eufrates, Tigre e outros). Os nomes aparecem conforme o zoom, sem se encavalar: montes, vales, desertos, regiões e mais de 150 cidades.
+- Camadas (botão ≡): estradas antigas (Caminho do Mar, Estrada do Rei, Caminho da Serra, Caminho de Sur, Caminho do Norte) e as doze tribos (ligadas por padrão nas eras dos juízes e dos reis).
+- Nova ficha do lugar: o que a Bíblia diz, a história, os estudos em que o lugar aparece (com toque para abrir), a linha do tempo, onde fica hoje, a distância de Jerusalém, a altitude e a geografia. Fichas para cerca de 200 cidades, montes, rios, vales, desertos e regiões; tocar num nome da paisagem também abre a ficha.
+
 ## 0.76.0 — 1 Reis capítulo por capítulo, lote 2 (1Rs 12 – 22) e revisão: o livro completo
 - Dez módulos: Roboão e a divisão do reino (12), Jeroboão e os bezerros de Betel (12–14), de Roboão a Acabe (14–16), Elias e a viúva de Sarepta (17), Elias no Carmelo (18), Elias no Horebe (19), Ben-Hadade cerca Samaria (20), a vinha de Nabote (21), Micaías e a morte de Acabe (22) e a revisão de 1 Reis. Novos cenários: o alto de Betel com o bezerro de ouro (e o altar rachado) e o monte Carmelo com os dois altares, o fogo, a pequena nuvem e a chuva. 1 Reis inteiro agora está capítulo por capítulo.
 
