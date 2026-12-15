@@ -355,3 +355,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.76.0 — 1 Reis capítulo por capítulo, lote 2 (1Rs 12 – 22) e revisão: o livro completo (conferir com a ARC)
 - 1Rs 12:1 – 22:53
+
+## 0.78.0 — 2 Reis capítulo por capítulo, lote 1a (2Rs 1 – 8): Elias e Eliseu (conferir com a ARC)
+- 2Rs 1:1 – 8:29

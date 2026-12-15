@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.78.0 — 2 Reis capítulo por capítulo, lote 1a (2Rs 1 – 8): Elias e Eliseu
+- Seis módulos: o carro de fogo (1–2), Moabe e as covas cheias de água (3), o azeite da viúva e o filho da sunamita (4), Naamã, o leproso (5), os olhos abertos em Dotã e o cerco de Samaria (6–7) e a sunamita volta; Hazael (8). Um jogo de rota refaz o caminho de Elias e Eliseu de Betel ao Jordão.
+
 ## 0.77.0 — Mapas com zoom e muito mais detalhe
 - Todos os mapas (Atlas, jogos de rota e mapas dentro dos estudos) agora usam um só mapa desenhado, com zoom: arrastar, pinçar com dois dedos, roda do mouse, duplo toque e botões +, − e "ver tudo", com escala em km.
 - A base mostra relevo, terras férteis, desertos, mares, lagos e rios (Jordão, Jaboque, Arnom, Quisom, Jarmuque, Nilo, Eufrates, Tigre e outros). Os nomes aparecem conforme o zoom, sem se encavalar: montes, vales, desertos, regiões e mais de 150 cidades.

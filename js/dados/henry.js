@@ -3,6 +3,22 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'r2-01':[{t:"Elias é levado ao céu num carro de fogo.", cap:"2 Reis 2", en:"Elijah is carried to heaven in a fiery chariot."},
+    {t:"Eliseu seguira Elias por muito tempo e não o deixaria agora, quando esperava a bênção da despedida.", cap:"2 Reis 2", en:"Elisha had long followed Elijah, and he would not leave him now when he hoped for the parting blessing."},
+    {t:"O carro e os cavalos pareciam fogo, algo muito glorioso, não para queimar, mas para brilhar.", cap:"2 Reis 2", en:"The chariot and horses appeared like fire, something very glorious, not for burning, but brightness."}],
+  'r2-02':[{t:"Para provar a fé e a obediência deles, Eliseu manda encher o vale de covas para receber a água.", cap:"2 Reis 3", en:"To try their faith and obedience, Elisha bids them make the valley full of pits to receive water."},
+    {t:"Não precisamos perguntar de onde veio a água.", cap:"2 Reis 3", en:"We need not inquire whence the water came."}],
+  'r2-03':[{t:"O azeite, mandado por milagre, continuou correndo enquanto ela tinha vasos vazios para recebê-lo.", cap:"2 Reis 4", en:"The oil, sent by miracle, continued flowing as long as she had empty vessels to receive it."},
+    {t:"Tudo vai bem, e o menino morto em casa!", cap:"2 Reis 4", en:"All well, and yet the child dead in the house!"},
+    {t:"Eliseu clamou a Deus com fé, e o filho amado foi devolvido vivo à mãe.", cap:"2 Reis 4", en:"Elisha cried unto God in faith; and the beloved son was restored alive to his mother."}],
+  'r2-04':[{t:"Naamã não desprezou o que ela disse por ela ser humilde.", cap:"2 Reis 5", en:"Naaman did not despise what she told, because of her meanness."},
+    {t:"Eliseu, santo profeta, homem de Deus, tem um só servo, e ele se revela um mentiroso.", cap:"2 Reis 5", en:"Elisha, a holy prophet, a man of God, has but one servant, and he proves a base liar."},
+    {t:"Se ele quer o dinheiro de Naamã, terá também a doença dele.", cap:"2 Reis 5", en:"If he will have Naaman's money, he shall have his disease with it."}],
+  'r2-05':[{t:"Os olhos do corpo dele estavam abertos, e com eles ele via o perigo.", cap:"2 Reis 6", en:"The eyes of his body were open, and with them he saw the danger."},
+    {t:"A providência ordenou que os leprosos chegassem logo depois da fuga dos sírios.", cap:"2 Reis 7", en:"Providence ordered it, that the lepers came as soon as the Syrians were fled."},
+    {t:"A consciência lhes dizia que viria o mal, se cuidassem só de si mesmos.", cap:"2 Reis 7", en:"Their consciences told them that mischief would befall them, if they took care of themselves only."}],
+  'r2-06':[{t:"Mas ele era dissimulado, e depois se mostrou perseguidor de Israel.", cap:"2 Reis 8", en:"But he was a dissembler, and afterwards proved a persecutor to Israel."},
+    {t:"O diabo arruína os homens dizendo que certamente vão se recuperar e ficar bem, embalando-os numa falsa segurança.", cap:"2 Reis 8", en:"The devil ruins men, by saying they shall certainly recover and do well, so rocking them asleep in security."}],
   'rs-09':{t:"Roboão respondeu ao povo segundo o conselho dos jovens.", cap:"1 Reis 12", en:"Rehoboam answered the people according to the counsel of the young men."},
   'rs-10':[{t:"Jeroboão desconfiou da providência de Deus; quis inventar meios, e meios pecaminosos, para a própria segurança.", cap:"1 Reis 12", en:"Jeroboam distrusted the providence of God; he would contrive ways and means, and sinful ones too, for his own safety."},
     {t:"Nada pode desculpar um ato de desobediência deliberada.", cap:"1 Reis 13", en:"Nothing can excuse any act of wilful disobedience."}],
