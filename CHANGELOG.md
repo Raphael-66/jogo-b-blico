@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.79.0 — 2 Reis capítulo por capítulo, lote 1b (2Rs 9 – 17): de Jeú à queda de Samaria
+- Seis módulos: Jeú e o fim da casa de Acabe (9–10), Atalia e o menino rei Joás (11–12), a morte de Eliseu (13), Jeroboão II e o profeta Jonas (14:23-29), Uzias, Jotão e Acaz, com o sinal do Emanuel (15–16), e a queda de Samaria (17), com um jogo de rota que segue os cativos rumo à Assíria. O reino do norte está completo no estudo capítulo por capítulo.
+
 ## 0.78.0 — 2 Reis capítulo por capítulo, lote 1a (2Rs 1 – 8): Elias e Eliseu
 - Seis módulos: o carro de fogo (1–2), Moabe e as covas cheias de água (3), o azeite da viúva e o filho da sunamita (4), Naamã, o leproso (5), os olhos abertos em Dotã e o cerco de Samaria (6–7) e a sunamita volta; Hazael (8). Um jogo de rota refaz o caminho de Elias e Eliseu de Betel ao Jordão.
 

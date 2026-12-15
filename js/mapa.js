@@ -249,9 +249,10 @@ const MAPA = (() => {
   /* ---------- os mapas dos jogos e dos estudos (ARTE.MAPS) ---------- */
   function cfgDoJogo(key, o){
     const M = ARTE.MAPS[key], pontos = [], rotulos = [];
+    const usa = new Set([o.at, o.hint, ...(o.route || []), ...(o.alvos || [])]);
     for(const k in M.places){ const p = M.places[k];
       if(p.region){ rotulos.push([p.n, p.ll, 1.1, '#6e5537']); continue; }
-      const menor = p.minor && !o.todos;
+      const menor = p.minor && !o.todos && !usa.has(k);
       pontos.push({k, n: p.n, ll: p.ll, lado: p.side === 'l' ? 'l' : undefined, here: o.at === k, anel: o.semAnel || o.at === k || menor ? 0 : (o.hint === k ? 2 : 1), mudo: false, menor});
     }
     const rotas = o.route && o.route.length > 1 ? [{pts: o.route.map(k => M.places[k].ll), cor: '#9E3324', sw: o.grande ? 3.6 : 2.8, seta: false}] : [];

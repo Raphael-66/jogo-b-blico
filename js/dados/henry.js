@@ -3,6 +3,16 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'r2-07':[{t:"Jeú era homem de espírito ardente.", cap:"2 Reis 9", en:"Jehu was a man of eager spirit."},
+    {t:"Os seus servos a entregaram.", cap:"2 Reis 9", en:"Her attendants delivered her up."}],
+  'r2-08':[{t:"Atalia destruiu todos os que sabia serem parentes da coroa.", cap:"2 Reis 11", en:"Athaliah destroyed all she knew to be akin to the crown."},
+    {t:"Joás, um dos filhos do rei, foi escondido.", cap:"2 Reis 11", en:"Jehoash, one of the king's sons, was hid."}],
+  'r2-09':[{t:"O corpo morto dele foi meio de dar vida a outro corpo morto.", cap:"2 Reis 13", en:"His dead body was a means of giving life to another dead body."},
+    {t:"Desprezando o sinal, o rei perdeu a coisa significada, para tristeza do profeta moribundo.", cap:"2 Reis 13", en:"By contemning the sign, the king lost the thing signified, to the grief of the dying prophet."}],
+  'r2-11':[{t:"O altar de Deus tinha sido mantido até então no seu lugar e em uso.", cap:"2 Reis 16", en:"God's altar had hitherto been kept in its place, and in use."},
+    {t:"Acaz pôs outro no lugar dele.", cap:"2 Reis 16", en:"Ahaz put another in the room of it."}],
+  'r2-12':[{t:"Quando a medida do pecado se enche, o Senhor não espera mais.", cap:"2 Reis 17", en:"When the measure of sin is filled up, the Lord will forbear no longer."},
+    {t:"Os que foram levados cativos para muito longe se perderam, em grande parte, entre as nações.", cap:"2 Reis 17", en:"Those who were carried captives to a great distance, were mostly lost among the nations."}],
   'r2-01':[{t:"Elias é levado ao céu num carro de fogo.", cap:"2 Reis 2", en:"Elijah is carried to heaven in a fiery chariot."},
     {t:"Eliseu seguira Elias por muito tempo e não o deixaria agora, quando esperava a bênção da despedida.", cap:"2 Reis 2", en:"Elisha had long followed Elijah, and he would not leave him now when he hoped for the parting blessing."},
     {t:"O carro e os cavalos pareciam fogo, algo muito glorioso, não para queimar, mas para brilhar.", cap:"2 Reis 2", en:"The chariot and horses appeared like fire, something very glorious, not for burning, but brightness."}],
