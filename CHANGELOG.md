@@ -1,5 +1,20 @@
 # Histórico de versões
 
+## 0.101.0 — Cantares por blocos
+- Cântico dos Cânticos em 4 estudos: o estandarte do amor, o noivo que vem do deserto, a voz que bate à porta e o amor forte como a morte, sempre apontando para Cristo e a sua igreja.
+
+## 0.100.0 — Eclesiastes por blocos
+- Eclesiastes em 6 estudos: vaidade de vaidades, tudo tem o seu tempo, melhor são dois, não há justo que não peque, faze com todas as forças, e lembra-te do teu Criador.
+
+## 0.99.0 — Provérbios por blocos, lote 2
+- Provérbios 16–31 em 7 estudos: o Senhor dirige os passos, o conselho que permanece, as palavras dos sábios, os provérbios copiados pelos homens de Ezequias, o justo ousado como o leão, Agur e a mulher virtuosa.
+
+## 0.98.0 — Provérbios por blocos, lote 1
+- Provérbios 1–15 em 8 estudos: o temor do Senhor, «confia de todo o teu coração», «guarda o teu coração», a formiga e as sete coisas que Deus aborrece, a Sabedoria antes da criação, os dois banquetes, o justo e o ímpio, e a resposta branda.
+
+## 0.97.0 — Salmos por blocos, lote 7
+- Salmos 135–150 em 4 estudos: «a sua benignidade dura para sempre», junto aos rios da Babilônia, «tu me sondaste e me conheces» e o aleluia final. Salmos completo em 46 estudos.
+
 ## 0.96.0 — Salmos por blocos, lote 6
 - Salmos 104–134 em 7 estudos: criação, êxodo e os remidos, «disse o Senhor ao meu Senhor», o Hallel da Páscoa e a pedra rejeitada, o Salmo 119 em duas partes, os cânticos dos degraus e «se o Senhor não edificar a casa».
 

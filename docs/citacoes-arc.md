@@ -412,3 +412,18 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.96.0 — Salmos por blocos, lote 6 (conferir com a ARC)
 - Sl 104–134
+
+## 0.97.0 — Salmos por blocos, lote 7 (conferir com a ARC)
+- Sl 135–150
+
+## 0.98.0 — Provérbios por blocos, lote 1 (conferir com a ARC)
+- Pv 1–15
+
+## 0.99.0 — Provérbios por blocos, lote 2 (conferir com a ARC)
+- Pv 16–31
+
+## 0.100.0 — Eclesiastes por blocos (conferir com a ARC)
+- Ec 1–12
+
+## 0.101.0 — Cantares por blocos (conferir com a ARC)
+- Ct 1–8
