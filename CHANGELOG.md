@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.110.0 — Jeremias por blocos, lote 3
+- Jeremias 21–29 em 6 estudos: os reis de Judá e «isto é conhecer-me», o Renovo justo (O Senhor, Justiça Nossa), os figos e os setenta anos, Jeremias julgado de morte, o jugo e Hananias, e a carta aos exilados.
+
 ## 0.109.0 — Jeremias por blocos, lote 2
 - Jeremias 11–20 em 6 estudos: a aliança quebrada e a queixa do profeta, o cinto de linho, a seca e «comi as tuas palavras», o coração enganoso, o oleiro e o barro, e o fogo nos ossos.
 
