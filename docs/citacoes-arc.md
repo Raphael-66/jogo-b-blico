@@ -436,3 +436,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.104.0 — Isaías por blocos, lote 3 (conferir com a ARC)
 - Is 24–39
+
+## 0.105.0 — Isaías por blocos, lote 4 (conferir com a ARC)
+- Is 40–48

@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.105.0 — Isaías por blocos, lote 4
+- Isaías 40–48 em 6 estudos: consolai o meu povo, não temas porque eu sou contigo, o Servo escolhido, quando passares pelas águas, Ciro o ungido, e os ídolos da Babilônia.
+
 ## 0.104.0 — Isaías por blocos, lote 3
 - Isaías 24–39 em 7 estudos: a morte tragada, a pedra angular, o sossego e a confiança, o rei com justiça, o deserto que floresce, Senaqueribe e a oração de Ezequias, e o cântico de Ezequias curado.
 
