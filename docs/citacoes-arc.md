@@ -493,3 +493,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.123.0 — Miqueias por blocos (conferir com a ARC)
 - Mq 1–7
+
+## 0.124.0 — Naum, Habacuque e Sofonias (conferir com a ARC)
+- Na 1–3; Hc 1–3; Sf 1–3

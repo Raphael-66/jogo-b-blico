@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.124.0 — Naum, Habacuque e Sofonias
+- Naum (o Senhor é fortaleza; a queda de Nínive), Habacuque (até quando?; o justo viverá pela fé; ainda que a figueira não floresça) e Sofonias (o grande dia; buscai ao Senhor, ó mansos; o Deus que canta).
+
 ## 0.123.0 — Miqueias por blocos
 - Miqueias em 6 estudos: o juízo sobre Samaria e Jerusalém, os chefes que aborrecem o bem, espadas em enxadas, Belém Efrata, o que o Senhor pede de ti e quem é Deus semelhante a ti.
 
