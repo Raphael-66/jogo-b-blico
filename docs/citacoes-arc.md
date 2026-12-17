@@ -472,3 +472,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.116.0 — Ezequiel por blocos, lote 3 (conferir com a ARC)
 - Ez 38–48
+
+## 0.117.0 — Daniel por blocos, lote 1 (conferir com a ARC)
+- Dn 1–5

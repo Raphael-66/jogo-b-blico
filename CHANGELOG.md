@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.117.0 — Daniel por blocos, lote 1
+- Daniel 1–5 em 5 estudos: Daniel propôs no coração, a estátua e a pedra cortada sem mãos, a fornalha ardente, Nabucodonosor humilhado e a escrita na parede.
+
 ## 0.116.0 — Ezequiel por blocos, lote 3
 - Ezequiel 38–48 em 6 estudos: Gogue e Magogue, a visão do novo templo, a glória que volta, o príncipe justo, o rio que sai do templo e «O Senhor está ali». Ezequiel completo.
 
