@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.107.0 — Isaías por blocos, lote 6
+- Isaías 56–66 em 7 estudos: casa de oração para todos os povos, o jejum que Deus escolheu, o braço que salva, levanta-te e resplandece, o Ungido de Lucas 4, o clamor «fende os céus» e os novos céus e nova terra. Isaías completo.
+
 ## 0.106.0 — Isaías por blocos, lote 5
 - Isaías 49–55 em 6 estudos: luz para os gentios e o nome gravado nas mãos, o Servo que dá as costas, os pés do mensageiro, o Servo Sofredor de Isaías 53, a tenda alargada e o convite às águas.
 
