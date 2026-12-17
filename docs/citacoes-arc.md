@@ -478,3 +478,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.118.0 — Daniel por blocos, lote 2 (conferir com a ARC)
 - Dn 6–12
+
+## 0.119.0 — Oseias por blocos (conferir com a ARC)
+- Os 1–14

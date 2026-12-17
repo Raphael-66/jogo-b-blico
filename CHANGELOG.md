@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.119.0 — Oseias por blocos
+- Oseias em 8 estudos: o amor que compra de volta, a falta de conhecimento de Deus, misericórdia quero, semear vento, a vide frondosa, do Egito chamei o meu filho, ó morte onde estão as tuas pragas, e converte-te, ó Israel.
+
 ## 0.118.0 — Daniel por blocos, lote 2
 - Daniel 6–12 em 5 estudos: a cova dos leões, o Filho do Homem nas nuvens, o carneiro e o bode, a oração de Daniel e as setenta semanas, e a ressurreição dos que dormem no pó. Daniel completo.
 
