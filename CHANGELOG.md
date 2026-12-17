@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.128.0 — A plenitude dos tempos
+- A última era: Zacarias e Isabel, o anúncio a Maria, José e o Emanuel, e Belém. A jornada da Criação a Belém está completa.
+
 ## 0.127.0 — Malaquias por blocos
 - Malaquias em 4 estudos: eu vos amei, a aliança de Levi e a fidelidade no casamento, o mensageiro que prepara o caminho, e o Sol da Justiça e o profeta Elias. Com isso, os 39 livros do Antigo Testamento estão completos.
 

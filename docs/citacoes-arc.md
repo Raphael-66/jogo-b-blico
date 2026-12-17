@@ -505,3 +505,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.127.0 — Malaquias por blocos (conferir com a ARC)
 - Ml 1–4
+
+## 0.128.0 — A plenitude dos tempos (conferir com a ARC)
+- Lc 1–2; Mt 1
