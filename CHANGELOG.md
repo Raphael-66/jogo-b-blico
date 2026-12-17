@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.84.0 — Esdras capítulo por capítulo
+- Esdras completo em 5 estudos: Ciro e os que voltam, o altar e o alicerce com choro e júbilo, a oposição e o templo terminado, Esdras que preparou o coração para a Palavra, e a confissão: «ainda há esperança».
+
+## 0.83.0 — 2 Crônicas capítulo por capítulo, lote 2
+- 2 Crônicas 21–36 em 7 estudos: Joás escondido e Zacarias apedrejado, Amazias, Uzias e os cativos levados a Jericó, Ezequias abre as portas e chama todo o Israel à Páscoa, «conosco está o Senhor», Manassés se humilha, Josias e o livro achado, e o decreto de Ciro: «e suba». 2 Crônicas completo.
+
 ## 0.82.0 — 2 Crônicas capítulo por capítulo, lote 1
 - 2 Crônicas 1–20 em 7 estudos: Salomão em Gibeom, a glória que enche a casa, «se o meu povo se humilhar», a rainha de Sabá, Roboão e os levitas que vieram do norte, Abias e Asa, e Josafá: «os nossos olhos estão postos em ti».
 

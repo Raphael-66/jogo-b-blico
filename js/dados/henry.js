@@ -3,6 +3,16 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'ed-02':[{t:"Eles não quiseram ficar sem altar.", cap:"Esdras 3", en:"but they would not be without an altar."},
+    {t:"Os que só conheciam a miséria de não ter templo nenhum louvaram ao Senhor com gritos de alegria.", cap:"Esdras 3", en:"Those that only knew the misery of having no temple at all, praised the Lord with shouts of joy."}],
+  'ed-04':{t:"Esdras era homem de coragem, mas atribuiu isso não ao próprio coração, e sim à mão de Deus.", cap:"Esdras 7", en:"Ezra was a man of courage, yet he ascribed this not to his own heart, but to God's hand."},
+  'ed-05':[{t:"A palavra de Esdras é uma confissão arrependida de pecado, o pecado do seu povo.", cap:"Esdras 9", en:"Ezra's address is a penitent confession of sin, the sin of his people."},
+    {t:"Esdras fala como alguém muito envergonhado.", cap:"Esdras 9", en:"Ezra speaks as one much ashamed."}],
+  'c2-10':[{t:"Ezequias fez Israel tão bem-vindo à Páscoa quanto qualquer dos seus próprios súditos.", cap:"2 Crônicas 30", en:"Hezekiah made Israel as welcome to the passover, as any of his own subjects."},
+    {t:"O caminho para obter o perdão é buscá-lo de Deus pela oração.", cap:"2 Crônicas 30", en:"The way to obtain pardon, is to seek it of God by prayer;"}],
+  'c2-12':[{t:"Ele confessou os seus pecados, condenou a si mesmo e se humilhou diante de Deus.", cap:"2 Crônicas 33", en:"He confessed his sins, condemned himself, was humbled before God"},
+    {t:"Desde então ele teve um novo caráter e andou em novidade de vida.", cap:"2 Crônicas 33", en:"From this time he bore a new character, and walked in newness of life."}],
+  'c2-14':{t:"Deus tinha prometido trazer de volta os cativos e reconstruir Jerusalém no fim de setenta anos.", cap:"2 Crônicas 36", en:"God had promised the restoring of the captives, and the rebuilding of Jerusalem, at the end of seventy years;"},
   'c2-03':[{t:"Deus deu uma resposta graciosa à oração de Salomão.", cap:"2 Crônicas 7", en:"God gave a gracious answer to Solomon's prayer."},
     {t:"Temamos o desagrado do Senhor, esperemos na sua misericórdia e andemos nos seus mandamentos.", cap:"2 Crônicas 7", en:"Let us fear the Lord's displeasure, hope in his mercy, and walk in his commandments."}],
   'c2-06':{t:"A oração de Asa é curta, mas é a verdadeira linguagem da fé e da expectativa em Deus.", cap:"2 Crônicas 14", en:"Asa's prayer is short, but it is the real language of faith and expectation from God."},
