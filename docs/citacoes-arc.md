@@ -481,3 +481,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.119.0 — Oseias por blocos (conferir com a ARC)
 - Os 1–14
+
+## 0.120.0 — Joel por blocos (conferir com a ARC)
+- Jl 1–3

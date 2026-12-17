@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.120.0 — Joel por blocos
+- Joel em 4 estudos: a praga de gafanhotos, rasgai o coração, o Espírito derramado sobre toda a carne e o vale da decisão.
+
 ## 0.119.0 — Oseias por blocos
 - Oseias em 8 estudos: o amor que compra de volta, a falta de conhecimento de Deus, misericórdia quero, semear vento, a vide frondosa, do Egito chamei o meu filho, ó morte onde estão as tuas pragas, e converte-te, ó Israel.
 
