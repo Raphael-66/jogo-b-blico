@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.111.0 — Jeremias por blocos, lote 4
+- Jeremias 30–39 em 7 estudos: a nova aliança, o campo comprado durante o cerco, «clama a mim», a palavra quebrada e os recabitas, o rolo queimado, a cisterna e Ebede-Meleque, e a queda de Jerusalém.
+
 ## 0.110.0 — Jeremias por blocos, lote 3
 - Jeremias 21–29 em 6 estudos: os reis de Judá e «isto é conhecer-me», o Renovo justo (O Senhor, Justiça Nossa), os figos e os setenta anos, Jeremias julgado de morte, o jugo e Hananias, e a carta aos exilados.
 
