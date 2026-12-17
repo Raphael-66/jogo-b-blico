@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.106.0 — Isaías por blocos, lote 5
+- Isaías 49–55 em 6 estudos: luz para os gentios e o nome gravado nas mãos, o Servo que dá as costas, os pés do mensageiro, o Servo Sofredor de Isaías 53, a tenda alargada e o convite às águas.
+
 ## 0.105.0 — Isaías por blocos, lote 4
 - Isaías 40–48 em 6 estudos: consolai o meu povo, não temas porque eu sou contigo, o Servo escolhido, quando passares pelas águas, Ciro o ungido, e os ídolos da Babilônia.
 
