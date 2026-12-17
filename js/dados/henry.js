@@ -3,6 +3,15 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'c1-01':[{t:"A pessoa mais notável deste capítulo é Jabez.", cap:"1 Crônicas 4", en:"The most remarkable person in this chapter is Jabez."},
+    {t:"Deus lhe concedeu o que pediu.", cap:"1 Crônicas 4", en:"God granted that which he requested."}],
+  'c1-02':{t:"Aqui está o registro dos que se mostraram amigos de Davi enquanto ele era perseguido.", cap:"1 Crônicas 12", en:"Here is an account of those who appeared and acted as David's friends, while he was persecuted."},
+  'c1-03':[{t:"Embora a palavra e as ordenanças de Deus possam ficar obscurecidas por um tempo, elas voltarão a brilhar.", cap:"1 Crônicas 16", en:"Though God's word and ordinances may be clouded and eclipsed for a time, they shall shine out of obscurity."},
+    {t:"Que Deus seja glorificado nos nossos louvores.", cap:"1 Crônicas 16", en:"Let God be glorified in our praises."}],
+  'c1-06':[{t:"Davi não podia construir, mas faria tudo o que pudesse; preparou em abundância antes de morrer.", cap:"1 Crônicas 22", en:"David must not build, but he would do all he could; he prepared abundantly before his death."},
+    {t:"Davi dá a Salomão a razão por que ele devia construir o templo.", cap:"1 Crônicas 22", en:"David gives Solomon the reason why he should build the temple."}],
+  'c1-08':[{t:"Davi deu um bom exemplo.", cap:"1 Crônicas 29", en:"David set a good example."},
+    {t:"Tudo o que deram para o templo do Senhor era dele mesmo.", cap:"1 Crônicas 29", en:"All they gave for the Lord's temple was his own."}],
   'r2-13':[{t:"O Rabsaqué tenta convencer os judeus de que não adiantava resistir.", cap:"2 Reis 18", en:"Rabshakeh tries to convince the Jews, that it was to no purpose for them to stand it out."},
     {t:"O silêncio deles deixou o Rabsaqué ainda mais orgulhoso e seguro.", cap:"2 Reis 18", en:"Their silence made Rabshakeh yet more proud and secure."},
     {t:"Na noite que seguiu a essa mensagem a Ezequias, o grosso do exército foi morto.", cap:"2 Reis 19", en:"That night which followed the sending of this message to Hezekiah, the main body of their army was slain."}],

@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.81.0 — 1 Crônicas capítulo por capítulo
+- 1 Crônicas completo em 8 estudos: genealogias e Jabez, os valentes, a arca e o salmo de Asafe, a casa para sempre, a eira de Ornã, Davi prepara o templo, levitas e turnos, e a oração «Tua é, Senhor, a magnificência».
+
 ## 0.80.0 — 2 Reis capítulo por capítulo, lote 2 (2Rs 18 – 25) e revisão dos reis: o livro completo
 - Sete módulos: Ezequias e Senaqueribe (18–19), a doença de Ezequias e os mensageiros da Babilônia (20), Manassés, com o seu arrependimento segundo Crônicas (21), Josias e o livro da lei achado (22–23), a queda de Jerusalém, com um jogo de rota até Babilônia (24–25), Joaquim liberto: a lâmpada de Davi não se apagou (25:27-30) e a revisão dos reis, de Salomão ao exílio. 1 e 2 Reis estão completos.
 
