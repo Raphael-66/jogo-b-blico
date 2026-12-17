@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.116.0 — Ezequiel por blocos, lote 3
+- Ezequiel 38–48 em 6 estudos: Gogue e Magogue, a visão do novo templo, a glória que volta, o príncipe justo, o rio que sai do templo e «O Senhor está ali». Ezequiel completo.
+
 ## 0.115.0 — Ezequiel por blocos, lote 2
 - Ezequiel 19–37 em 7 estudos: a coroa reservada, ninguém na brecha, o rei de Tiro, o atalaia e a notícia da queda, o Bom Pastor, o coração novo e o vale de ossos secos.
 

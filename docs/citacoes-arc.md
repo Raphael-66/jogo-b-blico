@@ -469,3 +469,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.115.0 — Ezequiel por blocos, lote 2 (conferir com a ARC)
 - Ez 19–37
+
+## 0.116.0 — Ezequiel por blocos, lote 3 (conferir com a ARC)
+- Ez 38–48
