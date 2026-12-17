@@ -487,3 +487,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.121.0 — Amós por blocos (conferir com a ARC)
 - Am 1–9
+
+## 0.122.0 — Obadias e Jonas (conferir com a ARC)
+- Ob 1; Jn 1–4

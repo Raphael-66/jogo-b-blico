@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.122.0 — Obadias e Jonas
+- Obadias (o orgulho de Edom) e Jonas em 4 estudos: a fuga, a oração no peixe, o arrependimento de Nínive e a compaixão de Deus.
+
 ## 0.121.0 — Amós por blocos
 - Amós em 7 estudos: por três transgressões e por quatro, prepara-te para encontrar o teu Deus, corra a justiça como as águas, ai dos que andam à vontade, o prumo, a fome da Palavra e a tenda de Davi levantada.
 
