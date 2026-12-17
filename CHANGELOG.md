@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.127.0 — Malaquias por blocos
+- Malaquias em 4 estudos: eu vos amei, a aliança de Levi e a fidelidade no casamento, o mensageiro que prepara o caminho, e o Sol da Justiça e o profeta Elias. Com isso, os 39 livros do Antigo Testamento estão completos.
+
 ## 0.126.0 — Zacarias 7–14
 - Zacarias 7–14 em 5 estudos: jejum e justiça, o Rei num jumento, o pastor vendido por trinta moedas, o Traspassado e a fonte aberta, e o Senhor rei sobre toda a terra.
 

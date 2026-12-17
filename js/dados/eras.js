@@ -13,10 +13,7 @@ window.ERAS = [
  {id:'juda', secao:'Livros históricos', t:'Judá sozinho: de Ezequias à queda de Jerusalém', ref:'2Rs 18–25; 2Cr 29–36; Is 13–39; Na; Sf; Hc; Jr', intro:'Ezequias confia no Senhor, Manassés se desvia, Josias acha o livro da lei, e Jeremias chora sobre Jerusalém até a queda. Naum, Sofonias e Habacuque falam no mesmo tempo.', planned:[['Ezequias confia no Senhor','2Rs 18:1-12',1,1],
   ]},
  {id:'exilio', secao:'Exílio e retorno', t:'O exílio na Babilônia', ref:'Lm; Ob; Ez; Dn; Is 40–55', intro:'Junto aos rios da Babilônia: as lamentações, Ezequiel e a glória, Daniel na corte, e o consolo de Isaías: o Servo que levaria as nossas dores.', planned:[]},
- {id:'retorno', secao:'Exílio e retorno', t:'O retorno e a espera', ref:'Ed; Ne; Et; Ag; Zc; Ml; Is 56–66', intro:'A volta a Jerusalém, o templo reconstruído, Ester na Pérsia, o muro de Neemias, os salmos reunidos e a última palavra de Malaquias: o Sol da Justiça vai nascer.', planned:[['Malaquias: eu vos amei, diz o Senhor','Ml 1',54,54],
-  ['A aliança de Levi e a fidelidade no casamento','Ml 2',55,55],
-  ['Eis que eu envio o meu anjo','Ml 3',56,56],
-  ['O Sol da Justiça e o profeta Elias','Ml 4',57,57]]},
+ {id:'retorno', secao:'Exílio e retorno', t:'O retorno e a espera', ref:'Ed; Ne; Et; Ag; Zc; Ml; Is 56–66', intro:'A volta a Jerusalém, o templo reconstruído, Ester na Pérsia, o muro de Neemias, os salmos reunidos e a última palavra de Malaquias: o Sol da Justiça vai nascer.', planned:[]},
  {id:'cristo', secao:'Evangelhos', t:'A plenitude dos tempos', ref:'Mt 1; Lc 1–2', intro:'Em produção.', planned:[['Zacarias e Isabel','Lc 1:5-25',1],['O anúncio a Maria','Lc 1:26-56',2],['José e o Emanuel','Mt 1:18-25',3],['Belém','Lc 2:1-20',4]]}
 ];
 

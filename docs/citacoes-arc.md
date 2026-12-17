@@ -502,3 +502,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.126.0 — Zacarias 7–14 (conferir com a ARC)
 - Zc 7–14
+
+## 0.127.0 — Malaquias por blocos (conferir com a ARC)
+- Ml 1–4
