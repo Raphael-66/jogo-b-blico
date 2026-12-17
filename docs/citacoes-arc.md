@@ -394,3 +394,21 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.90.0 — Jó capítulo por capítulo, lote 2 (conferir com a ARC)
 - Jó 18–36
+
+## 0.91.0 — Salmos por blocos, lote 1 (conferir com a ARC)
+- Sl 1–21
+
+## 0.92.0 — Salmos por blocos, lote 2 (conferir com a ARC)
+- Sl 22–41; 51
+
+## 0.93.0 — Salmos por blocos, lote 3 (conferir com a ARC)
+- Sl 42–68
+
+## 0.94.0 — Salmos por blocos, lote 4 (conferir com a ARC)
+- Sl 69–84
+
+## 0.95.0 — Salmos por blocos, lote 5 (conferir com a ARC)
+- Sl 85–103
+
+## 0.96.0 — Salmos por blocos, lote 6 (conferir com a ARC)
+- Sl 104–134

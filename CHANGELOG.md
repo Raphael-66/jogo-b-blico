@@ -1,5 +1,23 @@
 # Histórico de versões
 
+## 0.96.0 — Salmos por blocos, lote 6
+- Salmos 104–134 em 7 estudos: criação, êxodo e os remidos, «disse o Senhor ao meu Senhor», o Hallel da Páscoa e a pedra rejeitada, o Salmo 119 em duas partes, os cânticos dos degraus e «se o Senhor não edificar a casa».
+
+## 0.95.0 — Salmos por blocos, lote 5
+- Salmos 85–103 em 7 estudos: «a justiça e a paz se beijaram», «une o meu coração», Sião das nações e a noite de Hemã, a aliança com Davi que parecia quebrada, a oração de Moisés, «o Senhor reina» e «bendize, ó minha alma».
+
+## 0.94.0 — Salmos por blocos, lote 4
+- Salmos 69–84 em 7 estudos: o zelo da casa de Deus e o vinagre, o reino do Filho do rei, Asafe no santuário, o templo queimado (primeiro estudo da era do exílio), a história contada aos filhos, «faze resplandecer o teu rosto» e «vale mais um dia nos teus átrios».
+
+## 0.93.0 — Salmos por blocos, lote 3
+- Salmos 42–68 em 7 estudos: «como o cervo», «Deus é o nosso refúgio», o resgate da alma, «lança o teu cuidado», as lágrimas no odre de Deus, «tu és o meu Deus; de madrugada te buscarei» e «levante-se Deus».
+
+## 0.92.0 — Salmos por blocos, lote 2
+- Salmos 22–41 e 51 em 7 estudos: o salmo da cruz, «o Senhor é o meu pastor», «uma coisa pedi», «a alegria vem pela manhã», «cria em mim um coração puro», «provai e vede» e «eis aqui venho».
+
+## 0.91.0 — Salmos por blocos, lote 1
+- Salmos 1–21 em 7 estudos: os dois caminhos e o Rei ungido, a fuga de Absalão, «que é o homem?», «no Senhor confio», a vereda da vida, «o Senhor é o meu rochedo» e «os céus manifestam a glória de Deus».
+
 ## 0.90.0 — Jó capítulo por capítulo, lote 2
 - Jó 18–36 em 7 estudos: «eu sei que o meu Redentor vive», a prosperidade do ímpio, «sairei como o ouro», onde se acha a sabedoria, a defesa de Jó, e Eliú: «já achei resgate» e «Deus é grande». Jó completo, ligado ao estudo de Jó 37–42.
 
