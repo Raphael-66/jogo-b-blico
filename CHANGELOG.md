@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.104.0 — Isaías por blocos, lote 3
+- Isaías 24–39 em 7 estudos: a morte tragada, a pedra angular, o sossego e a confiança, o rei com justiça, o deserto que floresce, Senaqueribe e a oração de Ezequias, e o cântico de Ezequias curado.
+
 ## 0.103.0 — Isaías por blocos, lote 2
 - Isaías 9–23 em 6 estudos: um menino nos nasceu, a Assíria como vara de Deus, o rebento de Jessé, a queda da estrela da manhã, Moabe, Damasco e a Etiópia, e a chave da casa de Davi.
 
