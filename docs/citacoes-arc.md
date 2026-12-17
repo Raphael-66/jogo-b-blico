@@ -379,3 +379,12 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.85.0 — Neemias capítulo por capítulo, lote 1 (conferir com a ARC)
 - Ne 1–6
+
+## 0.86.0 — Neemias capítulo por capítulo, lote 2 (conferir com a ARC)
+- Ne 7–13
+
+## 0.87.0 — Ester capítulo por capítulo, lote 1 (conferir com a ARC)
+- Et 1–5
+
+## 0.88.0 — Ester capítulo por capítulo, lote 2 (conferir com a ARC)
+- Et 6–10

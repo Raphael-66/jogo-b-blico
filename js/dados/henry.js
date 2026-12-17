@@ -3,6 +3,22 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'et-06':[{t:"O rei não conseguia dormir, quando a providência tinha um propósito ao mantê-lo acordado.", cap:"Ester 6", en:"The king could not sleep when Providence had a design to serve, in keeping him awake."},
+    {t:"Não lemos de doença que lhe tirasse o sono, mas Deus, de quem o sono é dádiva, o reteve.", cap:"Ester 6", en:"We read of no illness that broke his sleep, but God, whose gift sleep is, withheld it from him."}],
+  'et-07':[{t:"E quem tem pena de Hamã, enforcado na sua própria forca?", cap:"Ester 7", en:"And who pities Haman hanged on his own gallows?"},
+    {t:"Os inimigos da igreja de Deus muitas vezes foram assim apanhados na sua própria astúcia.", cap:"Ester 7", en:"The enemies of God's church have often been thus taken in their own craftiness."}],
+  'et-09':{t:"Foi chamada festa de Purim, de uma palavra persa que significa sorte.", cap:"Ester 9", en:"It was called the feast of Purim, from a Persian word, which signifies a lot."},
+  'et-03':[{t:"Mardoqueu se recusou a reverenciar Hamã.", cap:"Ester 3", en:"Mordecai refused to reverence Haman."},
+    {t:"Hamã apelou para a sorte, e a sorte, adiando a execução, dá sentença contra ele.", cap:"Ester 3", en:"Haman has appealed to the lot, and the lot, by delaying the execution, gives judgment against him."}],
+  'et-04':{t:"A divina providência tinha em vista este assunto ao fazer Ester rainha.", cap:"Ester 4", en:"Divine Providence had regard to this matter, in bringing Esther to be queen."},
+  'et-05':[{t:"O rei a encorajou.", cap:"Ester 5", en:"The king encouraged her."},
+    {t:"A afronta de Mardoqueu estragou tudo.", cap:"Ester 5", en:"The affront from Mordecai spoiled all."}],
+  'ne-07':[{t:"A força deles consistia na alegria no Senhor.", cap:"Neemias 8", en:"Their strength consisted in joy in the Lord."},
+    {t:"Por isso se exige dos mestres que expliquem a palavra e deem o seu sentido.", cap:"Neemias 8", en:"It is therefore required of teachers that they explain the word, and give the sense of it."}],
+  'ne-08':[{t:"O trato do Senhor mostrou a sua bondade e longanimidade, e a dureza do coração deles.", cap:"Neemias 9", en:"The dealings of the Lord showed his goodness and long-suffering, and the hardness of their hearts."},
+    {t:"Ele é um Deus pronto a perdoar.", cap:"Neemias 9", en:"He is a God ready to pardon."}],
+  'ne-10':[{t:"Neemias pôs a culpa sobre os governantes.", cap:"Neemias 13", en:"Nehemiah laid the fault upon the rulers."},
+    {t:"Não demorou a trazer os levitas de volta aos seus lugares e a fazer que fossem pagos com justiça.", cap:"Neemias 13", en:"He delayed not to bring the Levites to their places again, and that just payment should be made."}],
   'ne-01':[{t:"Neemias orou ao Deus dos céus, infinitamente acima até deste poderoso monarca.", cap:"Neemias 2", en:"Nehemiah prayed to the God of heaven, as infinitely above even this mighty monarch."},
     {t:"Ele elevou o coração ao Deus que entende a linguagem do coração.", cap:"Neemias 2", en:"He lifted up his heart to that God who understands the language of the heart."}],
   'ne-02':{t:"Todo israelita deveria dar uma mão na edificação de Jerusalém.", cap:"Neemias 3", en:"Every Israelite should lend a hand toward the building up of Jerusalem."},

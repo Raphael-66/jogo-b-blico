@@ -1,5 +1,14 @@
 # Histórico de versões
 
+## 0.88.0 — Ester capítulo por capítulo, lote 2
+- Ester 6–10 em 4 estudos: a noite sem sono do rei, Hamã na forca que preparou, o decreto de vida e Purim: «de tristeza em alegria». Ester completo.
+
+## 0.87.0 — Ester capítulo por capítulo, lote 1
+- Ester 1–5 em 5 estudos: o banquete e Vasti, a órfã que virou rainha, Hamã e o Pur, «para tal tempo como este» e o cetro de ouro estendido.
+
+## 0.86.0 — Neemias capítulo por capítulo, lote 2
+- Neemias 7–13 em 5 estudos: os que voltaram, a Palavra lida e explicada («a alegria do Senhor é a vossa força»), a grande oração de confissão, a aliança e os dois coros sobre o muro, e as últimas reformas. Neemias completo.
+
 ## 0.85.0 — Neemias capítulo por capítulo, lote 1
 - Neemias 1–6 em 5 estudos: a oração diante do rei, cada um diante da sua casa, uma mão na obra e outra na arma, o clamor dos pobres e o muro acabado em 52 dias.
 
