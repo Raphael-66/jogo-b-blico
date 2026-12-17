@@ -499,3 +499,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.125.0 — Ageu e Zacarias 1–6 (conferir com a ARC)
 - Ag 1–2; Zc 1–6
+
+## 0.126.0 — Zacarias 7–14 (conferir com a ARC)
+- Zc 7–14

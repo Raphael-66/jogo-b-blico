@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.126.0 — Zacarias 7–14
+- Zacarias 7–14 em 5 estudos: jejum e justiça, o Rei num jumento, o pastor vendido por trinta moedas, o Traspassado e a fonte aberta, e o Senhor rei sobre toda a terra.
+
 ## 0.125.0 — Ageu e Zacarias 1–6
 - Ageu (considerai os vossos caminhos; a glória desta última casa) e Zacarias 1–6 (tornai-vos para mim; Josué e o Renovo; pelo meu Espírito; o rolo voante e a coroa).
 
