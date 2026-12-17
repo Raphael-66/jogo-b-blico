@@ -460,3 +460,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.112.0 — Jeremias por blocos, lote 5 (conferir com a ARC)
 - Jr 40–52
+
+## 0.113.0 — Lamentações (conferir com a ARC)
+- Lm 1–5

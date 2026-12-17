@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.113.0 — Lamentações
+- Lamentações em 5 estudos: a cidade viúva, o Senhor como inimigo e o coração derramado, as misericórdias que se renovam cada manhã, o ouro escurecido e o castigo consumado, e «converte-nos, Senhor, a ti».
+
 ## 0.112.0 — Jeremias por blocos, lote 5
 - Jeremias 40–52 em 5 estudos: Gedalias e a fuga ao Egito, a palavra a Baruque, as nações em redor, a queda da Babilônia e o fim de Jerusalém com Joaquim à mesa do rei. Jeremias completo.
 
