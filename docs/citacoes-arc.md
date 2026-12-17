@@ -448,3 +448,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.108.0 — Jeremias por blocos, lote 1 (conferir com a ARC)
 - Jr 1–10
+
+## 0.109.0 — Jeremias por blocos, lote 2 (conferir com a ARC)
+- Jr 11–20

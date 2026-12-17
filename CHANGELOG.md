@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.109.0 — Jeremias por blocos, lote 2
+- Jeremias 11–20 em 6 estudos: a aliança quebrada e a queixa do profeta, o cinto de linho, a seca e «comi as tuas palavras», o coração enganoso, o oleiro e o barro, e o fogo nos ossos.
+
 ## 0.108.0 — Jeremias por blocos, lote 1
 - Jeremias 1–10 em 6 estudos: o chamado antes do ventre, a fonte e as cisternas rotas, voltai filhos rebeldes, as veredas antigas, o sermão do templo e o bálsamo de Gileade.
 
