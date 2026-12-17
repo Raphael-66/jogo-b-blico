@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.112.0 — Jeremias por blocos, lote 5
+- Jeremias 40–52 em 5 estudos: Gedalias e a fuga ao Egito, a palavra a Baruque, as nações em redor, a queda da Babilônia e o fim de Jerusalém com Joaquim à mesa do rei. Jeremias completo.
+
 ## 0.111.0 — Jeremias por blocos, lote 4
 - Jeremias 30–39 em 7 estudos: a nova aliança, o campo comprado durante o cerco, «clama a mim», a palavra quebrada e os recabitas, o rolo queimado, a cisterna e Ebede-Meleque, e a queda de Jerusalém.
 
