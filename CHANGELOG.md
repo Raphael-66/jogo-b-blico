@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.118.0 — Daniel por blocos, lote 2
+- Daniel 6–12 em 5 estudos: a cova dos leões, o Filho do Homem nas nuvens, o carneiro e o bode, a oração de Daniel e as setenta semanas, e a ressurreição dos que dormem no pó. Daniel completo.
+
 ## 0.117.0 — Daniel por blocos, lote 1
 - Daniel 1–5 em 5 estudos: Daniel propôs no coração, a estátua e a pedra cortada sem mãos, a fornalha ardente, Nabucodonosor humilhado e a escrita na parede.
 
