@@ -496,3 +496,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.124.0 — Naum, Habacuque e Sofonias (conferir com a ARC)
 - Na 1–3; Hc 1–3; Sf 1–3
+
+## 0.125.0 — Ageu e Zacarias 1–6 (conferir com a ARC)
+- Ag 1–2; Zc 1–6

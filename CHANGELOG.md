@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.125.0 — Ageu e Zacarias 1–6
+- Ageu (considerai os vossos caminhos; a glória desta última casa) e Zacarias 1–6 (tornai-vos para mim; Josué e o Renovo; pelo meu Espírito; o rolo voante e a coroa).
+
 ## 0.124.0 — Naum, Habacuque e Sofonias
 - Naum (o Senhor é fortaleza; a queda de Nínive), Habacuque (até quando?; o justo viverá pela fé; ainda que a figueira não floresça) e Sofonias (o grande dia; buscai ao Senhor, ó mansos; o Deus que canta).
 
