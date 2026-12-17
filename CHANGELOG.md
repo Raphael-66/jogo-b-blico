@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.123.0 — Miqueias por blocos
+- Miqueias em 6 estudos: o juízo sobre Samaria e Jerusalém, os chefes que aborrecem o bem, espadas em enxadas, Belém Efrata, o que o Senhor pede de ti e quem é Deus semelhante a ti.
+
 ## 0.122.0 — Obadias e Jonas
 - Obadias (o orgulho de Edom) e Jonas em 4 estudos: a fuga, a oração no peixe, o arrependimento de Nínive e a compaixão de Deus.
 

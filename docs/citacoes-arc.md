@@ -490,3 +490,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.122.0 — Obadias e Jonas (conferir com a ARC)
 - Ob 1; Jn 1–4
+
+## 0.123.0 — Miqueias por blocos (conferir com a ARC)
+- Mq 1–7
