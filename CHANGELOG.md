@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.80.0 — 2 Reis capítulo por capítulo, lote 2 (2Rs 18 – 25) e revisão dos reis: o livro completo
+- Sete módulos: Ezequias e Senaqueribe (18–19), a doença de Ezequias e os mensageiros da Babilônia (20), Manassés, com o seu arrependimento segundo Crônicas (21), Josias e o livro da lei achado (22–23), a queda de Jerusalém, com um jogo de rota até Babilônia (24–25), Joaquim liberto: a lâmpada de Davi não se apagou (25:27-30) e a revisão dos reis, de Salomão ao exílio. 1 e 2 Reis estão completos.
+
 ## 0.79.0 — 2 Reis capítulo por capítulo, lote 1b (2Rs 9 – 17): de Jeú à queda de Samaria
 - Seis módulos: Jeú e o fim da casa de Acabe (9–10), Atalia e o menino rei Joás (11–12), a morte de Eliseu (13), Jeroboão II e o profeta Jonas (14:23-29), Uzias, Jotão e Acaz, com o sinal do Emanuel (15–16), e a queda de Samaria (17), com um jogo de rota que segue os cativos rumo à Assíria. O reino do norte está completo no estudo capítulo por capítulo.
 

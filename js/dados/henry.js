@@ -3,6 +3,16 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'r2-13':[{t:"O Rabsaqué tenta convencer os judeus de que não adiantava resistir.", cap:"2 Reis 18", en:"Rabshakeh tries to convince the Jews, that it was to no purpose for them to stand it out."},
+    {t:"O silêncio deles deixou o Rabsaqué ainda mais orgulhoso e seguro.", cap:"2 Reis 18", en:"Their silence made Rabshakeh yet more proud and secure."},
+    {t:"Na noite que seguiu a essa mensagem a Ezequias, o grosso do exército foi morto.", cap:"2 Reis 19", en:"That night which followed the sending of this message to Hezekiah, the main body of their army was slain."}],
+  'r2-14':[{t:"Ezequias ficou doente para morrer, no mesmo ano em que o rei da Assíria cercou Jerusalém.", cap:"2 Reis 20", en:"Hezekiah was sick unto death, in the same year in which the king of Assyria besieged Jerusalem."},
+    {t:"Ezequias mostrou os seus tesouros e armas, e outras provas da sua riqueza e poder.", cap:"2 Reis 20", en:"Hezekiah showed his treasures and armour, and other proofs of his wealth and power."}],
+  'r2-15':{t:"Manassés foi de mal a pior, até ser levado cativo a Babilônia.", cap:"2 Reis 21", en:"Manasseh went on from bad to worse, till carried captive to Babylon."},
+  'r2-16':[{t:"Ao reparar o templo, o livro da lei foi achado e levado ao rei.", cap:"2 Reis 22", en:"In repairing the temple, the book of the law was found, and brought to the king."},
+    {t:"O livro da lei é lido diante do rei.", cap:"2 Reis 22", en:"The book of the law is read before the king."}],
+  'r2-17':{t:"A cidade e o templo foram queimados, e é provável que a arca dentro dele.", cap:"2 Reis 25", en:"The city and temple were burnt, and, it is probable, the ark in it."},
+  'r2-18':{t:"Joaquim foi tirado da prisão, onde tinha ficado 37 anos.", cap:"2 Reis 25", en:"Jehoiachin was released out of prison, where he had been kept 37 years."},
   'r2-07':[{t:"Jeú era homem de espírito ardente.", cap:"2 Reis 9", en:"Jehu was a man of eager spirit."},
     {t:"Os seus servos a entregaram.", cap:"2 Reis 9", en:"Her attendants delivered her up."}],
   'r2-08':[{t:"Atalia destruiu todos os que sabia serem parentes da coroa.", cap:"2 Reis 11", en:"Athaliah destroyed all she knew to be akin to the crown."},

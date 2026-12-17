@@ -361,3 +361,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.79.0 — 2 Reis capítulo por capítulo, lote 1b (2Rs 9 – 17): de Jeú à queda de Samaria (conferir com a ARC)
 - 2Rs 9:1 – 17:41
+
+## 0.80.0 — 2 Reis capítulo por capítulo, lote 2 (2Rs 18 – 25) e revisão dos reis: o livro completo (conferir com a ARC)
+- 2Rs 18:1 – 25:30
