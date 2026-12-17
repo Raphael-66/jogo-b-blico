@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.102.0 — Isaías por blocos, lote 1
+- Isaías 1–8 em 6 estudos: brancos como a neve, o monte da casa do Senhor, o cântico da vinha, a visão do trono (Santo, Santo, Santo), o sinal de Emanuel e «à lei e ao testemunho».
+
 ## 0.101.0 — Cantares por blocos
 - Cântico dos Cânticos em 4 estudos: o estandarte do amor, o noivo que vem do deserto, a voz que bate à porta e o amor forte como a morte, sempre apontando para Cristo e a sua igreja.
 
