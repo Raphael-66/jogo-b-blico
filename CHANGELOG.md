@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.90.0 — Jó capítulo por capítulo, lote 2
+- Jó 18–36 em 7 estudos: «eu sei que o meu Redentor vive», a prosperidade do ímpio, «sairei como o ouro», onde se acha a sabedoria, a defesa de Jó, e Eliú: «já achei resgate» e «Deus é grande». Jó completo, ligado ao estudo de Jó 37–42.
+
+## 0.89.0 — Jó capítulo por capítulo, lote 1
+- Jó 1–17 em 7 estudos: a prova e «o Senhor o deu, o Senhor o tomou», a segunda prova e os sete dias de silêncio, o lamento, Elifaz, o árbitro que Jó desejou, «ainda que ele me mate, nele esperarei» e a testemunha no céu.
+
 ## 0.88.0 — Ester capítulo por capítulo, lote 2
 - Ester 6–10 em 4 estudos: a noite sem sono do rei, Hamã na forca que preparou, o decreto de vida e Purim: «de tristeza em alegria». Ester completo.
 

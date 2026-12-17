@@ -3,6 +3,19 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'jo-08':[{t:"Aqui ele deu um bom testemunho; declarou a solidez da sua fé e a certeza da sua esperança.", cap:"Jó 19", en:"Here he witnessed a good confession; declared the soundness of his faith, and the assurance of his hope."},
+    {t:"O Espírito de Deus, neste momento, parece ter agido poderosamente na mente de Jó.", cap:"Jó 19", en:"The Spirit of God, at this time, seems to have powerfully wrought on the mind of Job."}],
+  'jo-11':[{t:"Onde se achará esta sabedoria?", cap:"Jó 28", en:"Where is this wisdom to be found?"},
+    {t:"Os seus tesouros estão escondidos em Cristo, revelados pela palavra, recebidos pela fé, por meio do Espírito Santo.", cap:"Jó 28", en:"The treasures of it are hid in Christ, revealed by the word, received by faith, through the Holy Ghost."}],
+  'jo-13':[{t:"Jesus Cristo é o Mensageiro e o Resgate, como Eliú o chama, assim como Jó o chamara seu Redentor.", cap:"Jó 33", en:"Jesus Christ is the Messenger and the Ransom, so Elihu calls him, as Job had called him his Redeemer"},
+    {t:"Tão alto era o valor das almas, que nada menos as resgataria.", cap:"Jó 33", en:"So high was the value of souls, that nothing less would redeem them"}],
+  'jo-01':[{t:"Jó era próspero, e mesmo assim piedoso.", cap:"Jó 1", en:"Job was prosperous, and yet pious."},
+    {t:"As aflições de Jó começaram da malícia de Satanás, com a permissão do Senhor, para propósitos sábios e santos.", cap:"Jó 1", en:"Job's afflictions began from the malice of Satan, by the Lord's permission, for wise and holy purposes."}],
+  'jo-02':{t:"Vindo para consolá-lo, assentaram-se com ele.", cap:"Jó 2", en:"Coming to comfort him, they sat down with him."},
+  'jo-05':[{t:"Pois como seria o homem justo para com Deus?", cap:"Jó 9", en:"for how should man be just with God?"},
+    {t:"Há um Mediador, um árbitro, para nós: o próprio Filho amado de Deus.", cap:"Jó 9", en:"There is a Mediator, a Daysman, or Umpire, for us, even God's own beloved Son."}],
+  'jo-06':[{t:"Devemos nos apegar a Deus, ainda que no momento não achemos consolo nele.", cap:"Jó 13", en:"We must cleave to God, yea, though we cannot for the present find comfort in him."},
+    {t:"Devemos crer que tudo cooperará para o nosso bem, mesmo quando tudo parece contra nós.", cap:"Jó 13", en:"We must believe that all shall work for good to us, even when all seems to make against us."}],
   'et-06':[{t:"O rei não conseguia dormir, quando a providência tinha um propósito ao mantê-lo acordado.", cap:"Ester 6", en:"The king could not sleep when Providence had a design to serve, in keeping him awake."},
     {t:"Não lemos de doença que lhe tirasse o sono, mas Deus, de quem o sono é dádiva, o reteve.", cap:"Ester 6", en:"We read of no illness that broke his sleep, but God, whose gift sleep is, withheld it from him."}],
   'et-07':[{t:"E quem tem pena de Hamã, enforcado na sua própria forca?", cap:"Ester 7", en:"And who pities Haman hanged on his own gallows?"},

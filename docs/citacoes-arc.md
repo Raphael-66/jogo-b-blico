@@ -388,3 +388,9 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.88.0 — Ester capítulo por capítulo, lote 2 (conferir com a ARC)
 - Et 6–10
+
+## 0.89.0 — Jó capítulo por capítulo, lote 1 (conferir com a ARC)
+- Jó 1–17
+
+## 0.90.0 — Jó capítulo por capítulo, lote 2 (conferir com a ARC)
+- Jó 18–36
