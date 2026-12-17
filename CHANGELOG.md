@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.82.0 — 2 Crônicas capítulo por capítulo, lote 1
+- 2 Crônicas 1–20 em 7 estudos: Salomão em Gibeom, a glória que enche a casa, «se o meu povo se humilhar», a rainha de Sabá, Roboão e os levitas que vieram do norte, Abias e Asa, e Josafá: «os nossos olhos estão postos em ti».
+
 ## 0.81.0 — 1 Crônicas capítulo por capítulo
 - 1 Crônicas completo em 8 estudos: genealogias e Jabez, os valentes, a arca e o salmo de Asafe, a casa para sempre, a eira de Ornã, Davi prepara o templo, levitas e turnos, e a oração «Tua é, Senhor, a magnificência».
 

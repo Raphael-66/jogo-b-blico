@@ -367,3 +367,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.81.0 — 1 Crônicas capítulo por capítulo (conferir com a ARC)
 - 1Cr 1–29
+
+## 0.82.0 — 2 Crônicas capítulo por capítulo, lote 1 (conferir com a ARC)
+- 2Cr 1–20

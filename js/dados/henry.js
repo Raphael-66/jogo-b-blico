@@ -3,6 +3,11 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'c2-03':[{t:"Deus deu uma resposta graciosa à oração de Salomão.", cap:"2 Crônicas 7", en:"God gave a gracious answer to Solomon's prayer."},
+    {t:"Temamos o desagrado do Senhor, esperemos na sua misericórdia e andemos nos seus mandamentos.", cap:"2 Crônicas 7", en:"Let us fear the Lord's displeasure, hope in his mercy, and walk in his commandments."}],
+  'c2-06':{t:"A oração de Asa é curta, mas é a verdadeira linguagem da fé e da expectativa em Deus.", cap:"2 Crônicas 14", en:"Asa's prayer is short, but it is the real language of faith and expectation from God."},
+  'c2-07':[{t:"Josafá menciona o templo, como sinal da presença favorável de Deus.", cap:"2 Crônicas 20", en:"Jehoshaphat mentions the temple, as a token of God's favourable presence."},
+    {t:"Embora tivesse um grande exército, ele disse: sem ti não temos força; confiamos em ti.", cap:"2 Crônicas 20", en:"Though he had a great army, he said, We have no might without thee; we rely upon thee."}],
   'c1-01':[{t:"A pessoa mais notável deste capítulo é Jabez.", cap:"1 Crônicas 4", en:"The most remarkable person in this chapter is Jabez."},
     {t:"Deus lhe concedeu o que pediu.", cap:"1 Crônicas 4", en:"God granted that which he requested."}],
   'c1-02':{t:"Aqui está o registro dos que se mostraram amigos de Davi enquanto ele era perseguido.", cap:"1 Crônicas 12", en:"Here is an account of those who appeared and acted as David's friends, while he was persecuted."},
