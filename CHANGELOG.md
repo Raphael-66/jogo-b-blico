@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.108.0 — Jeremias por blocos, lote 1
+- Jeremias 1–10 em 6 estudos: o chamado antes do ventre, a fonte e as cisternas rotas, voltai filhos rebeldes, as veredas antigas, o sermão do templo e o bálsamo de Gileade.
+
 ## 0.107.0 — Isaías por blocos, lote 6
 - Isaías 56–66 em 7 estudos: casa de oração para todos os povos, o jejum que Deus escolheu, o braço que salva, levanta-te e resplandece, o Ungido de Lucas 4, o clamor «fende os céus» e os novos céus e nova terra. Isaías completo.
 

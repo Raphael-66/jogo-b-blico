@@ -445,3 +445,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.107.0 — Isaías por blocos, lote 6 (conferir com a ARC)
 - Is 56–66
+
+## 0.108.0 — Jeremias por blocos, lote 1 (conferir com a ARC)
+- Jr 1–10
