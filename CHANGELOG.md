@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.114.0 — Ezequiel por blocos, lote 1
+- Ezequiel 1–18 em 7 estudos: a glória junto ao Quebar, o rolo e o atalaia, os sinais do cerco, a glória que deixa o templo, os ídolos no coração, a menina a quem Deus disse «vive», e «convertei-vos e vivei».
+
 ## 0.113.0 — Lamentações
 - Lamentações em 5 estudos: a cidade viúva, o Senhor como inimigo e o coração derramado, as misericórdias que se renovam cada manhã, o ouro escurecido e o castigo consumado, e «converte-nos, Senhor, a ti».
 
