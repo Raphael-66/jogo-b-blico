@@ -3,6 +3,12 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'ne-01':[{t:"Neemias orou ao Deus dos céus, infinitamente acima até deste poderoso monarca.", cap:"Neemias 2", en:"Nehemiah prayed to the God of heaven, as infinitely above even this mighty monarch."},
+    {t:"Ele elevou o coração ao Deus que entende a linguagem do coração.", cap:"Neemias 2", en:"He lifted up his heart to that God who understands the language of the heart."}],
+  'ne-02':{t:"Todo israelita deveria dar uma mão na edificação de Jerusalém.", cap:"Neemias 3", en:"Every Israelite should lend a hand toward the building up of Jerusalem."},
+  'ne-03':[{t:"Antes de usar qualquer meio, ele fez a sua oração a Deus.", cap:"Neemias 4", en:"Before he used any means, he made his prayer to God."},
+    {t:"Depois de orar, pôs uma guarda contra o inimigo.", cap:"Neemias 4", en:"Having prayed, he set a watch against the enemy."}],
+  'ne-05':{t:"O muro foi começado e terminado em cinquenta e dois dias, embora descansassem nos sábados.", cap:"Neemias 6", en:"The wall was begun and finished in fifty-two days, though they rested on the sabbaths."},
   'ed-02':[{t:"Eles não quiseram ficar sem altar.", cap:"Esdras 3", en:"but they would not be without an altar."},
     {t:"Os que só conheciam a miséria de não ter templo nenhum louvaram ao Senhor com gritos de alegria.", cap:"Esdras 3", en:"Those that only knew the misery of having no temple at all, praised the Lord with shouts of joy."}],
   'ed-04':{t:"Esdras era homem de coragem, mas atribuiu isso não ao próprio coração, e sim à mão de Deus.", cap:"Esdras 7", en:"Ezra was a man of courage, yet he ascribed this not to his own heart, but to God's hand."},

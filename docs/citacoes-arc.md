@@ -376,3 +376,6 @@ Falas e versículos de memória usados nos estudos novos. Conferir palavra por p
 
 ## 0.84.0 — Esdras capítulo por capítulo (conferir com a ARC)
 - Ed 1–10
+
+## 0.85.0 — Neemias capítulo por capítulo, lote 1 (conferir com a ARC)
+- Ne 1–6

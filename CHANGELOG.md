@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.85.0 — Neemias capítulo por capítulo, lote 1
+- Neemias 1–6 em 5 estudos: a oração diante do rei, cada um diante da sua casa, uma mão na obra e outra na arma, o clamor dos pobres e o muro acabado em 52 dias.
+
 ## 0.84.0 — Esdras capítulo por capítulo
 - Esdras completo em 5 estudos: Ciro e os que voltam, o altar e o alicerce com choro e júbilo, a oposição e o templo terminado, Esdras que preparou o coração para a Palavra, e a confissão: «ainda há esperança».
 
