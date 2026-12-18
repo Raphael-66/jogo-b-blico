@@ -65,4 +65,74 @@ window.IGREJA = {
   'mq-05':[
     {a:"maclaren", t:"O profeta leu corretamente o que Deus requer, mas não tinha nada a dizer sobre o que Deus dá.", cap:"Mq 6:8", en:"The Prophet read off rightly God’s requirements, but he had not anything to say about God’s gifts.", src:"https://biblehub.com/commentaries/maclaren/micah/6.htm"},
     {a:"maclaren", t:"Justiça e misericórdia, no seu sentido mais profundo, se encontram numa só coisa.", cap:"Mq 6:8", en:"Justice and mercy do, in the deepest view, run into one.", src:"https://biblehub.com/commentaries/maclaren/micah/6.htm"}],
+  'os-01':[
+    {a:"calvino", t:"Que comunhão temos com Deus, quando nascemos e saímos do ventre, a não ser que ele graciosamente nos adote?", cap:"Os 2:19-20", en:"What fellowship have we with God, when we are born and come out of the womb, except he graciously adopts us?", src:"https://biblehub.com/commentaries/calvin/hosea/2.htm"},
+    {a:"calvino", t:"Deus não só nos perdoou, mas também fez conosco um novo casamento.", cap:"Os 2:19-20", en:"and God not only forgave us, but contracted also a new marriage with us", src:"https://biblehub.com/commentaries/calvin/hosea/2.htm"},
+    {a:"spurgeon", t:"O amor é tímido e foge da multidão: a solidão é o seu elemento.", cap:"Os 2:14", en:"Love is shy, and shuns the crowd: solitude is her element.", src:"https://www.preceptaustin.org/spurgeon_on_hosea"},
+    {a:"spurgeon", t:"Ó desviado, Deus pode lhe devolver a sua primeira alegria, o seu primeiro amor, sim, e a sua primeira pureza.", cap:"Os 2:15", en:"Oh, backslider God can give you back your early joy, your early love, ay, and your early purity;", src:"https://www.preceptaustin.org/spurgeon_on_hosea"}],
+  'os-05':[
+    {a:"spurgeon", t:"Venha, então, e busque o Senhor nesta mesma hora!", cap:"Os 10:12", en:"Come then, and seek the Lord at this very hour!", src:"https://www.preceptaustin.org/spurgeon_on_hosea"},
+    {a:"calvino", t:"O caminho da salvação ainda não está fechado para vocês, porque o Senhor os convida a si.", cap:"Os 10:12", en:"The way of salvation is not yet closed against you; for the Lord invites you to himself", src:"https://biblehub.com/commentaries/calvin/hosea/10.htm"},
+    {a:"maclaren", t:"Tudo em tudo, ou nada: essa é a lei.", cap:"Os 10:1-3", en:"'All in all, or not at all,' is the law", src:"https://biblehub.com/commentaries/maclaren/hosea/10.htm"},
+    {a:"maclaren", t:"Mas semear não é tudo; os espinhos precisam ser arrancados.", cap:"Os 10:12", en:"But sowing is not all; thorns must be grubbed up.", src:"https://biblehub.com/commentaries/maclaren/hosea/10.htm"}],
+  'os-06':[
+    {a:"spurgeon", t:"A ingratidão é o pior dos pecados; mas, infelizmente, é um dos males mais comuns.", cap:"Os 11:4", en:"ingratitude is the worst of sins; but, alas, it is one of the commonest of evils", src:"https://www.preceptaustin.org/spurgeon_on_hosea"},
+    {a:"spurgeon", t:"Parece haver uma luta no coração de Deus.", cap:"Os 11:8", en:"There seems to be a contest in the heart of God", src:"https://www.preceptaustin.org/spurgeon_on_hosea"},
+    {a:"calvino", t:"Eu não os tratei como escravos, mas lidei com vocês como com filhos.", cap:"Os 11:4", en:"I have not treated you as slaves, but dealt with you as with children", src:"https://biblehub.com/commentaries/calvin/hosea/11.htm"},
+    {a:"calvino", t:"Sendo ele Deus, não pode ser julgado pelo que nós somos.", cap:"Os 11:8-9", en:"as he is God, he is not to be judged of by what we are.", src:"https://biblehub.com/commentaries/calvin/hosea/11.htm"}],
+  'os-07':[
+    {a:"spurgeon", t:"Vocês que creem em Jesus não morrerão; não, nem mesmo a força mortal do pecado os prenderá na sepultura.", cap:"Os 13:14", en:"You who believe in Jesus shall not die; nay, not even the deadly force of sin shall hold you in your grave.", src:"https://www.preceptaustin.org/spurgeon_on_hosea"},
+    {a:"calvino", t:"Embora os homens estejam agora mortos, nada impede Deus de vivificá-los.", cap:"Os 13:14", en:"Though men are now dead, there is yet nothing to prevent God to quicken them.", src:"https://biblehub.com/commentaries/calvin/hosea/13.htm"}],
+  'os-08':[
+    {a:"spurgeon", t:"Quando Deus diz \"eu farei\", você pode confiar que ele fará o que diz que fará.", cap:"Os 14:4", en:"When God says, \"I will,\" you may depend upon it that he will do what he says he will.", src:"https://www.preceptaustin.org/spurgeon_on_hosea"},
+    {a:"spurgeon", t:"Ele será belo e formoso como o lírio, embora há pouco fosse negro como a noite.", cap:"Os 14:5-6", en:"He shall be as beautiful and fair as the lily, though just now he was black as night.", src:"https://www.preceptaustin.org/spurgeon_on_hosea"},
+    {a:"spurgeon", t:"A confiança em Deus é a morte de todas as outras confianças.", cap:"Os 14:3", en:"Confidence in God is the death of all other confidences", src:"https://www.preceptaustin.org/spurgeon_on_hosea"},
+    {a:"spurgeon", t:"Inconstante como você foi, a graça de Deus o tornará firme.", cap:"Os 14:5", en:"Fickle as you have been, God's grace will make you stable.", src:"https://www.preceptaustin.org/spurgeon_on_hosea"},
+    {a:"spurgeon", t:"Nunca somos tão frutíferos como quando tiramos todo o nosso fruto de Deus.", cap:"Os 14:8", en:"We are never so fruitful as when we get all our fruit from God.", src:"https://www.preceptaustin.org/spurgeon_on_hosea"}],
+  'os-03':[
+    {a:"calvino", t:"O começo do arrependimento é sentir a misericórdia de Deus.", cap:"Os 6:1", en:"the beginning of repentance is a sense of God's mercy;", src:"https://biblehub.com/commentaries/calvin/hosea/6.htm"},
+    {a:"calvino", t:"Deus nunca trata os homens com tanto rigor que não deixe sempre lugar para a sua graça.", cap:"Os 6:1-3", en:"God never so rigidly deals with men, but that he ever leaves room for his grace.", src:"https://biblehub.com/commentaries/calvin/hosea/6.htm"},
+    {a:"calvino", t:"Os sacrifícios nunca agradaram a Deus pelo seu próprio valor, como se tivessem algum mérito em si.", cap:"Os 6:6", en:"sacrifices never pleased God through their own or intrinsic value, as if they had any worth in them.", src:"https://biblehub.com/commentaries/calvin/hosea/6.htm"}],
+  'jl-02':[
+    {a:"spurgeon", t:"O texto manda rasgar o coração, mas ele é naturalmente duro como mármore: como, então, isso pode ser feito?", cap:"Jl 2:13", en:"The text commands us to rend our hearts, but they are naturally hard as marble: how, then, can this be done?", src:"https://ccel.org/ccel/spurgeon/morneve.d1218am.html"},
+    {a:"spurgeon", t:"Precisamos levá-lo ao Calvário: a voz de um Salvador que morria partiu as rochas uma vez, e é tão poderosa agora.", cap:"Jl 2:13", en:"We must take them to Calvary: a dying Saviour's voice rent the rocks once, and it is as powerful now.", src:"https://ccel.org/ccel/spurgeon/morneve.d1218am.html"},
+    {a:"calvino", t:"Deus não se contenta com uma obediência para os olhos, como a que os homens mostram; quer que tratemos com ele em sinceridade e verdade.", cap:"Jl 2:13", en:"is not content with ocular obedience, such as men exhibit, but he would have us to deal with him in sincerity and truth.", src:"https://biblehub.com/commentaries/calvin/joel/2.htm"},
+    {a:"calvino", t:"Deus pode devolver à terra uma rica fertilidade com a mesma facilidade com que a tornou estéril pelos insetos devoradores.", cap:"Jl 2:25", en:"God can as easily restore a rich fruitfulness to the land as he had before rendered it barren by sending devouring insects.", src:"https://biblehub.com/commentaries/calvin/joel/2.htm"}],
+  'jl-03':[
+    {a:"calvino", t:"Deus nos oferece vida na morte, e luz no mais escuro sepulcro.", cap:"Jl 2:32", en:"God offers life to us in death, and light in the darkest grave.", src:"https://biblehub.com/commentaries/calvin/joel/2.htm"}],
+  'jl-04':[
+    {a:"calvino", t:"Como Deus tinha ficado em silêncio por um tempo, o profeta diz agora que ele não se esconderá para sempre.", cap:"Jl 3:16", en:"Since God had been for a time still, the Prophet says now, that he will not always conceal himself.", src:"https://biblehub.com/commentaries/calvin/joel/3.htm"}],
+  'am-03':[
+    {a:"calvino", t:"Os homens não podem ser levados ao arrependimento a menos que creiam que Deus lhes será propício.", cap:"Am 5:4", en:"men cannot be led to repentance, unless they believe that God will be propitious to them", src:"https://biblehub.com/commentaries/calvin/amos/5.htm"},
+    {a:"calvino", t:"Deus testemunha que eles trabalham em vão, porque ele rejeita o que não ordenou.", cap:"Am 5:21-23", en:"Hence God testifies here, that they spend labor in vain, for he rejects what he does not command", src:"https://biblehub.com/commentaries/calvin/amos/5.htm"}],
+  'am-02':[
+    {a:"maclaren", t:"Se os golpes não quebram o ferro, eles o endurecem.", cap:"Am 4:6-11", en:"If blows do not break iron, they harden it.", src:"https://biblehub.com/commentaries/maclaren/amos/4.htm"},
+    {a:"maclaren", t:"Juízos muito adiados são severos na proporção da sua demora.", cap:"Am 4:12", en:"Long-delayed judgments are severe in proportion as they are slow.", src:"https://biblehub.com/commentaries/maclaren/amos/4.htm"}],
+  'am-04':[
+    {a:"maclaren", t:"Vivem num paraíso de tolos, fechando os olhos às nuvens de trovão.", cap:"Am 6:1", en:"They are living in a fool's paradise, shutting their eyes to the thunder-clouds", src:"https://biblehub.com/commentaries/maclaren/amos/6.htm"}],
+  'am-07':[
+    {a:"calvino", t:"É certo que o profeta se refere aqui à vinda de Cristo; e quanto a isso não há discussão.", cap:"Am 9:11", en:"It is certain that the Prophet here refers to the advent of Christ; and of this there is no dispute", src:"https://biblehub.com/commentaries/calvin/amos/9.htm"},
+    {a:"calvino", t:"O reino sob Cristo seria mais famoso e maior do que jamais foi sob Davi.", cap:"Am 9:12", en:"the kingdom under Christ would be more renowned and larger than it had ever been under David", src:"https://biblehub.com/commentaries/calvin/amos/9.htm"}],
+  'ob-01':[
+    {a:"calvino", t:"Sempre que Deus fere a sua igreja, ao mesmo tempo já está preparado o remédio.", cap:"Ob 1:17", en:"Whenever then God inflicts wounds on his Church, prepared at the same time is the remedy;", src:"https://biblehub.com/commentaries/calvin/obadiah/1.htm"},
+    {a:"calvino", t:"A Deus, então, pertence o reino.", cap:"Ob 1:21", en:"To God then belongs the kingdom.", src:"https://biblehub.com/commentaries/calvin/obadiah/1.htm"}],
+  'jn-02':[
+    {a:"maclaren", t:"Todo pecado é escravidão.", cap:"Jn 2:8", en:"All sin is slavery.", src:"https://biblehub.com/commentaries/maclaren/jonah/2.htm"},
+    {a:"maclaren", t:"O mundo é um senhor muito duro, e exige dos seus servos a concentração do pensamento, do coração e do esforço.", cap:"Jn 2:8", en:"The world is a very hard master, and requires from its servants the concentration of thought, heart, and effort.", src:"https://biblehub.com/commentaries/maclaren/jonah/2.htm"}],
+  'jn-03':[
+    {a:"calvino", t:"Por isso vestiram pano de saco e, suplicantes, fugiram para a misericórdia de Deus.", cap:"Jn 3:5", en:"Hence then it was that they put on sackcloth, and suppliantly fled to God's mercy", src:"https://biblehub.com/commentaries/calvin/jonah/3.htm"}],
+  'jn-04':[
+    {a:"calvino", t:"Ninguém será um profeta ou mestre de boa vontade, a não ser que esteja convencido de que Deus é misericordioso.", cap:"Jn 4:2", en:"Hence no one will be a willing Prophet or Teacher, except he is persuaded that God is merciful.", src:"https://biblehub.com/commentaries/calvin/jonah/4.htm"},
+    {a:"calvino", t:"Deus não cria os homens em vão; não é de admirar, então, que queira que sejam salvos.", cap:"Jn 4:10-11", en:"God does not create men in vain; it is then no wonder that he wishes them to be saved.", src:"https://biblehub.com/commentaries/calvin/jonah/4.htm"}],
+  'na-01':[
+    {a:"calvino", t:"Conhecê-los não é outra coisa senão não abandoná-los.", cap:"Na 1:7", en:"This to know, is no other thing than not to neglect them.", src:"https://biblehub.com/commentaries/calvin/nahum/1.htm"}],
+  'hc-03':[
+    {a:"spurgeon", t:"Toda religião verdadeira é, antes de tudo, obra de Deus.", cap:"Hc 3:2", en:"All true religion is preeminently the work of God.", src:"https://studylight.org/commentaries/eng/spe/habakkuk-3.html"},
+    {a:"spurgeon", t:"Não atribuímos nada ao homem, mas tudo a Deus.", cap:"Hc 3:2", en:"We ascribe nothing to man, but everything to God.", src:"https://studylight.org/commentaries/eng/spe/habakkuk-3.html"}],
+  'sf-03':[
+    {a:"calvino", t:"O começo da oração vem daquela purificação secreta do Espírito de que o profeta fala agora.", cap:"Sf 3:9", en:"In short, the beginning of prayer is from that hidden cleansing of the Spirit of which the Prophet now speaks.", src:"https://biblehub.com/commentaries/calvin/zephaniah/3.htm"},
+    {a:"calvino", t:"Diz-se que Deus está no meio de nós quando ele testifica que vivemos sob a sua guarda e proteção.", cap:"Sf 3:15", en:"God is said to be in the midst of us, when he testifies that we live under his guardianship and protection.", src:"https://biblehub.com/commentaries/calvin/zephaniah/3.htm"}],
+  'ag-02':[
+    {a:"calvino", t:"Sabemos que Cristo era a esperança do mundo inteiro, conforme o que diz Isaías.", cap:"Ag 2:7", en:"We indeed know that Christ was the expectation of the whole world, according to what is said by Isaiah.", src:"https://biblehub.com/commentaries/calvin/haggai/2.htm"},
+    {a:"calvino", t:"Quando Deus Pai apareceu na pessoa do seu próprio Filho, então glorificou de verdade o seu templo.", cap:"Ag 2:9", en:"but when God the Father appeared in the person of his own Son, he then glorified indeed his Temple", src:"https://biblehub.com/commentaries/calvin/haggai/2.htm"}],
 };

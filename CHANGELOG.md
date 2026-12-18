@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.131.0 — Vozes da Igreja nos profetas menores
+- Oseias a Malaquias com Henry, Calvino, Spurgeon e Maclaren: em média 3 a 4 frases por estudo. As duas primeiras ficam à vista e as outras numa gaveta "Mais vozes da igreja".
+
 ## 0.130.0 — Vozes da Igreja (1ª parte)
 - Novo bloco no passo "Cristo nesta passagem": Spurgeon, Calvino, Ryle e Maclaren, além de mais frases de Henry, nos profetas menores e no Natal. Cada frase com tradução livre, original e fonte.
 
