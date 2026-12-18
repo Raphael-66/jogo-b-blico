@@ -3,6 +3,18 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'os-06':{t:"Espantai-vos, ó céus, e maravilhai-vos, ó terra, diante da glória da bondade de Deus!", cap:"Os 11", en:"Be astonished, O heavens! at this, and wonder, O earth! at the glory of God's goodness."},
+  'mq-04':{t:"Cristo daria honra ao lugar do seu nascimento, e não receberia honra dele.", cap:"Mq 5", en:"Christ would give honour to the place of his birth, and not derive honour from it."},
+  'mq-05':{t:"Deus te mostrou, ó homem, o que é bom; e isto é mais do que todos os holocaustos e sacrifícios.", cap:"Mq 6", en:"God has shown thee, O man! what is good. ... this is more than all burnt-offerings and sacrifices."},
+  'jn-04':{t:"Uma alma vale mais do que o mundo inteiro, e o ganho do mundo não compensa a perda dela.", cap:"Jn 4", en:"One soul is of more value than the whole world, and the gain of the world will not countervail the loss of it"},
+  'hc-02':{t:"O justo viverá pela sua fé, a fé que ele exerce sobre a palavra de Deus.", cap:"Hc 2", en:"The just shall live by his faith, by that faith which he acts upon the word of God."},
+  'hc-03':{t:"Ele resolve deleitar-se e triunfar em Deus apesar de tudo; quando tudo se foi, o seu Deus não se foi.", cap:"Hc 3", en:"He resolves to delight and triumph in God notwithstanding; when all is gone his God is not gone."},
+  'sf-03':{t:"Não te repreenderei como fiz, pelos teus pecados; descansarei em ti e na minha relação contigo.", cap:"Sf 3", en:"I will not rebuke thee as I have done, for thy sins; I will acquiesce in thee, and in my relation to thee."},
+  'zc-06':{t:"Este Rei demorou muito a vir, mas agora, eis que ele vem; está à porta.", cap:"Zc 9", en:"This King has been long in coming, but now, behold, he cometh; he is at the door."},
+  'zc-08':{t:"As tristezas genuínas de uma alma arrependida brotam da visão, pela fé, de um Salvador traspassado.", cap:"Zc 12", en:"The genuine sorrows of a penitent soul flow from the believing sight of a pierced Saviour."},
+  'ml-04':{t:"Cristo veio, como o sol, trazer não só luz a um mundo escuro, mas saúde a um mundo doente.", cap:"Ml 4", en:"Christ came, as the sun, to bring not only light to a dark world, but health to a diseased distempered world."},
+  'mt-01':{t:"Eis nisto o mistério mais profundo e a misericórdia mais rica que já houve.", cap:"Mt 1", en:"Behold, in this, the deepest mystery, and the richest mercy, that ever was."},
+  'lc-03':{t:"Ele é Salvador, e será Salvador somente dos que o aceitam como seu Senhor.", cap:"Lc 2", en:"He is a Saviour, and he will be a Saviour to those only that accept him for their Lord."},
   'jo-08':[{t:"Aqui ele deu um bom testemunho; declarou a solidez da sua fé e a certeza da sua esperança.", cap:"Jó 19", en:"Here he witnessed a good confession; declared the soundness of his faith, and the assurance of his hope."},
     {t:"O Espírito de Deus, neste momento, parece ter agido poderosamente na mente de Jó.", cap:"Jó 19", en:"The Spirit of God, at this time, seems to have powerfully wrought on the mind of Job."}],
   'jo-11':[{t:"Onde se achará esta sabedoria?", cap:"Jó 28", en:"Where is this wisdom to be found?"},

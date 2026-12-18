@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.129.0 — Matthew Henry nos profetas e no Natal
+- 12 frases de Matthew Henry (domínio público, tradução livre): Os 11, Mq 5, Mq 6, Jn 4, Hc 2, Hc 3, Sf 3, Zc 9, Zc 12, Ml 4, Mt 1 e Lc 2.
+
 ## 0.128.0 — A plenitude dos tempos
 - A última era: Zacarias e Isabel, o anúncio a Maria, José e o Emanuel, e Belém. A jornada da Criação a Belém está completa.
 
