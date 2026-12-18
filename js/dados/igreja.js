@@ -196,4 +196,32 @@ window.IGREJA = {
   'jr-19':[
     {a:"maclaren", t:"A revelação mais nobre da fidelidade divina e do seu propósito imutável de bem está em Jesus.", cap:"Jr 31:35-36", en:"The noblest revelation of the divine faithfulness and unchangeable purpose of good is in Jesus.", src:"https://biblehub.com/commentaries/maclaren/jeremiah/31.htm"},
     {a:"maclaren", t:"Essa nova aliança é citada em Hebreus como a lei fundamental do reino de Cristo.", cap:"Jr 31:31-34", en:"That new covenant is referred to in Hebrews as the fundamental law of Christ's kingdom.", src:"https://biblehub.com/commentaries/maclaren/jeremiah/31.htm"}],
+  'is-04':[
+    {a:"maclaren", t:"Jesus Cristo nos mostra Deus. Jesus Cristo é o Rei da Glória.", cap:"Is 6:1", en:"Jesus Christ shows us God. Jesus Christ is the King of Glory.", src:"https://biblehub.com/commentaries/maclaren/isaiah/6.htm"},
+    {a:"maclaren", t:"Tudo o que é necessário para tornar limpo o mais imundo está dado na grande obra de Cristo.", cap:"Is 6:6-7", en:"All that is needed to make the foulest clean is given in Christ's great work.", src:"https://biblehub.com/commentaries/maclaren/isaiah/6.htm"}],
+  'is-07':[
+    {a:"maclaren", t:"Homens que morrem precisam de um Cristo que não morre, e o têm.", cap:"Is 9:6-7", en:"Dying men need and have an undying Christ.", src:"https://biblehub.com/commentaries/maclaren/isaiah/9.htm"},
+    {a:"maclaren", t:"O conselho de salvar um mundo, e de salvá-lo morrendo por ele, é o milagre dos milagres.", cap:"Is 9:6", en:"The counsel to save a world, and that by dying for it, is the miracle of miracles.", src:"https://biblehub.com/commentaries/maclaren/isaiah/9.htm"}],
+  'is-09':[
+    {a:"maclaren", t:"O próprio Deus é a fonte da salvação.", cap:"Is 12:2-3", en:"God Himself is the well-spring of salvation.", src:"https://biblehub.com/commentaries/maclaren/isaiah/12.htm"},
+    {a:"maclaren", t:"Confie nele, e você já veio, já pediu, já tirou, já possui.", cap:"Is 12:3", en:"Trust in Him, and thou hast come, thou hast asked, thou hast drawn, thou dost possess.", src:"https://biblehub.com/commentaries/maclaren/isaiah/12.htm"}],
+  'is-18':[
+    {a:"maclaren", t:"Tudo o que é importante o bastante para me perturbar é importante o bastante para eu falar com Deus sobre isso.", cap:"Is 37:14", en:"Whatever is important enough to disturb me is important enough for me to speak to God about it.", src:"https://biblehub.com/commentaries/maclaren/isaiah/37.htm"},
+    {a:"maclaren", t:"Um homem com Deus ao seu lado é mais forte que o mundo inteiro.", cap:"Is 37", en:"One man with God beside him is stronger than all the world.", src:"https://biblehub.com/commentaries/maclaren/isaiah/37.htm"}],
+  'is-22':[
+    {a:"maclaren", t:"Nenhum de vocês está fora do alcance do amor, do sangue e da cura de um Salvador.", cap:"Is 42:1-4", en:"None of you are beyond the reach of a Saviour’s love, a Saviour’s blood, a Saviour’s healing.", src:"https://biblehub.com/commentaries/maclaren/isaiah/42.htm"}],
+  'is-26':[
+    {a:"maclaren", t:"Viva o seu cristianismo, e ele dará testemunho de si mesmo.", cap:"Is 49:9", en:"Live your Christianity, and it will attest itself.", src:"https://biblehub.com/commentaries/maclaren/isaiah/49.htm"}],
+  'is-29':[
+    {a:"spurgeon", t:"As costas do nosso Salvador foram aradas e sulcadas profundamente no dia em que foi açoitado.", cap:"Is 53:5", en:"Our Savior's back was plowed and furrowed deeply in the day of His scourging.", src:"https://studylight.org/commentaries/eng/spe/isaiah-53.html"},
+    {a:"spurgeon", t:"As feridas de Cristo nos curaram de todo amor ao pecado.", cap:"Is 53:5", en:"Christ's stripes have healed us of all love of sin.", src:"https://studylight.org/commentaries/eng/spe/isaiah-53.html"},
+    {a:"spurgeon", t:"Nada liberta tanto um homem do poder do pecado quanto ver o Salvador sofrendo.", cap:"Is 53:5", en:"Nothing ever delivers a man from the power of sin like a sight of the suffering Savior.", src:"https://studylight.org/commentaries/eng/spe/isaiah-53.html"},
+    {a:"maclaren", t:"A cruz é o centro da sua obra, e por ela ele se torna o Centro do mundo.", cap:"Is 53", en:"The Cross is the centre of His work, and by it He becomes the Centre of the world.", src:"https://biblehub.com/commentaries/maclaren/isaiah/53.htm"},
+    {a:"maclaren", t:"Ele não veio para pregar um evangelho, mas para morrer, para que houvesse um evangelho a pregar.", cap:"Is 53", en:"He came not to preach a gospel, but to die that there might be a gospel to preach.", src:"https://biblehub.com/commentaries/maclaren/isaiah/53.htm"}],
+  'is-31':[
+    {a:"maclaren", t:"Cristo é tudo, e a alma que o tem nunca terá sede.", cap:"Is 55:1", en:"Christ is all, and the soul that has Him shall never thirst.", src:"https://biblehub.com/commentaries/maclaren/isaiah/55.htm"},
+    {a:"maclaren", t:"Jesus se torna para cada um aquilo que cada um mais deseja.", cap:"Is 55:1-2", en:"Jesus becomes to each what each most desires.", src:"https://biblehub.com/commentaries/maclaren/isaiah/55.htm"}],
+  'is-37':[
+    {a:"maclaren", t:"Em todas as nossas aflições ele está conosco; de todas elas ele nos salva.", cap:"Is 63:9", en:"In all our afflictions He is with us; out of them all He saves.", src:"https://biblehub.com/commentaries/maclaren/isaiah/63.htm"},
+    {a:"maclaren", t:"Para nós, em todas as nossas aflições, não há quarto mais escuro do que aqueles em que Cristo já esteve antes de nós.", cap:"Is 63:9", en:"For us in all our troubles there are no darker rooms than Christ has been in before us.", src:"https://biblehub.com/commentaries/maclaren/isaiah/63.htm"}],
 };
