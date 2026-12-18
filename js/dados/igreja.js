@@ -181,4 +181,19 @@ window.IGREJA = {
   'ez-07':[
     {a:"calvino", t:"Deus não quer a morte do pecador, já que chama a todos igualmente ao arrependimento.", cap:"Ez 18:23", en:"God wills not the death of a sinner, since he calls all equally to repentance", src:"https://biblehub.com/commentaries/calvin/ezekiel/18.htm"},
     {a:"calvino", t:"Ele fere para poder curar, e mata para poder dar vida.", cap:"Ez 18:23", en:"he wounds that he may cure, and slays that he may give life", src:"https://biblehub.com/commentaries/calvin/ezekiel/18.htm"}],
+  'lm-03':[
+    {a:"calvino", t:"Não podemos ficar firmes nas adversidades a não ser que estejamos contentes só com Deus e o seu favor.", cap:"Lm 3:24", en:"we cannot stand firm in adversities, except we be content with God alone and his favor", src:"https://biblehub.com/commentaries/calvin/lamentations/3.htm"},
+    {a:"calvino", t:"Não haveria ocasião de exercitar a esperança, se a nossa salvação já estivesse completa.", cap:"Lm 3:26", en:"because there would be no occasion for exercising hope, were our salvation complete", src:"https://biblehub.com/commentaries/calvin/lamentations/3.htm"}],
+  'lm-04':[
+    {a:"calvino", t:"Aprendemos daqui que a igreja está morta, como um corpo mutilado, quando separada da sua cabeça.", cap:"Lm 4:20", en:"We hence learn that the Church is dead, and is like a maimed body, when separated from its head.", src:"https://biblehub.com/commentaries/calvin/lamentations/4.htm"}],
+  'jr-02':[
+    {a:"calvino", t:"Quando alguém deixa uma fonte viva e procura uma cisterna, é prova de grande loucura.", cap:"Jr 2:13", en:"When one leaves a living fountain and seeks a cistern, it is a proof of great folly", src:"https://biblehub.com/commentaries/calvin/jeremiah/2.htm"}],
+  'jr-05':[
+    {a:"calvino", t:"A nossa obediência lhe agradará, se apenas aprendermos o que ele quer que façamos.", cap:"Jr 7:23", en:"Our obedience then will please him, if only we learn what he would have us to do.", src:"https://biblehub.com/commentaries/calvin/jeremiah/7.htm"}],
+  'jr-09':[
+    {a:"spurgeon", t:"Amados, é uma grande coisa encontrar a palavra de Deus e discerni-la por nós mesmos.", cap:"Jr 15:16", en:"Beloved, it is a great thing to find God's word, and discern it for ourselves.", src:"https://studylight.org/commentaries/eng/spe/jeremiah-15.html"},
+    {a:"spurgeon", t:"A verdade que não é aplicada é inútil.", cap:"Jr 15:16", en:"Unapplied truth is useless.", src:"https://studylight.org/commentaries/eng/spe/jeremiah-15.html"}],
+  'jr-19':[
+    {a:"maclaren", t:"A revelação mais nobre da fidelidade divina e do seu propósito imutável de bem está em Jesus.", cap:"Jr 31:35-36", en:"The noblest revelation of the divine faithfulness and unchangeable purpose of good is in Jesus.", src:"https://biblehub.com/commentaries/maclaren/jeremiah/31.htm"},
+    {a:"maclaren", t:"Essa nova aliança é citada em Hebreus como a lei fundamental do reino de Cristo.", cap:"Jr 31:31-34", en:"That new covenant is referred to in Hebrews as the fundamental law of Christ's kingdom.", src:"https://biblehub.com/commentaries/maclaren/jeremiah/31.htm"}],
 };
