@@ -69,10 +69,18 @@ function htmlEstudo(c){
 
   h += `<section class="passo" id="p-cri"><h3 class="ph"><span>3</span> Cristo nesta passagem</h3>`;
   if(e.cristo) h += `<p class="serif cristo">${esc(e.cristo)}</p>`;
-  { const mk = (typeof MACKINTOSH !== 'undefined') && MACKINTOSH[c.id];
-    if(mk) (Array.isArray(mk) ? mk : [mk]).forEach(q => { h += `<figure class="mack"><blockquote class="serif">“${esc(q.t)}”</blockquote><figcaption>C. H. Mackintosh, <i>Notas sobre o Pentateuco</i>, ${esc(q.cap)} (tradução livre)</figcaption></figure>`; });
+  { const figs = [], fig = (q, cred, cls) => figs.push(cred.split(',')[0] + '§' + `<figure class="mack${cls || ''}"><blockquote class="serif">“${esc(q.t)}”</blockquote><figcaption>${cred} (tradução livre)</figcaption></figure>`);
+    const mk = (typeof MACKINTOSH !== 'undefined') && MACKINTOSH[c.id];
+    if(mk) (Array.isArray(mk) ? mk : [mk]).forEach(q => fig(q, `C. H. Mackintosh, <i>Notas sobre o Pentateuco</i>, ${esc(q.cap)}`));
     const mh = (typeof HENRY !== 'undefined') && HENRY[c.id];
-    if(mh) (Array.isArray(mh) ? mh : [mh]).forEach(q => { h += `<figure class="mack"><blockquote class="serif">“${esc(q.t)}”</blockquote><figcaption>Matthew Henry, <i>Comentário bíblico</i>, ${esc(q.cap)} (tradução livre)</figcaption></figure>`; }); }
+    if(mh) (Array.isArray(mh) ? mh : [mh]).forEach(q => fig(q, `Matthew Henry, <i>Comentário bíblico</i>, ${esc(q.cap)}`));
+    const vz = (typeof IGREJA !== 'undefined') && IGREJA[c.id];
+    if(vz) vz.forEach(q => { const a = AUTORES[q.a]; fig(q, `${esc(a.n)} (${esc(a.d)}), <i>${esc(q.obra || a.obra)}</i>${q.cap ? ', ' + esc(q.cap) : ''}`, ' voz'); });
+    /* as duas primeiras ficam à vista; as demais numa gaveta, para o passo não virar uma parede de citações */
+    { const j = figs.findIndex((x, k) => k > 0 && x.split('§')[0] !== (figs[0] || '').split('§')[0]); if(j > 1) figs.splice(1, 0, figs.splice(j, 1)[0]); }
+    figs.forEach((x, k) => figs[k] = x.slice(x.indexOf('§') + 1));
+    h += figs.slice(0, 2).join('');
+    if(figs.length > 2) h += `<details class="vozes"><summary>Mais vozes da igreja sobre esta passagem (${figs.length - 2})</summary>${figs.slice(2).join('')}</details>`; }
   if(c.promessa) h += `<div class="prom1"><b>A linha da promessa:</b> ${esc(c.promessa.t)} <span class="refv">${esc(c.promessa.ref)}</span></div>`;
   h += `<ul class="ntl">${c.nt.p.map(x => `<li>${esc(x[0])} <span class="refv">${esc(x[1])}</span></li>`).join('')}</ul></section>`;
 

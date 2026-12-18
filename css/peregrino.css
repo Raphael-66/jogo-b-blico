@@ -349,3 +349,9 @@ details.era>.capcard,details.era>.emprod{width:auto;box-sizing:border-box}
 .ficha-est button{min-height:36px;padding:4px 10px;border-radius:18px;border:1.5px solid #2b211833;background:#fffaf0;font:600 13.5px var(--f-ui,system-ui);color:#2A1E17;text-align:left}
 .ficha-est button small{display:block;font-weight:400;font-size:11.5px;color:var(--terra,#6b5436)}
 .ficha-mais{background:none;border:0;color:#9E3324;font:600 13.5px var(--f-ui,system-ui);padding:6px 0;text-decoration:underline}
+
+.vozes{margin:0 0 14px}
+.vozes summary{cursor:pointer;font:600 14px/1.4 var(--f-ui);color:var(--terra);padding:10px 2px;list-style:none}
+.vozes summary::-webkit-details-marker{display:none}
+.vozes summary::before{content:'+ '}
+.vozes[open] summary::before{content:'− '}

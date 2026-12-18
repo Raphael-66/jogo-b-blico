@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.130.0 — Vozes da Igreja (1ª parte)
+- Novo bloco no passo "Cristo nesta passagem": Spurgeon, Calvino, Ryle e Maclaren, além de mais frases de Henry, nos profetas menores e no Natal. Cada frase com tradução livre, original e fonte.
+
 ## 0.129.0 — Matthew Henry nos profetas e no Natal
 - 12 frases de Matthew Henry (domínio público, tradução livre): Os 11, Mq 5, Mq 6, Jn 4, Hc 2, Hc 3, Sf 3, Zc 9, Zc 12, Ml 4, Mt 1 e Lc 2.
 

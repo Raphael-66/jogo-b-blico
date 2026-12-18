@@ -12,3 +12,15 @@ Fontes do texto: ccel.org/ccel/henry, sacred-texts.com/bib/cmt/henry, biblegatew
 
 Onde aparecem: notas "O ciclo", "Como os cananeus", "O cântico de Débora" (Block); "A terra cumprida", "A lei lida no Ebal" (Woudstra); "O remidor", "Caiu-lhe em sorte" (Hubbard).
 Para conferir: Raphael, se tiver os livros, vale checar se as paráfrases representam bem cada autor.
+
+## Vozes da Igreja (js/dados/igreja.js)
+
+Escritores cristãos de domínio público que passam na régua da linha teológica (Cristo no centro, a cruz, a casa de Deus, o deserto como escola, a graça antes da lei). Cada citação tem tradução livre, o original em inglês (campo `en`) e a página de onde veio (campo `src`). Aparecem no passo "Cristo nesta passagem", depois de Henry.
+
+- **C. H. Spurgeon** (1834–1892): sermões e devocionais (Morning and Evening, Faith's Checkbook), via studylight.org (Spurgeon's Verse Expositions) e preceptaustin.org.
+- **João Calvino** (1509–1564): comentários sobre os profetas (trad. John Owen e outros, séc. 19), via biblehub.com e ccel.org.
+- **J. C. Ryle** (1816–1900): *Expository Thoughts on the Gospels*, via gracegems.org.
+- **Alexander Maclaren** (1826–1910): *Expositions of Holy Scripture*, via biblehub.com.
+- **Matthew Henry** continua em js/dados/henry.js, agora com várias frases por estudo.
+
+Observação honesta: as frases foram extraídas das páginas por uma ferramenta automática. Vale conferir o original em inglês (campo `en`) com a fonte antes de publicar em material impresso.

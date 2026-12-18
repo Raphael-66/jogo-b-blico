@@ -52,6 +52,11 @@ with sync_playwright() as p:
     n_mh = pg.evaluate("Object.keys(HENRY).filter(k => !__T.CAPS.some(c => c.id === k))")
     assert not n_mh, ('Matthew Henry para estudo inexistente', n_mh)
     pg.evaluate("__E.abrirEstudo('aca')"); assert 'Matthew Henry' in pg.inner_text('#estBody .mack')
+    bad_vz = pg.evaluate("Object.entries(IGREJA).flatMap(([k, v]) => [!__T.CAPS.some(c => c.id === k) ? 'estudo:' + k : null, ...v.map(q => !AUTORES[q.a] ? 'autor:' + k : (!q.t || !q.en || !q.src) ? 'campos:' + k : null)]).filter(Boolean)")
+    assert not bad_vz, ('vozes com problema', bad_vz)
+    vk = pg.evaluate("Object.keys(IGREJA)[0] || ''")
+    if vk:
+        pg.evaluate(f"__E.abrirEstudo('{vk}')"); assert pg.evaluate("document.querySelectorAll('#estBody #p-cri .mack').length") == pg.evaluate(f"IGREJA['{vk}'].length + [].concat(HENRY['{vk}'] || []).length + [].concat(MACKINTOSH['{vk}'] || []).length")
     print(len(caps), 'estudos abrem, todos com os quatro passos; desenhos nos registros:', nfig)
     # estudo completo do capítulo 2
     pg.evaluate("__E.abrirEstudo('chamado')"); pg.wait_for_timeout(50)
