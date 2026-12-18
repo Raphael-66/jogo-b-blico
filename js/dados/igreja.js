@@ -459,4 +459,7 @@ window.IGREJA = {
   'r2-04':[
     {a:"maclaren", t:"Não brigue com o remédio porque o Médico insiste em tratá-lo como doente.", cap:"2Rs 5:11-14", en:"Do not quarrel with your physic because the Physician insists upon dealing with you as sick men.", src:"https://biblehub.com/commentaries/maclaren/2_kings/5.htm"},
     {a:"maclaren", t:"A ganância raramente mora sozinha em casa.", cap:"2Rs 5:20-27", en:"Greed of gain is a sin that seldom keeps house alone.", src:"https://biblehub.com/commentaries/maclaren/2_kings/5.htm"}],
+  'genesis-revisao':[
+    {a:"maclaren", t:"Jesus Cristo é a escada entre Deus e o homem.", cap:"Gn 28:12", en:"Jesus Christ is the ladder between God and man.", src:"https://biblehub.com/commentaries/maclaren/genesis/28.htm"},
+    {a:"maclaren", t:"Deus vive, ainda que cem Josés morram.", cap:"Gn 50:24", en:"God lives, though a hundred Josephs die.", src:"https://biblehub.com/commentaries/maclaren/genesis/50.htm"}],
 };
