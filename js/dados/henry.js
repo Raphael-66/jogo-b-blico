@@ -3,6 +3,9 @@
    "Cristo nesta passagem", como as de Mackintosh no Pentateuco.
    Texto original: ccel.org/ccel/henry e sacred-texts.com/bib/cmt/henry. Conferir em docs/comentarios.md. */
 window.HENRY = {
+  'sl-32':[{t:"Este é o Redentor designado para nós, o único capaz de completar a obra da nossa salvação.", cap:"Sl 89:19-21", en:"This is the Redeemer appointed for us, who alone is able to complete the work of our salvation."}],
+  'sl-31':[{t:"O salmista resolveu continuar orando, ainda mais porque o livramento não vinha depressa.", cap:"Sl 88:13", en:"The psalmist resolved to continue in prayer, and the more so, because deliverance did not come speedily."},
+    {t:"A vida inteira dele foi trabalho e tristeza; foi afligido como nenhum homem, desde a mocidade.", cap:"Sl 88:15", en:"His whole life was labour and sorrow; he was afflicted as never man was, from his youth up."}],
   'sl-27':[{t:"A raiz desta videira é Cristo; os ramos são os crentes.", cap:"Sl 80:8-15", en:"The root of this vine is Christ, the branches are believers."},
     {t:"O Messias, Protetor e Salvador da igreja, é o Homem da mão direita de Deus.", cap:"Sl 80:17", en:"The Messiah, the Protector and Saviour of the church, is the Man of God's right hand;"}],
   'sl-25':[{t:"Eles não alegam mérito algum, mas: ajuda-nos pela glória do teu nome; perdoa-nos por amor do teu nome.", cap:"Sl 79:9", en:"They plead no merit, they pretend to none, but, Help us for the glory of thy name; pardon us for thy name's sake."},
@@ -444,6 +447,7 @@ window.HENRY = {
     {t:"Os que buscam deuses que perecem perecerão com eles, mas os que buscam o Deus vivo viverão com ele.", cap:"Am 5:4-6", en:"Those that seek perishing gods shall perish with them,\" but \"those that seek the living God shall live with him."},
     {t:"Os que buscam deuses que perecem perecerão com eles, mas os que buscam o Deus vivo viverão com ele.", cap:"Am 5:4-6", en:"Those that seek perishing gods shall perish with them,\" but \"those that seek the living God shall live with him."},
     {t:"Os que buscam deuses que perecem perecerão com eles, mas os que buscam o Deus vivo viverão com ele.", cap:"Am 5:4-6", en:"Those that seek perishing gods shall perish with them,\" but \"those that seek the living God shall live with him."},
+    {t:"Os que buscam deuses que perecem perecerão com eles, mas os que buscam o Deus vivo viverão com ele.", cap:"Am 5:4-6", en:"Those that seek perishing gods shall perish with them,\" but \"those that seek the living God shall live with him."},
     {t:"Os que buscam deuses que perecem perecerão com eles, mas os que buscam o Deus vivo viverão com ele.", cap:"Am 5:4-6", en:"Those that seek perishing gods shall perish with them,\" but \"those that seek the living God shall live with him."}],
   'am-01':[{t:"Quem fere a consciência por qualquer coisa acaba fazendo isso por quase nada.", cap:"Am 2:6", en:"Those who will wrong their consciences for any thing will come at length to do it for next to nothing"},
     {t:"Ministros fiéis são grandes bênçãos para qualquer povo, e é Deus quem os levanta para isso.", cap:"Am 2:11", en:"Faithful ministers are great blessings to any people, and it is God that raises them up to be so"}],
@@ -468,6 +472,7 @@ window.HENRY = {
   'ag-01':[{t:"O quê! É tempo de agradar o vosso gosto, e não é tempo de agradar o vosso Deus?", cap:"Ag 1:4", en:"What!\" says the prophet, \"is it time that you should have your humour pleased, and not time you should have your God pleased?"},
     {t:"Os que ajuntam o seu tesouro na terra o colocam num saco furado.", cap:"Ag 1:6", en:"Those that lay up their treasure on earth put it into a bag with holes;"},
     {t:"Os que trabalham para Deus têm Deus com eles; e, se ele é por nós, quem será contra nós?", cap:"Ag 1:13", en:"Note, Those that work for God have God with them; and, if he be for us, who can be against us?"},
+    {t:"O quê! É tempo de agradar o vosso gosto, e não é tempo de agradar o vosso Deus?", cap:"Ag 1:4", en:"What!\" says the prophet, \"is it time that you should have your humour pleased, and not time you should have your God pleased?"},
     {t:"O quê! É tempo de agradar o vosso gosto, e não é tempo de agradar o vosso Deus?", cap:"Ag 1:4", en:"What!\" says the prophet, \"is it time that you should have your humour pleased, and not time you should have your God pleased?"},
     {t:"O quê! É tempo de agradar o vosso gosto, e não é tempo de agradar o vosso Deus?", cap:"Ag 1:4", en:"What!\" says the prophet, \"is it time that you should have your humour pleased, and not time you should have your God pleased?"},
     {t:"O quê! É tempo de agradar o vosso gosto, e não é tempo de agradar o vosso Deus?", cap:"Ag 1:4", en:"What!\" says the prophet, \"is it time that you should have your humour pleased, and not time you should have your God pleased?"},

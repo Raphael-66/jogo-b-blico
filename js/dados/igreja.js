@@ -516,4 +516,13 @@ window.IGREJA = {
   'sl-29':[
     {a:"maclaren", t:"Misericórdia é amor que se inclina, amor que se afasta das linhas estritas do merecimento e da retribuição.", cap:"Sl 85:10", en:"Mercy is love that stoops, love that departs from the strict lines of desert and retribution.", src:"https://biblehub.com/commentaries/maclaren/psalms/85.htm"},
     {a:"maclaren", t:"O único segredo da tranquilidade é primeiro confiar no Senhor e depois fazer o bem.", cap:"Sl 85:8", en:"The one secret of tranquillity is first to trust in the Lord and then to do good.", src:"https://biblehub.com/commentaries/maclaren/psalms/85.htm"}],
+  'sl-30':[
+    {a:"maclaren", t:"Desejos que não se transformam em orações irritam, perturbam e inquietam.", cap:"Sl 86:4", en:"Wishes that are not turned into prayers irritate, disturb, unsettle.", src:"https://biblehub.com/commentaries/maclaren/psalms/86.htm"},
+    {a:"maclaren", t:"As promessas de Deus são raios de sol lançados sobre nós.", cap:"Sl 86:15", en:"God’s promises are sunbeams flung down upon us.", src:"https://biblehub.com/commentaries/maclaren/psalms/86.htm"}],
+  'sl-32':[
+    {a:"maclaren", t:"Levamos o nosso próprio clima conosco, queiramos ou não.", cap:"Sl 89:15", en:"We carry our own weather with us, whether we will or no", src:"https://biblehub.com/commentaries/maclaren/psalms/89.htm"}],
+  'sl-33':[
+    {a:"maclaren", t:"Não há nada de religioso na mais clara convicção da mortalidade, se ela estiver sozinha.", cap:"Sl 90:1", en:"There is nothing religious in the clearest conviction of mortality, if it stands alone.", src:"https://biblehub.com/commentaries/maclaren/psalms/90.htm"},
+    {a:"maclaren", t:"A nossa obra será confirmada se for obra dele.", cap:"Sl 90:17", en:"Our work will be established if it is His work.", src:"https://biblehub.com/commentaries/maclaren/psalms/90.htm"},
+    {a:"maclaren", t:"A proteção não consiste em desviar os golpes, mas em mudar o caráter deles.", cap:"Sl 91:10", en:"protection consists, not in averting the blows, but in changing their character.", src:"https://biblehub.com/commentaries/maclaren/psalms/91.htm"}],
 };

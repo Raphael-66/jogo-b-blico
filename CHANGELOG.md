@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.133.0
+- Vozes da Igreja de Gênesis a Salmos 91 (Maclaren, Calvino, Spurgeon e Henry): cerca de 1.300 citações no total.
+
 ## 0.132.0
 - Vozes da Igreja em Eclesiastes, Cantares e Provérbios (Henry, Spurgeon, Maclaren e outros), mais citações em Isaías 7, Jeremias 45 e Daniel 6.
 
