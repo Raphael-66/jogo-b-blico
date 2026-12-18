@@ -135,4 +135,28 @@ window.IGREJA = {
   'ag-02':[
     {a:"calvino", t:"Sabemos que Cristo era a esperança do mundo inteiro, conforme o que diz Isaías.", cap:"Ag 2:7", en:"We indeed know that Christ was the expectation of the whole world, according to what is said by Isaiah.", src:"https://biblehub.com/commentaries/calvin/haggai/2.htm"},
     {a:"calvino", t:"Quando Deus Pai apareceu na pessoa do seu próprio Filho, então glorificou de verdade o seu templo.", cap:"Ag 2:9", en:"but when God the Father appeared in the person of his own Son, he then glorified indeed his Temple", src:"https://biblehub.com/commentaries/calvin/haggai/2.htm"}],
+  'dn-02':[
+    {a:"calvino", t:"Sempre que Deus concede uma bênção especial aos seus servos, eles se sentem mais movidos a louvá-lo.", cap:"Dn 2:20", en:"Whenever God confers any remarkable blessing on his servants, they are the more stirred up to praise him", src:"https://biblehub.com/commentaries/calvin/daniel/2.htm"},
+    {a:"calvino", t:"Cristo veio com o propósito exato de renovar o mundo.", cap:"Dn 2:28", en:"Christ came for the very purpose of renovating the world.", src:"https://biblehub.com/commentaries/calvin/daniel/2.htm"}],
+  'dn-03':[
+    {a:"spurgeon", t:"Perca tudo, mas não perca a sua integridade.", cap:"Dn 3:16-18", en:"Lose all rather than lose your integrity,", src:"https://www.preceptaustin.org/spurgeon_on_daniel"},
+    {a:"spurgeon", t:"Faça o que é certo, mesmo que isso lhe custe a vida.", cap:"Dn 3:16-18", en:"Do right, if it costs you your life.", src:"https://www.preceptaustin.org/spurgeon_on_daniel"}],
+  'dn-05':[
+    {a:"spurgeon", t:"Lembre-se: se a sua religião não resistir na adversidade, ela não lhe dará consolo na tempestade.", cap:"Dn 5:27", en:"Remember, if your religion will not stand in adversity, it will not give comfort in the storm.", src:"https://www.preceptaustin.org/spurgeon_on_daniel"},
+    {a:"calvino", t:"Tu defraudaste o Deus vivo da sua honra, ele em cuja mão está a tua vida.", cap:"Dn 5:23", en:"thou hast defrauded the living God of his honor, in whose hand is thy life", src:"https://biblehub.com/commentaries/calvin/daniel/5.htm"},
+    {a:"calvino", t:"Deus não usa uma balança comum, mas a sua própria, e nela foste achado em falta.", cap:"Dn 5:27", en:"God does not use a common scale, but holds his own, and there art found deficient", src:"https://biblehub.com/commentaries/calvin/daniel/5.htm"}],
+  'dn-09':[
+    {a:"spurgeon", t:"Jesus foi cortado por nós, e a causa da ira foi cortada de uma vez, porque o pecado foi tirado para sempre.", cap:"Dn 9:26", en:"Jesus was cut off for us, and the cause of wrath was cut off at once, for sin was put away for ever.", src:"https://www.preceptaustin.org/spurgeon_on_daniel"},
+    {a:"calvino", t:"Os nossos méritos, na verdade, não se unem à graça de Deus mais do que o fogo e a água.", cap:"Dn 9:18", en:"Our merits, in truth, will no more unite with the grace of God than fire and water.", src:"https://biblehub.com/commentaries/calvin/daniel/9.htm"}],
+  'dn-10':[
+    {a:"spurgeon", t:"Estou vivendo como vou desejar ter vivido quando chegar a hora de morrer?", cap:"Dn 12:3", en:"Am I living as I shall wish I had lived when I come to die?", src:"https://www.preceptaustin.org/spurgeon_on_daniel"},
+    {a:"maclaren", t:"O tempo é o servo da eternidade.", cap:"Dn 12:13", en:"Time is the lackey of eternity.", src:"https://biblehub.com/commentaries/maclaren/daniel/12.htm"},
+    {a:"maclaren", t:"Formamos o nosso caráter pela repetição contínua de pequenas ações.", cap:"Dn 12:13", en:"We make our characters by the continual repetition of small actions.", src:"https://biblehub.com/commentaries/maclaren/daniel/12.htm"}],
+  'dn-06':[
+    {a:"calvino", t:"Sabemos que o principal sacrifício que Deus requer é invocar o seu nome.", cap:"Dn 6:10", en:"We know the principal sacrifice which God requires, is to call upon his name.", src:"https://biblehub.com/commentaries/calvin/daniel/6.htm"}],
+  'dn-07':[
+    {a:"calvino", t:"Quando sabemos que ele está assentado à direita do Pai, entendemos que ele é verdadeiramente Deus.", cap:"Dn 7:13", en:"when we know him to be seated at his Father's right hand, we then understand him to be truly God.", src:"https://biblehub.com/commentaries/calvin/daniel/7.htm"}],
+  'dn-08':[
+    {a:"calvino", t:"Deus quis mostrar-lhe primeiro as várias mudanças que aconteceriam antes da vinda de Cristo.", cap:"Dn 8:1", en:"For God wished to show him first what various changes should happen before Christ's advent.", src:"https://biblehub.com/commentaries/calvin/daniel/8.htm"},
+    {a:"calvino", t:"Quando formos humilhados debaixo da tua mão poderosa, que sejamos levantados pela esperança da salvação eterna que está preparada para nós.", cap:"Dn 8 (oração final)", en:"When we are humbled under thy powerful hand, may we be raised up by the hope of eternal salvation which is prepared for us.", src:"https://biblehub.com/commentaries/calvin/daniel/8.htm"}],
 };
