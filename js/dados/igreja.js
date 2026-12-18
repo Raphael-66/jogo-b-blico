@@ -307,4 +307,60 @@ window.IGREJA = {
   'labao':[
     {a:"calvino", t:"Por este oráculo o Senhor declarou que se lembra sempre dos piedosos, mesmo quando parecem abatidos e abandonados.", cap:"Gn 31:3", en:"by this oracle the Lord declared that he is always mindful of the godly, even when they seem to be cast down and deserted.", src:"https://biblehub.com/commentaries/calvin/genesis/31.htm"},
     {a:"calvino", t:"Que os fiéis, também hoje, sintam que Ele é o mesmo para com eles.", cap:"Gn 31:3", en:"Let the faithful, also, at this day, feel that he is the same towards them.", src:"https://biblehub.com/commentaries/calvin/genesis/31.htm"}],
+  'ex-01':[
+    {a:"maclaren", t:"Cada situação tem, por assim dizer, duas alças; podemos pegá-la por qualquer uma, e geralmente pegamos pela errada.", cap:"Êx 1", en:"Each condition has, as it were, two handles, and we can take it by either, and generally take it by the wrong one.", src:"https://biblehub.com/commentaries/maclaren/exodus/1.htm"},
+    {a:"maclaren", t:"O deserto repele mais fortemente do que Canaã atrai.", cap:"Êx 1", en:"The desert repels more strongly than Canaan attracts.", src:"https://biblehub.com/commentaries/maclaren/exodus/1.htm"}],
+  'ex-02':[
+    {a:"maclaren", t:"Os instrumentos escolhidos por Deus são imortais até que a sua obra esteja feita.", cap:"Êx 2:1-10", en:"Our story teaches us that God's chosen instruments are immortal till their work is done.", src:"https://biblehub.com/commentaries/maclaren/exodus/2.htm"},
+    {a:"maclaren", t:"Deus moldou o vaso, e depois o encheu.", cap:"Êx 2:10", en:"God fashioned the vessel, and then filled it.", src:"https://biblehub.com/commentaries/maclaren/exodus/2.htm"}],
+  'moises-nasce':[
+    {a:"maclaren", t:"Nem todos podemos ser legisladores e libertadores; mas todos podemos apelar para a sua grande compaixão.", cap:"Êx 2:23-25", en:"We cannot all be lawgivers and deliverers; but we may all appeal to His great pity.", src:"https://biblehub.com/commentaries/maclaren/exodus/2.htm"},
+    {a:"maclaren", t:"A educação não é inimiga da inspiração.", cap:"Êx 2:10", en:"Education is not the antagonist of inspiration.", src:"https://biblehub.com/commentaries/maclaren/exodus/2.htm"}],
+  'ex-04':[
+    {a:"calvino", t:"Não importa quem seja Moisés, nem qual seja a sua força, desde que Deus seja o seu guia.", cap:"Êx 3:12", en:"It matters not who Moses is, or what may be his strength, so that God be his leader.", src:"https://biblehub.com/commentaries/calvin/exodus/3.htm"}],
+  'sarca':[
+    {a:"calvino", t:"Não importa quem seja Moisés, nem qual seja a sua força, desde que Deus seja o seu guia.", cap:"Êx 3:12", en:"It matters not who Moses is, or what may be his strength, so that God be his leader.", src:"https://biblehub.com/commentaries/calvin/exodus/3.htm"}],
+  'ex-18':[
+    {a:"calvino", t:"Deus nunca é verdadeiramente adorado sem fé, porque a incredulidade revela grande desprezo por Ele.", cap:"Êx 14:31", en:"God is never truly and duly worshipped without faith, because incredulity betrays gross contempt of Him;", src:"https://biblehub.com/commentaries/calvin/exodus/14.htm"},
+    {a:"maclaren", t:"O caminho da salvação não se abre até estarmos cercados e os carros de Faraó quase nos alcançarem.", cap:"Êx 14:10-16", en:"The way of safety does not open till we are hemmed in, and Pharaoh's chariots are almost come up.", src:"https://biblehub.com/commentaries/maclaren/exodus/14.htm"}],
+  'ex-09':[
+    {a:"calvino", t:"Quem mirar o alvo certo nunca ficará sem Deus como seu guia.", cap:"Êx 7:12", en:"Whosoever will aim at the right mark shall certainly never be destitute of God as his guide.", src:"https://biblehub.com/commentaries/calvin/exodus/7.htm"},
+    {a:"calvino", t:"O propósito de Deus era encorajar Moisés, para que ele não desfalecesse diante da fúria dos inimigos.", cap:"Êx 7:5", en:"The object, however, of God was to encourage Moses, lest he should fail before the madness and fury of his enemies.", src:"https://biblehub.com/commentaries/calvin/exodus/7.htm"}],
+  'ex-14':[
+    {a:"maclaren", t:"A Páscoa é um evangelho antes do Evangelho.", cap:"Êx 12", en:"In other words, the Passover is a Gospel before the Gospel.", src:"https://biblehub.com/commentaries/maclaren/exodus/12.htm"},
+    {a:"maclaren", t:"A nossa propiciação é o nosso alimento.", cap:"Êx 12:8", en:"Our propitiation is our food.", src:"https://biblehub.com/commentaries/maclaren/exodus/12.htm"}],
+  'pascoa':[
+    {a:"maclaren", t:"A Páscoa é um evangelho antes do Evangelho.", cap:"Êx 12", en:"In other words, the Passover is a Gospel before the Gospel.", src:"https://biblehub.com/commentaries/maclaren/exodus/12.htm"},
+    {a:"maclaren", t:"Nunca uma libertação nacional foi feita tão absolutamente sem esforço ou golpe desferido.", cap:"Êx 12", en:"Surely, never was national deliverance effected so absolutely without effort or blow struck.", src:"https://biblehub.com/commentaries/maclaren/exodus/12.htm"}],
+  'mar-vermelho':[
+    {a:"maclaren", t:"O mesmo fogo derrete a cera e endurece o barro.", cap:"Êx 14:20", en:"The same fire melts wax and hardens clay.", src:"https://biblehub.com/commentaries/maclaren/exodus/14.htm"},
+    {a:"maclaren", t:"Deus é, para cada um de nós, ou a nossa alegria ou o nosso pavor.", cap:"Êx 14:20", en:"God is to each of us either our joy or our dread.", src:"https://biblehub.com/commentaries/maclaren/exodus/14.htm"}],
+  'ex-20':[
+    {a:"maclaren", t:"Depois dos grandes momentos e das altas vitórias da vida vem Mara.", cap:"Êx 15:23", en:"After great moments and high triumphs in life comes Marah.", src:"https://biblehub.com/commentaries/maclaren/exodus/15.htm"},
+    {a:"maclaren", t:"A cruz é a verdadeira árvore que, lançada nas águas, as tornou doces.", cap:"Êx 15:25", en:"The Cross is the true tree which, when 'cast into the waters, the waters were made sweet.'", src:"https://biblehub.com/commentaries/maclaren/exodus/15.htm"}],
+  'mana':[
+    {a:"maclaren", t:"O segredo da paz e de tirar doçura da amargura é aceitar com amor a vontade de Deus.", cap:"Êx 15:25", en:"The one secret of peace and of getting sweetness out of bitterness is loving acceptance of the will of God.", src:"https://biblehub.com/commentaries/maclaren/exodus/15.htm"},
+    {a:"maclaren", t:"O Deus que enviou o maná envia o pão de cada dia.", cap:"Êx 16", en:"The God who sent it sends daily bread.", src:"https://biblehub.com/commentaries/maclaren/exodus/16.htm"}],
+  'ex-21':[
+    {a:"maclaren", t:"Os homens não sabem como são felizes até deixarem de sê-lo.", cap:"Êx 16:3", en:"Men do not know how happy they are till they cease to be so.", src:"https://biblehub.com/commentaries/maclaren/exodus/16.htm"},
+    {a:"maclaren", t:"Nós multiplicamos transgressões; Ele multiplica misericórdias.", cap:"Êx 16", en:"We multiply transgressions, He multiplies mercies.", src:"https://biblehub.com/commentaries/maclaren/exodus/16.htm"}],
+  'ex-23':[
+    {a:"maclaren", t:"O verdadeiro Vencedor era Jeová, e era Ele a Bandeira de Moisés.", cap:"Êx 17:15", en:"The true Victor was Jehovah, and it was He who was Moses' Banner.", src:"https://biblehub.com/commentaries/maclaren/exodus/17.htm"},
+    {a:"maclaren", t:"Quando ele levantava a vara, Amaleque fugia de Israel; quando a vara caía, Israel fugia de Amaleque.", cap:"Êx 17:11", en:"When he lifted the rod Amalek fled before Israel; when the rod dropped Israel fled before Amalek.", src:"https://biblehub.com/commentaries/maclaren/exodus/17.htm"}],
+  'ex-38':[
+    {a:"maclaren", t:"Uma lealdade tão breve para com Ele nunca pode ter sido genuína.", cap:"Êx 32:1", en:"Such short-lived loyalty to Him can never have been genuine.", src:"https://biblehub.com/commentaries/maclaren/exodus/32.htm"},
+    {a:"maclaren", t:"Um homem, com Deus ao seu lado, está sempre em maioria.", cap:"Êx 32:15-20", en:"One man, with God at his back, is always in the majority.", src:"https://biblehub.com/commentaries/maclaren/exodus/32.htm"}],
+  'ex-39':[
+    {a:"maclaren", t:"Moisés foi verdadeira figura de Cristo nesse ato de supremo sacrifício de si mesmo.", cap:"Êx 32:32", en:"Moses was a true type of Christ in that act of supreme self-sacrifice;", src:"https://biblehub.com/commentaries/maclaren/exodus/32.htm"},
+    {a:"maclaren", t:"Às vezes as palavras entrecortadas são as melhores testemunhas da nossa sinceridade.", cap:"Êx 32:31-32", en:"Sometimes broken words are the best witnesses of our earnestness.", src:"https://biblehub.com/commentaries/maclaren/exodus/32.htm"}],
+  'bezerro':[
+    {a:"maclaren", t:"Um homem, com Deus ao seu lado, está sempre em maioria.", cap:"Êx 32:15-20", en:"One man, with God at his back, is always in the majority.", src:"https://biblehub.com/commentaries/maclaren/exodus/32.htm"},
+    {a:"maclaren", t:"A verdadeira glória de Deus é o seu Amor que perdoa.", cap:"Êx 34:6-7", en:"The true 'glory of God' is His pardoning Love.", src:"https://biblehub.com/commentaries/maclaren/exodus/34.htm"}],
+  'ex-40':[
+    {a:"maclaren", t:"A prova da amizade é a confiança.", cap:"Êx 33:11-12", en:"The test of friendship is confidence.", src:"https://biblehub.com/commentaries/maclaren/exodus/33.htm"}],
+  'ex-41':[
+    {a:"maclaren", t:"É uma revelação dirigida ao espírito, não aos sentidos.", cap:"Êx 33:19", en:"It is a revelation addressed to the spirit, not to the sense.", src:"https://biblehub.com/commentaries/maclaren/exodus/33.htm"}],
+  'ex-42':[
+    {a:"maclaren", t:"A verdadeira glória de Deus é o seu Amor que perdoa.", cap:"Êx 34:6-7", en:"The true 'glory of God' is His pardoning Love.", src:"https://biblehub.com/commentaries/maclaren/exodus/34.htm"},
+    {a:"maclaren", t:"A contemplação, que é amor e anseio, é mãe de todo esforço que dá certo.", cap:"Êx 34:29-35", en:"Contemplation, which is love and longing, is the parent of all effort that succeeds.", src:"https://biblehub.com/commentaries/maclaren/exodus/34.htm"}],
 };
