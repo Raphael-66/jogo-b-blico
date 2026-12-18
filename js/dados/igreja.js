@@ -363,4 +363,27 @@ window.IGREJA = {
   'ex-42':[
     {a:"maclaren", t:"A verdadeira glória de Deus é o seu Amor que perdoa.", cap:"Êx 34:6-7", en:"The true 'glory of God' is His pardoning Love.", src:"https://biblehub.com/commentaries/maclaren/exodus/34.htm"},
     {a:"maclaren", t:"A contemplação, que é amor e anseio, é mãe de todo esforço que dá certo.", cap:"Êx 34:29-35", en:"Contemplation, which is love and longing, is the parent of all effort that succeeds.", src:"https://biblehub.com/commentaries/maclaren/exodus/34.htm"}],
+  'lv-09':[
+    {a:"maclaren", t:"É misericórdia apagar as primeiras faíscas ao lado de um barril de pólvora.", cap:"Lv 10:1-3", en:"It is mercy to trample out the first sparks beside a powder-barrel.", src:"https://biblehub.com/commentaries/maclaren/leviticus/10.htm"}],
+  'expiacao':[
+    {a:"maclaren", t:"Não foi a fé a razão do perdão, mas o amor de Deus, que providenciou o sacrifício.", cap:"Lv 16", en:"It was not faith which was the reason for forgiveness, but God’s love which had provided the sacrifice.", src:"https://biblehub.com/commentaries/maclaren/leviticus/16.htm"}],
+  'f-expiacao':[
+    {a:"maclaren", t:"Não foi a fé a razão do perdão, mas o amor de Deus, que providenciou o sacrifício.", cap:"Lv 16", en:"It was not faith which was the reason for forgiveness, but God’s love which had provided the sacrifice.", src:"https://biblehub.com/commentaries/maclaren/leviticus/16.htm"}],
+  'festas':[
+    {a:"maclaren", t:"O passado, olhado do jeito certo, nos dará a todos material para uma festa dos tabernáculos.", cap:"Lv 23:43", en:"The past, rightly looked at, will yield for us all materials for a feast of tabernacles;", src:"https://biblehub.com/commentaries/maclaren/leviticus/23.htm"}],
+  'f-tabernaculos':[
+    {a:"maclaren", t:"A festa dos tabernáculos era a consagração da alegria.", cap:"Lv 23:40", en:"The feast of tabernacles was the consecration of joy.", src:"https://biblehub.com/commentaries/maclaren/leviticus/23.htm"},
+    {a:"maclaren", t:"A alegria é um dever dos filhos de Deus.", cap:"Lv 23:40", en:"Joy is a duty to God’s children.", src:"https://biblehub.com/commentaries/maclaren/leviticus/23.htm"}],
+  'acampamento':[
+    {a:"maclaren", t:"Trabalho sem Deus incapacita para o descanso com Ele; descanso sem Deus incapacita para o trabalho por Ele.", cap:"Nm 10:35-36", en:"Work without God unfits for rest with Him.", src:"https://biblehub.com/commentaries/maclaren/numbers/10.htm"}],
+  'nm-08':[
+    {a:"maclaren", t:"Faça da causa de Deus a sua, e Ele fará da sua causa a dele.", cap:"Nm 10:29-36", en:"Make God’s cause yours, and He will make your cause His.", src:"https://biblehub.com/commentaries/maclaren/numbers/10.htm"}],
+  'espias':[
+    {a:"maclaren", t:"Afastar-se do Deus vivo é a essência da incredulidade, e isso é sempre rebelião e morte.", cap:"Nm 14:9", en:"To depart from the living God is its essence, and that is always rebellion and death.", src:"https://biblehub.com/commentaries/maclaren/numbers/14.htm"}],
+  'nm-13':[
+    {a:"maclaren", t:"O terror é mais contagioso que a coragem, pois a multidão sempre pende mais para os instintos baixos que para os nobres.", cap:"Nm 14:1-4", en:"Terror is more contagious than courage, for a mob is always more prone to base than to noble instincts.", src:"https://biblehub.com/commentaries/maclaren/numbers/14.htm"},
+    {a:"maclaren", t:"A lealdade a Ele daria coragem, e a coragem com a sua presença teria a vitória garantida.", cap:"Nm 14:6-9", en:"Loyalty to Him would give courage, and courage with His presence would be sure of victory.", src:"https://biblehub.com/commentaries/maclaren/numbers/14.htm"}],
+  'nm-20':[
+    {a:"maclaren", t:"O poder dele não conhece casos perdidos.", cap:"Nm 21:8-9", en:"His power knows no hopeless cases.", src:"https://biblehub.com/commentaries/maclaren/numbers/21.htm"},
+    {a:"maclaren", t:"Ele curará o nosso pecado mais arraigado e acalmará a febre mais alta do nosso sangue envenenado, se o deixarmos.", cap:"Nm 21:9", en:"He will cure our most ingrained sin, and calm the hottest fever of our poisoned blood, if we will let Him.", src:"https://biblehub.com/commentaries/maclaren/numbers/21.htm"}],
 };
