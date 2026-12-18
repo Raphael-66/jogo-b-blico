@@ -229,4 +229,82 @@ window.IGREJA = {
   'ec-06':[
     {a:"maclaren", t:"Esqueça Deus, e a vida é um deserto.", cap:"Ec 12:1", en:"Forget God, and life is a desert.", src:"https://biblehub.com/commentaries/maclaren/ecclesiastes/12.htm"},
     {a:"maclaren", t:"A conversão é possível em qualquer idade, mas fica menos provável à medida que a vida passa.", cap:"Ec 12:1", en:"Conversion is possible at any age, but it is less likely as life goes on.", src:"https://biblehub.com/commentaries/maclaren/ecclesiastes/12.htm"}],
+  'criacao':[
+    {a:"calvino", t:"Passamos com descaso pela glória infinita de Deus, que aqui resplandece.", cap:"Gn 1", en:"We slightingly pass over the infinite glory of God, which here shines forth;", src:"https://biblehub.com/commentaries/calvin/genesis/1.htm"},
+    {a:"calvino", t:"As coisas que Moisés relata servem de adorno àquele teatro que ele põe diante dos nossos olhos.", cap:"Gn 1", en:"The things, therefore, which he relates, serve as the garniture of that theater which he places before our eyes.", src:"https://biblehub.com/commentaries/calvin/genesis/1.htm"}],
+  'queda':[
+    {a:"calvino", t:"A incredulidade foi a raiz da queda; assim como só a fé nos une a Deus.", cap:"Gn 3:6", en:"Therefore, unbelief was the root of defection; just as faith alone unites us to God.", src:"https://biblehub.com/commentaries/calvin/genesis/3.htm"},
+    {a:"calvino", t:"Assim Paulo, a partir da semente de Abraão, nos conduz a Cristo.", cap:"Gn 3:15", en:"So Paul, from the seed of Abraham, leads us to Christ;", src:"https://biblehub.com/commentaries/calvin/genesis/3.htm"}],
+  'caim-abel':[
+    {a:"calvino", t:"A opressão e o silêncio não impedem Deus de julgar a causa que o mundo supõe enterrada.", cap:"Gn 4:10", en:"Thus oppression and silence do not hinder God from judging, or the cause which the world supposes to be buried.", src:"https://biblehub.com/commentaries/calvin/genesis/4.htm"},
+    {a:"calvino", t:"Este é o verdadeiro culto: oferecer-nos a nós mesmos a Deus como sacrifícios espirituais.", cap:"Gn 4:3-5", en:"But this is true worship, to offer ourselves as spiritual sacrifices to God.", src:"https://biblehub.com/commentaries/calvin/genesis/4.htm"}],
+  'eden':[
+    {a:"maclaren", t:"Aprendemos a crer que todas as coisas foram feitas por Aquele cujo nome é o Verbo de Deus.", cap:"Gn 2:1", en:"We have learned to believe that 'all things were made by Him' whose name is 'The Word of God'", src:"https://biblehub.com/commentaries/maclaren/genesis/2.htm"}],
+  'diluvio':[
+    {a:"maclaren", t:"O pecado é a morte em formação; a morte é o pecado consumado.", cap:"Gn 6", en:"Sin is death in the making; death is sin finished.", src:"https://biblehub.com/commentaries/maclaren/genesis/6.htm"},
+    {a:"maclaren", t:"O credo de Noé era bem mais curto que o nosso; mas temo que a fé dele fosse bem mais forte.", cap:"Gn 6:22", en:"Noah's creed was much shorter than ours; but I fear his faith was as much stronger.", src:"https://biblehub.com/commentaries/maclaren/genesis/6.htm"}],
+  'chamado':[
+    {a:"maclaren", t:"Não há fé sem obediência; não há obediência sem fé.", cap:"Gn 12:1", en:"There is no faith without obedience; there is no obedience without faith.", src:"https://biblehub.com/commentaries/maclaren/genesis/12.htm"},
+    {a:"maclaren", t:"O único fim digno de criaturas com coração, mente, consciência e vontade como as nossas é o próprio Deus.", cap:"Gn 12:5", en:"The only worthy end befitting creatures with hearts, minds, consciences, and wills like ours is God Himself.", src:"https://biblehub.com/commentaries/maclaren/genesis/12.htm"}],
+  'ur':[
+    {a:"maclaren", t:"Muitos começam a carreira; um só a termina.", cap:"Gn 12:5", en:"Many begin the course; one finishes it.", src:"https://biblehub.com/commentaries/maclaren/genesis/12.htm"}],
+  'egito-abrao':[
+    {a:"maclaren", t:"A vida de fé é a única que sempre tem certeza de chegar ao lugar para onde caminha.", cap:"Gn 12:8", en:"The life of faith is the only one which is always sure of getting to the place to which it seeks to journey.", src:"https://biblehub.com/commentaries/maclaren/genesis/12.htm"},
+    {a:"calvino", t:"Tais circunstâncias engrandecem o louvor da fé e da fortaleza de Abrão.", cap:"Gn 12:10", en:"Such circumstances amplify the praise of Abram's faith and fortitude", src:"https://biblehub.com/commentaries/calvin/genesis/12.htm"}],
+  'lo':[
+    {a:"maclaren", t:"Só quando somos de Cristo todas as coisas são nossas.", cap:"Gn 13", en:"Only when we are Christ’s are all things ours.", src:"https://biblehub.com/commentaries/maclaren/genesis/13.htm"},
+    {a:"maclaren", t:"Deus é a verdadeira porção da alma; se o temos, temos tudo.", cap:"Gn 13:14-18", en:"God is the true portion of the soul; if we have Him, we have all.", src:"https://biblehub.com/commentaries/maclaren/genesis/13.htm"}],
+  'melquisedeque':[
+    {a:"maclaren", t:"Siga a Cristo, e logo dirão de você: o homem do outro lado.", cap:"Gn 14:13", en:"Follow Christ, and people will be quick enough to say of you 'The man from the other side,'", src:"https://biblehub.com/commentaries/maclaren/genesis/14.htm"},
+    {a:"maclaren", t:"Deus em Cristo terá se tornado o seu centro, no lugar do eu, que antes ocupava esse lugar.", cap:"Gn 14:13", en:"God in Christ will have become his centre, instead of self, which was so before.", src:"https://biblehub.com/commentaries/maclaren/genesis/14.htm"}],
+  'alianca':[
+    {a:"maclaren", t:"Quem ama e confia em Deus possui a Deus.", cap:"Gn 15:6", en:"He that loves and trusts God possesses God.", src:"https://biblehub.com/commentaries/maclaren/genesis/15.htm"},
+    {a:"maclaren", t:"Os dons de Deus tomam a forma da necessidade do homem.", cap:"Gn 15:1", en:"God’s gifts take the shape of man’s necessity.", src:"https://biblehub.com/commentaries/maclaren/genesis/15.htm"}],
+  'agar':[
+    {a:"calvino", t:"Deus não ordena em vão ao seu povo que fique quieto.", cap:"Gn 16:6", en:"Whence also we are taught that God does not in vain command his people to be quiet", src:"https://biblehub.com/commentaries/calvin/genesis/16.htm"}],
+  'circuncisao':[
+    {a:"maclaren", t:"A única impossibilidade é que alguma palavra minha falhe.", cap:"Gn 17", en:"The one impossibility is that any word of Mine should fail.", src:"https://biblehub.com/commentaries/maclaren/genesis/17.htm"},
+    {a:"maclaren", t:"Melhor subir com o rosto voltado ao pico inacessível do que descansar à vontade nos vales férteis!", cap:"Gn 17:1", en:"Better to climb, with faces turned upwards to the inaccessible peak, than to lie at ease in the fat valleys!", src:"https://biblehub.com/commentaries/maclaren/genesis/17.htm"}],
+  'sodoma':[
+    {a:"maclaren", t:"O amor perfeito lança fora o medo e aprofunda a reverência.", cap:"Gn 18", en:"Perfect love casts out fear and deepens reverence.", src:"https://biblehub.com/commentaries/maclaren/genesis/18.htm"},
+    {a:"maclaren", t:"Ajudamos uns aos outros quando oramos uns pelos outros.", cap:"Gn 18:23-33", en:"We help one another when we pray for one another.", src:"https://biblehub.com/commentaries/maclaren/genesis/18.htm"}],
+  'moria':[
+    {a:"maclaren", t:"O único Sacrifício que Deus aceita pelo pecado do mundo é o Sacrifício que Ele mesmo providenciou.", cap:"Gn 22:8", en:"The only Sacrifice which God accepts for the world's sin is the Sacrifice which He Himself has provided.", src:"https://biblehub.com/commentaries/maclaren/genesis/22.htm"},
+    {a:"maclaren", t:"O amor de Deus está selado porque Ele não nos negou o seu Filho unigênito.", cap:"Gn 22:12", en:"And God's love is sealed because He hath not withheld His only-begotten Son from us.", src:"https://biblehub.com/commentaries/maclaren/genesis/22.htm"}],
+  'rebeca':[
+    {a:"maclaren", t:"Somos guiados, graças a Deus, um passo de cada vez.", cap:"Gn 24:27", en:"We are led, thank God, by one step at a time.", src:"https://biblehub.com/commentaries/maclaren/genesis/24.htm"},
+    {a:"maclaren", t:"A resistência pode ser direção; muitas vezes é o modo de Deus pôr nossos pés no caminho dos seus passos.", cap:"Gn 24", en:"Resistance, indeed, may be guidance; and it is often God's manner of setting our feet in the way of His steps.", src:"https://biblehub.com/commentaries/maclaren/genesis/24.htm"}],
+  'esau-jaco':[
+    {a:"maclaren", t:"As dobradiças são muito pequenas comparadas com as portas que giram sobre elas.", cap:"Gn 25:29-34", en:"Hinges are very small, compared with the doors which move on them.", src:"https://biblehub.com/commentaries/maclaren/genesis/25.htm"},
+    {a:"maclaren", t:"Uma moedinha bem perto do olho pode esconder o sol.", cap:"Gn 25:32", en:"A sixpence held close to the eye can shut out the sun.", src:"https://biblehub.com/commentaries/maclaren/genesis/25.htm"}],
+  'betel':[
+    {a:"maclaren", t:"Jesus Cristo é a escada entre Deus e o homem.", cap:"Gn 28:12", en:"Jesus Christ is the ladder between God and man.", src:"https://biblehub.com/commentaries/maclaren/genesis/28.htm"},
+    {a:"maclaren", t:"Sobre Ele descem todos os dons divinos; por Ele sobem todos os anjos da devoção e consagração humanas.", cap:"Gn 28:12", en:"On Him all divine gifts descend; by Him all the angels of human devotion, consecration, and aspiration go up.", src:"https://biblehub.com/commentaries/maclaren/genesis/28.htm"}],
+  'peniel':[
+    {a:"maclaren", t:"A oração é poder. Ela vence a Deus.", cap:"Gn 32:28", en:"Prayer is power. It conquers God.", src:"https://biblehub.com/commentaries/maclaren/genesis/32.htm"},
+    {a:"maclaren", t:"Nós o vencemos quando nos rendemos. Quando somos vencidos, somos vencedores.", cap:"Gn 32:24-28", en:"We overcome Him when we yield.", src:"https://biblehub.com/commentaries/maclaren/genesis/32.htm"}],
+  'betel2':[
+    {a:"maclaren", t:"Para muitos, a religião serve só para o tempo de tempestade.", cap:"Gn 35:1", en:"Religion is in many men's judgment for stormy weather only.", src:"https://biblehub.com/commentaries/maclaren/genesis/35.htm"},
+    {a:"maclaren", t:"A juventude muitas vezes é cheia de entusiasmos que os dias seguintes esquecem.", cap:"Gn 35:1-3", en:"Youth is often full of enthusiasms which after-days forget.", src:"https://biblehub.com/commentaries/maclaren/genesis/35.htm"}],
+  'jose-37':[
+    {a:"maclaren", t:"Ódio e inveja fazem uma mistura perigosa.", cap:"Gn 37", en:"Hatred and envy make a perilous mixture.", src:"https://biblehub.com/commentaries/maclaren/genesis/37.htm"},
+    {a:"maclaren", t:"Não se importe com o ódio do mundo, se você tem o amor do pai.", cap:"Gn 37:3-4", en:"Never mind a world's hatred, if you have a father's love.", src:"https://biblehub.com/commentaries/maclaren/genesis/37.htm"}],
+  'jose-egito':[
+    {a:"maclaren", t:"A prisão é clara quando Deus está lá, e as correntes não ferem se Ele as envolve com o seu amor.", cap:"Gn 39:21", en:"The prison is light when God is there, and chains do not chafe if He wraps His love round them.", src:"https://biblehub.com/commentaries/maclaren/genesis/39.htm"},
+    {a:"maclaren", t:"Ganhamos consolo para as nossas próprias dores tentando aliviar as dos outros.", cap:"Gn 40", en:"We win comfort for our own sorrows by trying to soothe those of others.", src:"https://biblehub.com/commentaries/maclaren/genesis/39.htm"}],
+  'irmaos':[
+    {a:"maclaren", t:"O ofensor está sempre menos disposto a mostrar amor do que o ofendido.", cap:"Gn 45", en:"The offender is ever less ready to show love than the offended.", src:"https://biblehub.com/commentaries/maclaren/genesis/45.htm"},
+    {a:"maclaren", t:"Quem foi ferido tem o privilégio de rogar ao que o feriu que se reconcilie.", cap:"Gn 45:4", en:"The injured has the prerogative of praying the injurer to be reconciled.", src:"https://biblehub.com/commentaries/maclaren/genesis/45.htm"}],
+  'israel-egito':[
+    {a:"maclaren", t:"Deus vive, ainda que cem Josés morram.", cap:"Gn 50:24", en:"God lives, though a hundred Josephs die.", src:"https://biblehub.com/commentaries/maclaren/genesis/50.htm"},
+    {a:"maclaren", t:"A fé é sempre a mesma, embora o conhecimento varie.", cap:"Gn 50:25", en:"Faith is always the same, though knowledge varies.", src:"https://biblehub.com/commentaries/maclaren/genesis/50.htm"}],
+  'babel':[
+    {a:"calvino", t:"Esta é uma história verdadeiramente memorável, na qual percebemos a grandeza da obstinação dos homens contra Deus.", cap:"Gn 11:1", en:"For this is a truly memorable history, in which we may perceive the greatness of men's obstinacy against God.", src:"https://biblehub.com/commentaries/calvin/genesis/11.htm"},
+    {a:"calvino", t:"Eles ganham, de fato, um nome, mas não aquele que teriam escolhido.", cap:"Gn 11:9", en:"They gain, indeed, a name, but not each as they would have chosen", src:"https://biblehub.com/commentaries/calvin/genesis/11.htm"}],
+  'isaque':[
+    {a:"calvino", t:"Nada é mais doloroso para uma mente santa do que ver a graça de Deus exposta ao ridículo.", cap:"Gn 21:9", en:"For nothing is more grievous to a holy mind, than to see the grace of God exposed to ridicule.", src:"https://biblehub.com/commentaries/calvin/genesis/21.htm"},
+    {a:"calvino", t:"O Senhor não prepara em vão o alimento das crianças no seio das mães antes que elas nasçam.", cap:"Gn 21:2-3", en:"The Lord does not in vain prepare nutriment for children in their mothers' bosoms, before they are born.", src:"https://biblehub.com/commentaries/calvin/genesis/21.htm"}],
+  'labao':[
+    {a:"calvino", t:"Por este oráculo o Senhor declarou que se lembra sempre dos piedosos, mesmo quando parecem abatidos e abandonados.", cap:"Gn 31:3", en:"by this oracle the Lord declared that he is always mindful of the godly, even when they seem to be cast down and deserted.", src:"https://biblehub.com/commentaries/calvin/genesis/31.htm"},
+    {a:"calvino", t:"Que os fiéis, também hoje, sintam que Ele é o mesmo para com eles.", cap:"Gn 31:3", en:"Let the faithful, also, at this day, feel that he is the same towards them.", src:"https://biblehub.com/commentaries/calvin/genesis/31.htm"}],
 };
