@@ -445,4 +445,18 @@ window.IGREJA = {
     {a:"maclaren", t:"Não ter consciência do mal não é inocência.", cap:"2Sm 12:5-7", en:"Unconsciousness of evil is not innocence.", src:"https://biblehub.com/commentaries/maclaren/2_samuel/12.htm"}],
   's2-revisao':[
     {a:"maclaren", t:"Os reis da casa de Davi eram pessoas proféticas pelo seu ofício e apontavam para Ele.", cap:"2Sm 7:12-16", en:"They were prophetic persons by their office, and pointed on to Him.", src:"https://biblehub.com/commentaries/maclaren/2_samuel/7.htm"}],
+  'rs-13':[
+    {a:"maclaren", t:"A fé fundada em milagre pode se aprofundar em algo melhor; mas, se não se aprofundar, logo se apaga.", cap:"1Rs 18:39", en:"The faith that is founded on miracle may be deepened into something better; but unless it is, it speedily dies away.", src:"https://biblehub.com/commentaries/maclaren/1_kings/18.htm"},
+    {a:"maclaren", t:"O paganismo não tem oração verdadeira.", cap:"1Rs 18:26-29", en:"Heathenism has no true prayer.", src:"https://biblehub.com/commentaries/maclaren/1_kings/18.htm"}],
+  'rs-14':[
+    {a:"maclaren", t:"É muito mais fácil descer ao poço do que lutar para sair dele.", cap:"1Rs 19:4", en:"It is much easier to get down into the pit than to struggle out of it.", src:"https://biblehub.com/commentaries/maclaren/1_kings/19.htm"},
+    {a:"maclaren", t:"O amor é o vencedor, e as armas mais afiadas do cristão são o amor e a humildade.", cap:"1Rs 19:11-12", en:"Love is the victor, and the sharpest weapons of the Christian are love and lowliness.", src:"https://biblehub.com/commentaries/maclaren/1_kings/19.htm"}],
+  'rs-revisao':[
+    {a:"maclaren", t:"O amor é o vencedor, e as armas mais afiadas do cristão são o amor e a humildade.", cap:"1Rs 19:11-12", en:"Love is the victor, and the sharpest weapons of the Christian are love and lowliness.", src:"https://biblehub.com/commentaries/maclaren/1_kings/19.htm"}],
+  'r2-01':[
+    {a:"maclaren", t:"Ele não subiu; foi levado para cima; a estrutura terrena e a natureza humana não tinham poder para se elevar.", cap:"2Rs 2:11", en:"He did not ascend; he was carried up; the earthly frame and the human nature had no power to rise.", src:"https://biblehub.com/commentaries/maclaren/2_kings/2.htm"},
+    {a:"maclaren", t:"Deus não mostra todo o caminho de uma vez, mesmo que leve à glória, mas passo a passo.", cap:"2Rs 2:1-6", en:"God does not show all the road at once, even if it lead to glory, but step by step.", src:"https://biblehub.com/commentaries/maclaren/2_kings/2.htm"}],
+  'r2-04':[
+    {a:"maclaren", t:"Não brigue com o remédio porque o Médico insiste em tratá-lo como doente.", cap:"2Rs 5:11-14", en:"Do not quarrel with your physic because the Physician insists upon dealing with you as sick men.", src:"https://biblehub.com/commentaries/maclaren/2_kings/5.htm"},
+    {a:"maclaren", t:"A ganância raramente mora sozinha em casa.", cap:"2Rs 5:20-27", en:"Greed of gain is a sin that seldom keeps house alone.", src:"https://biblehub.com/commentaries/maclaren/2_kings/5.htm"}],
 };
