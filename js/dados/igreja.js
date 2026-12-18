@@ -428,4 +428,14 @@ window.IGREJA = {
     {a:"maclaren", t:"A captura de Sansão é a glória de Dagom.", cap:"Jz 16:23", en:"Samson’s capture is Dagon’s glory.", src:"https://biblehub.com/commentaries/maclaren/judges/16.htm"}],
   'jz-18':[
     {a:"maclaren", t:"Dalila é mais perigosa quando palavras de mel caem dos seus lábios.", cap:"Jz 16:15", en:"Delilah is most dangerous when honeyed words drop from her lips.", src:"https://biblehub.com/commentaries/maclaren/judges/16.htm"}],
+  'sm-11':[
+    {a:"maclaren", t:"Obediência parcial é desobediência completa.", cap:"1Sm 15:9", en:"Partial obedience is complete disobedience.", src:"https://biblehub.com/commentaries/maclaren/1_samuel/15.htm"}],
+  'sm-12':[
+    {a:"maclaren", t:"O dever se abre aos poucos, e o jeito de ver mais adiante é ir até onde já se vê.", cap:"1Sm 16:1-3", en:"Duty opens by degrees, and the way to see farther ahead is to go as far as we see.", src:"https://biblehub.com/commentaries/maclaren/1_samuel/16.htm"},
+    {a:"maclaren", t:"O luto que se submete enquanto chora, e não atrapalha nenhum dever, nunca é repreendido por Deus.", cap:"1Sm 16:1", en:"The mourning which submits while it weeps, and which interferes with no duty, is never rebuked by God.", src:"https://biblehub.com/commentaries/maclaren/1_samuel/16.htm"}],
+  'sm-13':[
+    {a:"maclaren", t:"A fé desarmada está armada com mais que aço triplo, e uma funda na sua mão é mais mortal que uma espada.", cap:"1Sm 17:45", en:"Faith unarmed is armed with more than triple steel, and a sling in its hand is more fatal than a sword.", src:"https://biblehub.com/commentaries/maclaren/1_samuel/17.htm"},
+    {a:"maclaren", t:"A mão desarmada que segura a mão de Deus nunca deve tremer.", cap:"1Sm 17:47", en:"The unarmed hand which grasps God’s hand should never tremble.", src:"https://biblehub.com/commentaries/maclaren/1_samuel/17.htm"}],
+  'sm-revisao':[
+    {a:"maclaren", t:"A mão desarmada que segura a mão de Deus nunca deve tremer.", cap:"1Sm 17:47", en:"The unarmed hand which grasps God’s hand should never tremble.", src:"https://biblehub.com/commentaries/maclaren/1_samuel/17.htm"}],
 };
