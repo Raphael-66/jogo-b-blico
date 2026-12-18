@@ -159,4 +159,26 @@ window.IGREJA = {
   'dn-08':[
     {a:"calvino", t:"Deus quis mostrar-lhe primeiro as várias mudanças que aconteceriam antes da vinda de Cristo.", cap:"Dn 8:1", en:"For God wished to show him first what various changes should happen before Christ's advent.", src:"https://biblehub.com/commentaries/calvin/daniel/8.htm"},
     {a:"calvino", t:"Quando formos humilhados debaixo da tua mão poderosa, que sejamos levantados pela esperança da salvação eterna que está preparada para nós.", cap:"Dn 8 (oração final)", en:"When we are humbled under thy powerful hand, may we be raised up by the hope of eternal salvation which is prepared for us.", src:"https://biblehub.com/commentaries/calvin/daniel/8.htm"}],
+  'ez-13':[
+    {a:"spurgeon", t:"Um coração de carne se reconhece pela sua sensibilidade em relação ao pecado.", cap:"Ez 36:26", en:"A heart of flesh is known by its tenderness concerning sin.", src:"https://www.preceptaustin.org/spurgeon_on_ezekiel"},
+    {a:"spurgeon", t:"A purificação é uma bênção da aliança, e a aliança é bem ordenada em tudo e segura.", cap:"Ez 36:25", en:"Cleansing is a covenant blessing, and the covenant is ordered in all things and sure.", src:"https://www.preceptaustin.org/spurgeon_on_ezekiel"}],
+  'ez-06':[
+    {a:"spurgeon", t:"Ali fala um Deus.", cap:"Ez 16:6", en:"There speaks a God.", src:"https://www.preceptaustin.org/spurgeon_on_ezekiel"}],
+  'ez-12':[
+    {a:"spurgeon", t:"Que maravilha como o Senhor encontra os seus escolhidos!", cap:"Ez 34:11", en:"How wonderfully doth the LORD find out His chosen!", src:"https://www.preceptaustin.org/spurgeon_on_ezekiel"},
+    {a:"spurgeon", t:"Se os pregadores não nos dão descanso, olhemos para o Senhor em busca dele.", cap:"Ez 34:15", en:"If preachers do not give us rest, let us look to the LORD for it.", src:"https://www.preceptaustin.org/spurgeon_on_ezekiel"},
+    {a:"spurgeon", t:"Quando Deus dá uma bênção, costuma dá-la em tal medida que não há espaço suficiente para recebê-la.", cap:"Ez 34:26", en:"If God gives a blessing, he usually gives it in such a measure that there is not room enough to receive it.", src:"https://www.preceptaustin.org/spurgeon_on_ezekiel"}],
+  'ez-19':[
+    {a:"spurgeon", t:"Onde a graça vai, a vida espiritual é a consequência imediata e eterna.", cap:"Ez 47:9", en:"Where grace goes, spiritual life is the immediate and the everlasting consequence.", src:"https://www.preceptaustin.org/spurgeon_on_ezekiel"},
+    {a:"maclaren", t:"A fé viu o que os sentidos não viam.", cap:"Ez 47", en:"Faith saw what sense saw not.", src:"https://biblehub.com/commentaries/maclaren/ezekiel/47.htm"},
+    {a:"maclaren", t:"Só a corrente perene, que sai de debaixo do umbral do templo, consegue se sustentar no deserto.", cap:"Ez 47", en:"Only the perennial stream, that comes out from beneath the Temple threshold, can sustain itself in the desert.", src:"https://biblehub.com/commentaries/maclaren/ezekiel/47.htm"}],
+  'ez-01':[
+    {a:"calvino", t:"A essência de Deus é uma; por isso toda a divindade se manifestou na carne.", cap:"Ez 1:26", en:"For the essence of God is one: therefore the whole Deity was manifest in the flesh.", src:"https://biblehub.com/commentaries/calvin/ezekiel/1.htm"},
+    {a:"calvino", t:"Que foi Cristo quem apareceu, pode-se mostrar claramente pelo capítulo doze de João.", cap:"Ez 1:26", en:"That Christ appeared can be clearly shown from that twelfth chapter of John which I have quoted.", src:"https://biblehub.com/commentaries/calvin/ezekiel/1.htm"}],
+  'ez-14':[
+    {a:"maclaren", t:"A fé tem o privilégio de ver possibilidades de vida no que, para os sentidos, parece morte sem esperança.", cap:"Ez 37:1-14", en:"Faith has the prerogative of seeing possibilities of life in what looks to sense hopeless death.", src:"https://biblehub.com/commentaries/maclaren/ezekiel/37.htm"},
+    {a:"maclaren", t:"A presunção teria dito \"sim\"; a incredulidade teria dito \"não\"; a fé diz: \"Tu o sabes\".", cap:"Ez 37:3", en:"Presumption would have said 'Yes'; Unbelief would have said 'No'; Faith says, 'Thou knowest.'", src:"https://biblehub.com/commentaries/maclaren/ezekiel/37.htm"}],
+  'ez-07':[
+    {a:"calvino", t:"Deus não quer a morte do pecador, já que chama a todos igualmente ao arrependimento.", cap:"Ez 18:23", en:"God wills not the death of a sinner, since he calls all equally to repentance", src:"https://biblehub.com/commentaries/calvin/ezekiel/18.htm"},
+    {a:"calvino", t:"Ele fere para poder curar, e mata para poder dar vida.", cap:"Ez 18:23", en:"he wounds that he may cure, and slays that he may give life", src:"https://biblehub.com/commentaries/calvin/ezekiel/18.htm"}],
 };
