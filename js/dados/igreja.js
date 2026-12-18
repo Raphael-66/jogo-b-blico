@@ -386,4 +386,27 @@ window.IGREJA = {
   'nm-20':[
     {a:"maclaren", t:"O poder dele não conhece casos perdidos.", cap:"Nm 21:8-9", en:"His power knows no hopeless cases.", src:"https://biblehub.com/commentaries/maclaren/numbers/21.htm"},
     {a:"maclaren", t:"Ele curará o nosso pecado mais arraigado e acalmará a febre mais alta do nosso sangue envenenado, se o deixarmos.", cap:"Nm 21:9", en:"He will cure our most ingrained sin, and calm the hottest fever of our poisoned blood, if we will let Him.", src:"https://biblehub.com/commentaries/maclaren/numbers/21.htm"}],
+  'moises-morte':[
+    {a:"maclaren", t:"Moisés morre sozinho, sem mão que segure a sua, sem ninguém para fechar os seus olhos; mas o dedo de Deus o faz.", cap:"Dt 34:5-6", en:"Moses dies alone, with no hand to clasp his, none to close his eyes; but God's finger does it.", src:"https://biblehub.com/commentaries/maclaren/deuteronomy/34.htm"}],
+  'dt-08':[
+    {a:"maclaren", t:"Lembre-se de que você pode ter esperança, e tenha esperança porque se lembra.", cap:"Dt 8:2", en:"Remember that you may hope, and hope because you remember.", src:"https://biblehub.com/commentaries/maclaren/deuteronomy/8.htm"},
+    {a:"maclaren", t:"Não molhe o pincel só no negrume, mesmo que nem sempre possa molhá-lo na luz do sol.", cap:"Dt 8:2", en:"Do not dip your brush only in the blackness, even if you cannot always dip it in molten sunshine.", src:"https://biblehub.com/commentaries/maclaren/deuteronomy/8.htm"}],
+  'deut-caminho':[
+    {a:"maclaren", t:"Lembre-se de que você pode ter esperança, e tenha esperança porque se lembra.", cap:"Dt 8:2", en:"Remember that you may hope, and hope because you remember.", src:"https://biblehub.com/commentaries/maclaren/deuteronomy/8.htm"},
+    {a:"maclaren", t:"Bom não quer dizer prazer.", cap:"Dt 8:16", en:"Good does not mean pleasure.", src:"https://biblehub.com/commentaries/maclaren/deuteronomy/8.htm"}],
+  'dt-26':[
+    {a:"maclaren", t:"Se Deus não é o nosso maior Bem, não temos bem sólido algum.", cap:"Dt 32:9", en:"If God is not our best Good, we have no solid good.", src:"https://biblehub.com/commentaries/maclaren/deuteronomy/32.htm"},
+    {a:"maclaren", t:"Toda outra rocha se desfaz em areia.", cap:"Dt 32:31", en:"Every other 'rock' crumbles into sand.", src:"https://biblehub.com/commentaries/maclaren/deuteronomy/32.htm"}],
+  'deut-rocha':[
+    {a:"maclaren", t:"Toda outra rocha se desfaz em areia.", cap:"Dt 32:31", en:"Every other 'rock' crumbles into sand.", src:"https://biblehub.com/commentaries/maclaren/deuteronomy/32.htm"},
+    {a:"maclaren", t:"Se Deus não é o nosso maior Bem, não temos bem sólido algum.", cap:"Dt 32:9", en:"If God is not our best Good, we have no solid good.", src:"https://biblehub.com/commentaries/maclaren/deuteronomy/32.htm"},
+    {a:"maclaren", t:"Não é a minha força que cresce, mas a força de Deus em mim, dada com mais abundância à medida que os dias passam.", cap:"Dt 33:25", en:"It is not my strength that grows, so much as God’s strength in me which is given more abundantly as the days roll.", src:"https://biblehub.com/commentaries/maclaren/deuteronomy/33.htm"}],
+  'dt-27':[
+    {a:"maclaren", t:"Não é a minha força que cresce, mas a força de Deus em mim, dada com mais abundância à medida que os dias passam.", cap:"Dt 33:25", en:"It is not my strength that grows, so much as God’s strength in me which is given more abundantly as the days roll.", src:"https://biblehub.com/commentaries/maclaren/deuteronomy/33.htm"},
+    {a:"maclaren", t:"Podemos e devemos estar num caminho que não tem limite para o seu avanço.", cap:"Dt 33:25", en:"We may be and we should be moving on a course that has no limit to its advance.", src:"https://biblehub.com/commentaries/maclaren/deuteronomy/33.htm"}],
+  'dt-28':[
+    {a:"maclaren", t:"Moisés morre sozinho, sem mão que segure a sua, sem ninguém para fechar os seus olhos; mas o dedo de Deus o faz.", cap:"Dt 34:5-6", en:"Moses dies alone, with no hand to clasp his, none to close his eyes; but God's finger does it.", src:"https://biblehub.com/commentaries/maclaren/deuteronomy/34.htm"},
+    {a:"maclaren", t:"Um fim digno de uma vida assim!", cap:"Dt 34:5", en:"A fitting end to such a life!", src:"https://biblehub.com/commentaries/maclaren/deuteronomy/34.htm"}],
+  'exodo-revisao':[
+    {a:"maclaren", t:"A Páscoa é um evangelho antes do Evangelho.", cap:"Êx 12", en:"In other words, the Passover is a Gospel before the Gospel.", src:"https://biblehub.com/commentaries/maclaren/exodus/12.htm"}],
 };
