@@ -462,4 +462,58 @@ window.IGREJA = {
   'genesis-revisao':[
     {a:"maclaren", t:"Jesus Cristo é a escada entre Deus e o homem.", cap:"Gn 28:12", en:"Jesus Christ is the ladder between God and man.", src:"https://biblehub.com/commentaries/maclaren/genesis/28.htm"},
     {a:"maclaren", t:"Deus vive, ainda que cem Josés morram.", cap:"Gn 50:24", en:"God lives, though a hundred Josephs die.", src:"https://biblehub.com/commentaries/maclaren/genesis/50.htm"}],
+  'sl-01':[
+    {a:"spurgeon", t:"Ele toma um texto e o leva consigo o dia inteiro.", cap:"Sl 1:2", en:"He takes a text and carries it with him all day long", src:"https://biblehub.com/commentaries/tod/psalms/1.htm"},
+    {a:"spurgeon", t:"Os pecadores não podem viver no céu. Estariam fora do seu elemento.", cap:"Sl 1:5", en:"Sinners cannot live in heaven. They would be out of their element.", src:"https://biblehub.com/commentaries/tod/psalms/1.htm"},
+    {a:"spurgeon", t:"Jesus está assentado no trono da graça e no trono do poder, no meio da sua igreja.", cap:"Sl 2:6", en:"Jesus sits upon the throne of grace, and the throne of power in the midst of his church.", src:"https://biblehub.com/commentaries/tod/psalms/2.htm"}],
+  'sl-04':[
+    {a:"spurgeon", t:"Podemos perder as nossas aboboreiras, mas não o nosso Deus.", cap:"Sl 13:3", en:"We may lose our gourds, but not our God.", src:"https://biblehub.com/commentaries/tod/psalms/13.htm"},
+    {a:"spurgeon", t:"Um rosto escondido não é sinal de um coração esquecido.", cap:"Sl 13:1", en:"A hidden face is no sign of a forgetful heart.", src:"https://biblehub.com/commentaries/tod/psalms/13.htm"}],
+  'sl-02':[
+    {a:"spurgeon", t:"O maná cairá toda manhã até atravessarmos o Jordão.", cap:"Sl 4:1", en:"The manna shall fall every morning until we cross the Jordan.", src:"https://biblehub.com/commentaries/tod/psalms/4.htm"},
+    {a:"spurgeon", t:"Quem ousa encarar o seu Criador não tremerá diante dos filhos dos homens.", cap:"Sl 4:1", en:"He who dares to face his Maker will not tremble before the sons of men.", src:"https://biblehub.com/commentaries/tod/psalms/4.htm"}],
+  'sl-03':[
+    {a:"spurgeon", t:"Incapaz de expressar a glória de Deus, o salmista solta uma exclamação.", cap:"Sl 8:1", en:"Unable to express the glory of God, the Psalmist utters a note of exclamation.", src:"https://biblehub.com/commentaries/tod/psalms/8.htm"},
+    {a:"spurgeon", t:"Ele está presente em toda parte, e em toda parte o seu nome é excelente.", cap:"Sl 8:1", en:"Universally is he present, and everywhere is his name excellent.", src:"https://biblehub.com/commentaries/tod/psalms/8.htm"}],
+  'sl-05':[
+    {a:"spurgeon", t:"Com que modéstia o Salvador avalia aqui a sua própria bondade!", cap:"Sl 16:2", en:"How modestly does the Savior here estimate his own goodness!", src:"https://biblehub.com/commentaries/tod/psalms/16.htm"},
+    {a:"spurgeon", t:"A obra do nosso Senhor Jesus não foi necessária por alguma carência no Ser Divino.", cap:"Sl 16:2", en:"The work of our Lord Jesus was not needful on account of any necessity in the Divine Being.", src:"https://biblehub.com/commentaries/tod/psalms/16.htm"}],
+  'sl-09':[
+    {a:"spurgeon", t:"Ninguém tem medo de uma sombra, pois a sombra não pode deter o caminho de um homem nem por um instante.", cap:"Sl 23:4", en:"Nobody is afraid of a shadow, for a shadow cannot stop a man's pathway even for a moment.", src:"https://biblehub.com/commentaries/tod/psalms/23.htm"},
+    {a:"spurgeon", t:"Os piores males da vida são os que só existem na nossa imaginação.", cap:"Sl 23:4", en:"The worst evils of life are those which do not exist except in our imagination.", src:"https://biblehub.com/commentaries/tod/psalms/23.htm"}],
+  'sl-07':[
+    {a:"spurgeon", t:"Podemos ter certeza de que os verdadeiros vestígios da criação nunca contradirão Gênesis.", cap:"Sl 19:1-6", en:"We may rest assured that the true \"Vestiges of Creation\" will never contradict Genesis.", src:"https://biblehub.com/commentaries/tod/psalms/19.htm"}],
+  'sl-08':[
+    {a:"maclaren", t:"O Cristo que alimenta o mundo é o Cristo que morreu pelo mundo.", cap:"Sl 22:26", en:"The Christ that feeds the world is the Christ that died for the world.", src:"https://biblehub.com/commentaries/maclaren/psalms/22.htm"}],
+  'sl-10':[
+    {a:"maclaren", t:"Ninguém tem direito de morar na casa de Deus por mais tempo do que continua buscando esse direito.", cap:"Sl 27:4", en:"No man gets rights of residence in God’s house for a longer time than he continues to seek for them.", src:"https://biblehub.com/commentaries/maclaren/psalms/27.htm"},
+    {a:"maclaren", t:"Uma linha ininterrupta de comunhão consciente com Deus é o ideal; foi isso que este cantor desejou e buscou.", cap:"Sl 27:4", en:"An unbroken line of conscious communion with God is the ideal; and that is what this singer desired and worked for.", src:"https://biblehub.com/commentaries/maclaren/psalms/27.htm"}],
+  'sl-11':[
+    {a:"maclaren", t:"A tristeza é a alegria disfarçada.", cap:"Sl 30:5", en:"Sorrow is Joy disguised.", src:"https://biblehub.com/commentaries/maclaren/psalms/30.htm"},
+    {a:"maclaren", t:"A longa paz enferruja o canhão e tende a deixá-lo impróprio para a guerra.", cap:"Sl 30:6-7", en:"Long peace rusts the cannon, and is apt to make it unfit for war.", src:"https://biblehub.com/commentaries/maclaren/psalms/30.htm"}],
+  'sl-12':[
+    {a:"maclaren", t:"A santidade como excelência moral é fruto da santidade como devoção a Deus.", cap:"Sl 51:10-11", en:"Holiness considered as moral excellence is the result of holiness considered as devotion to God.", src:"https://biblehub.com/commentaries/maclaren/psalms/51.htm"}],
+  'sl-13':[
+    {a:"maclaren", t:"Maanaim ainda é o nome de todo lugar onde um homem que ama a Deus arma a sua tenda.", cap:"Sl 34:7", en:"Mahanaim is still the name of every place where a man who loves God pitches his tent.", src:"https://biblehub.com/commentaries/maclaren/psalms/34.htm"}],
+  'sl-15':[
+    {a:"maclaren", t:"Fomos feitos para precisar de pessoas, não de coisas.", cap:"Sl 42:1-2", en:"We are made to need persons, not things.", src:"https://biblehub.com/commentaries/maclaren/psalms/42.htm"},
+    {a:"maclaren", t:"Não fomos feitos para ser independentes.", cap:"Sl 42:1-2", en:"We are made not to be independent.", src:"https://biblehub.com/commentaries/maclaren/psalms/42.htm"}],
+  'sl-16':[
+    {a:"maclaren", t:"O poder mais extremo é silencioso.", cap:"Sl 46:10", en:"The extremest power is silent.", src:"https://biblehub.com/commentaries/maclaren/psalms/46.htm"},
+    {a:"maclaren", t:"O pão alimenta, não quando é olhado, mas quando é comido.", cap:"Sl 46:1", en:"Bread nourishes, not when it is looked at, but when it is eaten.", src:"https://biblehub.com/commentaries/maclaren/psalms/46.htm"}],
+  'sl-19':[
+    {a:"maclaren", t:"É quando temos medo que confiamos em Deus; não nos tempos fáceis, quando tudo corre bem.", cap:"Sl 56:3", en:"It is when we are ‘afraid’ that we trust in God; not in easy times, when things are going smoothly with us.", src:"https://biblehub.com/commentaries/maclaren/psalms/56.htm"},
+    {a:"maclaren", t:"Fé e medo se misturam, graças a Deus!", cap:"Sl 56:3-4", en:"Faith and fear do blend, thank God!", src:"https://biblehub.com/commentaries/maclaren/psalms/56.htm"}],
+  'sl-20':[
+    {a:"maclaren", t:"O amor de Deus é um desejo infinito de dar-se a si mesmo.", cap:"Sl 63:3", en:"God’s love is an infinite desire to give Himself.", src:"https://biblehub.com/commentaries/maclaren/psalms/63.htm"},
+    {a:"maclaren", t:"Não é bendito ter certeza de que há Alguém por quem ansiar é imediatamente possuir?", cap:"Sl 63:1", en:"Is it not blessed to be sure that there is One whom to long for is immediately to possess?", src:"https://biblehub.com/commentaries/maclaren/psalms/63.htm"}],
+  'sl-24':[
+    {a:"maclaren", t:"Nada menos que a plenitude de Deus basta até para o menor de nós.", cap:"Sl 73:25-26", en:"Nothing short of the 'fulness of God' is enough for the smallest amongst us.", src:"https://biblehub.com/commentaries/maclaren/psalms/73.htm"},
+    {a:"maclaren", t:"Não há no céu, com todas as suas estrelas e anjos, nada que te baste a não ser Ele.", cap:"Sl 73:25", en:"There is none in the heaven, with all its stars and angels, enough for thee but Him.", src:"https://biblehub.com/commentaries/maclaren/psalms/73.htm"}],
+  'sl-28':[
+    {a:"maclaren", t:"Viver é aspirar; deixar de aspirar é morrer.", cap:"Sl 84:2", en:"To live is to aspire; to cease to aspire is to die.", src:"https://biblehub.com/commentaries/maclaren/psalms/84.htm"},
+    {a:"maclaren", t:"Ele guarda as lágrimas no seu odre; nós devemos colocá-las nos nossos poços.", cap:"Sl 84:6", en:"He puts them into His bottle; we have to put them into our wells.", src:"https://biblehub.com/commentaries/maclaren/psalms/84.htm"}],
+  'sl-29':[
+    {a:"maclaren", t:"Misericórdia é amor que se inclina, amor que se afasta das linhas estritas do merecimento e da retribuição.", cap:"Sl 85:10", en:"Mercy is love that stoops, love that departs from the strict lines of desert and retribution.", src:"https://biblehub.com/commentaries/maclaren/psalms/85.htm"},
+    {a:"maclaren", t:"O único segredo da tranquilidade é primeiro confiar no Senhor e depois fazer o bem.", cap:"Sl 85:8", en:"The one secret of tranquillity is first to trust in the Lord and then to do good.", src:"https://biblehub.com/commentaries/maclaren/psalms/85.htm"}],
 };
