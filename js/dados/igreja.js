@@ -409,4 +409,19 @@ window.IGREJA = {
     {a:"maclaren", t:"Um fim digno de uma vida assim!", cap:"Dt 34:5", en:"A fitting end to such a life!", src:"https://biblehub.com/commentaries/maclaren/deuteronomy/34.htm"}],
   'exodo-revisao':[
     {a:"maclaren", t:"A Páscoa é um evangelho antes do Evangelho.", cap:"Êx 12", en:"In other words, the Passover is a Gospel before the Gospel.", src:"https://biblehub.com/commentaries/maclaren/exodus/12.htm"}],
+  'js-01':[
+    {a:"maclaren", t:"A coragem que não descansa na presença de Cristo é ousadia, não coragem.", cap:"Js 1:9", en:"Courage that does not rest on Christ’s presence is audacity rather than courage", src:"https://biblehub.com/commentaries/maclaren/joshua/1.htm"},
+    {a:"maclaren", t:"Confiança é força, porque a confiança toca a Rocha eterna.", cap:"Js 1:9", en:"Trust is strength, because trust touches the Rock of Ages.", src:"https://biblehub.com/commentaries/maclaren/joshua/1.htm"}],
+  'jerico':[
+    {a:"maclaren", t:"A coragem que não descansa na presença de Cristo é ousadia, não coragem.", cap:"Js 1:9", en:"Courage that does not rest on Christ’s presence is audacity rather than courage", src:"https://biblehub.com/commentaries/maclaren/joshua/1.htm"}],
+  'js-15':[
+    {a:"maclaren", t:"O perigo atrai a alma generosa.", cap:"Js 14:12", en:"Danger is an attraction to the generous mind.", src:"https://biblehub.com/commentaries/maclaren/joshua/14.htm"},
+    {a:"maclaren", t:"Quem constrói a vida sobre a promessa de Deus tem no presente a garantia de um futuro melhor.", cap:"Js 14:9-12", en:"Whosoever builds his life on the promise of God has in the present the guarantee of the better future.", src:"https://biblehub.com/commentaries/maclaren/joshua/14.htm"}],
+  'terra-repartida':[
+    {a:"maclaren", t:"Quem constrói a vida sobre a promessa de Deus tem no presente a garantia de um futuro melhor.", cap:"Js 14:9-12", en:"Whosoever builds his life on the promise of God has in the present the guarantee of the better future.", src:"https://biblehub.com/commentaries/maclaren/joshua/14.htm"}],
+  'js-23':[
+    {a:"maclaren", t:"Um Deus santo não pode ter adoradores profanos.", cap:"Js 24:19", en:"A holy God cannot have unholy worshippers.", src:"https://biblehub.com/commentaries/maclaren/joshua/24.htm"},
+    {a:"maclaren", t:"A mão que parece repelir muitas vezes é a que mais atrai.", cap:"Js 24:19", en:"The hand that seems to repel, often most powerfully attracts.", src:"https://biblehub.com/commentaries/maclaren/joshua/24.htm"}],
+  'terra-revisao':[
+    {a:"maclaren", t:"Um Deus santo não pode ter adoradores profanos.", cap:"Js 24:19", en:"A holy God cannot have unholy worshippers.", src:"https://biblehub.com/commentaries/maclaren/joshua/24.htm"}],
 };
