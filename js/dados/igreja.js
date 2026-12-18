@@ -424,4 +424,8 @@ window.IGREJA = {
     {a:"maclaren", t:"A mão que parece repelir muitas vezes é a que mais atrai.", cap:"Js 24:19", en:"The hand that seems to repel, often most powerfully attracts.", src:"https://biblehub.com/commentaries/maclaren/joshua/24.htm"}],
   'terra-revisao':[
     {a:"maclaren", t:"Um Deus santo não pode ter adoradores profanos.", cap:"Js 24:19", en:"A holy God cannot have unholy worshippers.", src:"https://biblehub.com/commentaries/maclaren/joshua/24.htm"}],
+  'sansao':[
+    {a:"maclaren", t:"A captura de Sansão é a glória de Dagom.", cap:"Jz 16:23", en:"Samson’s capture is Dagon’s glory.", src:"https://biblehub.com/commentaries/maclaren/judges/16.htm"}],
+  'jz-18':[
+    {a:"maclaren", t:"Dalila é mais perigosa quando palavras de mel caem dos seus lábios.", cap:"Jz 16:15", en:"Delilah is most dangerous when honeyed words drop from her lips.", src:"https://biblehub.com/commentaries/maclaren/judges/16.htm"}],
 };
