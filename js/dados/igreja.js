@@ -224,4 +224,9 @@ window.IGREJA = {
   'is-37':[
     {a:"maclaren", t:"Em todas as nossas aflições ele está conosco; de todas elas ele nos salva.", cap:"Is 63:9", en:"In all our afflictions He is with us; out of them all He saves.", src:"https://biblehub.com/commentaries/maclaren/isaiah/63.htm"},
     {a:"maclaren", t:"Para nós, em todas as nossas aflições, não há quarto mais escuro do que aqueles em que Cristo já esteve antes de nós.", cap:"Is 63:9", en:"For us in all our troubles there are no darker rooms than Christ has been in before us.", src:"https://biblehub.com/commentaries/maclaren/isaiah/63.htm"}],
+  'ec-02':[
+    {a:"maclaren", t:"Se Cristo estiver perto de nós, todas as coisas vão bem conosco.", cap:"Ec 3", en:"For if Christ be near us, all things go well with us.", src:"https://biblehub.com/commentaries/maclaren/ecclesiastes/3.htm"}],
+  'ec-06':[
+    {a:"maclaren", t:"Esqueça Deus, e a vida é um deserto.", cap:"Ec 12:1", en:"Forget God, and life is a desert.", src:"https://biblehub.com/commentaries/maclaren/ecclesiastes/12.htm"},
+    {a:"maclaren", t:"A conversão é possível em qualquer idade, mas fica menos provável à medida que a vida passa.", cap:"Ec 12:1", en:"Conversion is possible at any age, but it is less likely as life goes on.", src:"https://biblehub.com/commentaries/maclaren/ecclesiastes/12.htm"}],
 };

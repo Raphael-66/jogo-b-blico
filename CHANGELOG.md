@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.132.0
+- Vozes da Igreja em Eclesiastes, Cantares e Provérbios (Henry, Spurgeon, Maclaren e outros), mais citações em Isaías 7, Jeremias 45 e Daniel 6.
+
 ## 0.131.0 — Vozes da Igreja nos profetas menores
 - Oseias a Malaquias com Henry, Calvino, Spurgeon e Maclaren: em média 3 a 4 frases por estudo. As duas primeiras ficam à vista e as outras numa gaveta "Mais vozes da igreja".
 
