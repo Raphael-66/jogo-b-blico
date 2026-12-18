@@ -438,4 +438,11 @@ window.IGREJA = {
     {a:"maclaren", t:"A mão desarmada que segura a mão de Deus nunca deve tremer.", cap:"1Sm 17:47", en:"The unarmed hand which grasps God’s hand should never tremble.", src:"https://biblehub.com/commentaries/maclaren/1_samuel/17.htm"}],
   'sm-revisao':[
     {a:"maclaren", t:"A mão desarmada que segura a mão de Deus nunca deve tremer.", cap:"1Sm 17:47", en:"The unarmed hand which grasps God’s hand should never tremble.", src:"https://biblehub.com/commentaries/maclaren/1_samuel/17.htm"}],
+  's2-05':[
+    {a:"maclaren", t:"Os reis da casa de Davi eram pessoas proféticas pelo seu ofício e apontavam para Ele.", cap:"2Sm 7:12-16", en:"They were prophetic persons by their office, and pointed on to Him.", src:"https://biblehub.com/commentaries/maclaren/2_samuel/7.htm"},
+    {a:"maclaren", t:"Ele é o Filho, em origem inefável e eterna unidade de vida com o Pai.", cap:"2Sm 7:14", en:"He is the Son in ineffable derivation and eternal unity of life with the Father", src:"https://biblehub.com/commentaries/maclaren/2_samuel/7.htm"}],
+  's2-08':[
+    {a:"maclaren", t:"Não ter consciência do mal não é inocência.", cap:"2Sm 12:5-7", en:"Unconsciousness of evil is not innocence.", src:"https://biblehub.com/commentaries/maclaren/2_samuel/12.htm"}],
+  's2-revisao':[
+    {a:"maclaren", t:"Os reis da casa de Davi eram pessoas proféticas pelo seu ofício e apontavam para Ele.", cap:"2Sm 7:12-16", en:"They were prophetic persons by their office, and pointed on to Him.", src:"https://biblehub.com/commentaries/maclaren/2_samuel/7.htm"}],
 };
