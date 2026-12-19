@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## 0.134.0
+- Naum, Habacuque, Eclesiastes e Cantares reforçados (js/dados/reforco.js): mais versos nas cenas, um registro novo por estudo, um parágrafo a mais em cada registro, uma pergunta de interpretação e uma aplicação a mais.
+
 ## 0.133.0
 - Vozes da Igreja de Gênesis a Salmos 91 (Maclaren, Calvino, Spurgeon e Henry): cerca de 1.300 citações no total.
 
