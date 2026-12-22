@@ -8,7 +8,7 @@
 const $ = s => document.querySelector(s);
 const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.136.0';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
-const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
+const S = {ex: {}, aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
 /* os estudos são numerados na ordem da história (a ordem em que os arquivos de dados carregam) */
 { const ord = window.ORDEM_ESTUDOS || [], pos = new Map(ord.map((id, i) => [id, i]));
@@ -42,17 +42,31 @@ function load(){
     S.dias = d.dias && typeof d.dias==='object' && Number.isInteger(d.dias.seq) ? d.dias : {ultimo:'', seq:0};
     S.opts = {...DEF_OPTS, ...(d.opts||{}), modo: 'estudo'};
     S.caderno = d.caderno && typeof d.caderno==='object' ? d.caderno : {};
+    S.ex = d.ex && typeof d.ex==='object' ? d.ex : {};
+    /* até a 0.135.0 a data da revisão era gravada como texto ("2026-12-22"), e o versículo nunca voltava para o treino */
+    for(const k in S.rev){ const r = S.rev[k]; if(r && typeof r.t === 'string') r.t = Date.parse(r.t) || 0; }
     S.lido = d.lido && typeof d.lido==='object' ? d.lido : {};
     S.aval = Array.isArray(d.aval) ? d.aval.slice(-60) : [];
     S.atlas = d.atlas && typeof d.atlas==='object' ? d.atlas : {};
   }catch(e){}
 }
-function save(){ try{ localStorage.setItem(SAVE_KEY, JSON.stringify({...S, started:true})); }catch(e){} }
-function saveOpts(){ try{ const d = JSON.parse(localStorage.getItem(SAVE_KEY)||'null') || {started:false}; d.opts = S.opts; localStorage.setItem(SAVE_KEY, JSON.stringify(d)); }catch(e){} }
+function save(){ try{ localStorage.setItem(SAVE_KEY, JSON.stringify({...S, started:true})); avisaSalvar(true); return true; }catch(e){ avisaSalvar(false); return false; } }
+/* memória cheia ou bloqueada: avisa em vez de perder as anotações em silêncio; some sozinho quando voltar a salvar */
+let avisoFechado = false;
+function avisaSalvar(ok){
+  let a = $('#avisoSalvar');
+  if(ok){ if(a) a.remove(); return; }
+  if(a || avisoFechado) return;
+  a = document.createElement('div'); a.id = 'avisoSalvar'; a.setAttribute('role', 'alert');
+  a.innerHTML = '<span><b>Não foi possível salvar neste aparelho.</b> Libere espaço ou saia do modo anônimo. Antes de fechar o aplicativo, copie as suas anotações ou use “Exportar meu caderno”.</span><button class="btn">Entendi</button>';
+  a.querySelector('button').onclick = () => { avisoFechado = true; a.remove(); };
+  document.body.appendChild(a);
+}
+function saveOpts(){ try{ const d = JSON.parse(localStorage.getItem(SAVE_KEY)||'null') || {started:false}; d.opts = S.opts; localStorage.setItem(SAVE_KEY, JSON.stringify(d)); }catch(e){ avisaSalvar(false); } }
 const notesOf = id => (S.notes[id] ||= []);
 
 /* ---------- telas ---------- */
-function show(id){ document.querySelectorAll('.screen').forEach(e => { const on = e.id === id; if(on && !e.classList.contains('on')){ e.classList.remove('chegou'); void e.offsetWidth; e.classList.add('chegou'); } e.classList.toggle('on', on); }); window.scrollTo(0,0);
+function show(id){ if(id !== 'estudo' && typeof calaEstudo === 'function') calaEstudo(); document.querySelectorAll('.screen').forEach(e => { const on = e.id === id; if(on && !e.classList.contains('on')){ e.classList.remove('chegou'); void e.offsetWidth; e.classList.add('chegou'); } e.classList.toggle('on', on); }); window.scrollTo(0,0);
   if(id !== 'title' && !(history.state && history.state.dentro)) try { history.pushState({dentro:true}, ''); } catch(e){} }
 /* gesto de voltar do Android e tecla Esc: fecha a janela aberta, sai da cena para o menu, do menu para o início */
 function voltar(){
@@ -553,9 +567,8 @@ $('#modal').addEventListener('click', e => { if(e.target.id === 'modal' || e.tar
 function openOptions(inGame){
   const o = S.opts, tg = (k,v) => `<button class="toggle" data-t="${k}" aria-pressed="${v}" aria-label="${k}"></button>`;
   openModal(`<div class="kick">${inGame?'Pausa':'Opções'}</div><h2 class="serif">${inGame?'Menu':'Opções'}</h2>
-  <div class="opt"><span>Modo</span><span class="seg"><button class="segb" data-m="crianca" aria-pressed="${o.modo==='crianca'}">Criança</button><button class="segb" data-m="estudo" aria-pressed="${o.modo==='estudo'}">Estudo</button></span></div>
   <div class="opt"><label for="oTxt">Tamanho do texto</label><input id="oTxt" type="range" min="16" max="22" step="1" value="${o.txt}"></div>
-  ${'speechSynthesis' in window ? `<div class="opt"><span>Narrar em voz alta</span>${tg('tts',o.tts)}</div>` : ''}
+  ${'speechSynthesis' in window ? `<div class="opt"><span>Narrar ao abrir o estudo</span>${tg('tts',o.tts)}</div>` : ''}
   <div class="opt"><label for="oMus">Música</label><input id="oMus" type="range" min="0" max="1" step=".1" value="${o.music}"></div>
   <div class="opt"><label for="oSfx">Efeitos</label><input id="oSfx" type="range" min="0" max="1" step=".1" value="${o.sfx}"></div>
   <div class="opt"><span>Reduzir movimento</span>${tg('calm',o.calm)}</div>
@@ -568,8 +581,7 @@ function openOptions(inGame){
   $('#oTxt').oninput = e => { S.opts.txt = +e.target.value; applyOpts(); saveOpts(); };
   $('#oMus').oninput = e => { S.opts.music = +e.target.value; applyVol(); saveOpts(); };
   $('#oSfx').oninput = e => { S.opts.sfx = +e.target.value; applyVol(); saveOpts(); sfx('tap'); };
-  $('#mcard').querySelectorAll('.toggle').forEach(t => t.onclick = () => { const k = t.dataset.t; S.opts[k] = !S.opts[k]; t.setAttribute('aria-pressed', S.opts[k]); if(k==='tts' && !S.opts.tts) try{speechSynthesis.cancel()}catch(e){} applyOpts(); saveOpts(); });
-  $('#mcard').querySelectorAll('.segb').forEach(b => b.onclick = () => { S.opts.modo = b.dataset.m; $('#mcard').querySelectorAll('.segb').forEach(x => x.setAttribute('aria-pressed', x === b)); saveOpts(); refreshTitle(); if(CAP && mode !== 'idle') { updChip(); render(); } });
+  $('#mcard').querySelectorAll('.toggle').forEach(t => t.onclick = () => { const k = t.dataset.t; S.opts[k] = !S.opts[k]; t.setAttribute('aria-pressed', S.opts[k]); if(k==='tts' && !S.opts.tts){ calaEstudo(); try{speechSynthesis.cancel()}catch(e){} } applyOpts(); saveOpts(); });
   $('#oApaga').onclick = confirmaApagar;
   const oc = $('#oCaps'); if(oc) oc.onclick = () => { closeModal(); openMenu(); };
   const oa = $('#oAval'); if(oa) oa.onclick = async () => { const p = S.aval.filter(a => !a.enviada), l = p.length ? p : S.aval.slice(-5); oa.disabled = true; oa.textContent = 'Enviando…'; const n = await enviarAvaliacoes(l); oa.textContent = n ? `Enviada(s): ${n}` : 'Sem conexão'; };
@@ -605,7 +617,6 @@ $('#bContinue').onclick = () => { audioDepois(); if(S.cap && capById(S.cap) && !
 $('#bMenuBack').onclick = () => toTitle();
 $('#bAtlas').onclick = () => abrirAtlas(0);
 $('#bAtlVolta').onclick = () => openMenu();
-$('#bModo').onclick = () => { S.opts.modo = kid() ? 'estudo' : 'crianca'; saveOpts(); refreshTitle(); sfx('tap'); };
 const DIA = 864e5;
 const versDue = () => CAPS.filter(c => S.done[c.id] && c.versiculo).filter(c => { const r = S.rev[c.id]; return !r || Date.now() - r.t >= Math.pow(2, r.n) * DIA; });
 function treinoBtn(){ const n = versDue().length; $('#bVers').textContent = n ? `Treinar versículos (${n})` : 'Meus versículos'; }
@@ -635,7 +646,6 @@ function refreshTitle(){
   if(vt && vd){ $('#vEst').onclick = () => { audioDepois(); goCap(vd.id, 0); };
     $('#vShare').onclick = async () => { const t = `“${vd.versiculo.v}” (${vd.versiculo.ref}, ARC)\n\nVersículo do dia no Plenitude: ${location.href.split('#')[0]}`;
       try { if(navigator.share) await navigator.share({text: t}); else { await navigator.clipboard.writeText(t); $('#vShare').textContent = 'Copiado'; } } catch(e){} }; }
-  $('#bModo').textContent = 'Modo: ' + (kid() ? 'Criança' : 'Estudo');
   let has = false; try{ const d = JSON.parse(localStorage.getItem(SAVE_KEY)||'null'); has = !!(d && d.started && d.cap); }catch(e){}
   $('#bContinue').hidden = !has; $('#bNew').textContent = 'Estudos';
   $('#bNew').className = has ? 'btn ghost' : 'btn'; $('#bNew').style.color = has ? 'var(--la2)' : '';
@@ -644,10 +654,12 @@ let ptVoice = null;
 function speak(text){
   if(!S.opts.tts || !('speechSynthesis' in window)) return;
   try{ speechSynthesis.cancel();
-    if(!ptVoice) ptVoice = speechSynthesis.getVoices().find(v=>/^pt(-|_)BR/i.test(v.lang)) || speechSynthesis.getVoices().find(v=>/^pt/i.test(v.lang)) || null;
-    const u = new SpeechSynthesisUtterance(String(text)); u.lang = 'pt-BR'; u.rate = .95; if(ptVoice) u.voice = ptVoice; speechSynthesis.speak(u);
+    escolheVoz();
+    speechSynthesis.speak(fala(text));
   }catch(e){}
 }
+function escolheVoz(){ if(!ptVoice) ptVoice = speechSynthesis.getVoices().find(v=>/^pt(-|_)BR/i.test(v.lang)) || speechSynthesis.getVoices().find(v=>/^pt/i.test(v.lang)) || null; }
+function fala(text){ const u = new SpeechSynthesisUtterance(String(text)); u.lang = 'pt-BR'; u.rate = .95; if(ptVoice) u.voice = ptVoice; return u; }
 
 /* ---------- início ---------- */
 function decisoes(c){ let n = 0; for(const sc of c.scenes) for(const b of sc.beats){ const g = b.game; if(!g) continue;
@@ -685,7 +697,8 @@ sfx = function(kind, ...r){
 let corrida = {ok: 0, tot: 0}, trilha = {ini: 0, desafios: []};
 function contaDecisao(b, erros){ const d = decisoes({scenes:[{beats:[b]}]}); if(!d) return; trilha.desafios.push({g: b.game, ref: b.ref || (b.game === 'lacuna' ? b.w : ''), d, e: erros}); corrida.tot += d; corrida.ok += Math.max(0, d - erros); }
 /* ---------- hábito com graça: dias com a Palavra (falhar um dia não zera) ---------- */
-const hoje = () => new Date().toISOString().slice(0, 10);
+/* o dia do calendário da pessoa: em UTC, no Brasil, o dia virava às 21h */
+const hoje = () => { const d = new Date(), z = n => String(n).padStart(2, '0'); return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`; };
 function marcaDia(){ const h = hoje(), u = S.dias.ultimo; if(u === h) return;
   const gap = u ? Math.round((Date.parse(h) - Date.parse(u)) / 864e5) : 99;
   S.dias = {ultimo: h, seq: gap <= 2 ? S.dias.seq + 1 : 1}; save(); refreshTitle(); }

@@ -4,6 +4,12 @@
 - Privacidade: a avaliação não pede mais a faixa de idade, e a que estava guardada no aparelho é apagada. O formulário diz o que é enviado e por qual serviço.
 - Política de privacidade (privacidade.html), com link em Opções e na avaliação. Abre também sem internet.
 - Opções: "Apagar meus dados", com confirmação.
+- Correção: o versículo de cada estudo concluído volta para o treino (a data era gravada em formato errado). As datas já guardadas são recuperadas.
+- Narração nos estudos: botão "Ouvir" em cada cena, e a opção "Narrar ao abrir o estudo" lê as cenas em sequência.
+- Exercícios resolvidos continuam resolvidos ao reabrir o estudo; "Refazer os exercícios" recomeça.
+- Aviso quando o aparelho não consegue salvar.
+- O dia vira à meia-noite do horário local, e não às 21h.
+- Saiu das Opções o modo "Criança", que já não mudava os estudos desde a 0.10.0.
 - Guia da Google Play refeito e pedido de autorização da ARC pronto para enviar (docs/pedido-sbb.md).
 
 ## 0.135.0

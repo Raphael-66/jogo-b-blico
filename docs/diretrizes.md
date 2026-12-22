@@ -28,7 +28,7 @@ Regras fixas para criar e revisar qualquer estudo. Leia antes de cada lote.
 
 ## 5. Publicação
 - Versão sobe em três lugares: `VERSAO_JOGO` (js/motor.js), meta `versao` (index.html) e `V` (sw.js).
-- Testes antes de cada commit: `tests/estudo.py`, `tests/avaliacao.py`, `tests/aparelho.py`, `tests/atlas.py` e a auditoria de `tests/play.py`.
+- Testes antes de cada commit: `tests/estudo.py`, `tests/avaliacao.py`, `tests/aparelho.py`, `tests/atlas.py`, `tests/salvos.py`, `tests/busca.py` e a auditoria de `tests/play.py`.
 - CHANGELOG.md atualizado a cada lote.
 
 ## 6. Comunicação

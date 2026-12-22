@@ -14,3 +14,5 @@ jobs:
       - run: python -I tests/audio.py . 40
       - run: python -I tests/avaliacao.py .
       - run: python -I tests/estudo.py .
+      - run: python -I tests/salvos.py .
+      - run: python -I tests/busca.py .

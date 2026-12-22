@@ -11,13 +11,10 @@ Estudo bíblico interativo, para celular e navegador, da história do povo de De
 3. **Cristo nesta passagem**: como o texto aponta para Cristo e como o Novo Testamento o lê (linha reformada, cristocêntrica).
 4. **Aplicar e guardar**: perguntas pessoais ou de grupo com respostas num caderno que pode ser exportado, o versículo para guardar e a linha do tempo.
 
-No fim, um formulário curto de avaliação chega por e-mail ao autor.
+No fim, um formulário curto e opcional de avaliação chega por e-mail ao autor. Veja a [política de privacidade](privacidade.html).
 
-## Estudos prontos (versão 0.10.0)
-42 estudos, todos com os quatro passos: o princípio (Gênesis 1–11 e Jó 37–42), os patriarcas (Gênesis 11–50) e do Egito ao Jordão (Êxodo a Deuteronômio). O Pentateuco está completo; em seguida vêm os livros históricos, até Belém.
-
-## Em produção
-Era por era, na ordem da Escritura: o resto de Gênesis, Êxodo a Deuteronômio, Josué a Rute, o reino, os profetas e o exílio, até Belém (cerca de 54 capítulos). O mapa completo aparece no menu do jogo.
+## Estudos prontos
+617 estudos em 11 eras, da Criação a Belém, todos com os quatro passos. O histórico está em `CHANGELOG.md`.
 
 ## Rodar
 Abra `index.html` (precisa servir os arquivos, por exemplo pelo GitHub Pages: https://raphael-66.github.io/jogo-b-blico/). Depois da primeira visita funciona sem internet (service worker) e pode ser instalado na tela do celular. Sem dependências externas.

@@ -12,6 +12,7 @@ let EST = null;   // estado do estudo aberto: {cap, n}
 
 function abrirEstudo(id, aosPoucos){
   const c = capById(id); if(!c) return openMenu();
+  calaEstudo();
   CAP = c; S.cap = id; S.scene = 0; save();
   corrida = {ok: 0, tot: 0}; trilha = {ini: Date.now(), desafios: []};
   const est = EST = {cap: c, n: 0};
@@ -58,7 +59,7 @@ function htmlEstudo(c){
     let flags = {...(sc.flags || {})}; const b0 = sc.beats.find(b => b.set); if(b0 && sc.beats.indexOf(b0) < 2) Object.assign(flags, b0.set);
     let svg = '', vb = '0 255 400 205'; try { const m = CENA.monta(sc, c.id + ':' + si, flags); svg = m.svg ? idsUnicos(m.svg) : ''; vb = m.vb; } catch(err){ svg = ''; }
     h += `<article class="cena"><div class="grav"><svg viewBox="${vb}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${ARTE.DEFS}${svg}</svg></div>
-      <h4 class="serif">${esc(sc.place)} <span class="refv">${esc(sc.ref)}</span></h4>`;
+      <h4 class="serif">${esc(sc.place)} <span class="refv">${esc(sc.ref)}</span></h4>${'speechSynthesis' in window ? `<button class="btn ghost ouvir" data-cena="${si}" aria-pressed="false" aria-label="Ouvir a cena: ${esc(sc.place)}">Ouvir</button>` : ''}`;
     sc.beats.forEach((b, bi) => {
       if(b.nar) h += `<p class="ln serif">${esc(b.nar)} <span class="refv">${esc(b.ref || '')}</span></p>`;
       else if(b.t) h += `<p class="ln serif fala"><b>${esc(b.who)}:</b> ${esc(b.t)} <span class="refv">${esc(b.ref || '')}</span></p>`;
@@ -106,7 +107,7 @@ function htmlEstudo(c){
   if(c.versiculo) h += `<div class="vers"><div class="kick">Versículo para guardar</div><p class="serif vbig" id="eVers">${c.versiculo.v.split(' ').map((w, i) => `<span class="vw" style="--i:${i}">${esc(w)}</span>`).join(' ')}</p><span class="refv">${esc(c.versiculo.ref)} (ARC)</span><div class="row"><button class="btn ghost vmem" id="eMem">Treinar de memória</button></div></div>`;
   if(c.events && c.events.length > 2) h += ordemCard({prompt: 'Linha do tempo: toque nos fatos na ordem em que aconteceram.', items: c.events.map(x => x[0]), refs: c.events.map(x => x[1]), ref: livroCap(c.ref), done: 'Essa é a ordem do texto.'}, 'tl');
   if(c.read) h += `<p class="read"><b>Para estudar em grupo:</b> ${esc(c.read.replace(/^Leiam em família/, 'Leiam'))}</p>`;
-  h += `<div class="row"><button class="btn" id="eFim">Concluir o estudo</button></div><div id="eFimBox"></div></section>`;
+  h += `<div class="row"><button class="btn" id="eFim">Concluir o estudo</button><button class="btn ghost" id="eRefaz"${Object.keys((S.ex || {})[c.id] || {}).length ? '' : ' hidden'}>Refazer os exercícios</button></div><div id="eFimBox"></div></section>`;
   return h;
 }
 
@@ -163,7 +164,29 @@ function ordemCard(b, id){
     <div class="excom" hidden>${esc(b.done || 'Essa é a ordem do texto.')}</div></div>`;
 }
 
+/* ---------- narração: lê as falas da cena; uma fala por vez, porque alguns celulares cortam textos longos ---------- */
+let vezNarra = 0, narrando = false;
+function calaEstudo(){
+  vezNarra++; if(narrando) try { speechSynthesis.cancel(); } catch(e){}
+  narrando = false;
+  document.querySelectorAll('.ouvir[aria-pressed=true]').forEach(b => { b.setAttribute('aria-pressed', 'false'); b.textContent = 'Ouvir'; });
+}
+function narraCena(c, si, segue){
+  const bt = document.querySelector(`#estBody .ouvir[data-cena="${si}"]`); if(!bt) return;
+  calaEstudo(); const vez = vezNarra;
+  const ls = c.scenes[si].beats.filter(b => b.nar || b.t).map(b => b.nar || `${b.who}: ${b.t}`);
+  narrando = true; bt.setAttribute('aria-pressed', 'true'); bt.textContent = 'Parar';
+  const passo = i => { if(vez !== vezNarra) return;
+    if(i >= ls.length){ calaEstudo(); if(segue){ const k = c.scenes.findIndex((s, j) => j > si && s.beats.some(b => b.nar || b.t)); if(k > 0) narraCena(c, k, true); } return; }
+    try { escolheVoz(); const u = fala(ls[i]); u.onend = () => passo(i + 1); u.onerror = () => { if(vez === vezNarra) calaEstudo(); }; narraCena.u = u; speechSynthesis.speak(u); } catch(e){ calaEstudo(); } };
+  passo(0);
+}
+addEventListener('pagehide', calaEstudo);
+
 /* ---------- interação ---------- */
+/* exercícios já resolvidos: ficam guardados (id -> quantos erros) e voltam prontos ao reabrir o estudo */
+function guardaEx(c, ex, erros){ ((S.ex ||= {})[c.id] ||= {})[ex.dataset.ex] = erros; save(); const r = $('#eRefaz'); if(r) r.hidden = false; }
+function feitoEx(c, ex){ const v = ((S.ex || {})[c.id] || {})[ex.dataset.ex]; return Number.isInteger(v) ? v : null; }
 function conta(ok){ corrida.tot++; if(ok) corrida.ok++; }
 function ligaEstudo(c){
   const body = $('#estBody');
@@ -171,18 +194,21 @@ function ligaEstudo(c){
   body.querySelectorAll('.passos a').forEach(a => a.onclick = ev => { ev.preventDefault(); const t = $(a.getAttribute('href')); if(t) t.scrollIntoView({behavior: S.opts._calm ? 'auto' : 'smooth'}); });
   body.querySelectorAll('.ex:not(.ordem):not(.aberta):not(.comparar)').forEach(ex => {
     let erros = 0; const certo = +ex.dataset.certo;
+    { const f = feitoEx(c, ex); if(f !== null){ ex.classList.add('feito'); const o = ex.querySelector(`.exop[data-i="${certo}"]`); if(o) o.classList.add('ok'); ex.querySelector('.excom').hidden = false; conta(f === 0); } }
     ex.querySelectorAll('.exop').forEach(bt => bt.onclick = () => {
       if(ex.classList.contains('feito')) return;
-      if(+bt.dataset.i === certo){ bt.classList.add('ok'); ex.classList.add('feito'); conta(erros === 0); sfx('encaixa');
+      if(+bt.dataset.i === certo){ bt.classList.add('ok'); ex.classList.add('feito'); conta(erros === 0); guardaEx(c, ex, erros); sfx('encaixa');
         trilha.desafios.push({g: 'obs', ref: ex.dataset.ex, d: 1, e: erros}); ex.querySelector('.excom').hidden = false; }
       else { erros++; bt.classList.add('no'); bt.disabled = true; sfx('wrong'); const t = ex.querySelector('.extip'); if(t) t.hidden = false; }
     });
   });
   body.querySelectorAll('.ex.ordem').forEach(ex => {
     let pos = 0, erros = 0; const n = +ex.dataset.n;
+    const poe = bt => { bt.remove(); const li = document.createElement('li'); li.textContent = bt.querySelector('.ext').textContent; if(bt.dataset.r){ const r = document.createElement('span'); r.className = 'refv'; r.textContent = ' ' + bt.dataset.r; li.appendChild(r); } ex.querySelector('.feito').appendChild(li); };
+    { const f = feitoEx(c, ex); if(f !== null){ [...ex.querySelectorAll('.exop')].sort((a, b) => a.dataset.i - b.dataset.i).forEach(poe); ex.classList.add('feito'); ex.querySelector('.excom').hidden = false; conta(f === 0); return; } }
     ex.querySelectorAll('.exop').forEach(bt => bt.onclick = () => {
-      if(+bt.dataset.i === pos){ pos++; sfx('passo', null, pos); bt.remove(); const li = document.createElement('li'); li.textContent = bt.querySelector('.ext').textContent; if(bt.dataset.r){ const r = document.createElement('span'); r.className = 'refv'; r.textContent = ' ' + bt.dataset.r; li.appendChild(r); } ex.querySelector('.feito').appendChild(li);
-        if(pos === n){ ex.classList.add('feito'); ex.querySelector('.excom').hidden = false; conta(erros === 0); trilha.desafios.push({g: 'ordem', ref: ex.dataset.ex, d: 1, e: erros}); } }
+      if(+bt.dataset.i === pos){ pos++; sfx('passo', null, pos); poe(bt);
+        if(pos === n){ ex.classList.add('feito'); ex.querySelector('.excom').hidden = false; conta(erros === 0); guardaEx(c, ex, erros); trilha.desafios.push({g: 'ordem', ref: ex.dataset.ex, d: 1, e: erros}); } }
       else { erros++; sfx('wrong'); bt.classList.add('shake'); setTimeout(() => bt.classList.remove('shake'), 400); }
     });
   });
@@ -199,6 +225,9 @@ function ligaEstudo(c){
   vidaEstudo(body);
   $('#eExport').onclick = () => exportarCaderno(c);
   $('#eFim').onclick = () => concluirEstudo(c);
+  $('#eRefaz').onclick = () => { if(S.ex) delete S.ex[c.id]; save(); abrirEstudo(c.id); };
+  body.querySelectorAll('.ouvir').forEach(b => b.onclick = () => b.getAttribute('aria-pressed') === 'true' ? calaEstudo() : narraCena(c, +b.dataset.cena, false));
+  if(S.opts.tts && 'speechSynthesis' in window){ const b = body.querySelector('.ouvir'); if(b) narraCena(c, +b.dataset.cena, true); }
 }
 
 /* ---------- vida: o estudo reage à leitura e ao toque ---------- */
@@ -244,7 +273,7 @@ function vidaEstudo(body){
 
 function concluirEstudo(c){
   S.done[c.id] = true; if(corrida.tot) S.stats[c.id] = {ok: corrida.ok, tot: corrida.tot};
-  if(c.versiculo && !S.rev[c.id]) S.rev[c.id] = {n: 0, t: hoje()};
+  if(c.versiculo && !S.rev[c.id]) S.rev[c.id] = {n: 0, t: Date.now()};
   marcaDia(); save(); sfx('star', null, 7); brilho(innerWidth / 2, 200, 20); if(!S.opts._calm) [0, 1, 2].forEach(k => setTimeout(() => brilho(innerWidth * (.2 + .3 * k), 160 + 60 * k, 16, ['#F3C969', '#8fc06a', '#e9a6a0'][k]), 220 * (k + 1)));
   const idx = CAPS.indexOf(c), prox = CAPS[idx + 1], st = S.stats[c.id];
   $('#eFimBox').innerHTML = `<div class="box fimest"><h3>Estudo concluído</h3>
