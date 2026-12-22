@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.135.0';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.136.0';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -562,6 +562,7 @@ function openOptions(inGame){
   ${'vibrate' in navigator ? `<div class="opt"><span>Vibrar ao acertar</span>${tg('vib',o.vib)}</div>` : ''}
   <div class="opt"><span>Pedir avaliação no fim do capítulo</span>${tg('aval',o.aval)}</div>
   ${(S.aval||[]).length ? `<div class="opt"><span>${S.aval.some(a => !a.enviada) ? S.aval.filter(a => !a.enviada).length + ' avaliação(ões) não enviada(s)' : 'Avaliações guardadas: ' + S.aval.length}</span><button class="btn ghost" id="oAval" style="color:var(--la2)">${S.aval.some(a => !a.enviada) ? 'Enviar' : 'Enviar de novo'}</button></div>` : ''}
+  <div class="opt"><a href="privacidade.html" target="_blank" rel="noopener">Política de privacidade</a><button class="btn ghost" id="oApaga">Apagar meus dados</button></div>
   <p class="hint">Versão ${VERSAO_JOGO}. Texto baseado na Almeida Revista e Corrigida (ARC). Linhas entre aspas e marcadas “ARC” são citação exata; as demais seguem a ARC de perto. Confira cada referência na sua Bíblia.</p>
   <div class="row">${inGame?'<button class="btn" data-close>Voltar ao jogo</button><button class="btn ghost" id="oCaps">Capítulos</button>':'<button class="btn" data-close>Pronto</button>'}</div>`);
   $('#oTxt').oninput = e => { S.opts.txt = +e.target.value; applyOpts(); saveOpts(); };
@@ -569,8 +570,14 @@ function openOptions(inGame){
   $('#oSfx').oninput = e => { S.opts.sfx = +e.target.value; applyVol(); saveOpts(); sfx('tap'); };
   $('#mcard').querySelectorAll('.toggle').forEach(t => t.onclick = () => { const k = t.dataset.t; S.opts[k] = !S.opts[k]; t.setAttribute('aria-pressed', S.opts[k]); if(k==='tts' && !S.opts.tts) try{speechSynthesis.cancel()}catch(e){} applyOpts(); saveOpts(); });
   $('#mcard').querySelectorAll('.segb').forEach(b => b.onclick = () => { S.opts.modo = b.dataset.m; $('#mcard').querySelectorAll('.segb').forEach(x => x.setAttribute('aria-pressed', x === b)); saveOpts(); refreshTitle(); if(CAP && mode !== 'idle') { updChip(); render(); } });
+  $('#oApaga').onclick = confirmaApagar;
   const oc = $('#oCaps'); if(oc) oc.onclick = () => { closeModal(); openMenu(); };
   const oa = $('#oAval'); if(oa) oa.onclick = async () => { const p = S.aval.filter(a => !a.enviada), l = p.length ? p : S.aval.slice(-5); oa.disabled = true; oa.textContent = 'Enviando…'; const n = await enviarAvaliacoes(l); oa.textContent = n ? `Enviada(s): ${n}` : 'Sem conexão'; };
+}
+/* apaga tudo o que o app guarda neste aparelho; pede confirmação porque não há cópia em outro lugar */
+function confirmaApagar(){
+  openModal(`<div class="kick">Privacidade</div><h2 class="serif">Apagar meus dados?</h2><p>Isto apaga deste aparelho o progresso, as anotações do caderno, os versículos, as avaliações e as opções. Não dá para desfazer.</p><p class="hint">Avaliações que você já enviou não são apagadas por aqui: veja a política de privacidade.</p><div class="row"><button class="btn" data-close>Cancelar</button><button class="btn ghost" id="oApagaSim">Apagar tudo</button></div>`);
+  $('#oApagaSim').onclick = () => { try { localStorage.removeItem(SAVE_KEY); } catch(e){} location.reload(); };
 }
 function applyOpts(){
   document.documentElement.style.setProperty('--txt', S.opts.txt + 'px');

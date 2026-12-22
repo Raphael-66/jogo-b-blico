@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.136.0
+- Privacidade: a avaliação não pede mais a faixa de idade, e a que estava guardada no aparelho é apagada. O formulário diz o que é enviado e por qual serviço.
+- Política de privacidade (privacidade.html), com link em Opções e na avaliação. Abre também sem internet.
+- Opções: "Apagar meus dados", com confirmação.
+- Guia da Google Play refeito e pedido de autorização da ARC pronto para enviar (docs/pedido-sbb.md).
+
 ## 0.135.0
 - Perguntas de "Interpretar": alternativas novas em 1.189 perguntas, plausíveis e de tamanho parecido com a resposta certa. Antes a certa era a mais comprida em 95% delas.
 - "Complete" e "Quem disse" saíram de baixo do verso e foram para "Agora sem olhar", no fim da leitura.

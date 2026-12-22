@@ -1,7 +1,8 @@
 "use strict";
 /* AVALIAÇÃO DOS TESTADORES — um formulário curto no fim de cada capítulo.
    As respostas ficam no aparelho e só saem quando a família toca em Enviar (WhatsApp ou compartilhar).
-   Não pede nome, e-mail nem telefone. O texto enviado traz as respostas e as medidas do capítulo
+   Não pede nome, e-mail, telefone nem idade (o app é usado também por adolescentes). O que é enviado
+   está descrito em privacidade.html: mudou aqui, mude lá. O texto enviado traz as respostas e as medidas do capítulo
    (tempo, leitura atenta, desafios com erro), para o Raphael colar na conversa com o Claude. */
 
 /* As avaliações chegam por e-mail ao Raphael pelo FormSubmit (formsubmit.co), sem servidor próprio.
@@ -16,14 +17,16 @@ const PERGUNTAS = [
   {k:'aprendeu', q:'Você aprendeu algo novo sobre o texto?', ops:[['sim','Sim'],['um pouco','Um pouco'],['não','Não']], obr:true},
   {k:'claro', q:'Ficou claro o que fazer em cada passo?', ops:[['sim','Sim'],['mais ou menos','Mais ou menos'],['não','Não']], obr:true},
   {k:'volta', q:'Faria o próximo estudo?', ops:[['sim','Sim'],['talvez','Talvez'],['não','Não']], obr:true},
-  {k:'quem', q:'Como você estudou?', ops:[['sozinho','Sozinho'],['dupla ou família','Em dupla ou família'],['grupo','Em grupo (célula, classe)']], lembra:true},
-  {k:'idade', q:'Sua faixa de idade', ops:[['13 a 17','13 a 17'],['18 a 29','18 a 29'],['30 a 49','30 a 49'],['50 ou mais','50+']], lembra:true}
+  {k:'quem', q:'Como você estudou?', ops:[['sozinho','Sozinho'],['dupla ou família','Em dupla ou família'],['grupo','Em grupo (célula, classe)']], lembra:true}
 ];
 const ABERTAS = [
   {k:'historia', q:'O que você aprendeu de novo neste estudo?'},
   {k:'legal', q:'O que foi mais útil?'},
   {k:'chato', q:'Algo foi chato, difícil ou confuso?'}
 ];
+
+/* até a versão 0.135.0 o formulário pedia a faixa de idade: apaga do aparelho o que ficou guardado, antes de qualquer envio */
+if((S.aval || []).some(a => a && 'idade' in a)){ S.aval.forEach(a => { if(a) delete a.idade; }); save(); }
 
 function formAvaliacao(){
   const box = $('#avalia'); if(!box) return;
@@ -32,7 +35,7 @@ function formAvaliacao(){
   PERGUNTAS.forEach(p => { if(p.lembra && ult[p.k]) r[p.k] = ult[p.k]; });
   const nomeCap = CAP;
   box.innerHTML = `<div class="box aval"><h3>Ajude a melhorar o estudo</h3>
-    <p class="hint">Leva 1 minuto. Ao tocar em Enviar, as respostas vão por e-mail para o autor do aplicativo. Não escrevam nomes nem telefones.</p>
+    <p class="hint">Leva 1 minuto. Ao tocar em Enviar, as respostas, o tempo de estudo e os exercícios com erro vão por e-mail para o autor do aplicativo, pelo serviço FormSubmit. É opcional. Não escreva nomes, telefones nem assuntos pessoais. Se você tem menos de 18 anos, peça a um responsável antes de enviar. <a href="privacidade.html" target="_blank" rel="noopener">Privacidade</a></p>
     ${PERGUNTAS.map(p => `<div class="aq"><p>${esc(p.q)}</p><div class="chips" data-k="${p.k}">${p.ops.map(([v, t]) => `<button class="chipbtn${r[p.k] === v ? ' sel' : ''}" data-v="${esc(v)}" aria-pressed="${r[p.k] === v}"${p.k === 'div' ? ` aria-label="${v} de 5"` : ''}>${esc(t)}</button>`).join('')}</div></div>`).join('')}
     ${ABERTAS.map(p => `<div class="aq"><label for="av-${p.k}">${esc(p.q)}</label><textarea id="av-${p.k}" rows="2" maxlength="400"></textarea></div>`).join('')}
     <div class="row"><button class="btn" id="avEnviar" disabled>Enviar avaliação</button><button class="btn ghost" id="avPular" style="color:var(--la2)">Agora não</button></div>
@@ -66,7 +69,7 @@ function textoAvaliacao(a){
     `Capítulo ${a.num} (${a.cap}) · modo ${a.modo} · ${a.data}`,
     `Tempo: ${a.min != null ? a.min + ' min' : '?'} · Leitura atenta: ${a.atenta ? a.atenta.ok + '/' + a.atenta.tot : '?'}`,
     `Interesse: ${a.div}/5 · Aprendeu algo novo: ${a.aprendeu || '?'} · Ficou claro: ${a.claro} · Faria o próximo: ${a.volta}`,
-    `Como estudou: ${a.quem || '?'} · Idade: ${a.idade || '?'}`];
+    `Como estudou: ${a.quem || '?'}`];
   if(a.historia) l.push(`Aprendeu: ${a.historia}`);
   if(a.legal) l.push(`Mais útil: ${a.legal}`);
   if(a.chato) l.push(`Chato ou confuso: ${a.chato}`);

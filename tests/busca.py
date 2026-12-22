@@ -27,7 +27,8 @@ with sync_playwright() as p:
     pg.evaluate("navigator.serviceWorker.ready.then(() => 1)"); pg.goto(url); pg.wait_for_function("navigator.serviceWorker.controller"); pg.wait_for_timeout(300)
     pedidos.clear(); pg.goto(url); pg.wait_for_selector('#bNew'); pg.wait_for_timeout(300)
     assert len([x for x in pedidos if '.js' in x and 'sw.js' not in x]) == 0, ('abriu pela rede', pedidos[:5])
-    v = pg.evaluate("__T.VERSAO")
+    pg.goto(url + 'privacidade.html'); assert 'Política de privacidade' in pg.inner_text('h1'), 'a política abriu a tela do app'
+    pg.goto(url); pg.wait_for_selector('#bNew'); v = pg.evaluate("__T.VERSAO")
     for f in ('index.html', 'sw.js', 'js/motor.js'): q = tmp / f; q.write_text(q.read_text().replace(v, '9.9.9'))
     pg.goto(url); pg.wait_for_function("window.__T && __T.VERSAO === '9.9.9'", timeout=20000)   # a tela inicial se atualiza sozinha
     ctx.set_offline(True); pg.goto(url); pg.wait_for_selector('#bNew'); assert pg.evaluate("__T.VERSAO") == '9.9.9'; pg.click('#bNew'); pg.wait_for_selector('.capcard.prox')

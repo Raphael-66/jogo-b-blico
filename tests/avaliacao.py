@@ -14,7 +14,7 @@ with sync_playwright() as p:
     pg.goto(u); pg.evaluate("localStorage.clear()"); pg.evaluate(FALSO % 'true')
     pg.evaluate("__E.abrirEstudo('jose-37'); __E.concluirEstudo(__T.CAP)"); pg.wait_for_timeout(300)
     assert pg.is_disabled('#avEnviar')
-    for k, v in [('div', '4'), ('aprendeu', 'sim'), ('claro', 'mais ou menos'), ('volta', 'sim'), ('quem', 'grupo'), ('idade', '18 a 29')]:
+    for k, v in [('div', '4'), ('aprendeu', 'sim'), ('claro', 'mais ou menos'), ('volta', 'sim'), ('quem', 'grupo')]:
         pg.click(f'#avalia .chips[data-k="{k}"] [data-v="{v}"]')
     pg.fill('#av-historia', 'Os irmãos venderam José'); pg.fill('#av-chato', 'O mapa foi difícil')
     pg.click('#avEnviar'); pg.wait_for_timeout(300)
@@ -26,7 +26,7 @@ with sync_playwright() as p:
     assert pg.evaluate("__T.S.aval[0].enviada") is True
     # sem internet: fica guardada e sai depois sozinha
     pg.evaluate("window.__rede = false; __E.abrirEstudo('ur'); __E.concluirEstudo(__T.CAP)"); pg.wait_for_timeout(200)
-    assert pg.evaluate("document.querySelector('#avalia [data-k=idade] .sel').dataset.v") == '18 a 29'
+    assert pg.evaluate("document.querySelector('#avalia [data-k=quem] .sel').dataset.v") == 'grupo'
     for k, v in [('div', '5'), ('aprendeu', 'um pouco'), ('claro', 'sim'), ('volta', 'talvez')]:
         pg.click(f'#avalia .chips[data-k="{k}"] [data-v="{v}"]')
     pg.click('#avEnviar'); pg.wait_for_timeout(300)
@@ -38,5 +38,13 @@ with sync_playwright() as p:
     assert pg.evaluate("__T.S.aval.length") == 2
     pg.evaluate("__E.abrirEstudo('ur'); __E.concluirEstudo(__T.CAP)"); pg.wait_for_timeout(200)
     pg.click('#avPular'); assert pg.inner_html('#avalia') == ''
+    # privacidade: a idade não é pedida, a guardada por versões antigas some antes do envio, e tudo pode ser apagado
+    assert 'idade' not in json.dumps(env).lower() and pg.locator('#avalia [data-k=idade]').count() == 0
+    pg.evaluate("(() => { const d = JSON.parse(localStorage.getItem('jogobiblico.v2')); d.aval[0].idade = '13 a 17'; localStorage.setItem('jogobiblico.v2', JSON.stringify(d)); })()")
+    pg.reload(); pg.wait_for_timeout(300); assert 'idade' not in pg.evaluate("localStorage.getItem('jogobiblico.v2')")
+    pg.click('#bOpts'); assert pg.locator('#modal a[href="privacidade.html"]').count() == 1
+    pg.click('#oApaga'); pg.click('#modal [data-close]'); assert pg.evaluate("!!localStorage.getItem('jogobiblico.v2')"), 'cancelar apagou'
+    pg.click('#bOpts'); pg.click('#oApaga'); pg.click('#oApagaSim'); pg.wait_for_timeout(400)
+    assert pg.evaluate("__T.S.aval.length") == 0 and not pg.evaluate("localStorage.getItem('jogobiblico.v2')")
     assert not errs, errs
     print('AVALIAÇÃO OK'); b.close()
