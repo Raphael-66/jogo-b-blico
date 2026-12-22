@@ -54,12 +54,12 @@ CAPS.push({...CRI, id:'lc-01', title:'Lucas 1:5-25: Zacarias e Isabel', ref:'Lc 
   leitura:'Gênesis 18:9-14; 1 Samuel 1:9-20; Malaquias 3:1; 4:5-6; Lucas 1:5-25,57-80',
   interpretar:[
    {q:'Que histórias do Antigo Testamento Zacarias e Isabel lembram?',
-    ops:['Abraão e Sara, Ana e Elcana: casais sem filhos que Deus abençoou','Davi e Golias','Moisés e Faraó'],
+    ops:['Abraão e Sara, Ana e Elcana: casais sem filhos que Deus abençoou','Davi e Bate-Seba, Acabe e Jezabel: casais que perderam os seus filhos','Isaque e Rebeca, Boaz e Rute: casais que deixaram a terra por causa da fome'],
     com:'E não tinham filhos, porque Isabel era estéril, e ambos eram avançados em idade (Lc 1:7).', refs:'Lc 1:7; Gn 18:11; 1Sm 1:2'},
    {q:'Como a missão de João cumpre Malaquias?',
     com:'Ele viria no espírito e poder de Elias para converter os corações dos pais aos filhos e preparar o povo para o Senhor (Lc 1:17; Ml 4:5-6).', refs:'Lc 1:16-17; Ml 3:1; 4:5-6'},
    {q:'Por que Zacarias ficou mudo?',
-    ops:['Porque não creu nas palavras do anjo','Porque estava doente','Porque fez voto'],
+    ops:['Porque não creu nas palavras do anjo','Porque o susto lhe tirou a voz para sempre','Porque tinha feito voto de silêncio'],
     com:'Ficarás mudo... porquanto não creste nas minhas palavras (Lc 1:20).', refs:'Lc 1:18-22'}
   ],
   comparar:{t:'o fim e o começo', passagens:[
@@ -118,12 +118,12 @@ CAPS.push({...CRI, id:'lc-02', title:'Lucas 1:26-56: o anúncio a Maria', ref:'L
   leitura:'Gênesis 12:1-3; 18:14; 1 Samuel 2:1-10; 2 Samuel 7:12-16; Isaías 7:14; 9:6-7; Lucas 1:26-56',
   interpretar:[
    {q:'Que promessa antiga Gabriel menciona em Lc 1:32-33?',
-    ops:['A promessa a Davi de um trono eterno','A promessa a Noé','A promessa a Moisés'],
+    ops:['A promessa a Davi de um trono eterno','A promessa a Noé de um arco nas nuvens','A promessa a Moisés de um grande profeta'],
     com:'O Senhor Deus lhe dará o trono de Davi, seu pai, e o seu Reino não terá fim (Lc 1:32-33).', refs:'Lc 1:32-33; 2Sm 7:12-16'},
    {q:'Como a resposta de Maria é diferente da de Zacarias?',
     com:'Zacarias duvidou e pediu um sinal; Maria perguntou como seria e depois se entregou com fé: eis a serva do Senhor (Lc 1:18,34,38,45).', refs:'Lc 1:18-20,34-38,45'},
    {q:'A que promessa Maria liga tudo no fim do cântico?',
-    ops:['À promessa feita a Abraão e à sua descendência','À promessa de riqueza','À promessa de um templo'],
+    ops:['À promessa feita a Abraão e à sua descendência','À promessa feita a Salomão no dia em que o templo foi inaugurado','À promessa feita a Isabel de que João seria um grande profeta'],
     com:'Como falou a nossos pais, para com Abraão e a sua posteridade, para sempre (Lc 1:55).', refs:'Lc 1:54-55; Gn 12:3'}
   ],
   comparar:{t:'o Filho prometido', passagens:[
@@ -181,12 +181,12 @@ CAPS.push({...CRI, id:'mt-01', title:'Mateus 1:18-25: José e o Emanuel', ref:'M
   leitura:'Gênesis 3:15; Isaías 7:14; 9:6-7; Mateus 1:1-25; João 1:14; Mateus 28:20',
   interpretar:[
    {q:'O que mostra que José era justo?',
-    ops:['Quis agir corretamente sem expor Maria à vergonha, e obedeceu a Deus','Era rico','Era sacerdote'],
+    ops:['Quis agir corretamente sem expor Maria à vergonha, e obedeceu a Deus','Quis levar Maria aos juízes para que a lei fosse cumprida à risca, e obedeceu a César','Quis fugir sozinho para o Egito sem contar nada a ninguém, e esperou o menino nascer'],
     com:'Como era justo e a não queria infamar, intentou deixá-la secretamente (Mt 1:19).', refs:'Mt 1:19,24'},
    {q:'Do que Jesus salvaria o seu povo?',
     com:'Dos seus pecados: o problema mais profundo, desde o Éden (Mt 1:21; Gn 3).', refs:'Mt 1:21'},
    {q:'Que profecia se cumpre em Mt 1:23?',
-    ops:['Is 7:14, a virgem que daria à luz o Emanuel','Mq 5:2','Ml 4:5'],
+    ops:['Is 7:14, a virgem que daria à luz o Emanuel','Mq 5:2, a cidade em que o Rei de Israel ia nascer','Os 11:1, o filho que Deus chamaria do Egito'],
     com:'Eis que a virgem conceberá e dará à luz um filho, e chamá-lo-ão pelo nome de Emanuel (Mt 1:23).', refs:'Mt 1:22-23; Is 7:14'}
   ],
   comparar:{t:'Deus conosco', passagens:[
@@ -245,12 +245,12 @@ CAPS.push({...CRI, id:'lc-03', title:'Lucas 2:1-20: Belém', ref:'Lc 2:1-20',
   leitura:'Gênesis 3:15; 12:1-3; 2 Samuel 7:12-16; Isaías 9:6-7; Miqueias 5:2; Lucas 2:1-20; Gálatas 4:4-5',
   interpretar:[
    {q:'Como Deus usou o decreto de César?',
-    ops:['Para levar José e Maria a Belém, onde a profecia dizia que o Rei nasceria','Para punir José','Não teve importância'],
+    ops:['Para levar José e Maria a Belém, onde a profecia dizia que o Rei nasceria','Para que Jesus fosse contado como cidadão romano e pudesse viajar pelo império','Para que José pagasse os seus impostos atrasados e voltasse em paz para Nazaré'],
     com:'E subiu... José... à cidade de Davi, chamada Belém (Lc 2:4; Mq 5:2).', refs:'Lc 2:1-7; Mq 5:2'},
    {q:'Por que é significativo que os pastores ouviram primeiro?',
     com:'Deus anuncia o Salvador aos humildes, na cidade do pastor Davi; o Rei veio para todo o povo, a começar pelos simples (Lc 2:8-12).', refs:'Lc 2:8-12'},
    {q:'Quais títulos o anjo dá ao menino?',
-    ops:['Salvador, Cristo e Senhor','Rabi e Profeta','César e Rei'],
+    ops:['Salvador, Cristo e Senhor','Profeta, Mestre e Sacerdote','Rei de Roma, Juiz e Pastor'],
     com:'Vos nasceu hoje o Salvador, que é Cristo, o Senhor (Lc 2:11).', refs:'Lc 2:11'}
   ],
   comparar:{t:'a plenitude dos tempos', passagens:[

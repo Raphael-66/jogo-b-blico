@@ -58,12 +58,12 @@ CAPS.push({...ERA, id:'ex-41', title:'Êxodo 33: mostra-me a tua glória', ref:'
   leitura:'Êxodo 33:12-23; Salmo 27:4-8; João 1:14-18; Romanos 9:14-16; 2 Coríntios 3:18 – 4:6',
   interpretar:[
    {q:'Por que Moisés não quis ir para Canaã sem a presença de Deus?',
-    ops:['Porque o maior tesouro de Israel era Deus no meio deles','Porque o caminho era perigoso','Porque não sabia o caminho'],
+    ops:['Porque o maior tesouro de Israel era Deus no meio deles','Porque ele não conhecia o caminho para sair do deserto','Porque ele tinha medo de governar o povo sozinho em Canaã'],
     com:'Em que se conhecerá que achamos graça aos teus olhos? Acaso não é em andares conosco? (Êx 33:16). Sem Deus, Israel seria um povo como qualquer outro. O que importa não é chegar, mas chegar com ele.', refs:'Êx 33:14-16; Sl 73:25'},
    {q:'Por que Deus respondeu ao pedido de "glória" mostrando a sua "bondade"?',
     com:'Porque a glória de Deus é, no centro, a sua bondade, a sua misericórdia e o seu nome (Êx 33:19; 34:6-7). Deus quis ser conhecido não pelo terror, mas pela graça.', refs:'Êx 33:19; 34:6-7; Sl 145:8-9'},
    {q:'Por que ninguém pode ver a face de Deus e viver?',
-    ops:['Porque a santidade de Deus é grande demais para o homem pecador','Porque Deus é invisível por capricho','Porque Moisés era fraco da vista'],
+    ops:['Porque a santidade de Deus é grande demais para o homem pecador','Porque Deus não quer que o homem saiba que ele existe','Porque Deus tem um rosto terrível que ele prefere esconder'],
     com:'Homem nenhum verá a minha face e viverá (Êx 33:20). Mas o Filho, que está no seio do Pai, o fez conhecer (Jo 1:18). Vemos a glória de Deus na face de Jesus Cristo (2Co 4:6).', refs:'Êx 33:20; Jo 1:18; 1Tm 6:16; 2Co 4:6'}
   ],
   comparar:{t:'ver a glória', passagens:[
@@ -127,12 +127,12 @@ CAPS.push({...ERA, id:'ex-42', title:'Êxodo 34: misericordioso e piedoso', ref:
   leitura:'Êxodo 34; Salmo 103:8-14; Jonas 4:2; João 1:14-17; 2 Coríntios 3:7-18',
   interpretar:[
    {q:'Por que Deus descreveu o seu nome logo depois do pecado do bezerro?',
-    ops:['Para mostrar que a sua glória é a misericórdia que perdoa','Para assustar o povo de novo','Porque Moisés pediu uma lista de leis'],
+    ops:['Para mostrar que a sua glória é a misericórdia que perdoa','Para mostrar que o pecado do bezerro não tinha importância','Para mostrar que Moisés tinha direito a um novo nome'],
     com:'Depois do maior pecado do povo, Deus se apresentou como misericordioso e piedoso, que perdoa a iniquidade (Êx 34:6-7). A glória de Deus brilha mais forte justamente no perdão.', refs:'Êx 32 – 34:7; Sl 103:8-12'},
    {q:'Como Deus pode perdoar e, ao mesmo tempo, "não ter o culpado por inocente"?',
     com:'No Antigo Testamento, isso fica como um mistério. A cruz o resolve: Deus pune o pecado em Cristo e perdoa o pecador que crê. Assim ele é justo e justificador (Rm 3:25-26).', refs:'Êx 34:7; Rm 3:25-26; 2Co 5:21'},
    {q:'O que o rosto resplandecente de Moisés mostrava?',
-    ops:['Que ele tinha estado na presença de Deus','Que tinha tomado sol no monte','Que estava doente'],
+    ops:['Que ele tinha estado na presença de Deus','Que ele tinha ficado muito tempo ao sol','Que ele tinha se tornado igual a um anjo'],
     com:'A pele do seu rosto resplandecia, depois que falara com ele (Êx 34:29). Estar com Deus transforma. Paulo diz que, contemplando a glória do Senhor, somos transformados de glória em glória (2Co 3:18).', refs:'Êx 34:29-35; 2Co 3:18'}
   ],
   comparar:{t:'o nome do Senhor', passagens:[
@@ -196,12 +196,12 @@ CAPS.push({...ERA, id:'ex-43', title:'Êxodo 35–36: mais do que bastante', ref
   leitura:'Êxodo 35–36; 1 Crônicas 29:9-14; Marcos 12:41-44; 2 Coríntios 8:1-9; 9:6-8',
   interpretar:[
    {q:'Por que Deus pediu ofertas "voluntárias"?',
-    ops:['Porque ele se agrada do que é dado de coração, não à força','Porque não precisava de nada','Porque Moisés não podia cobrar'],
+    ops:['Porque ele se agrada do que é dado de coração, não à força','Porque ele ainda não sabia quanto a obra ia custar ao povo','Porque os levitas já tinham dado quase tudo o que faltava'],
     com:'Cada um, cujo coração é voluntariamente disposto (Êx 35:5). Deus ama ao que dá com alegria (2Co 9:7). Uma oferta à força seria só um imposto; uma oferta de coração é adoração.', refs:'Êx 35:5,21,29; 2Co 9:7'},
    {q:'O que é marcante no fato de o povo dar ouro de novo?',
     com:'Pouco antes, deram ouro para o bezerro (Êx 32:2-3). Agora, perdoados, deram para a casa de Deus, e tanto que foi preciso mandar parar (Êx 36:5-6). O perdão transforma a idolatria em generosidade.', refs:'Êx 32:2-3; 35:22; 36:5-7; Lc 7:47'},
    {q:'Como o trabalho foi repartido?',
-    ops:['Uns deram bens, outros trabalho, e Deus deu a sabedoria','Só Bezalel fez tudo','Os egípcios ajudaram'],
+    ops:['Uns deram bens, outros trabalho, e Deus deu a sabedoria','Uns mandavam, outros obedeciam, e Moisés pagava a todos','Os homens faziam tudo, e as mulheres só olhavam'],
     com:'Homens e mulheres deram joias, as mulheres fiaram, os sábios de coração trabalharam, e Deus encheu Bezalel e Aoliabe do seu Espírito (Êx 35:20-35). A casa de Deus foi obra de todo o povo.', refs:'Êx 35:20-35; 1Co 12:4-7; Ef 4:16'}
   ],
   comparar:{t:'dar com alegria', passagens:[
@@ -266,12 +266,12 @@ CAPS.push({...ERA, id:'ex-44', title:'Êxodo 37–39: a construção do taberná
   leitura:'Êxodo 37–39; Gênesis 1:31 – 2:3; Mateus 25:14-23; 2 Coríntios 8:18-21; Efésios 2:19-22',
   interpretar:[
    {q:'Por que Êxodo repete as instruções quase palavra por palavra?',
-    ops:['Para mostrar que tudo foi feito exatamente como Deus ordenou','Porque o autor esqueceu que já tinha escrito','Para encher espaço'],
+    ops:['Para mostrar que tudo foi feito exatamente como Deus ordenou','Para mostrar que Moisés precisou corrigir o primeiro projeto','Para que os povos vizinhos pudessem copiar o tabernáculo'],
     com:'Os capítulos 25–31 dizem "farás"; os capítulos 36–39 dizem "fez". A repetição mostra obediência completa: assim o fizeram (Êx 39:32). Depois do bezerro, o povo fez tudo do jeito de Deus.', refs:'Êx 25:9,40; 39:32,42-43'},
    {q:'O que a pia feita de espelhos ensina?',
     com:'Aquelas mulheres deram objetos de vaidade para fazer a pia da purificação (Êx 38:8). Deixaram de olhar para si mesmas para que os sacerdotes se purificassem diante de Deus. Servir a Deus muitas vezes começa por abrir mão do que alimenta o nosso ego.', refs:'Êx 38:8; Fp 2:3-4'},
    {q:'Com o que se parece "viu Moisés toda a obra... e os abençoou"?',
-    ops:['Com Deus vendo a criação e abençoando o sétimo dia','Com Faraó vendo os tijolos','Com Noé vendo a arca'],
+    ops:['Com Deus vendo a criação e abençoando o sétimo dia','Com Noé vendo a arca pronta e fechando a porta por dentro','Com Jacó vendo os rebanhos e abençoando os seus filhos'],
     com:'Viu Deus tudo quanto tinha feito... e abençoou (Gn 1:31; 2:3). O tabernáculo era como uma nova criação: um lugar onde Deus voltaria a morar com o homem, como no Éden.', refs:'Gn 1:31; 2:1-3; Êx 39:43'}
   ],
   comparar:{t:'a obra concluída', passagens:[
@@ -338,12 +338,12 @@ CAPS.push({...ERA, id:'ex-45', title:'Êxodo 40: a glória enche o tabernáculo'
   leitura:'Êxodo 40; 1 Reis 8:10-11; João 1:14; 1 Coríntios 3:16; 6:19-20; Apocalipse 21:1-4',
   interpretar:[
    {q:'Qual é o grande final do livro de Êxodo?',
-    ops:['Deus vem habitar no meio do seu povo','Israel conquista Canaã','Moisés morre no monte'],
+    ops:['Deus vem habitar no meio do seu povo','Israel entra enfim na terra de Canaã','Moisés morre e Josué toma o seu lugar'],
     com:'A glória do Senhor encheu o tabernáculo (Êx 40:34). O livro começa com Israel escravo e termina com Deus morando entre eles. O alvo da salvação é a presença de Deus.', refs:'Êx 1:11-14; 29:45-46; 40:34-38'},
    {q:'Por que Moisés não podia entrar na tenda?',
     com:'Porque a nuvem e a glória a enchiam (Êx 40:35). A presença de Deus era tão santa e tão forte que nem Moisés podia entrar. Seria preciso um sacerdote e um sacrifício, como Levítico explicará logo depois (Lv 1:1; 16).', refs:'Êx 40:35; Lv 1:1; 16:2; Hb 10:19-22'},
    {q:'O que a nuvem sobre o tabernáculo fazia nas jornadas?',
-    ops:['Mostrava quando o povo devia caminhar e quando devia parar','Fazia chover no deserto','Escondia o povo dos inimigos e mais nada'],
+    ops:['Mostrava quando o povo devia caminhar e quando devia parar','Fazia chover todas as tardes para dar água ao povo','Escondia o povo dos inimigos que vinham do Egito'],
     com:'Quando a nuvem se levantava, caminhavam; se não se levantava, não caminhavam (Êx 40:36-37). Deus guiava cada passo. Hoje o Espírito guia os filhos de Deus (Rm 8:14).', refs:'Êx 40:36-38; Nm 9:15-23; Rm 8:14'}
   ],
   comparar:{t:'a glória que habita', passagens:[

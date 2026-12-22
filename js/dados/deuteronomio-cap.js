@@ -50,12 +50,12 @@ CAPS.push({...ERA, id:'dt-01', title:'Deuteronômio 1: onze dias, quarenta anos'
   leitura:'Deuteronômio 1; Números 13–14; Isaías 46:3-4; Hebreus 3:12-19',
   interpretar:[
    {q:'Por que Moisés começa contando a história de novo?',
-    ops:['Para que a nova geração aprenda com o erro dos pais','Porque tinha esquecido','Para culpar os mortos'],
+    ops:['Para que a nova geração aprenda com o erro dos pais','Para que a nova geração sinta saudade da vida no Egito','Para que o povo saiba quem deve pagar pelos erros'],
     com:'A geração que ouvia tinha sido criança em Cades. Moisés repete a história para que eles creiam onde os pais duvidaram (Dt 1:35-39).', refs:'Dt 1:35-39; 1Co 10:11'},
    {q:'O que "onze jornadas" e "quarenta anos" ensinam juntos?',
     com:'Que o problema não era a distância, mas o coração. Deus tinha aberto o caminho; a incredulidade o transformou em décadas de espera (Dt 1:2-3,32).', refs:'Dt 1:2-3,32; Hb 3:19'},
    {q:'Qual imagem Moisés usa para o cuidado de Deus?',
-    ops:['Um pai que leva o filho no colo','Um rei que cobra tributo','Um juiz distante'],
+    ops:['Um pai que leva o filho no colo','Um rei que manda servos à frente','Um pastor que vende as ovelhas'],
     com:'Como um homem leva o seu filho, por todo o caminho (Dt 1:31). Deus carregou o povo, mesmo quando o povo não confiava nele.', refs:'Dt 1:31; Is 46:3-4; Os 11:3'}
   ],
   comparar:{t:'adiante de vós', passagens:[
@@ -118,12 +118,12 @@ CAPS.push({...ERA, id:'dt-02', title:'Deuteronômio 2–3: Seom e Ogue, as vitó
   leitura:'Deuteronômio 2:1 – 3:22; Números 21:21-35; Salmo 136:16-22; Romanos 12:17-21',
   interpretar:[
    {q:'O que a proibição sobre Edom, Moabe e Amom ensina?',
-    ops:['Que Deus é Senhor de todas as nações e dá terras a quem quer','Que Israel era fraco','Que esses povos eram bons'],
+    ops:['Que Deus é Senhor de todas as nações e dá terras a quem quer','Que Deus amava mais aqueles povos do que amava o próprio Israel','Que Israel era fraco demais para lutar com qualquer nação vizinha'],
     com:'Eu dei a Esaú o monte Seir por herança (Dt 2:5). Deus também cuidou dos parentes de Israel.', refs:'Dt 2:5,9,19; At 17:26'},
    {q:'Por que Seom foi derrotado se Israel pediu paz?',
     com:'Porque Seom recusou e saiu à guerra (Dt 2:30-32). Deus usou a dureza dele como juízo, e a vitória foi entregue a Israel.', refs:'Dt 2:26-36'},
    {q:'Qual lição Moisés tira das vitórias para Josué?',
-    ops:['Assim Deus fará a todos os reinos; não temais','Confie no seu exército','Evite toda guerra'],
+    ops:['Assim Deus fará a todos os reinos; não temais','Assim vencereis enquanto eu, Moisés, estiver convosco','Assim conhecereis a força do vosso próprio braço'],
     com:'Os teus olhos viram tudo o que o Senhor fez a estes dois reis; assim fará a todos os reinos (Dt 3:21-22).', refs:'Dt 3:21-22; Js 1:9'}
   ],
   comparar:{t:'não temais', passagens:[
@@ -179,7 +179,7 @@ CAPS.push({...ERA, id:'dt-03', title:'Deuteronômio 3: Moisés vê a terra, mas 
   leitura:'Números 20:7-13; Deuteronômio 3:23-29; 34:1-5; Mateus 17:1-3; 2 Coríntios 12:7-10',
   interpretar:[
    {q:'Por que Deus disse não a Moisés?',
-    ops:['Por causa de Meribá, quando não santificou o Senhor','Porque Moisés era velho demais','Porque Josué pediu'],
+    ops:['Por causa de Meribá, quando não santificou o Senhor','Por causa do egípcio que ele matou quando era jovem','Por causa do bezerro de ouro, que ele não impediu'],
     com:'Porquanto não me crestes, para me santificar (Nm 20:12). O líder recebeu uma disciplina séria diante do povo.', refs:'Nm 20:12; Dt 32:51'},
    {q:'Como Deus mostrou graça junto com o não?',
     com:'Deixou Moisés ver a terra inteira (Dt 3:27) e lhe deu a honra de preparar Josué (Dt 3:28). Séculos depois, Moisés apareceu na terra, no monte, com Jesus (Mt 17:3).', refs:'Dt 3:27-28; Mt 17:1-3'},
@@ -242,12 +242,12 @@ CAPS.push({...ERA, id:'dt-04', title:'Deuteronômio 4: guarda-te, não esqueças
   leitura:'Deuteronômio 4; Jeremias 29:11-14; João 4:21-24; Colossenses 1:15-20',
   interpretar:[
    {q:'Por que não acrescentar nem tirar da palavra?',
-    ops:['Porque a palavra de Deus é completa e suficiente','Porque é difícil escrever','Porque os sacerdotes proibiam'],
+    ops:['Porque a palavra de Deus é completa e suficiente','Porque o povo tinha pouca memória para muitas leis','Porque Moisés já não tinha onde escrever mais nada'],
     com:'Não acrescentareis à palavra que vos mando, nem diminuireis dela (Dt 4:2). A obediência começa respeitando o que Deus disse, sem ajustes.', refs:'Dt 4:2; Pv 30:5-6; Ap 22:18-19'},
    {q:'Como o Horebe ensina a adorar sem imagens?',
     com:'Deus se revelou pela voz e pela palavra, não por uma forma (Dt 4:12). Qualquer imagem diminuiria a Deus e o igualaria às criaturas (Dt 4:16-19).', refs:'Dt 4:12-19; Rm 1:22-23'},
    {q:'Que esperança Moisés dá mesmo prevendo o exílio?',
-    ops:['Se buscarem a Deus de todo o coração, o acharão','Nenhuma esperança','Que outro deus os salvaria'],
+    ops:['Se buscarem a Deus de todo o coração, o acharão','Se lutarem com bravura contra os inimigos, voltarão','Se esperarem setenta anos em silêncio, serão ricos'],
     com:'De lá buscarás ao Senhor, e o acharás (Dt 4:29), porque o Senhor é misericordioso (Dt 4:31).', refs:'Dt 4:25-31; Jr 29:13-14'}
   ],
   comparar:{t:'a imagem de Deus', passagens:[
@@ -311,12 +311,12 @@ CAPS.push({...ERA, id:'dt-05', title:'Deuteronômio 5: os Dez Mandamentos repeti
   leitura:'Êxodo 20:1-17; Deuteronômio 5; Jeremias 31:31-34; Mateus 22:34-40; Hebreus 8:8-12',
   interpretar:[
    {q:'Por que os mandamentos começam com "te tirei do Egito"?',
-    ops:['Porque a obediência responde à graça de Deus','Para lembrar a geografia','Para assustar o povo'],
+    ops:['Porque a obediência responde à graça de Deus','Porque o povo ainda devia pagar pela sua saída','Porque só os que nasceram no Egito deviam obedecer'],
     com:'Primeiro Deus salvou, depois deu a lei (Dt 5:6). Obedecemos porque fomos libertados, não para ser libertados.', refs:'Dt 5:6; Ef 2:8-10'},
    {q:'Qual a diferença no motivo do sábado entre Êxodo e Deuteronômio?',
     com:'Em Êxodo, a criação (Êx 20:11); em Deuteronômio, a libertação do Egito, com descanso também para servos e estrangeiros (Dt 5:14-15). O sábado é presente de Deus para todos da casa.', refs:'Êx 20:8-11; Dt 5:12-15'},
    {q:'O que faltava ao povo, segundo Deus?',
-    ops:['Um coração que o temesse sempre','Mais leis','Um rei forte'],
+    ops:['Um coração que o temesse sempre','Uma terra que fosse só dele','Um exército forte e bem armado'],
     com:'Quem dera que eles tivessem tal coração (Dt 5:29). Deus prometeria um coração novo na nova aliança.', refs:'Dt 5:29; 30:6; Jr 31:33'}
   ],
   comparar:{t:'a lei no coração', passagens:[

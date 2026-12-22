@@ -49,12 +49,12 @@ CAPS.push({...REIS, id:'am-01', title:'Amós 1–2: por três transgressões e p
   leitura:'2 Reis 14:23-29; Amós 1–2; Lucas 12:47-48; Tiago 2:1-9; 1 Pedro 4:17',
   interpretar:[
    {q:'Por que Amós começou falando das nações vizinhas?',
-    ops:['Para fechar o cerco até chegar ao próprio Israel','Porque não gostava dos vizinhos','Porque Israel era inocente'],
+    ops:['Para fechar o cerco até chegar ao próprio Israel','Para mostrar que Israel era o único povo sem culpa alguma','Para que as nações viessem ouvi-lo em Betel naquele ano'],
     com:'Depois das nações e de Judá, ele chega: por três transgressões de Israel e por quatro (Am 2:6).', refs:'Am 1:3 – 2:6'},
    {q:'Quais eram os pecados principais de Israel?',
     com:'Injustiça contra os pobres, corrupção, imoralidade e religião hipócrita (Am 2:6-8).', refs:'Am 2:6-8'},
    {q:'Por que a culpa de Israel era maior?',
-    ops:['Porque Deus o tinha tirado do Egito e dado profetas e a lei','Porque era maior que os vizinhos','Porque tinha mais reis'],
+    ops:['Porque Deus o tinha tirado do Egito e dado profetas e a lei','Porque tinha mais terras, mais ouro e mais soldados que todos os vizinhos','Porque os profetas nunca tinham sido enviados às tribos do norte'],
     com:'Eu vos fiz subir da terra do Egito... e dentre vossos filhos suscitei profetas (Am 2:10-11).', refs:'Am 2:9-12'}
   ],
   comparar:{t:'o juízo começa em casa', passagens:[
@@ -111,12 +111,12 @@ CAPS.push({...REIS, id:'am-02', title:'Amós 3–4: prepara-te para te encontrar
   leitura:'Levítico 26:14-20; Amós 3–4; Romanos 2:4-6; Hebreus 3:12-15; 9:27',
   interpretar:[
    {q:'Por que ser escolhido por Deus aumentava a responsabilidade de Israel?',
-    ops:['Porque quem conhece mais a Deus responde por mais','Porque Israel era maior','Porque não aumentava'],
+    ops:['Porque quem conhece mais a Deus responde por mais','Porque Deus ama menos quem ele escolhe primeiro','Porque os escolhidos nunca mais podem ser perdoados'],
     com:'A vós somente conheci; portanto, todas as vossas injustiças visitarei sobre vós (Am 3:2).', refs:'Am 3:1-2'},
    {q:'Por que as mulheres de Samaria são chamadas de "vacas de Basã"?',
     com:'Porque viviam no luxo, como gado gordo, às custas da opressão dos pobres (Am 4:1).', refs:'Am 4:1-3'},
    {q:'Qual era o propósito das pragas de Am 4:6-11?',
-    ops:['Chamar o povo a voltar para Deus','Apenas destruir','Mostrar a força da natureza'],
+    ops:['Chamar o povo a voltar para Deus','Castigar o povo sem lhe dar chance de voltar','Fazer o povo sair da terra em busca de comida'],
     com:'Contudo, não vos convertestes a mim, disse o Senhor (Am 4:6).', refs:'Am 4:6-11'}
   ],
   comparar:{t:'os avisos de Deus', passagens:[
@@ -173,12 +173,12 @@ CAPS.push({...REIS, id:'am-03', title:'Amós 5: corra o juízo como as águas', 
   leitura:'Isaías 1:11-17; Amós 5; Miqueias 6:6-8; Mateus 23:23; Tiago 1:26-27',
   interpretar:[
    {q:'Por que Deus disse para não buscar Betel?',
-    ops:['Porque a vida está no Senhor, não num santuário religioso corrompido','Porque Betel era longe','Porque Betel era pequena'],
+    ops:['Porque a vida está no Senhor, não num santuário religioso corrompido','Porque Betel ficava longe demais, e a viagem era perigosa para os mais velhos','Porque Betel já tinha sido destruída, e não havia mais altar naquele lugar'],
     com:'Buscai-me e vivei. Mas não busqueis a Betel (Am 5:4-5).', refs:'Am 5:4-6'},
    {q:'Por que Deus rejeitou as festas de Israel?',
     com:'Porque o culto acontecia junto com injustiça e opressão dos pobres (Am 5:12,21-24).', refs:'Am 5:21-24'},
    {q:'O que significa a justiça correr "como ribeiro impetuoso"?',
-    ops:['Justiça constante, que não seca, como um rio perene','Justiça só nas festas','Justiça só para os ricos'],
+    ops:['Justiça constante, que não seca, como um rio perene','Justiça rápida e violenta, que derruba tudo, como uma enchente','Justiça que aparece só na estação das chuvas e depois desaparece'],
     com:'Corra, porém, o juízo como as águas, e a justiça, como ribeiro impetuoso (Am 5:24).', refs:'Am 5:24'}
   ],
   comparar:{t:'culto e justiça', passagens:[
@@ -234,12 +234,12 @@ CAPS.push({...REIS, id:'am-04', title:'Amós 6: ai dos que andam à vontade em S
   leitura:'Amós 6; Lucas 12:16-21; 16:19-31; Romanos 12:15; 1 Timóteo 6:17-19',
   interpretar:[
    {q:'Qual era o principal pecado dos ricos em Amós 6?',
-    ops:['A indiferença à ruína do povo enquanto viviam no luxo','Trabalhar demais','Não ter casas'],
+    ops:['A indiferença à ruína do povo enquanto viviam no luxo','O costume de ouvir música nas festas em vez de trabalhar com as mãos','A recusa de pagar ao rei os impostos cobrados sobre o vinho e o azeite'],
     com:'Mas não se afligem pela quebra de José (Am 6:6).', refs:'Am 6:1-6'},
    {q:'Que ironia há em Am 6:7?',
     com:'Os que se achavam os primeiros da nação seriam os primeiros a ir para o cativeiro (Am 6:1,7).', refs:'Am 6:1,7'},
    {q:'O que as imagens de cavalos na rocha mostram?',
-    ops:['Que transformar a justiça em veneno é tão absurdo quanto arar pedra','Que Israel tinha bons cavalos','Que a terra era rochosa'],
+    ops:['Que transformar a justiça em veneno é tão absurdo quanto arar pedra','Que os cavalos de Israel eram fracos e não serviam para a guerra na montanha','Que os lavradores precisavam de ferramentas melhores para plantar trigo'],
     com:'Mas vós haveis tornado o juízo em fel (Am 6:12).', refs:'Am 6:12'}
   ],
   comparar:{t:'o rico indiferente', passagens:[
@@ -296,12 +296,12 @@ CAPS.push({...REIS, id:'am-05', title:'Amós 7: o prumo e o sacerdote de Betel',
   leitura:'Êxodo 32:11-14; Amós 7; Atos 4:13-20; 5:27-29; 1 Coríntios 1:26-29',
   interpretar:[
    {q:'O que as duas primeiras visões mostram sobre Amós?',
-    ops:['Que ele amava o povo e intercedia, mesmo anunciando juízo','Que ele queria o juízo','Que ele não orava'],
+    ops:['Que ele amava o povo e intercedia, mesmo anunciando juízo','Que ele não se importava com o povo e queria o juízo o quanto antes','Que ele tinha medo do rei e por isso pediu a Deus outra missão'],
     com:'Senhor Jeová, perdoa, rogo-te; como se levantará Jacó? (Am 7:2).', refs:'Am 7:1-6'},
    {q:'O que representa o prumo?',
     com:'A medida reta de Deus pela qual Israel foi avaliado e achado torto (Am 7:7-8).', refs:'Am 7:7-9'},
    {q:'Qual foi a defesa de Amós diante de Amazias?',
-    ops:['Que foi o Senhor quem o chamou, não uma escolha profissional','Que ele era sacerdote também','Que o rei o mandou'],
+    ops:['Que foi o Senhor quem o chamou, não uma escolha profissional','Que o rei de Judá o tinha mandado a Betel com uma carta e uma ordem','Que ele era filho de profeta e tinha estudado desde menino para isso'],
     com:'O Senhor me tirou de após o gado e o Senhor me disse: Vai e profetiza (Am 7:15).', refs:'Am 7:14-15'}
   ],
   comparar:{t:'chamados por Deus', passagens:[
@@ -357,12 +357,12 @@ CAPS.push({...REIS, id:'am-06', title:'Amós 8: fome de ouvir as palavras do Sen
   leitura:'Deuteronômio 8:1-3; 25:13-16; 1 Samuel 3:1; Amós 8; Mateus 4:1-4; João 6:66-69',
   interpretar:[
    {q:'Que jogo de palavras há na visão do cesto?',
-    ops:['Frutos de verão (qayits) e fim (qets) soam parecido','Cesto e casa','Verão e inverno'],
+    ops:['Frutos de verão (qayits) e fim (qets) soam parecido','Figos (teenim) e fome (raav) são escritos com as mesmas letras','Cesto (kelub) e rei (melek) têm quase o mesmo som em hebraico'],
     com:'Um cesto de frutos do verão... Chegou o fim sobre o meu povo Israel (Am 8:1-2).', refs:'Am 8:1-2'},
    {q:'Como os comerciantes mostravam o seu coração?',
     com:'Guardavam o sábado por fora, mas contavam as horas para voltar a enganar no peso e explorar os pobres (Am 8:4-6).', refs:'Am 8:4-6'},
    {q:'Por que a fome da palavra é o pior juízo?',
-    ops:['Porque sem a palavra de Deus não há vida nem direção','Porque não há pão','Porque não há água'],
+    ops:['Porque sem a palavra de Deus não há vida nem direção','Porque sem pregadores as festas ficam menos bonitas','Porque a falta de pão nunca faz mal de verdade ao povo'],
     com:'Não fome de pão, nem sede de água, mas de ouvir as palavras do Senhor (Am 8:11).', refs:'Am 8:11-12; Dt 8:3'}
   ],
   comparar:{t:'viver da palavra', passagens:[
@@ -418,12 +418,12 @@ CAPS.push({...REIS, id:'am-07', title:'Amós 9: levantarei o tabernáculo de Dav
   leitura:'2 Samuel 7:12-16; Salmo 139:7-12; Amós 9; Lucas 1:30-33; Atos 15:12-18',
   interpretar:[
    {q:'O que a visão de Am 9:1-4 ensina?',
-    ops:['Que ninguém pode se esconder de Deus','Que Deus mora só no templo','Que o mar é um esconderijo'],
+    ops:['Que ninguém pode se esconder de Deus','Que só os reis serão julgados por Deus','Que no fundo do mar há segurança'],
     com:'Ainda que cavem até ao inferno, a minha mão os tirará dali (Am 9:2).', refs:'Am 9:1-4'},
    {q:'O que significa a imagem da peneira?',
     com:'Que Deus julgaria e espalharia Israel, mas preservaria cada grão fiel (Am 9:8-9).', refs:'Am 9:8-10'},
    {q:'Como Tiago usou Am 9:11-12?',
-    ops:['Para mostrar que os gentios entrando na igreja cumpriam a profecia','Para falar de reconstruir um prédio','Não usou'],
+    ops:['Para mostrar que os gentios entrando na igreja cumpriam a profecia','Para mostrar que os gentios precisavam primeiro ser circuncidados na lei','Para mostrar que a igreja devia voltar a oferecer sacrifícios em Jerusalém'],
     com:'Reedificarei o tabernáculo de Davi... para que o resto dos homens busque ao Senhor (At 15:16-17).', refs:'At 15:13-18'}
   ],
   comparar:{t:'a casa de Davi', passagens:[

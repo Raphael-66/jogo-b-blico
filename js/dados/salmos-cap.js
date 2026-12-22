@@ -56,12 +56,12 @@ CAPS.push({...REINO, id:'sl-01', title:'Salmos 1–2: os dois caminhos e o Rei u
   leitura:'Josué 1:8; Salmos 1–2; Jeremias 17:5-8; Mateus 3:17; 7:13-27; Atos 4:24-30; 13:32-33; Hebreus 1:5',
   interpretar:[
    {q:'Por que o justo é como uma árvore?',
-    ops:['Tem raízes na Palavra, dá fruto e não murcha','Porque é alto','Porque mora no campo'],
+    ops:['Tem raízes na Palavra, dá fruto e não murcha','Nasce sozinho, cresce depressa e nunca é podado','Dá sombra aos reis, não aos pobres da terra'],
     com:'Será como a árvore plantada junto a ribeiros de águas... e as suas folhas não cairão (Sl 1:3).', refs:'Sl 1:2-3'},
    {q:'Quem é o "Ungido" e "Filho" do Salmo 2?',
     com:'Primeiro, o rei da casa de Davi; plenamente, Jesus, o Cristo, como os apóstolos ensinaram (At 4:25-28; 13:33).', refs:'Sl 2:2,7; At 4:25-28; 13:33'},
    {q:'Como os dois salmos terminam?',
-    ops:['Com bênção para quem segue a Palavra e confia no Filho','Com guerra','Com tristeza'],
+    ops:['Com bênção para quem segue a Palavra e confia no Filho','Com uma lista dos reis que obedeceram a Deus em Israel','Com um pedido de vingança contra todos os povos da terra'],
     com:'Bem-aventurado o varão (Sl 1:1)... Bem-aventurados todos aqueles que nele confiam (Sl 2:12).', refs:'Sl 1:1; 2:12'}
   ],
   comparar:{t:'Tu és meu Filho', passagens:[
@@ -120,12 +120,12 @@ CAPS.push({...REINO, id:'sl-02', title:'Salmos 3–7: salmos da fuga de Absalão
   leitura:'2 Samuel 15:13-30; 16:5-14; Salmos 3–7; Marcos 1:35; 4:35-41; Filipenses 4:6-7',
   interpretar:[
    {q:'Em que situação Davi escreveu o Salmo 3?',
-    ops:['Fugindo do próprio filho, Absalão','Lutando com Golias','Construindo o templo'],
+    ops:['Fugindo do próprio filho, Absalão','Lutando contra o gigante Golias','Cuidando das ovelhas em Belém'],
     com:'Salmo de Davi, quando fugia de diante da face de Absalão, seu filho (Sl 3:título).', refs:'Sl 3:1-2; 2Sm 15:13-14'},
    {q:'O que o sono tranquilo de Davi mostra?',
     com:'Confiança: mesmo cercado de inimigos, ele descansou porque Deus o sustentava (Sl 3:5; 4:8).', refs:'Sl 3:5-6; 4:8'},
    {q:'Como o Salmo 6 muda no fim?',
-    ops:['Do choro para a certeza de que Deus ouviu','Da alegria para a tristeza','Não muda'],
+    ops:['Do choro para a certeza de que Deus ouviu','Da alegria para o medo de morrer cedo','Da confissão para um pedido de vingança'],
     com:'O Senhor já ouviu a minha súplica; o Senhor aceitará a minha oração (Sl 6:9).', refs:'Sl 6:6-10'}
   ],
   comparar:{t:'dormir em paz', passagens:[
@@ -183,12 +183,12 @@ CAPS.push({...REINO, id:'sl-03', title:'Salmos 8–10: que é o homem, para que 
   leitura:'Gênesis 1:26-28; Salmos 8–10; Mateus 21:14-16; 1 Coríntios 1:26-29; Hebreus 2:5-9',
   interpretar:[
    {q:'O que Davi sentiu ao olhar o céu?',
-    ops:['Admiração por Deus e espanto de Deus se lembrar do homem','Medo das estrelas','Orgulho de si mesmo'],
+    ops:['Admiração por Deus e espanto de Deus se lembrar do homem','Medo do escuro e saudade do tempo em que era apenas pastor em Belém','Orgulho por ser rei e senhor de tudo o que via ao seu redor'],
     com:'Quando vejo os teus céus... que é o homem mortal para que te lembres dele? (Sl 8:3-4).', refs:'Sl 8:3-4'},
    {q:'Como Hebreus aplica o Salmo 8 a Jesus?',
     com:'Jesus se fez homem, um pouco menor que os anjos, sofreu a morte e foi coroado de glória: nele o homem recupera o domínio perdido (Hb 2:6-9).', refs:'Sl 8:5-6; Hb 2:6-9'},
    {q:'O que o Salmo 10 mostra sobre a oração?',
-    ops:['Que podemos perguntar "por quê?" e continuar confiando','Que não se deve reclamar','Que Deus nunca ouve'],
+    ops:['Que podemos perguntar "por quê?" e continuar confiando','Que perguntar "por quê?" a Deus é sempre um pecado','Que só devemos orar quando não temos nenhuma dúvida'],
     com:'Por que estás ao longe, Senhor?... Tu, Senhor, ouviste os desejos dos mansos (Sl 10:1,17).', refs:'Sl 10:1,17-18'}
   ],
   comparar:{t:'que é o homem?', passagens:[
@@ -247,12 +247,12 @@ CAPS.push({...REINO, id:'sl-04', title:'Salmos 11–15: no Senhor confio; quem h
   leitura:'Salmos 11–15; 24:3-6; Isaías 33:14-16; Romanos 3:10-12; Hebreus 10:19-22',
   interpretar:[
    {q:'Por que Davi não fugiu como pássaro?',
-    ops:['Porque confiava no Senhor, que está no seu templo e vê tudo','Porque não tinha medo','Porque não sabia voar'],
+    ops:['Porque confiava no Senhor, que está no seu templo e vê tudo','Porque tinha soldados suficientes para vencer todos os seus inimigos','Porque os montes estavam cercados e já não havia caminho aberto'],
     com:'No Senhor confio... O Senhor está no seu santo templo... os seus olhos contemplam (Sl 11:1,4).', refs:'Sl 11:1-4'},
    {q:'Que caminho o Salmo 13 percorre?',
     com:'Da queixa ("até quando?") ao pedido e à confiança alegre na benignidade de Deus (Sl 13:1-6).', refs:'Sl 13'},
    {q:'Quem pode morar na presença de Deus, segundo o Salmo 15?',
-    ops:['Quem anda em sinceridade, pratica a justiça e fala a verdade','Quem é rico','Quem é sacerdote'],
+    ops:['Quem anda em sinceridade, pratica a justiça e fala a verdade','Quem nunca cometeu pecado, é rico e vem de uma família de levitas','Quem jejua duas vezes por semana e leva os maiores sacrifícios'],
     com:'Aquele que anda em sinceridade, e pratica a justiça, e fala verazmente (Sl 15:2).', refs:'Sl 15:1-5'}
   ],
   comparar:{t:'subir ao monte do Senhor', passagens:[
@@ -310,12 +310,12 @@ CAPS.push({...REINO, id:'sl-05', title:'Salmos 16–17: tu me farás ver a vered
   leitura:'Números 18:20; Salmos 16–17; 73:25-26; Atos 2:22-36; 13:32-37; 1 João 3:1-3',
   interpretar:[
    {q:'O que significa "o Senhor é a porção da minha herança"?',
-    ops:['Que Deus mesmo é o maior tesouro de Davi','Que Davi ganhou muitas terras','Que Davi era levita'],
+    ops:['Que Deus mesmo é o maior tesouro de Davi','Que Davi recebeu de herança as terras de Saul em Gibeá','Que Davi dava a Deus metade de tudo o que ganhava'],
     com:'O Senhor é a porção da minha herança e o meu cálice (Sl 16:5).', refs:'Sl 16:2,5-6; Nm 18:20'},
    {q:'Como Pedro usou o Salmo 16?',
     com:'Mostrou que Davi morreu e foi sepultado, então falava profeticamente da ressurreição de Jesus (At 2:29-31).', refs:'Sl 16:10; At 2:25-31'},
    {q:'Que esperança aparece no fim do Salmo 17?',
-    ops:['Ver a face de Deus e ser satisfeito com a sua semelhança','Ficar rico','Vencer todos os inimigos logo'],
+    ops:['Ver a face de Deus e ser satisfeito com a sua semelhança','Ver os inimigos vencidos e tomar para si todos os seus bens','Ver o templo pronto e morar nele junto com os sacerdotes'],
     com:'Eu me satisfarei da tua semelhança quando acordar (Sl 17:15).', refs:'Sl 17:15; 1Jo 3:2'}
   ],
   comparar:{t:'o Santo não viu corrupção', passagens:[
@@ -373,12 +373,12 @@ CAPS.push({...REINO, id:'sl-06', title:'Salmo 18: o Senhor é o meu rochedo', re
   leitura:'1 Samuel 23:14-28; 2 Samuel 22; Salmo 18; Habacuque 3:17-19; Romanos 15:8-9; 1 Coríntios 10:1-4',
   interpretar:[
    {q:'Por que Davi chama Deus de rochedo e lugar forte?',
-    ops:['Porque viveu escondido em rochas e fortalezas e viu que Deus era o seu verdadeiro refúgio','Porque gostava de montanhas','Porque era construtor'],
+    ops:['Porque viveu escondido em rochas e fortalezas e viu que Deus era o seu verdadeiro refúgio','Porque o templo foi construído sobre uma grande rocha, e Davi gostava de orar ali todos os dias','Porque Deus é duro e distante como uma pedra, e Davi nunca sabia se ele o tinha ouvido'],
     com:'O Senhor é o meu rochedo, e o meu lugar forte, e o meu libertador (Sl 18:2).', refs:'Sl 18:1-2; 1Sm 23:14'},
    {q:'O que Salmo 18:19 revela sobre o motivo de Deus?',
     com:'Que Deus livrou Davi porque tinha prazer nele: o amor de Deus é a raiz do livramento (Sl 18:19).', refs:'Sl 18:16-19'},
    {q:'Como o salmo termina?',
-    ops:['Olhando para a descendência de Davi para sempre','Com a morte de Saul','Com uma lamentação'],
+    ops:['Olhando para a descendência de Davi para sempre','Olhando para a queda final da casa de Davi','Lembrando o dia em que Davi venceu o gigante'],
     com:'Usa de benignidade com o seu ungido, com Davi e com a sua semente para sempre (Sl 18:50).', refs:'Sl 18:49-50; Rm 15:9'}
   ],
   comparar:{t:'a rocha', passagens:[
@@ -435,12 +435,12 @@ CAPS.push({...REINO, id:'sl-07', title:'Salmos 19–21: o rei se alegra na tua f
   leitura:'Deuteronômio 17:16; Salmos 19–21; 119:97-105; João 17:17; Romanos 1:19-20; 10:17-18; 2 Timóteo 3:14-17',
   interpretar:[
    {q:'Como os céus "falam" se não têm voz?',
-    ops:['Mostrando a glória e o poder de Deus a todos, dia e noite','Com trovões só','Não falam'],
+    ops:['Mostrando a glória e o poder de Deus a todos, dia e noite','Dando sinais que só os sábios e os astrólogos conseguem entender','Guiando os viajantes pelo deserto, de um poço para o outro'],
     com:'Sem linguagem, sem fala, ouvem-se as suas vozes em toda a extensão da terra (Sl 19:3-4).', refs:'Sl 19:1-4; Rm 1:20'},
    {q:'O que a Palavra faz que a criação não faz?',
     com:'Fala claramente: restaura a alma, dá sabedoria, alegra o coração e mostra os pecados escondidos (Sl 19:7-13).', refs:'Sl 19:7-13'},
    {q:'Qual é a confiança do povo no Salmo 20?',
-    ops:['O nome do Senhor, e não carros e cavalos','Os soldados','O ouro do rei'],
+    ops:['O nome do Senhor, e não carros e cavalos','Os cavalos do rei, e não os soldados a pé','A sabedoria do rei, e não a dos sacerdotes'],
     com:'Uns confiam em carros, e outros, em cavalos, mas nós faremos menção do nome do Senhor (Sl 20:7).', refs:'Sl 20:7-8'}
   ],
   comparar:{t:'a Palavra preciosa', passagens:[

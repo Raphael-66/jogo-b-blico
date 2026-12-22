@@ -49,12 +49,12 @@ CAPS.push({...JUDA, id:'jr-01', title:'Jeremias 1: antes que te formasse no vent
   leitura:'2 Reis 22:1-2; Salmo 139:13-16; Jeremias 1; Atos 18:9-10; Gálatas 1:15-16; 1 Timóteo 4:12',
   interpretar:[
    {q:'O que Jr 1:5 ensina sobre a vida antes do nascimento?',
-    ops:['Que Deus já conhece e tem planos para a pessoa no ventre','Que a vida começa só na idade adulta','Que Deus não se importa'],
+    ops:['Que Deus já conhece e tem planos para a pessoa no ventre','Que a alma de Jeremias já tinha vivido antes em outro corpo na terra','Que Deus só passa a conhecer a pessoa no dia em que ela nasce'],
     com:'Antes que te formasse no ventre, te conheci (Jr 1:5).', refs:'Jr 1:5; Sl 139:13-16'},
    {q:'Como Deus respondeu à desculpa de Jeremias?',
     com:'Disse que ele iria aonde fosse mandado, tocou a sua boca e prometeu estar com ele (Jr 1:7-9).', refs:'Jr 1:6-9'},
    {q:'O que a vara de amendoeira significa?',
-    ops:['Que Deus vigia para cumprir a sua palavra','Que viria uma colheita de amêndoas','Que Jeremias seria rico'],
+    ops:['Que Deus vigia para cumprir a sua palavra','Que Jeremias devia plantar amendoeiras em Judá','Que Deus castigaria o povo com uma vara'],
     com:'Eu velo sobre a minha palavra para a cumprir (Jr 1:12).', refs:'Jr 1:11-12'}
   ],
   comparar:{t:'chamados por Deus', passagens:[
@@ -110,12 +110,12 @@ CAPS.push({...JUDA, id:'jr-02', title:'Jeremias 2: a fonte das águas vivas e as
   leitura:'Jeremias 2; Salmo 36:7-9; João 4:7-15; 7:37-38; Apocalipse 2:1-7',
   interpretar:[
    {q:'Com que imagem Deus lembra o começo da relação com Israel?',
-    ops:['Um noivado, quando o povo o seguia no deserto','Uma guerra','Um contrato de compra'],
+    ops:['Um noivado, quando o povo o seguia no deserto','Uma guerra, quando o povo venceu o Egito com espadas','Um contrato, quando o povo aceitou pagar o dízimo'],
     com:'Lembro-me... do amor dos teus desposórios, quando andavas após mim no deserto (Jr 2:2).', refs:'Jr 2:1-3'},
    {q:'O que significam a fonte e as cisternas rotas?',
     com:'Deus é a fonte de vida que sacia; os ídolos e as falsas seguranças são buracos rachados que deixam a alma vazia (Jr 2:13).', refs:'Jr 2:13'},
    {q:'Por que o salitre e o sabão não resolviam?',
-    ops:['Porque nenhum esforço humano lava a culpa do pecado','Porque eram fracos','Porque o povo não se lavava'],
+    ops:['Porque nenhum esforço humano lava a culpa do pecado','Porque eram caros demais, e o povo pobre não podia comprá-los','Porque só limpavam as roupas dos sacerdotes, e não as do povo'],
     com:'Ainda que te laves com salitre... a tua iniquidade está gravada diante de mim (Jr 2:22).', refs:'Jr 2:22'}
   ],
   comparar:{t:'água viva', passagens:[
@@ -173,12 +173,12 @@ CAPS.push({...JUDA, id:'jr-03', title:'Jeremias 3–4: voltai, ó filhos rebelde
   leitura:'Deuteronômio 30:1-6; Jeremias 3–4; Oseias 10:12; Lucas 15:11-24; Romanos 2:28-29',
   interpretar:[
    {q:'Qual é a condição para voltar a Deus em Jr 3:13?',
-    ops:['Reconhecer a própria iniquidade','Fazer muitos sacrifícios','Ir ao templo uma vez'],
+    ops:['Reconhecer a própria iniquidade','Oferecer o melhor animal','Voltar a pé até o templo'],
     com:'Tão somente reconhece a tua iniquidade (Jr 3:13).', refs:'Jr 3:12-14'},
    {q:'O que é circuncidar o coração?',
     com:'Entregar o coração a Deus de verdade, tirando a dureza, e não ficar só no sinal externo (Jr 4:4; Rm 2:29).', refs:'Jr 4:3-4; Dt 30:6'},
    {q:'Por que Jeremias usa as palavras "sem forma e vazia"?',
-    ops:['Para mostrar que o juízo seria como desfazer a criação','Para falar de uma nova criação','Por acaso'],
+    ops:['Para mostrar que o juízo seria como desfazer a criação','Para lembrar que a terra sempre foi vazia antes de Israel chegar','Para dizer que Deus começaria outro mundo em outro lugar'],
     com:'Observei a terra, e eis que estava assolada e vazia (Jr 4:23; Gn 1:2).', refs:'Jr 4:23-27'}
   ],
   comparar:{t:'voltar', passagens:[
@@ -234,12 +234,12 @@ CAPS.push({...JUDA, id:'jr-04', title:'Jeremias 5–6: perguntai pelas veredas a
   leitura:'Gênesis 18:22-33; Jeremias 5–6; Ezequiel 22:30; Mateus 11:28-30; Romanos 3:10-12; 2 Timóteo 4:1-4',
   interpretar:[
    {q:'O que mostra que não havia um justo em Jerusalém?',
-    ops:['Ninguém foi achado, nem pobres nem grandes','Todos eram justos','Só os reis eram maus'],
+    ops:['Ninguém foi achado, nem pobres nem grandes','Todos tinham fugido para as montanhas de Judá','Os justos se esconderam por medo do rei'],
     com:'Buscai... se há um homem que pratique a justiça (Jr 5:1); pobres e grandes quebraram o jugo (Jr 5:4-5).', refs:'Jr 5:1-5'},
    {q:'Qual era o erro dos falsos profetas?',
     com:'Prometiam paz sem arrependimento, tratando de leve uma ferida grave (Jr 6:14).', refs:'Jr 6:13-15'},
    {q:'O que são as "veredas antigas"?',
-    ops:['O caminho bom de Deus, revelado aos pais','Estradas romanas','Os costumes dos pagãos'],
+    ops:['O caminho bom de Deus, revelado aos pais','As estradas de pedra que ligavam as cidades','Os costumes dos cananeus que viviam ali'],
     com:'Perguntai pelas veredas antigas, qual é o bom caminho, e andai por ele (Jr 6:16).', refs:'Jr 6:16-19'}
   ],
   comparar:{t:'descanso para a alma', passagens:[
@@ -296,7 +296,7 @@ CAPS.push({...JUDA, id:'jr-05', title:'Jeremias 7: o sermão à porta do templo'
   leitura:'1 Samuel 4:1-11; Salmo 78:56-61; Jeremias 7; 26:1-16; Mateus 21:12-13; João 2:13-22',
   interpretar:[
    {q:'Qual era a falsa segurança do povo?',
-    ops:['Achar que o templo os protegeria, mesmo vivendo em pecado','Confiar em Deus','Obedecer à lei'],
+    ops:['Achar que o templo os protegeria, mesmo vivendo em pecado','Achar que o Egito mandaria soldados a tempo de salvar a cidade','Achar que o rei venceria porque tinha muros altos e fortes'],
     com:'Não vos fieis em palavras falsas, dizendo: Templo do Senhor... (Jr 7:4).', refs:'Jr 7:4-10'},
    {q:'O que a lembrança de Siló ensinava?',
     com:'Que Deus já tinha deixado destruir um santuário por causa do pecado, e podia fazer o mesmo com o templo (Jr 7:12-14).', refs:'Jr 7:12-15; Sl 78:60'},
@@ -359,12 +359,12 @@ CAPS.push({...JUDA, id:'jr-06', title:'Jeremias 8–10: não há bálsamo em Gil
   leitura:'Gênesis 37:25; Jeremias 8–10; Mateus 9:10-13; 1 Coríntios 1:26-31; Filipenses 3:7-10; 1 Tessalonicenses 1:9-10',
   interpretar:[
    {q:'Por que o povo não sarava, se havia bálsamo em Gileade?',
-    ops:['Porque não buscava o remédio de Deus','Porque o bálsamo acabou','Porque não havia médicos'],
+    ops:['Porque não buscava o remédio de Deus','Porque o bálsamo era caro demais','Porque Gileade tinha sido destruída'],
     com:'Por que, pois, não se realizou a cura da filha do meu povo? (Jr 8:22).', refs:'Jr 8:18-22'},
    {q:'Em que não devemos nos gloriar, e em que sim?',
     com:'Não na sabedoria, força ou riqueza, mas em conhecer o Senhor, que faz beneficência, juízo e justiça (Jr 9:23-24).', refs:'Jr 9:23-24'},
    {q:'Por que os ídolos são como espantalhos?',
-    ops:['Porque são feitos por homens e não falam nem andam','Porque assustam pássaros','Porque são grandes'],
+    ops:['Porque são feitos por homens e não falam nem andam','Porque afastam os inimigos que vêm roubar os campos','Porque dão medo às crianças e aos animais'],
     com:'São como um espantalho em pepinal e não podem falar (Jr 10:5).', refs:'Jr 10:1-16'}
   ],
   comparar:{t:'gloriar-se no Senhor', passagens:[

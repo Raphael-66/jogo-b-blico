@@ -48,12 +48,12 @@ CAPS.push({...RET, id:'zc-05', title:'Zacarias 7–8: jejum, justiça e Jerusal�
   leitura:'Isaías 58:3-12; Zacarias 7–8; Mateus 6:16-18; Tiago 1:27; Efésios 2:11-22',
   interpretar:[
    {q:'Qual era o problema dos jejuns do povo?',
-    ops:['Tinham virado costume, não eram de fato para Deus','Eram curtos demais','Não existiam'],
+    ops:['Tinham virado costume, não eram de fato para Deus','Eram curtos demais, e o povo comia escondido','Tinham sido marcados fora do calendário da lei'],
     com:'Porventura, jejuastes vós para mim, para mim? (Zc 7:5).', refs:'Zc 7:4-7'},
    {q:'O que Deus queria mais do que jejuns?',
     com:'Justiça verdadeira, bondade e compaixão, especialmente com os fracos (Zc 7:9-10).', refs:'Zc 7:8-10'},
    {q:'O que a imagem de Zc 8:23 mostra?',
-    ops:['Que as nações viriam buscar a Deus por causa da presença dele com o seu povo','Que os judeus seriam escravos','Que haveria guerra'],
+    ops:['Que as nações viriam buscar a Deus por causa da presença dele com o seu povo','Que as nações viriam cobrar dos judeus as dívidas do tempo em que estiveram no exílio','Que os judeus deixariam a sua terra para ensinar a sua língua a dez povos'],
     com:'Iremos convosco, porque temos ouvido que Deus está convosco (Zc 8:23).', refs:'Zc 8:20-23'}
   ],
   comparar:{t:'o jejum que Deus escolhe', passagens:[
@@ -110,12 +110,12 @@ CAPS.push({...RET, id:'zc-06', title:'Zacarias 9: o teu rei vem, montado sobre u
   leitura:'Gênesis 49:10-11; 1 Reis 1:32-40; Zacarias 9; Mateus 21:1-11; João 12:12-16',
   interpretar:[
    {q:'Que tipo de rei Zacarias anuncia?',
-    ops:['Justo, salvador e humilde, montado num jumento','Guerreiro num cavalo','Rico num carro'],
+    ops:['Justo, salvador e humilde, montado num jumento','Rico, guerreiro e temido, montado num cavalo de batalha','Jovem, sábio e viajante, levado num carro pelos servos'],
     com:'Eis que o teu rei virá a ti, justo e Salvador, pobre e montado sobre um jumento (Zc 9:9).', refs:'Zc 9:9'},
    {q:'O que esse rei fará com as armas?',
     com:'Tirará os carros e os cavalos de guerra, quebrará o arco e anunciará paz às nações (Zc 9:10).', refs:'Zc 9:10'},
    {q:'Quando Zc 9:9 se cumpriu?',
-    ops:['Quando Jesus entrou em Jerusalém num jumentinho','No tempo de Alexandre','No tempo de Davi'],
+    ops:['Quando Jesus entrou em Jerusalém num jumentinho','Quando Salomão foi coroado montado na mula de Davi','Quando José e Maria levaram Jesus para o Egito'],
     com:'Eis que o teu Rei aí te vem, manso e assentado sobre uma jumenta (Mt 21:5).', refs:'Mt 21:1-11; Jo 12:14-16'}
   ],
   comparar:{t:'o Rei humilde', passagens:[
@@ -171,12 +171,12 @@ CAPS.push({...RET, id:'zc-07', title:'Zacarias 10–11: o pastor vendido por tri
   leitura:'Êxodo 21:32; Ezequiel 34:1-16; Zacarias 10–11; Mateus 26:14-16; 27:3-10; João 10:11-16',
   interpretar:[
    {q:'Quem é a "pedra de esquina" que sairia de Judá?',
-    ops:['Um líder firme da linhagem de Judá, o Messias','Uma pedra do templo','Um rei persa'],
+    ops:['Um líder firme da linhagem de Judá, o Messias','A primeira pedra do templo, colocada por Zorobabel','Uma fortaleza construída no limite entre Judá e Israel'],
     com:'Dele sairá a pedra de esquina (Zc 10:4).', refs:'Zc 10:3-4; Ef 2:20'},
    {q:'O que significam as varas Graça e Laços quebradas?',
     com:'Que rejeitar o bom pastor levou à perda do favor de Deus e à divisão do povo (Zc 11:10,14).', refs:'Zc 11:7-14'},
    {q:'Por que trinta moedas eram um insulto?',
-    ops:['Porque era o preço de um escravo','Porque era muito dinheiro','Porque eram moedas falsas'],
+    ops:['Porque era o preço de um escravo','Porque as moedas eram falsas','Porque o valor combinado era o dobro'],
     com:'Esse belo preço em que fui avaliado por eles (Zc 11:13; Êx 21:32).', refs:'Zc 11:12-13; Êx 21:32'}
   ],
   comparar:{t:'trinta moedas', passagens:[
@@ -232,12 +232,12 @@ CAPS.push({...RET, id:'zc-08', title:'Zacarias 12–13: olharão para mim, a que
   leitura:'Isaías 53:4-6; Zacarias 12–13; Mateus 26:30-35,56; João 19:31-37; 1 João 1:7; Apocalipse 1:7',
   interpretar:[
    {q:'O que é surpreendente em Zc 12:10?',
-    ops:['Deus fala como aquele que foi traspassado','O povo comemora','Ninguém chora'],
+    ops:['Deus fala como aquele que foi traspassado','Jerusalém deixa de chorar os seus mortos','Os inimigos são os que recebem o Espírito'],
     com:'E olharão para mim, a quem traspassaram (Zc 12:10).', refs:'Zc 12:10'},
    {q:'Qual a ligação entre o traspassado e a fonte de Zc 13:1?',
     com:'A purificação do pecado vem depois do luto pelo que foi ferido: a ferida abre a fonte (Zc 12:10 – 13:1).', refs:'Zc 12:10 – 13:1'},
    {q:'Quando Jesus citou Zc 13:7?',
-    ops:['Na noite em que foi preso, antes dos discípulos fugirem','No Sermão do Monte','Na ressurreição'],
+    ops:['Na noite em que foi preso, antes dos discípulos fugirem','No dia em que chamou os primeiros discípulos junto ao mar','Na manhã da ressurreição, quando apareceu às mulheres'],
     com:'Ferirei o pastor, e as ovelhas do rebanho se dispersarão (Mt 26:31).', refs:'Mt 26:31,56'}
   ],
   comparar:{t:'o Traspassado', passagens:[
@@ -294,12 +294,12 @@ CAPS.push({...RET, id:'zc-09', title:'Zacarias 14: o Senhor será rei sobre toda
   leitura:'Êxodo 28:36-38; Ezequiel 47:1-12; Zacarias 14; Atos 1:9-12; Apocalipse 11:15; 21:22 – 22:5',
   interpretar:[
    {q:'Que ligação há entre Zc 14:4 e a ascensão de Jesus?',
-    ops:['Jesus subiu do monte das Oliveiras, e os anjos disseram que ele voltaria do mesmo modo','Nenhuma','Jesus nasceu ali'],
+    ops:['Jesus subiu do monte das Oliveiras, e os anjos disseram que ele voltaria do mesmo modo','Jesus nasceu perto do monte das Oliveiras, e os pastores disseram que ele voltaria para lá um dia','Jesus pregou o sermão no monte das Oliveiras, e os discípulos construíram ali uma igreja'],
     com:'Estarão os seus pés sobre o monte das Oliveiras (Zc 14:4; At 1:11-12).', refs:'Zc 14:4; At 1:9-12'},
    {q:'O que é o centro de Zacarias 14?',
     com:'O reinado universal do Senhor: um só Senhor e um só nome sobre toda a terra (Zc 14:9).', refs:'Zc 14:9'},
    {q:'O que significa "Santidade ao Senhor" nas campainhas dos cavalos?',
-    ops:['Que até as coisas comuns serão santas, separadas para Deus','Que os cavalos serão sacerdotes','Que haverá guerra'],
+    ops:['Que até as coisas comuns serão santas, separadas para Deus','Que os cavalos seriam oferecidos no altar em lugar dos cordeiros','Que só os sacerdotes poderiam ter cavalos dentro de Jerusalém'],
     com:'Naquele dia, se gravará sobre as campainhas dos cavalos: Santidade ao Senhor (Zc 14:20).', refs:'Zc 14:20-21; Êx 28:36'}
   ],
   comparar:{t:'o Rei de toda a terra', passagens:[

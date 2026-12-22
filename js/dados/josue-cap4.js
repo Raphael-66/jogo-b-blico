@@ -55,12 +55,12 @@ CAPS.push({...ERA, id:'js-19', title:'Josué 20: as cidades de refúgio', ref:'J
   leitura:'Números 35:9-34; Deuteronômio 19:1-13; Josué 20; Salmo 46:1; Hebreus 6:17-20; 9:11-15',
   interpretar:[
    {q:'Por que as cidades de refúgio não protegiam o assassino de propósito?',
-    ops:['Porque Deus separa o erro do crime e não acoberta a maldade','Porque eram pequenas','Porque o vingador mandava'],
+    ops:['Porque Deus separa o erro do crime e não acoberta a maldade','Porque os levitas tinham medo dos assassinos e não os deixavam entrar','Porque as cidades eram pequenas e só cabiam nelas poucas famílias'],
     com:'Por erro, e não com intento (Js 20:3). Quem matou de propósito era entregue (Dt 19:11-12). A justiça e a misericórdia andam juntas.', refs:'Js 20:3; Dt 19:11-13'},
    {q:'O que a morte do sumo sacerdote significava?',
     com:'Libertava o refugiado para voltar à sua herança (Js 20:6). Uma morte que trazia liberdade a outro.', refs:'Nm 35:25,28; Js 20:6'},
    {q:'Por que espalhar as cidades pela terra?',
-    ops:['Para que todos tivessem um refúgio perto','Para defender as fronteiras','Para cobrar impostos'],
+    ops:['Para que todos tivessem um refúgio perto','Para que nenhuma tribo ficasse com inveja','Para que os levitas vigiassem as fronteiras'],
     com:'Três de cada lado do Jordão, de norte a sul (Js 20:7-8). Deus é socorro bem presente (Sl 46:1).', refs:'Js 20:7-9; Sl 46:1'}
   ],
   comparar:{t:'refúgio', passagens:[
@@ -117,12 +117,12 @@ CAPS.push({...ERA, id:'js-20', title:'Josué 21: as cidades dos levitas e nenhum
   leitura:'Gênesis 49:5-7; Números 35:1-8; Josué 21; 1 Reis 8:56; 2 Coríntios 1:18-22',
   interpretar:[
    {q:'Por que os levitas foram espalhados por todas as tribos?',
-    ops:['Para ensinar a lei e servir em toda a terra','Por castigo sem propósito','Porque eram poucos'],
+    ops:['Para ensinar a lei e servir em toda a terra','Para vigiar as tribos e contar tudo a Josué','Para castigar Levi por causa do bezerro de ouro'],
     com:'Ensinarão os teus juízos a Jacó (Dt 33:10). O espalhamento predito por Jacó virou missão.', refs:'Gn 49:7; Dt 33:10; Js 21:41'},
    {q:'Como Js 21:45 combina com os cananeus que ainda restavam?',
     com:'Deus cumpriu tudo o que prometeu; o que ficou por possuir dependia da fidelidade de Israel (Js 23:5,12-13). A falha nunca é de Deus.', refs:'Js 13:1; 21:45; 23:4-13'},
    {q:'O que o livro de Josué quer que o leitor guarde?',
-    ops:['Que Deus é fiel a cada palavra','Que Israel era forte','Que a terra era rica'],
+    ops:['Que Deus é fiel a cada palavra','Que Israel venceu pela sua força','Que Josué nunca cometeu erros'],
     com:'Palavra alguma falhou... tudo se cumpriu (Js 21:45; 23:14).', refs:'Js 21:45; 23:14'}
   ],
   comparar:{t:'promessas cumpridas', passagens:[
@@ -182,12 +182,12 @@ CAPS.push({...ERA, id:'js-21', title:'Josué 22: o altar do testemunho junto ao 
   leitura:'Números 32; Deuteronômio 12:5-14; Josué 22; Mateus 18:15; Efésios 4:1-6; Tiago 1:19',
   interpretar:[
    {q:'Por que um altar fora de Siló era tão grave?',
-    ops:['A lei mandava um só altar de sacrifício, no lugar escolhido por Deus','Porque era feio','Porque estava no deserto'],
+    ops:['A lei mandava um só altar de sacrifício, no lugar escolhido por Deus','A pedra usada ali tinha sido tirada de um templo dos cananeus da região','O altar era maior do que o de Siló e fazia as outras tribos sentirem inveja'],
     com:'Ao lugar que o Senhor escolher... ali oferecerás (Dt 12:5-14). Outro altar seria idolatria e divisão.', refs:'Lv 17:8-9; Dt 12:5-14; Js 22:16,19'},
    {q:'O que Israel fez certo?',
     com:'Levou o pecado a sério (não ignorou), mas mandou perguntar antes de atacar (Js 22:13-14). Zelo com escuta.', refs:'Dt 13:12-14; Js 22:13-20; Pv 18:13'},
    {q:'O que o altar Testemunho afirmava?',
-    ops:['Que as tribos do leste também eram do Senhor','Que havia outro deus','Que o Jordão era sagrado'],
+    ops:['Que as tribos do leste também eram do Senhor','Que as tribos do leste já não precisavam ir a Siló','Que as tribos do leste tinham escolhido outro deus'],
     com:'Testemunho é entre nós que o Senhor é Deus (Js 22:34). O rio não separava o povo da aliança.', refs:'Js 22:24-28,34'}
   ],
   comparar:{t:'unidade e verdade', passagens:[
@@ -244,12 +244,12 @@ CAPS.push({...ERA, id:'js-22', title:'Josué 23: a despedida de Josué', ref:'Js
   leitura:'Deuteronômio 6:4-15; Josué 1:7-9; 23; Juízes 2:1-3; 2 Coríntios 6:14-18; 1 João 5:21',
   interpretar:[
    {q:'Por que Josué começa lembrando o que Deus fez?',
-    ops:['Porque a obediência nasce da gratidão pela graça','Para se gabar','Para assustar o povo'],
+    ops:['Porque a obediência nasce da gratidão pela graça','Porque queria mostrar que o povo devia tudo a ele','Porque o povo não sabia por que tinha ido a Canaã'],
     com:'Vós já tendes visto tudo quanto o Senhor fez (Js 23:3). Primeiro a graça, depois o chamado.', refs:'Js 23:3-5; Dt 7:7-11'},
    {q:'Qual é o centro do discurso?',
     com:'Guardai muito a vossa alma, para amardes ao Senhor (Js 23:11). A lei toda pende do amor a Deus (Dt 6:5; Mt 22:37).', refs:'Dt 6:5; Js 23:11; Mt 22:37-38'},
    {q:'O que o aviso de Js 23:15 ensina sobre a fidelidade de Deus?',
-    ops:['Deus cumpre tanto as promessas quanto os avisos','Deus só cumpre promessas boas','Os avisos não são sérios'],
+    ops:['Deus cumpre tanto as promessas quanto os avisos','Deus cumpre as promessas, mas esquece os avisos que fez','Deus faz avisos só para assustar, sem intenção de agir'],
     com:'Assim como veio todo o bem, assim trará todo o mal anunciado, se o povo quebrar a aliança (Js 23:15-16).', refs:'Js 23:14-16; Jz 2:1-3'}
   ],
   comparar:{t:'despedidas', passagens:[
@@ -310,12 +310,12 @@ CAPS.push({...ERA, id:'js-23', title:'Josué 24: eu e a minha casa serviremos ao
   leitura:'Gênesis 12:6-7; 50:24-26; Josué 24; 1 Reis 18:21; Mateus 6:24; Atos 16:31',
   interpretar:[
    {q:'Por que Deus conta a história antes de pedir a escolha?',
-    ops:['Porque o serviço é resposta à graça que ele mostrou','Para encher tempo','Para mostrar o poder de Josué'],
+    ops:['Porque o serviço é resposta à graça que ele mostrou','Porque queria mostrar que o povo não tinha escolha alguma','Porque ninguém sabia de onde Abraão tinha vindo'],
     com:'Eu tomei, eu enviei, eu vos dei (Js 24:3-13). Só depois: agora, pois, temei ao Senhor (Js 24:14).', refs:'Js 24:2-14'},
    {q:'Por que Josué disse "não podereis servir ao Senhor"?',
     com:'Para que o povo não prometesse de modo leviano: Deus é santo e zeloso (Js 24:19). A resposta certa exigia deixar os ídolos (Js 24:23).', refs:'Js 24:19-24'},
    {q:'O que os ossos de José em Siquém mostram?',
-    ops:['Que Deus cumpre promessas de séculos','Que José foi rei','Que Siquém era a capital'],
+    ops:['Que Deus cumpre promessas de séculos','Que José tinha sido rei em Canaã','Que o povo roubou os ossos do Egito'],
     com:'José pediu que levassem os seus ossos (Gn 50:25). Mais de quatro séculos depois, ele "chegou" à terra (Js 24:32).', refs:'Gn 50:24-25; Êx 13:19; Js 24:32; Hb 11:22'}
   ],
   comparar:{t:'a escolha', passagens:[

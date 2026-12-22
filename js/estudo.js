@@ -10,17 +10,26 @@
 const ESTUDOS = window.ESTUDOS || {};
 let EST = null;   // estado do estudo aberto: {cap, n}
 
-function abrirEstudo(id){
+function abrirEstudo(id, aosPoucos){
   const c = capById(id); if(!c) return openMenu();
   CAP = c; S.cap = id; S.scene = 0; save();
   corrida = {ok: 0, tot: 0}; trilha = {ini: Date.now(), desafios: []};
-  EST = {cap: c, n: 0};
-  try { initAudio(); setCue(c.scenes[0].cue || 'titulo'); } catch(e){}
-  show('estudo'); $('#estudo').scrollTop = 0;
+  const est = EST = {cap: c, n: 0};
+  try { setCue(c.scenes[0].cue || 'titulo'); } catch(e){}
+  show('estudo'); $('#estudo').scrollTop = 0; if($('#eProg')) $('#eProg').style.width = '0';
   $('#estTit').textContent = `${c.num}. ${c.title}`;
-  $('#estBody').innerHTML = htmlEstudo(c);
-  ligaEstudo(c);
+  const h = htmlEstudo(c), k = h.indexOf(CORTE), body = $('#estBody');
+  if(!aosPoucos || k < 0){ body.innerHTML = h; ligaEstudo(c); return; }
+  /* no toque, a primeira cena aparece logo; o resto da página entra depois da primeira pintura */
+  body.innerHTML = h.slice(0, k);
+  requestAnimationFrame(() => setTimeout(() => {
+    if(EST !== est || !body.querySelector('#p-obs')) return;
+    const resto = h.slice(k + CORTE.length), f = resto.indexOf('</section>');
+    body.querySelector('#p-obs').insertAdjacentHTML('beforeend', resto.slice(0, f));
+    body.insertAdjacentHTML('beforeend', resto.slice(f + 10)); ligaEstudo(c);
+  }));
 }
+const CORTE = '<!--corte-->';
 
 /* ---------- montagem ---------- */
 /* cada gravura é um svg separado na mesma página: os ids (gradientes, filtros) ganham sufixo para não se misturarem */
@@ -36,20 +45,24 @@ function htmlEstudo(c){
     <label class="lido"><input type="checkbox" id="eLido"${lido ? ' checked' : ''}> Já li o texto</label></div>
     <nav class="passos"><a href="#p-obs">1 Observar</a><a href="#p-int">2 Interpretar</a><a href="#p-cri">3 Cristo</a><a href="#p-apl">4 Aplicar</a></nav></header>`;
 
-  { const sc = c.scenes.find(x => ARTE.BG[x.bg]) || c.scenes[0]; let f = {...(sc.flags || {})}; const b0 = sc.beats.find(b => b.set); if(b0 && sc.beats.indexOf(b0) < 2) Object.assign(f, b0.set);
+  /* a capa mostra outro lugar do estudo, para não repetir logo abaixo o desenho da primeira cena */
+  { const cs = c.scenes.filter(x => ARTE.BG[x.bg]), sc = cs.find(x => x.bg !== cs[0].bg) || cs[0] || c.scenes[0]; let f = {...(sc.flags || {})}; const b0 = sc.beats.find(b => b.set); if(b0 && sc.beats.indexOf(b0) < 2) Object.assign(f, b0.set);
     let svg = ''; try { svg = idsUnicos(ARTE.BG[sc.bg](f)); } catch(err){}
     if(svg) h = h.replace('<header class="ehead">', `<div class="hero"><svg viewBox="0 120 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${ARTE.DEFS}${svg}</svg></div><header class="ehead">`); }
   h += `<section class="passo" id="p-obs"><h3 class="ph"><span>1</span> Observar: o que o texto diz</h3>`;
+  /* os exercícios de completar e de "quem disse" ficam no fim da leitura: logo abaixo do verso, a resposta estava à vista */
+  const memoria = [];
   c.scenes.forEach((sc, si) => {
     const falas = sc.beats.filter(b => b.nar || b.t);
     if(!falas.length) return;
     let flags = {...(sc.flags || {})}; const b0 = sc.beats.find(b => b.set); if(b0 && sc.beats.indexOf(b0) < 2) Object.assign(flags, b0.set);
-    let svg = ''; try { svg = ARTE.BG[sc.bg] ? idsUnicos(ARTE.BG[sc.bg](flags)) : ''; } catch(err){ svg = ''; }
-    h += `<article class="cena"><div class="grav"><svg viewBox="0 255 400 205" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${ARTE.DEFS}${svg}</svg></div>
+    let svg = '', vb = '0 255 400 205'; try { const m = CENA.monta(sc, c.id + ':' + si, flags); svg = m.svg ? idsUnicos(m.svg) : ''; vb = m.vb; } catch(err){ svg = ''; }
+    h += `<article class="cena"><div class="grav"><svg viewBox="${vb}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${ARTE.DEFS}${svg}</svg></div>
       <h4 class="serif">${esc(sc.place)} <span class="refv">${esc(sc.ref)}</span></h4>`;
     sc.beats.forEach((b, bi) => {
       if(b.nar) h += `<p class="ln serif">${esc(b.nar)} <span class="refv">${esc(b.ref || '')}</span></p>`;
       else if(b.t) h += `<p class="ln serif fala"><b>${esc(b.who)}:</b> ${esc(b.t)} <span class="refv">${esc(b.ref || '')}</span></p>`;
+      else if(b.game === 'lacuna' || b.game === 'quem'){ const x = exercicio(b, sc, bi, c); if(x) memoria.push(x); }
       else if(b.game) h += exercicio(b, sc, bi, c);
     });
     const ks = [...new Set([...(sc.hot || []).map(x => x.n), ...sc.beats.filter(b => b.note).map(b => b.note)])].filter(k => c.notes[k]);
@@ -58,7 +71,9 @@ function htmlEstudo(c){
       const viva = fig && fig.includes('data-info');
       h += `<details class="reg${teo ? ' teo' : ''}${fig ? ' comfig' : ''}" data-note="${esc(k)}"><summary>${fig ? `<span class="mini" aria-hidden="true">${fig.replace(/data-info=/g, 'data-x=')}</span>` : ''}<span class="rt"><span class="rk">${teo ? 'Teologia' : (m.estudo ? 'Pergunta de estudo' : 'História')}</span> ${esc(m.t)}</span></summary>${fig ? `<div class="figg${viva ? ' viva' : ''}">${fig}</div>${viva ? '<p class="dicamapa">Toque em cada figura para saber o que era.</p><div class="lugar-info" hidden></div>' : ''}` : ''}${m.p.map(x => `<p>${esc(x)}</p>`).join('')}<div class="src">${esc(m.src)}</div></details>`; });
     h += `</article>`;
+    if(si === 0) h += CORTE;
   });
+  if(memoria.length) h += `<div class="memoria"><h4 class="serif">Agora sem olhar</h4><p class="hint">Responda de memória, sem voltar ao texto. Se errar, releia a cena e tente de novo.</p>${memoria.join('')}</div>`;
   h += `</section>`;
 
   h += `<section class="passo" id="p-int"><h3 class="ph"><span>2</span> Interpretar: o que o texto significa</h3>`;
@@ -137,7 +152,7 @@ function abertaCard(q, id){
 function compararCard(cp){
   return `<div class="ex comparar" data-ex="cmp"><p class="exq"><b>Compare as passagens:</b> ${esc(cp.t)}</p>
     <div class="pass">${cp.passagens.map(p => `<div><span class="refv">${esc(p.ref)}</span><p class="serif">${esc(p.t)}</p></div>`).join('')}</div>
-    <p class="exq">${esc(cp.q)}</p><textarea data-k="cmp" rows="3" maxlength="1500" placeholder="Escreva o que você percebeu."></textarea>
+    <p class="exq">${esc(cp.q)}</p><textarea data-k="cmp" rows="3" maxlength="1500" placeholder="Escreva o que você percebeu.">${esc((((S.caderno || {})[CAP.id]) || {}).cmp || '')}</textarea>
     <button class="btn ghost vercom">Ver comentário</button><div class="excom" hidden>${esc(cp.com)}</div></div>`;
 }
 function ordemCard(b, id){
@@ -179,8 +194,8 @@ function ligaEstudo(c){
   /* botões vivos: aparecem quando o cartão entra na tela, afundam ao toque, com uma onda no ponto tocado */
   if('IntersectionObserver' in window){ const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }), {threshold: .25});
     body.querySelectorAll('.ex').forEach(ex => io.observe(ex)); } else body.querySelectorAll('.ex').forEach(ex => ex.classList.add('vis'));
-  body.addEventListener('pointerdown', ev => { const bt = ev.target.closest('.exop'); if(!bt || bt.disabled || S.opts.calm) return;
-    const r = bt.getBoundingClientRect(), o = document.createElement('span'); o.className = 'onda'; o.style.left = (ev.clientX - r.left) + 'px'; o.style.top = (ev.clientY - r.top) + 'px'; bt.appendChild(o); setTimeout(() => o.remove(), 600); });
+  body.onpointerdown = ev => { const bt = ev.target.closest('.exop'); if(!bt || bt.disabled || S.opts.calm) return;
+    const r = bt.getBoundingClientRect(), o = document.createElement('span'); o.className = 'onda'; o.style.left = (ev.clientX - r.left) + 'px'; o.style.top = (ev.clientY - r.top) + 'px'; bt.appendChild(o); setTimeout(() => o.remove(), 600); };
   vidaEstudo(body);
   $('#eExport').onclick = () => exportarCaderno(c);
   $('#eFim').onclick = () => concluirEstudo(c);
@@ -260,7 +275,7 @@ function exportarCaderno(c){
 }
 
 /* o menu e o "Continuar" abrem o estudo */
-goCap = function(id){ abrirEstudo(id); };
+goCap = function(id){ abrirEstudo(id, true); };
 $('#bEstVolta').onclick = () => openMenu();
 $('#bEstOpts').onclick = () => openOptions(false);
 window.__E = { abrirEstudo, concluirEstudo, exportarCaderno, htmlEstudo };

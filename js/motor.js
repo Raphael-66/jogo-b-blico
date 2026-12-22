@@ -6,7 +6,7 @@
    ========================================================= */
 "use strict";
 const $ = s => document.querySelector(s);
-const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.134.0';
+const SAVE_KEY = 'jogobiblico.v2', SAVE_VER = 2, VERSAO_JOGO = '0.135.0';
 const DEF_OPTS = {txt:18, tts:false, music:.6, sfx:.8, calm:false, modo:'estudo', vib:true, aval:true};
 const S = {aval: [], v:SAVE_VER, cap:null, scene:0, done:{}, notes:{}, rev:{}, stats:{}, dias:{ultimo:'', seq:0}, opts:{...DEF_OPTS}};
 const CAPS = window.CAPS || [];
@@ -59,6 +59,7 @@ function voltar(){
   if($('#modal').classList.contains('on')){ closeModal(); return true; }
   const on = document.querySelector('.screen.on'), id = on && on.id;
   if(id === 'scene' || id === 'end' || id === 'estudo' || id === 'atlas'){ stopType(); openMenu(); return true; }
+  if(id === 'menu' && $('#bBusca').value){ $('#bBusca').value = ''; BUSCA.mostra(); return true; }
   if(id === 'menu'){ toTitle(); return false; }
   return false;
 }
@@ -73,6 +74,8 @@ const pontoEstrada = (() => { const bz = (p0, p1, p2, p3, t) => { const u = 1 - 
   const L = acc[acc.length - 1];
   return f => { const d = Math.max(0, Math.min(1, f)) * L; let i = 1; while(i < acc.length - 1 && acc[i] < d) i++; const k = (d - acc[i-1]) / ((acc[i] - acc[i-1]) || 1);
     return {x: pts[i-1].x + (pts[i].x - pts[i-1].x) * k, y: pts[i-1].y + (pts[i].y - pts[i-1].y) * k}; }; })();
+/* o som é preparado depois que a tela aparece: criar o áudio no meio do toque atrasava a abertura */
+const audioDepois = () => setTimeout(() => { try { initAudio(); } catch(e){} }, 400);
 function openMenu(){
   stopType(); setCue('titulo'); show('menu');
   const cont = $('#eras'); let h = '';
@@ -134,7 +137,7 @@ function openMenu(){
     }
   }
   cont.innerHTML = h; treinoBtn();
-  const liga = raiz => raiz.querySelectorAll('[data-cap]').forEach(b => b.onclick = () => { initAudio(); goCap(b.dataset.cap, 0); });
+  const liga = raiz => raiz.querySelectorAll('[data-cap]').forEach(b => b.onclick = () => { audioDepois(); goCap(b.dataset.cap, 0); });
   const ligaProd = raiz => raiz.querySelectorAll('details.emprod').forEach(d => d.addEventListener('toggle', () => { if(d.open && d.dataset.g){ d.insertAdjacentHTML('beforeend', gavetas[+d.dataset.g]); delete d.dataset.g; } }));
   ligaProd(cont);
   cont.querySelectorAll('details.era').forEach(d => d.addEventListener('toggle', () => {
@@ -590,8 +593,8 @@ $('#bMenu').onclick = e => { e.stopPropagation(); openOptions(true); };
 $('#bOpts').onclick = () => { initAudio(); openOptions(false); };
 $('#bHow').onclick = () => openHow();
 /* o botão principal leva à lista de estudos (o caminho), onde o próximo estudo já aparece destacado */
-$('#bNew').onclick = () => { initAudio(); openMenu(); };
-$('#bContinue').onclick = () => { initAudio(); if(S.cap && capById(S.cap) && !S.done[S.cap]) goCap(S.cap, S.scene); else openMenu(); };
+$('#bNew').onclick = () => { audioDepois(); openMenu(); };
+$('#bContinue').onclick = () => { audioDepois(); if(S.cap && capById(S.cap) && !S.done[S.cap]) goCap(S.cap, S.scene); else openMenu(); };
 $('#bMenuBack').onclick = () => toTitle();
 $('#bAtlas').onclick = () => abrirAtlas(0);
 $('#bAtlVolta').onclick = () => openMenu();
@@ -622,7 +625,7 @@ function toTitle(){ stopType(); try{speechSynthesis.cancel()}catch(e){} setCue('
 function refreshTitle(){
   const vd = versDoDia(), vt = $('#vDia');
   if(vt && vd) vt.innerHTML = `<span class="kick">Versículo do dia</span><span class="serif">“${esc(vd.versiculo.v)}”</span><span class="refv">${esc(vd.versiculo.ref)}</span><span class="vacoes"><button class="vbt" id="vEst">Estudar: ${esc(vd.title)}</button><button class="vbt" id="vShare">Compartilhar</button></span>${S.dias.seq > 1 ? `<span class="dias">${S.dias.seq} dias com a Palavra</span>` : ''}`;
-  if(vt && vd){ $('#vEst').onclick = () => { initAudio(); goCap(vd.id, 0); };
+  if(vt && vd){ $('#vEst').onclick = () => { audioDepois(); goCap(vd.id, 0); };
     $('#vShare').onclick = async () => { const t = `“${vd.versiculo.v}” (${vd.versiculo.ref}, ARC)\n\nVersículo do dia no Plenitude: ${location.href.split('#')[0]}`;
       try { if(navigator.share) await navigator.share({text: t}); else { await navigator.clipboard.writeText(t); $('#vShare').textContent = 'Copiado'; } } catch(e){} }; }
   $('#bModo').textContent = 'Modo: ' + (kid() ? 'Criança' : 'Estudo');
@@ -642,7 +645,13 @@ function speak(text){
 /* ---------- início ---------- */
 function decisoes(c){ let n = 0; for(const sc of c.scenes) for(const b of sc.beats){ const g = b.game; if(!g) continue;
   if(['texto','versiculo','objetos','map','achar','lacuna'].includes(g)) n++; else if(g === 'quem' || g === 'classificar') n += b.items.length; else if(g === 'ordem') n += b.items.length - 1; else if(g === 'rota') n += b.stops.length; else if(g === 'arvore') n += b.nodes.filter(x => !x.fixed).length; } return n; }
-if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+  /* o app abre da cópia do aparelho; quando uma versão nova termina de baixar, a tela inicial se atualiza sozinha.
+     No meio de um estudo nada recarrega: a versão nova entra na próxima abertura. */
+  let tinha = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if(tinha && document.querySelector('#title.on') && !document.querySelector('#modal.on')) location.reload(); tinha = true; });
+}
 /* se o index.html veio de uma cópia antiga e os scripts são novos (ou o contrário), recarrega uma vez da rede */
 { const mv = document.querySelector('meta[name="versao"]'), v = mv && mv.content;
   if(v !== VERSAO_JOGO && navigator.onLine && location.protocol.startsWith('http')){

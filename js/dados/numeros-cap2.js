@@ -56,12 +56,12 @@ CAPS.push({...ERA, id:'nm-07', title:'Números 8: as lâmpadas e a consagração
   leitura:'Números 8; João 8:12; Romanos 12:1-2; 2 Coríntios 8:5; Apocalipse 1:12-20',
   interpretar:[
    {q:'O que os levitas eram diante de Deus?',
-    ops:['Uma oferta viva, dada por Israel ao Senhor','Escravos do povo','Soldados de elite'],
+    ops:['Uma oferta viva, dada por Israel ao Senhor','Os donos do santuário, acima das outras tribos','Os juízes do povo, escolhidos por Moisés'],
     com:'Arão os ofereceu por oferta movida perante o Senhor (Nm 8:11). Eles não ofereciam só animais: eram eles mesmos oferecidos.', refs:'Nm 8:11-16; Rm 12:1'},
    {q:'Por que o povo pôs as mãos sobre os levitas?',
     com:'Para mostrar que os levitas iam no lugar do povo, especialmente dos primogênitos (Nm 8:10,16-18). O gesto ligava o povo à oferta, como a mão sobre a cabeça do animal no sacrifício.', refs:'Lv 1:4; Nm 8:10,16-18'},
    {q:'O que a regra da idade ensina?',
-    ops:['Que cada fase da vida tem o seu serviço','Que os velhos não servem para nada','Que só os jovens agradam a Deus'],
+    ops:['Que cada fase da vida tem o seu serviço','Que os mais velhos já não têm valor para Deus','Que só os jovens podem servir no santuário'],
     com:'Aos cinquenta, o levita deixava o trabalho pesado, mas continuava servindo com os irmãos (Nm 8:26).', refs:'Nm 8:24-26; Sl 92:14'}
   ],
   comparar:{t:'consagrados', passagens:[
@@ -124,12 +124,12 @@ CAPS.push({...ERA, id:'nm-08', title:'Números 9–10: a nuvem, as trombetas e a
   leitura:'Êxodo 40:34-38; Números 9:15 – 10:36; Salmo 68:1-7; Romanos 8:14; Hebreus 4:9-11',
   interpretar:[
    {q:'O que a nuvem ensinava ao povo?',
-    ops:['A depender de Deus para partir e para ficar','A prever o tempo','A fugir do sol'],
+    ops:['A depender de Deus para partir e para ficar','A calcular bem as distâncias e o tempo de cada viagem','A procurar sempre os lugares onde havia mais água'],
     com:'Ao mandado do Senhor partiam, e ao mandado do Senhor se alojavam (Nm 9:18). Às vezes ficavam um ano; às vezes uma noite (Nm 9:21-22).', refs:'Nm 9:15-23; Pv 3:5-6'},
    {q:'Por que Moisés convidou Hobabe?',
     com:'Porque queria que ele participasse do bem que Deus prometera a Israel (Nm 10:29,32). Moisés também via a utilidade dele, que conhecia o deserto (Nm 10:31). Mas quem realmente guiava era a arca à frente (Nm 10:33).', refs:'Nm 10:29-33'},
    {q:'O que significa "Levanta-te, Senhor"?',
-    ops:['Uma oração pedindo que Deus vá à frente e vença os inimigos','Uma ordem para acordar os levitas','Um grito de guerra sem sentido'],
+    ops:['Uma oração pedindo que Deus vá à frente e vença os inimigos','Uma queixa porque Deus tinha ficado parado enquanto o povo sofria','Uma ordem de Moisés para que o povo desmontasse logo as tendas'],
     com:'Moisés orava a cada partida e a cada parada (Nm 10:35-36). Israel cantou isso depois nos salmos (Sl 68:1; 132:8).', refs:'Nm 10:35-36; Sl 68:1'}
   ],
   comparar:{t:'guiados por Deus', passagens:[
@@ -190,12 +190,12 @@ CAPS.push({...ERA, id:'nm-09', title:'Números 11: a queixa e as codornizes', re
   leitura:'Números 11:1-15,31-35; Salmo 106:13-15; João 6:30-35; 1 Coríntios 10:6-13; Filipenses 4:11-13',
   interpretar:[
    {q:'Qual era o verdadeiro problema do povo?',
-    ops:['Um coração ingrato que desprezava o que Deus dava','A falta total de comida','O maná estragado'],
+    ops:['Um coração ingrato que desprezava o que Deus dava','Uma fome tão grande que já não dava para suportar','Uma doença que tirava o gosto do maná do deserto'],
     com:'Eles tinham pão do céu todos os dias (Nm 11:9), mas lembravam o Egito como se fosse melhor (Nm 11:5). A ingratidão reescreve o passado.', refs:'Nm 11:4-9; Sl 78:18-22'},
    {q:'Por que Deus deu as codornizes se estava irado?',
     com:'Às vezes o juízo de Deus é dar o que o coração exige (Sl 106:15). Eles receberam carne e perderam a vida. O que pedimos pode nos fazer mal se o coração está errado (Tg 4:3).', refs:'Nm 11:31-34; Sl 106:15; Tg 4:3'},
    {q:'O que Moisés fez com o próprio cansaço?',
-    ops:['Levou a queixa a Deus, com honestidade','Abandonou o povo','Reclamou com os vizinhos'],
+    ops:['Levou a queixa a Deus, com honestidade','Escondeu do povo, para não parecer fraco','Largou o cargo e voltou para a casa de Jetro'],
     com:'Moisés falou com Deus sem rodeios: sozinho não posso (Nm 11:11-15). E Deus respondeu repartindo o peso (Nm 11:16-17).', refs:'Nm 11:11-17; Sl 55:22'}
   ],
   comparar:{t:'o desejo', passagens:[
@@ -255,12 +255,12 @@ CAPS.push({...ERA, id:'nm-10', title:'Números 11: os setenta anciãos e o Espí
   leitura:'Números 11:16-30; Joel 2:28-29; Marcos 9:38-40; Atos 2:1-18; Atos 6:1-7',
   interpretar:[
    {q:'O que Deus deu aos setenta anciãos?',
-    ops:['Do Espírito que estava sobre Moisés','Ouro e terras','Espadas novas'],
+    ops:['Do Espírito que estava sobre Moisés','Uma parte do salário que Moisés recebia','Um pouco da idade e da força de Moisés'],
     com:'Tirarei do Espírito que está sobre ti e o porei sobre eles (Nm 11:17). O serviço no povo de Deus precisa do Espírito de Deus.', refs:'Nm 11:17,25; Zc 4:6'},
    {q:'Por que Josué quis proibir Eldade e Medade?',
     com:'Por zelo pela honra de Moisés (Nm 11:28-29). Era um zelo sincero mas errado. Os discípulos fizeram o mesmo com alguém que expulsava demônios, e Jesus respondeu como Moisés: não lho proibais (Mc 9:38-40).', refs:'Nm 11:28-29; Mc 9:38-40'},
    {q:'Como se cumpriu o desejo de Moisés?',
-    ops:['No Pentecostes, com o Espírito derramado sobre toda a igreja','Nunca se cumpriu','Só nos dias de Josué'],
+    ops:['No Pentecostes, com o Espírito derramado sobre toda a igreja','Com a morte dos setenta anciãos, quando todo o povo passou a profetizar','No tempo de Davi, quando os levitas foram organizados em turmas'],
     com:'Joel profetizou que Deus derramaria o Espírito sobre toda a carne (Jl 2:28). Pedro anunciou que isso se cumpriu no Pentecostes (At 2:16-18).', refs:'Jl 2:28-29; At 2:16-18'}
   ],
   comparar:{t:'o Espírito para todos', passagens:[
@@ -320,7 +320,7 @@ CAPS.push({...ERA, id:'nm-11', title:'Números 12: Miriã, Arão e o servo fiel'
   leitura:'Números 12; Salmo 37:1-11; Mateus 5:5,44; Hebreus 3:1-6; Tiago 4:11',
   interpretar:[
    {q:'Qual era o verdadeiro motivo de Miriã e Arão?',
-    ops:['Inveja da autoridade de Moisés','Preocupação com a lei','Amor pela mulher cuxita'],
+    ops:['Inveja da autoridade de Moisés','Cuidado sincero com a saúde de Moisés','Medo de voltar a passar fome no deserto'],
     com:'Falaram da mulher, mas o que disseram foi: o Senhor não fala também por nós? (Nm 12:2). O pretexto escondia o orgulho.', refs:'Nm 12:1-2; Tg 3:14-16'},
    {q:'Por que Moisés não se defendeu?',
     com:'Porque era mui manso (Nm 12:3). Ele deixou Deus cuidar da sua honra, e Deus o defendeu (Nm 12:4-8). Mansidão não é fraqueza: é confiança em Deus.', refs:'Nm 12:3-8; Sl 37:5-6; 1Pe 2:23'},

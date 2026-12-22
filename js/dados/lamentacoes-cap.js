@@ -49,12 +49,12 @@ CAPS.push({...EXILIO, id:'lm-01', title:'Lamentações 1: como se assenta solit�
   leitura:'Deuteronômio 28:47-52; 2 Crônicas 35:25; Lamentações 1; Mateus 5:4; 27:39-44; 2 Coríntios 1:3-5',
   interpretar:[
    {q:'Por que Lamentações foi escrito em forma de acróstico?',
-    ops:['Para organizar e expressar a dor completa diante de Deus','Para ser fácil de cantar em festas','Por acaso'],
+    ops:['Para organizar e expressar a dor completa diante de Deus','Para que as crianças aprendessem as letras do alfabeto hebraico','Para esconder dos babilônios uma mensagem secreta do povo'],
     com:'Os capítulos 1, 2 e 4 seguem as 22 letras do alfabeto hebraico, como um luto "de A a Z".', refs:'Lm 1; 2; 4'},
    {q:'O que a repetição "não há quem a console" mostra?',
     com:'O abandono total de Jerusalém: aliados e amigos a deixaram, e só restava Deus (Lm 1:2,9,16,17,21).', refs:'Lm 1:2,9,16-17,21'},
    {q:'Como Sião explica a sua desgraça?',
-    ops:['Reconhece que o Senhor é justo e que ela se rebelou','Culpa Deus de injustiça','Culpa só os babilônios'],
+    ops:['Reconhece que o Senhor é justo e que ela se rebelou','Diz que a culpa foi só dos reis e que ela era inocente','Diz que os deuses da Babilônia foram mais fortes que ela'],
     com:'Justo é o Senhor, pois me rebelei contra o seu mandamento (Lm 1:18).', refs:'Lm 1:18-22'}
   ],
   comparar:{t:'a dor sem igual', passagens:[
@@ -110,12 +110,12 @@ CAPS.push({...EXILIO, id:'lm-02', title:'Lamentações 2: o Senhor se tornou com
   leitura:'Levítico 26:14-33; Salmo 62:5-8; Lamentações 2; Jeremias 23:16-22; Romanos 8:26-27; 1 Pedro 5:6-7',
   interpretar:[
    {q:'O que quer dizer "tornou-se o Senhor como inimigo"?',
-    ops:['Que o juízo vinha do próprio Deus, como consequência do pecado','Que Deus ficou mau','Que Deus não existe'],
+    ops:['Que o juízo vinha do próprio Deus, como consequência do pecado','Que Deus tinha passado a odiar o seu povo e não o ouviria nunca mais','Que os babilônios agiam sozinhos, sem que Deus soubesse do que faziam'],
     com:'Tornou-se o Senhor como inimigo; devorou Israel (Lm 2:5).', refs:'Lm 2:1-9; Dt 28:63'},
    {q:'Por que os falsos profetas foram culpados?',
     com:'Porque não denunciaram o pecado do povo, que poderia ter evitado o cativeiro (Lm 2:14).', refs:'Lm 2:14; Jr 23:16-17'},
    {q:'Qual é a resposta certa diante de tanta dor?',
-    ops:['Derramar o coração diante do Senhor em oração','Esconder a dor','Fugir de Deus'],
+    ops:['Derramar o coração diante do Senhor em oração','Guardar silêncio e não falar com ninguém sobre o assunto','Esquecer o que aconteceu e procurar viver em outra terra'],
     com:'Derrama o teu coração como águas diante da face do Senhor (Lm 2:19).', refs:'Lm 2:18-19'}
   ],
   comparar:{t:'derramar o coração', passagens:[
@@ -171,12 +171,12 @@ CAPS.push({...EXILIO, id:'lm-03', title:'Lamentações 3: as misericórdias do S
   leitura:'Êxodo 34:6-7; Salmo 73:21-26; 130; Lamentações 3; 2 Coríntios 4:7-18',
   interpretar:[
    {q:'O que muda no poeta em Lm 3:21?',
-    ops:['Ele decide lembrar o caráter de Deus e passa a ter esperança','A situação dele muda de repente','Ele esquece a dor'],
+    ops:['Ele decide lembrar o caráter de Deus e passa a ter esperança','Ele recebe a notícia de que o cerco acabou e passa a cantar','Ele decide não pensar mais em Deus e se sente aliviado'],
     com:'Disto me recordarei na minha mente; por isso, esperarei (Lm 3:21).', refs:'Lm 3:19-24'},
    {q:'O que significa "a minha porção é o Senhor"?',
     com:'Que, mesmo tendo perdido tudo, Deus continuava sendo a sua herança e o seu tesouro (Lm 3:24; Sl 73:26).', refs:'Lm 3:24; Sl 16:5; 73:26'},
    {q:'Qual é a resposta prática em Lm 3:40?',
-    ops:['Examinar os caminhos e voltar para o Senhor','Culpar os outros','Ficar parado esperando'],
+    ops:['Examinar os caminhos e voltar para o Senhor','Reconstruir os muros e se preparar para a guerra','Esperar sem fazer nada até o tempo passar'],
     com:'Esquadrinhemos os nossos caminhos... e voltemos para o Senhor (Lm 3:40).', refs:'Lm 3:39-42'}
   ],
   comparar:{t:'a misericórdia que não acaba', passagens:[
@@ -232,12 +232,12 @@ CAPS.push({...EXILIO, id:'lm-04', title:'Lamentações 4: como se escureceu o ou
   leitura:'Deuteronômio 28:47-57; 2 Reis 25:1-7; Lamentações 4; Isaías 40:1-2; João 19:28-30; Romanos 8:1',
   interpretar:[
    {q:'O que a imagem do ouro escurecido representa?',
-    ops:['A glória perdida do povo de Deus','Uma crise econômica','Ouro que foi roubado'],
+    ops:['A glória perdida do povo de Deus','O ouro do templo que ficou sujo','A riqueza dos babilônios vencedores'],
     com:'Como se escureceu o ouro!... os preciosos filhos de Sião... reputados por vasos de barro (Lm 4:1-2).', refs:'Lm 4:1-5'},
    {q:'Por que os profetas e sacerdotes são culpados?',
     com:'Porque, em vez de guiar o povo a Deus, pecaram e derramaram sangue inocente (Lm 4:13).', refs:'Lm 4:13-16'},
    {q:'Que esperança aparece no fim de Lm 4?',
-    ops:['O castigo de Sião está consumado e não haverá mais exílio','Que Edom venceria','Que o rei voltaria logo'],
+    ops:['O castigo de Sião está consumado e não haverá mais exílio','O rei fugiu a tempo e voltará para reconstruir os muros da cidade','O povo de Edom virá em socorro e trará comida a Sião'],
     com:'O castigo da tua maldade está consumado, ó filha de Sião (Lm 4:22).', refs:'Lm 4:22; Is 40:2'}
   ],
   comparar:{t:'consumado', passagens:[
@@ -293,12 +293,12 @@ CAPS.push({...EXILIO, id:'lm-05', title:'Lamentações 5: converte-nos, Senhor, 
   leitura:'Salmo 80; 102:12-17; Jeremias 31:18-20; Lamentações 5; João 6:44; 14:18; Hebreus 1:8-12',
   interpretar:[
    {q:'O que a oração de Lm 5 tem de diferente?',
-    ops:['É uma oração do povo inteiro, em "nós"','É a oração de um rei','É só uma lista de leis'],
+    ops:['É uma oração do povo inteiro, em "nós"','É uma oração só dos sacerdotes, em "eu"','É uma oração feita por um rei, em segredo'],
     com:'Lembra-te, Senhor, do que nos tem sucedido (Lm 5:1).', refs:'Lm 5:1-18'},
    {q:'Qual é a única coisa que não caiu?',
     com:'O trono do Senhor, que permanece eternamente, de geração em geração (Lm 5:19).', refs:'Lm 5:19'},
    {q:'O que significa "converte-nos, e seremos convertidos"?',
-    ops:['Que a volta a Deus depende da graça dele, que muda o coração','Que o povo se converte sozinho','Que Deus não quer o povo de volta'],
+    ops:['Que a volta a Deus depende da graça dele, que muda o coração','Que Deus se converte ao povo depois que o povo muda sozinho de vida','Que o povo prometia voltar só se Deus voltasse antes a encher o templo'],
     com:'Converte-nos, Senhor, a ti, e seremos convertidos (Lm 5:21).', refs:'Lm 5:21; Jr 31:18'}
   ],
   comparar:{t:'faze-nos voltar', passagens:[

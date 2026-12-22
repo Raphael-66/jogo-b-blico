@@ -7,12 +7,12 @@ const E = {
   leitura: 'Gênesis 11:27-32; Josué 24:2; Atos 7:2-4',
   interpretar: [
    {q:'Gênesis 11:31 diz que Tera saiu de Ur com a família. Atos 7:2-4 acrescenta algo sobre essa saída. O quê?',
-    ops:['Deus apareceu a Abraão ainda na Mesopotâmia e o chamou para sair','Tera teve uma visão em Harã e decidiu partir','A família fugia de uma guerra em Ur'],
+    ops:['Deus apareceu a Abraão ainda na Mesopotâmia e o chamou para sair','Abraão convenceu o pai a sair depois de uma grande fome em Ur','Deus apareceu a Tera em Harã e o mandou voltar para Ur'],
     com:'Estêvão diz que o Deus da glória apareceu a Abraão quando ele estava na Mesopotâmia, antes de morar em Harã (At 7:2). Gênesis 15:7 confirma: o Senhor o tirou de Ur dos caldeus. A saída começa com a iniciativa de Deus, não da família.', refs:'At 7:2-4; Gn 15:7'},
    {q:'Josué 24:2 diz que Tera e a sua família serviam a outros deuses. Como isso muda a forma de ler o chamado de Abrão?',
     com:'Abrão não foi escolhido por ser mais piedoso que os vizinhos: ele vinha de uma casa que servia a ídolos. O chamado é graça, um favor que ele não merecia. Paulo descreve a fé de Abraão como confiança naquele que justifica o ímpio (Rm 4:5).', refs:'Js 24:2; Rm 4:5'},
    {q:'Gênesis 11:30 diz que Sarai era estéril e não tinha filho. Por que esse detalhe aparece logo antes do chamado?',
-    ops:['A promessa de descendência só poderia se cumprir se Deus fizesse o impossível','Ele explica por que a família saiu de Ur','Ele prepara a morte de Sarai em Harã'],
+    ops:['A promessa de descendência só poderia se cumprir se Deus fizesse o impossível','O texto quer explicar por que Abrão procurou outra terra para morar','A família de Tera estava sendo castigada por causa dos ídolos de Ur'],
     com:'Gênesis 3:15 prometeu uma semente da mulher que venceria a serpente. Agora a linha da promessa chega a um casal sem filhos. Quando Deus prometer uma grande nação (Gn 12:2), só ele poderá cumprir. Paulo lembra isso em Romanos 4:19-21.', refs:'Gn 3:15; 11:30; Rm 4:19-21'}
   ],
   comparar: {t:'duas descrições da mesma saída', passagens:[
@@ -27,12 +27,12 @@ const E = {
   leitura: 'Gênesis 12:1-9; Gálatas 3:8-9,16; Hebreus 11:8',
   interpretar: [
    {q:'Em Gênesis 12:1-3, quem é o sujeito das promessas?',
-    ops:['Deus: ele fará, abençoará e engrandecerá','Abrão: ele deve conquistar a terra','Os povos: eles abençoarão Abrão'],
+    ops:['Deus: ele fará, abençoará e engrandecerá','Abrão: ele conquistará e edificará tudo','Os reis da terra: eles honrarão a Abrão'],
     com:'Abrão recebe uma ordem (sai da tua terra), mas em todas as promessas quem age é Deus: farei de ti uma grande nação, abençoar-te-ei, engrandecerei o teu nome. A obediência de Abrão responde à promessa; não a produz.', refs:'Gn 12:1-3'},
    {q:'Paulo diz que Gênesis 12:3 já era o evangelho anunciado a Abraão (Gl 3:8). Como uma promessa de bênção às famílias da terra pode ser evangelho?',
     com:'Em Babel (Gn 11) as nações foram dispersas sob juízo. Em Gênesis 12:3 Deus promete abençoá-las por meio de um homem e da sua semente. Paulo vê o cumprimento em Cristo: pela fé, também os gentios recebem a bênção de Abraão (Gl 3:8-9,14).', refs:'Gl 3:8-9,14'},
    {q:'O que Abrão fez em Siquém e entre Betel e Ai?',
-    ops:['Edificou um altar ao Senhor e invocou o seu nome','Construiu uma cidade e plantou vinhas','Fez aliança com os cananeus'],
+    ops:['Edificou um altar ao Senhor e invocou o seu nome','Edificou uma casa de pedra e cercou a terra em volta','Comprou um campo e cavou ali um poço para o gado'],
     com:'Abrão ainda não possuía a terra (os cananeus estavam ali, Gn 12:6), mas marcou cada parada com adoração. Os altares eram uma confissão pública: esta terra pertence ao Senhor que a prometeu.', refs:'Gn 12:6-8'}
   ],
   comparar: {t:'Babel e Abrão', passagens:[
@@ -47,10 +47,10 @@ const E = {
   leitura: 'Gênesis 12:10 – 13:4; compare com Gênesis 20:1-18',
   interpretar: [
    {q:'Por que Abrão pediu que Sarai dissesse que era sua irmã?',
-    ops:['Por medo de ser morto por causa da beleza dela','Porque Deus mandou','Porque ela não era sua esposa'],
+    ops:['Por medo de ser morto por causa da beleza dela','Por vergonha de não ter filhos com ela até ali','Por ordem de Deus, para pôr Faraó à prova'],
     com:'Abrão teme que os egípcios o matem para ficar com Sarai (Gn 12:12-13). O homem que obedeceu ao chamado agora age por medo e põe em risco a mãe da descendência prometida. A Bíblia não esconde a falha dos seus heróis.', refs:'Gn 12:11-13'},
    {q:'Quem livrou Sarai da casa de Faraó?',
-    ops:['O Senhor, que feriu Faraó com grandes pragas','Abrão, que negociou com Faraó','Ló, que foi buscá-la'],
+    ops:['O Senhor, que feriu Faraó com grandes pragas','Abrão, que a trocou por ovelhas e camelos','Os servos de Abrão, que fugiram com ela à noite'],
     com:'Gênesis 12:17: o Senhor feriu Faraó e a sua casa com grandes pragas por causa de Sarai. Abrão não faz nada para salvá-la. A promessa avança porque Deus a guarda, não porque Abrão foi fiel.', refs:'Gn 12:17'},
    {q:'Abrão desce ao Egito por causa da fome e depois volta ao lugar do altar, entre Betel e Ai, e invoca ali o nome do Senhor. O que esse retorno sugere?',
     com:'O texto não diz que Deus mandou Abrão descer ao Egito. A narrativa o leva de volta, de propósito, ao altar onde ele tinha invocado o Senhor antes (Gn 12:8; 13:3-4). Depois da falha, ele volta à adoração, e é ali que a história da promessa continua.', refs:'Gn 12:8; 13:3-4'}

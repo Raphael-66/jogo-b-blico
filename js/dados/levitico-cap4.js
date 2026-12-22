@@ -57,12 +57,12 @@ CAPS.push({...ERA, id:'lv-16', title:'Levítico 18 e 20: a santidade da família
   leitura:'Levítico 18:1-5,24-30; 20:7-8,22-26; Romanos 12:1-2; 1 Coríntios 6:12-20; 1 Pedro 2:9-12',
   interpretar:[
    {q:'Por que Deus mencionou o Egito e Canaã ao mesmo tempo?',
-    ops:['Porque Israel devia ser diferente tanto do lugar de onde saiu quanto do lugar para onde ia','Porque eram aliados','Porque os dois eram bons exemplos'],
+    ops:['Porque Israel devia ser diferente tanto do lugar de onde saiu quanto do lugar para onde ia','Porque Israel devia escolher qual dos dois povos seguiria nas festas e nos casamentos','Porque o Egito e Canaã tinham as mesmas leis e o Senhor as aprovava em parte'],
     com:'Não fareis segundo as obras do Egito... nem de Canaã (Lv 18:3). O povo de Deus não pega a sua moral da cultura do passado nem da cultura ao redor, mas da palavra de Deus.', refs:'Lv 18:3-5; Rm 12:2'},
    {q:'Por que as leis da família eram tão sérias?',
     com:'Porque a família é o primeiro lugar de proteção, e o pecado ali destrói os mais fracos. E porque o casamento é figura da aliança entre Deus e o seu povo (Ef 5:31-32).', refs:'Lv 18:6-20; Ef 5:25-33; 1Ts 4:3-7'},
    {q:'O que é ser "santo" segundo Levítico 20:26?',
-    ops:['Ser separado por Deus para ser dele','Ser perfeito sem esforço','Viver longe de todas as pessoas'],
+    ops:['Ser separado por Deus para ser dele','Ser perfeito desde o nascimento','Ser mais forte que os outros povos'],
     com:'Separei-vos dos povos, para serdes meus (Lv 20:26). Santidade começa com pertencer a Deus, e por isso viver diferente.', refs:'Lv 20:26; 1Pe 1:15-16; 2:9'}
   ],
   comparar:{t:'não se conformar', passagens:[
@@ -127,12 +127,12 @@ CAPS.push({...ERA, id:'lv-17', title:'Levítico 19: amarás o teu próximo como 
   leitura:'Levítico 19; Rute 2:1-17; Mateus 22:34-40; Lucas 10:25-37; Romanos 13:8-10; Tiago 2:8',
   interpretar:[
    {q:'Por que um capítulo sobre santidade fala de colheita, salário e balanças?',
-    ops:['Porque a santidade de Deus alcança toda a vida, não só o culto','Porque os sacerdotes eram comerciantes','Porque era o tempo da colheita'],
+    ops:['Porque a santidade de Deus alcança toda a vida, não só o culto','Porque os levitas também eram agricultores e comerciantes','Porque foram juntadas ali leis que não têm ligação entre si'],
     com:'Santos sereis (Lv 19:2) é seguido de leis sobre família, trabalho, justiça e comércio. A santidade se vê no jeito de tratar as pessoas.', refs:'Lv 19:2,9-15,35-36; Tg 1:27'},
    {q:'Como a lei da respiga ajudou Rute?',
     com:'Rute, viúva e estrangeira, pôde colher espigas no campo de Boaz porque a lei mandava deixá-las para o pobre e o estrangeiro (Lv 19:9-10; Rt 2:2-3). Por essa porta, ela entrou na linhagem de Davi e de Jesus.', refs:'Lv 19:9-10; Rt 2:2-17; Mt 1:5'},
    {q:'Quem é o "próximo", segundo Jesus?',
-    ops:['Qualquer pessoa que precise de mim, até o estrangeiro e o inimigo','Só os parentes','Só os do mesmo povo'],
+    ops:['Qualquer pessoa que precise de mim, até o estrangeiro e o inimigo','Qualquer pessoa da minha família e da minha cidade natal','Qualquer judeu que guarde a lei e frequente a sinagoga'],
     com:'Na parábola do bom samaritano, o próximo foi um estrangeiro que teve misericórdia (Lc 10:36-37). Levítico 19:34 já mandava amar o estrangeiro como a si mesmo.', refs:'Lv 19:18,34; Lc 10:29-37'}
   ],
   comparar:{t:'o próximo', passagens:[
@@ -200,7 +200,7 @@ CAPS.push({...ERA, id:'lv-18', title:'Levítico 21–22: a santidade dos sacerdo
    {q:'O que a regra do sacerdote com defeito ensina?',
     com:'O culto mostrava a perfeição exigida para se aproximar de Deus. Mas a pessoa com defeito não era excluída da família sacerdotal: comia do pão santo (Lv 21:22). Deus separa o símbolo da pessoa. Cristo, perfeito, recebe à sua mesa os fracos.', refs:'Lv 21:17-23; Lc 14:13,21'},
    {q:'Por que as ofertas tinham de ser sem defeito?',
-    ops:['Porque Deus merece o melhor, e elas apontavam para o Cordeiro perfeito','Porque eram vendidas depois','Porque era mais barato'],
+    ops:['Porque Deus merece o melhor, e elas apontavam para o Cordeiro perfeito','Porque um animal com defeito passaria doença aos sacerdotes no altar','Porque os animais perfeitos davam mais carne para a festa do povo'],
     com:'Nenhuma coisa em que haja defeito oferecereis (Lv 22:20). Malaquias denunciou ofertas de sobra (Ml 1:8). E Cristo é o Cordeiro imaculado (1Pe 1:19).', refs:'Lv 22:20; Ml 1:8; 1Pe 1:19'}
   ],
   comparar:{t:'sem defeito', passagens:[
@@ -262,12 +262,12 @@ CAPS.push({...ERA, id:'lv-19', title:'Levítico 24: o castiçal, os pães e a bl
   leitura:'Levítico 24; 1 Samuel 21:1-6; Salmo 119:105; Mateus 12:1-8; Tiago 3:5-12',
   interpretar:[
    {q:'O que os doze pães sempre diante do Senhor mostravam?',
-    ops:['Que cada tribo estava sempre na presença de Deus','Que os sacerdotes tinham muita fome','Que o sábado era dia de festa'],
+    ops:['Que cada tribo estava sempre na presença de Deus','Que Deus comia o pão das tribos a cada sábado','Que só doze famílias podiam entrar no santuário'],
     com:'Um pão por tribo, renovado todo sábado, por concerto perpétuo (Lv 24:5-8). Nenhuma tribo era esquecida diante de Deus.', refs:'Lv 24:5-9; Êx 28:29'},
    {q:'Por que Moisés esperou antes de julgar o blasfemo?',
     com:'Porque o caso era novo e grave: o pai era egípcio. Moisés não decidiu por conta própria; esperou a declaração da boca do Senhor (Lv 24:12). Diante de decisões difíceis, buscar a vontade de Deus primeiro.', refs:'Lv 24:12; Nm 9:8; 15:34; Tg 1:5'},
    {q:'O que "uma mesma lei tereis" ensina?',
-    ops:['Que a justiça de Deus vale igual para o estrangeiro e o natural','Que estrangeiros não tinham direitos','Que só Israel tinha lei'],
+    ops:['Que a justiça de Deus vale igual para o estrangeiro e o natural','Que o estrangeiro devia pagar uma pena maior que a do natural','Que o estrangeiro não precisava obedecer a nenhuma lei de Israel'],
     com:'Assim será para o estrangeiro como para o natural (Lv 24:22). A justiça de Deus não faz acepção de pessoas.', refs:'Lv 19:34; 24:22; At 10:34'}
   ],
   comparar:{t:'a língua', passagens:[
@@ -330,12 +330,12 @@ CAPS.push({...ERA, id:'lv-20', title:'Levítico 25: o ano sabático e o jubileu'
   leitura:'Levítico 25:1-22; Deuteronômio 15:1-11; Isaías 61:1-3; Lucas 4:16-21; Mateus 6:25-34',
   interpretar:[
    {q:'Por que a terra precisava "guardar um sábado"?',
-    ops:['Porque a terra é de Deus, e o descanso ensina a confiar nele','Porque a terra ficava cansada e Deus tinha pena','Porque era costume dos egípcios'],
+    ops:['Porque a terra é de Deus, e o descanso ensina a confiar nele','Porque a terra ficava impura depois de seis anos de trabalho duro','Porque os lavradores tinham o direito de viajar no sétimo ano'],
     com:'A terra guardará um sábado ao Senhor (Lv 25:2). A terra é minha (Lv 25:23). Deixar de plantar era reconhecer que o sustento vem de Deus, não só do trabalho.', refs:'Lv 25:2-4,23; Sl 24:1'},
    {q:'Por que o jubileu começava no Dia da Expiação?',
     com:'Porque a liberdade vinha depois do perdão (Lv 25:9). Primeiro Deus tratava o pecado do povo; depois soava a trombeta da liberdade. Em Cristo, o perdão abre a porta para a verdadeira liberdade.', refs:'Lv 16:29-31; 25:9; Jo 8:34-36'},
    {q:'Como Jesus se apresentou na sinagoga de Nazaré?',
-    ops:['Como aquele que anuncia o ano aceitável do Senhor, o jubileu','Como um novo sacerdote de Arão','Como um rei militar'],
+    ops:['Como aquele que anuncia o ano aceitável do Senhor, o jubileu','Como aquele que vinha libertar Israel dos soldados romanos naquele ano','Como aquele que vinha explicar as leis sobre a compra de terras'],
     com:'Ele leu Isaías 61, que usa a linguagem do jubileu, e disse: hoje se cumpriu esta Escritura (Lc 4:21). Ele liberta os cativos do pecado e restaura o que estava perdido.', refs:'Is 61:1-2; Lc 4:16-21'}
   ],
   comparar:{t:'o ano aceitável', passagens:[

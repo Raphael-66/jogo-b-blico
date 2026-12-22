@@ -57,12 +57,12 @@ CAPS.push({...ERA, id:'ex-31', title:'Êxodo 25: a mesa e o castiçal', ref:'Êx
   leitura:'Êxodo 25:23-40; 27:20-21; Levítico 24:1-9; João 6:35; 8:12; Hebreus 8:1-5',
   interpretar:[
    {q:'O que o pão sempre sobre a mesa mostrava?',
-    ops:['Que o povo estava sempre diante de Deus, e Deus o sustentava','Que os sacerdotes tinham fome','Que Deus precisava comer'],
+    ops:['Que o povo estava sempre diante de Deus, e Deus o sustentava','Que Deus precisava ser alimentado, como os deuses das nações','Que os sacerdotes comiam melhor do que o resto do povo'],
     com:'Doze pães, um por tribo, perante a minha face perpetuamente (Êx 25:30; Lv 24:5-8). Deus não precisa de comida: o pão era sinal de que o povo vivia na presença dele e dependia dele. Jesus é o pão da vida (Jo 6:35).', refs:'Êx 25:30; Lv 24:5-9; Jo 6:35'},
    {q:'Por que o castiçal precisava arder da tarde até a manhã?',
     com:'Porque o santuário não tinha janelas: sem o castiçal, seria escuridão total. A luz devia ser contínua, com azeite puro. Cristo é a luz do mundo (Jo 8:12), e a igreja é chamada a ser luz pelo Espírito (Mt 5:14; Zc 4:6).', refs:'Êx 27:20-21; Lv 24:2-4; Mt 5:14-16; Jo 8:12'},
    {q:'Por que Deus insistiu em "conforme o modelo"?',
-    ops:['Porque o tabernáculo era cópia das coisas celestiais e o culto deve seguir a vontade de Deus','Porque Moisés não sabia desenhar','Porque os artesãos eram preguiçosos'],
+    ops:['Porque o tabernáculo era cópia das coisas celestiais e o culto deve seguir a vontade de Deus','Porque o modelo tinha vindo dos templos do Egito, que o povo já conhecia e sabia copiar','Porque Moisés não confiava em Bezalel e queria controlar cada detalhe do trabalho dele'],
     com:'O tabernáculo era sombra das coisas celestiais (Hb 8:5). Deus é quem diz como quer ser adorado. Ele não deixou nada à fantasia humana.', refs:'Êx 25:9,40; Hb 8:5; Jo 4:23-24'}
   ],
   comparar:{t:'pão e luz', passagens:[
@@ -126,7 +126,7 @@ CAPS.push({...ERA, id:'ex-32', title:'Êxodo 26: as cortinas, as tábuas e o vé
   leitura:'Êxodo 26; Levítico 16:1-2; Mateus 27:50-51; Hebreus 9:1-12; Hebreus 10:19-22',
   interpretar:[
    {q:'Por que o tabernáculo era simples por fora e belo por dentro?',
-    ops:['Porque a glória estava dentro, para quem se aproximava','Porque faltou dinheiro','Porque os egípcios não podiam ver'],
+    ops:['Porque a glória estava dentro, para quem se aproximava','Porque o ouro acabou antes de cobrirem o lado de fora','Porque Deus queria esconder dos levitas a sua beleza'],
     com:'Por fora, peles; por dentro, linho, ouro e querubins (Êx 26:1-14). A beleza de Deus é conhecida por quem entra na sua presença. Assim foi com Jesus: sem formosura aos olhos do mundo (Is 53:2), mas cheio de glória para os que creram (Jo 1:14).', refs:'Êx 26:1-14; Is 53:2; Jo 1:14'},
    {q:'O que o véu ensinava ao povo?',
     com:'Que Deus é santo e o pecador não pode entrar na sua presença de qualquer jeito. Só o sumo sacerdote passava, uma vez por ano, e com sangue (Hb 9:7-8). O Espírito mostrava assim que o caminho ainda não estava aberto.', refs:'Êx 26:33; Lv 16:2; Hb 9:7-8'},
@@ -194,12 +194,12 @@ CAPS.push({...ERA, id:'ex-33', title:'Êxodo 27: o altar do holocausto e o átri
   leitura:'Êxodo 27; Levítico 1:1-9; João 10:7-11; João 14:6; Hebreus 13:10-15',
   interpretar:[
    {q:'Por que o altar do holocausto ficava logo depois da porta?',
-    ops:['Porque ninguém chega a Deus sem passar primeiro pelo sacrifício','Porque era o lugar mais fresco','Porque Moisés esqueceu de colocá-lo dentro'],
+    ops:['Porque ninguém chega a Deus sem passar primeiro pelo sacrifício','Porque o fogo precisava de vento para se manter sempre aceso','Porque ali era mais fácil limpar as cinzas no fim do dia'],
     com:'Quem entrava pela porta encontrava primeiro o altar (Êx 40:6). Antes da mesa, do castiçal e do véu, havia o sacrifício. Assim, só pela cruz de Cristo chegamos a Deus.', refs:'Êx 27:1-8; 40:6; Hb 9:22; 13:10'},
    {q:'O que a única porta do pátio ensina?',
     com:'Que há um só caminho para a presença de Deus. Jesus disse: eu sou a porta (Jo 10:9) e eu sou o caminho... ninguém vem ao Pai senão por mim (Jo 14:6). A porta era larga e colorida: aberta a todo israelita que viesse do jeito de Deus.', refs:'Êx 27:13-16; Jo 10:9; 14:6'},
    {q:'Por que o azeite precisava ser "puro" e "batido"?',
-    ops:['Porque a luz de Deus merecia o melhor, sem fumaça nem impureza','Porque era mais barato','Porque o castiçal era pequeno'],
+    ops:['Porque a luz de Deus merecia o melhor, sem fumaça nem impureza','Porque o azeite comum era vendido só aos povos estrangeiros','Porque o azeite batido durava mais e custava menos ao povo'],
     com:'Azeite puro de oliveira, batido (Êx 27:20): o melhor azeite, para uma luz limpa e contínua. O azeite aponta para o Espírito Santo, que faz a nossa luz brilhar (Zc 4:6; Mt 5:16).', refs:'Êx 27:20-21; Zc 4:6; Mt 5:16'}
   ],
   comparar:{t:'a porta', passagens:[
@@ -266,12 +266,12 @@ CAPS.push({...ERA, id:'ex-34', title:'Êxodo 28: as vestes do sumo sacerdote', r
   leitura:'Êxodo 28; Isaías 49:15-16; Hebreus 4:14-16; Hebreus 7:23-28; 1 Pedro 2:5,9',
   interpretar:[
    {q:'Por que Arão levava os nomes nos ombros e no coração?',
-    ops:['Para representar o povo diante de Deus com força e com amor','Para não esquecer os nomes','Para enfeitar a roupa'],
+    ops:['Para representar o povo diante de Deus com força e com amor','Para lembrar quais tribos já tinham pago o seu tributo','Para mostrar que as tribos eram servas da casa de Arão'],
     com:'Para memória diante do Senhor continuamente (Êx 28:12,29). O sacerdote carregava o povo diante de Deus. Cristo leva cada um dos seus, como pedras preciosas, sobre o coração, e intercede por eles (Hb 7:25).', refs:'Êx 28:12,29; Is 49:16; Hb 7:25'},
    {q:'O que significa Arão "levar a iniquidade das coisas santas"?',
     com:'Até o culto do povo tinha falhas. A lâmina "Santidade ao Senhor" na testa de Arão fazia as ofertas serem aceitas (Êx 28:38). Nós somos aceitos, e o nosso serviço também, por causa da santidade de Cristo, e não da nossa.', refs:'Êx 28:36-38; Ef 1:6; 1Pe 2:5'},
    {q:'Para que servia o som das campainhas?',
-    ops:['Para o povo ouvir que o sacerdote servia vivo diante de Deus','Para chamar o povo para comer','Para espantar animais'],
+    ops:['Para o povo ouvir que o sacerdote servia vivo diante de Deus','Para espantar os maus espíritos que rondavam o santuário','Para avisar a Deus que Arão estava entrando no lugar santo'],
     com:'O seu sonido se ouvirá quando entrar no santuário... para que não morra (Êx 28:35). O povo sabia que o seu representante estava diante de Deus. Cristo vive para sempre e comparece por nós perante a face de Deus (Hb 9:24).', refs:'Êx 28:33-35; Hb 9:24'}
   ],
   comparar:{t:'o sumo sacerdote', passagens:[
@@ -333,12 +333,12 @@ CAPS.push({...ERA, id:'ex-35', title:'Êxodo 29: a consagração dos sacerdotes'
   leitura:'Êxodo 29; Levítico 8; Salmo 141:2; Romanos 12:1-2; Hebreus 10:11-14',
   interpretar:[
    {q:'O que o sangue na orelha, na mão e no pé significava?',
-    ops:['Que o sacerdote inteiro, no ouvir, no fazer e no andar, pertencia a Deus','Que o sacerdote estava ferido','Que era um enfeite'],
+    ops:['Que o sacerdote inteiro, no ouvir, no fazer e no andar, pertencia a Deus','Que o sacerdote tinha sido ferido e curado antes de começar o seu serviço','Que o sacerdote já não podia mais pecar por ouvir, fazer ou andar'],
     com:'Henry diz que o sangue nas extremidades mostrava que tudo era tomado para Deus (Êx 29:20). Ouvir a voz de Deus, fazer a obra de Deus, andar nos caminhos de Deus. Paulo pede o mesmo: apresentai o vosso corpo em sacrifício vivo (Rm 12:1).', refs:'Êx 29:20; Rm 12:1; 6:13'},
    {q:'Por que havia um sacrifício pela manhã e outro à tarde?',
     com:'Para que o povo vivesse cada dia sob a graça do sacrifício e em comunhão com Deus. O Salmo diz: suba a minha oração perante a tua face como incenso, e as minhas mãos levantadas, como o sacrifício da tarde (Sl 141:2). Cristo ofereceu um único sacrifício para sempre (Hb 10:12-14).', refs:'Êx 29:38-42; Sl 141:2; Hb 10:11-14'},
    {q:'Qual era o objetivo final do êxodo, segundo Êxodo 29:46?',
-    ops:['Que Deus habitasse no meio do seu povo','Que Israel conquistasse o Egito','Que Moisés fosse rei'],
+    ops:['Que Deus habitasse no meio do seu povo','Que Israel se tornasse mais forte que o Egito','Que Moisés recebesse a honra de um grande rei'],
     com:'Para habitar no meio deles (Êx 29:46). A libertação tinha um alvo: comunhão. Deus tirou o povo da escravidão para morar com ele.', refs:'Êx 29:45-46; 25:8; Ap 21:3'}
   ],
   comparar:{t:'o sacrifício contínuo', passagens:[

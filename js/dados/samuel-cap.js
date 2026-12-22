@@ -53,12 +53,12 @@ CAPS.push({...ERA, id:'sm-01', title:'1 Samuel 1:1 – 2:11: Ana e o voto, o nas
   leitura:'1 Samuel 1:1 – 2:11; Salmo 62:8; 113; Lucas 1:46-55; Filipenses 4:6-7',
   interpretar:[
    {q:'Por que o semblante de Ana mudou antes de engravidar?',
-    ops:['Porque entregou a causa a Deus e confiou','Porque Eli lhe deu um presente','Porque Penina se desculpou'],
+    ops:['Porque entregou a causa a Deus e confiou','Porque Elcana prometeu amá-la mais que a Penina','Porque Penina lhe pediu perdão pelas ofensas'],
     com:'Foi seu caminho, e comeu, e o seu semblante já não era triste (1Sm 1:18). A paz veio da oração, não da resposta.', refs:'1Sm 1:17-18; Fp 4:6-7'},
    {q:'O que Ana fez com o filho tão desejado?',
     com:'Cumpriu o voto e o entregou ao Senhor em Siló (1Sm 1:24-28). O presente mais precioso foi devolvido a quem o deu.', refs:'1Sm 1:11,24-28'},
    {q:'Qual é a novidade no fim do cântico de Ana?',
-    ops:['A primeira menção ao "ungido" do Senhor, o Messias','Um nome de rei','Uma lista de inimigos'],
+    ops:['A primeira menção ao "ungido" do Senhor, o Messias','O primeiro uso da palavra "pecado" em toda a Bíblia','A primeira promessa de uma terra para Abraão'],
     com:'E exaltará o poder do seu ungido (1Sm 2:10). Antes de haver rei, Ana fala do Rei ungido.', refs:'1Sm 2:10; Sl 2:2'}
   ],
   comparar:{t:'o cântico de Ana e o de Maria', passagens:[
@@ -118,12 +118,12 @@ CAPS.push({...ERA, id:'sm-02', title:'1 Samuel 2:12 – 3:21: os filhos de Eli e
   leitura:'Êxodo 27:20-21; 1 Samuel 2:12 – 3:21; Provérbios 22:6; Lucas 2:52; João 10:27; Efésios 6:4',
   interpretar:[
    {q:'Eli falou com os filhos. Por que foi culpado?',
-    ops:['Porque não os conteve, sabendo que pecavam','Porque falou alto','Porque deixou Samuel servir'],
+    ops:['Porque não os conteve, sabendo que pecavam','Porque os filhos eram pequenos demais para servir ali','Porque os ensinou a pecar desde a infância'],
     com:'Seus filhos se fizeram execráveis, e ele os não repreendeu (1Sm 3:13). Palavras sem ação; e honrou os filhos acima de Deus (1Sm 2:29).', refs:'1Sm 2:22-25,29; 3:13'},
    {q:'Por que Samuel não reconheceu a voz de Deus de início?',
     com:'Porque ainda não conhecia o Senhor por revelação (1Sm 3:7). Eli, mesmo falho, soube orientá-lo a ouvir (1Sm 3:9).', refs:'1Sm 3:7-10'},
    {q:'O que significa "nenhuma de suas palavras deixou cair em terra"?',
-    ops:['Tudo o que Samuel falou da parte de Deus se cumpriu','Ele falava baixo','Ele nunca errava em nada'],
+    ops:['Tudo o que Samuel falou da parte de Deus se cumpriu','Samuel escrevia todas as palavras para que ninguém esquecesse','O povo gostava de tudo o que Samuel dizia nas festas do ano'],
     com:'O Senhor confirmou as palavras do seu profeta (1Sm 3:19-20; Dt 18:22).', refs:'1Sm 3:19-21; Dt 18:21-22'}
   ],
   comparar:{t:'ouvir a voz', passagens:[
@@ -182,12 +182,12 @@ CAPS.push({...ERA, id:'sm-03', title:'1 Samuel 4: a arca tomada, Icabode', ref:'
   leitura:'Números 10:35-36; 1 Samuel 4; Salmo 78:56-64; Jeremias 7:1-15; João 1:14',
   interpretar:[
    {q:'O que estava errado em levar a arca para a batalha?',
-    ops:['Usaram a presença de Deus como amuleto, sem arrependimento','A arca não podia sair de Siló nunca','Os filisteus tinham armas melhores'],
+    ops:['Usaram a presença de Deus como amuleto, sem arrependimento','Levaram a arca sem as varas, e ela caiu das mãos dos sacerdotes','Escolheram um dia de festa, em que não era permitido lutar'],
     com:'Tragamos... para que nos livre (1Sm 4:3). Não houve oração nem consulta ao Senhor; havia sacerdotes ímpios carregando a arca.', refs:'1Sm 4:3-4; Jr 7:4'},
    {q:'Por que Deus permitiu que a arca fosse tomada?',
     com:'Como juízo sobre o pecado de Israel e da casa de Eli, e para mostrar que ele não se deixa manipular (1Sm 2:34; 3:11-14; Sl 78:60-61).', refs:'1Sm 2:34; 3:11-14; Sl 78:60-61'},
    {q:'O que a mulher de Fineias entendeu?',
-    ops:['Que a perda da arca era a perda da glória de Deus','Que Israel ainda venceria','Que a arca voltaria logo'],
+    ops:['Que a perda da arca era a perda da glória de Deus','Que a perda da arca faria o seu marido voltar para casa','Que os filisteus devolveriam a arca em sete meses'],
     com:'Foi-se a glória de Israel (1Sm 4:22).', refs:'1Sm 4:21-22'}
   ],
   comparar:{t:'a glória que parte e que volta', passagens:[
@@ -246,12 +246,12 @@ CAPS.push({...ERA, id:'sm-04', title:'1 Samuel 5–6: a arca entre os filisteus,
   leitura:'Números 4:15-20; 1 Samuel 5–6; Isaías 46:1-7; 2 Coríntios 6:16; Hebreus 10:19-22',
   interpretar:[
    {q:'O que a queda de Dagom mostra?',
-    ops:['Que o Senhor vence sozinho, mesmo quando o seu povo foi derrotado','Que a arca era mágica','Que os filisteus eram fracos'],
+    ops:['Que o Senhor vence sozinho, mesmo quando o seu povo foi derrotado','Que os filisteus tinham colocado mal a estátua do seu deus no templo','Que o Senhor só tem poder dentro das terras de Israel'],
     com:'Israel perdeu a batalha, mas o Senhor não perdeu: Dagom caiu diante dele (1Sm 5:3-4).', refs:'1Sm 5:1-5'},
    {q:'Por que a prova das vacas era convincente?',
     com:'Vacas recém-paridas, nunca atreladas, separadas dos bezerros, iriam naturalmente para casa. Irem mugindo direto a Israel mostrava a mão de Deus (1Sm 6:7-12).', refs:'1Sm 6:7-12'},
    {q:'Por que os de Bete-Semes foram feridos?',
-    ops:['Olharam para dentro da arca, tratando o santo como comum','Não tinham ofertas','Eram filisteus'],
+    ops:['Olharam para dentro da arca, tratando o santo como comum','Ficaram com o ouro que os filisteus mandaram junto com a arca','Receberam a arca sem fazer festa nem oferecer sacrifício algum'],
     com:'A lei proibia ver as coisas santas (Nm 4:20). A santidade de Deus não é brinquedo (1Sm 6:19-20).', refs:'Nm 4:20; 1Sm 6:19-20'}
   ],
   comparar:{t:'ídolos que caem', passagens:[
@@ -311,12 +311,12 @@ CAPS.push({...ERA, id:'sm-05', title:'1 Samuel 7: Ebenézer, até aqui nos ajudo
   leitura:'1 Samuel 4:1-3; 7; Joel 2:12-13; Tiago 4:7-10; 5:16',
   interpretar:[
    {q:'Qual a diferença entre 1Sm 4 e 1Sm 7?',
-    ops:['No 4 usaram a arca como amuleto; no 7 se arrependeram e oraram','No 7 tinham mais soldados','No 4 Samuel estava presente'],
+    ops:['No 4 usaram a arca como amuleto; no 7 se arrependeram e oraram','No 4 tinham poucos soldados; no 7 os vizinhos vieram ajudar na luta','No 4 Samuel comandou a luta; no 7 foi Eli quem orou pelo povo'],
     com:'Em 4:3, "tragamos a arca"; em 7:3-6, "tirai os deuses... pecamos". O mesmo inimigo, resultado oposto.', refs:'1Sm 4:3; 7:3-6'},
    {q:'O que significa derramar água diante do Senhor?',
     com:'Um gesto de humilhação e de coração derramado, junto com jejum e confissão (1Sm 7:6; Lm 2:19).', refs:'1Sm 7:6; Lm 2:19'},
    {q:'Por que Samuel ergueu uma pedra?',
-    ops:['Para lembrar que a vitória foi ajuda de Deus','Para marcar fronteira','Para fazer um ídolo'],
+    ops:['Para lembrar que a vitória foi ajuda de Deus','Para marcar a sepultura dos que morreram na luta','Para servir de altar a todos os povos vizinhos'],
     com:'Até aqui nos ajudou o Senhor (1Sm 7:12). Memoriais ajudam o povo a não esquecer.', refs:'Js 4:6-7; 1Sm 7:12'}
   ],
   comparar:{t:'pedras de memória', passagens:[
@@ -374,12 +374,12 @@ CAPS.push({...ERA, id:'sm-06', title:'1 Samuel 8: dá-nos um rei', ref:'1Sm 8',
   leitura:'Deuteronômio 17:14-20; Juízes 8:22-23; 1 Samuel 8; Oseias 13:9-11; João 18:33-37; 19:15',
   interpretar:[
    {q:'Ter um rei era pecado em si mesmo?',
-    ops:['Não; o pecado era querer um rei como as nações, para não depender do Senhor','Sim, sempre','Não havia lei sobre isso'],
+    ops:['Não; o pecado era querer um rei como as nações, para não depender do Senhor','Sim; a lei de Moisés proibia que Israel tivesse um rei em qualquer tempo da história','Não; o pecado era querer um rei da tribo de Benjamim em vez de um rei da tribo de Efraim'],
     com:'A lei previa um rei escolhido por Deus (Dt 17:14-15). O pecado estava no motivo: como todas as nações (1Sm 8:5,20).', refs:'Dt 17:14-20; 1Sm 8:5,7,20'},
    {q:'Como Deus consolou Samuel?',
     com:'Mostrando que a rejeição era contra Deus, não contra ele (1Sm 8:7). O servo fiel não precisa levar sozinho a rejeição.', refs:'1Sm 8:6-8; Lc 10:16'},
    {q:'Por que Deus deu o que pediram?',
-    ops:['Às vezes Deus entrega o povo ao que ele insiste em querer, com as consequências','Porque o pedido era bom','Porque Samuel insistiu'],
+    ops:['Às vezes Deus entrega o povo ao que ele insiste em querer, com as consequências','Deus achou que o pedido era bom e quis premiar o povo pela sua grande sabedoria','Deus não tinha pensado nisso antes e aceitou a ideia dos anciãos de Israel'],
     com:'Ouve a sua voz e constitui-lhes rei (1Sm 8:22). Mais tarde: dei-te um rei na minha ira (Os 13:11).', refs:'1Sm 8:9,22; Sl 106:15; Os 13:11'}
   ],
   comparar:{t:'rejeitar o Rei', passagens:[

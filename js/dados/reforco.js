@@ -25,7 +25,7 @@ window.REFORCO = {
   boasnovas:'O mesmo verso chama Judá a responder: celebra as tuas festas, cumpre os teus votos (Na 1:15). Quem recebe livramento responde com adoração e obediência, não com indiferença.'
  },
  interp:{q:'O que significa Deus ser "zeloso" em Na 1:2?',
-  ops:['Que o seu amor de aliança não aceita rivais e defende o seu povo','Que ele tem inveja dos homens','Que ele é imprevisível'],
+  ops:['Que o seu amor de aliança não aceita rivais e defende o seu povo','Que ele se irrita com facilidade e muda de ideia a cada nova ofensa','Que ele tem inveja dos outros deuses e do culto que eles recebem'],
   com:'Zelo é o amor que não divide o coração do povo com ídolos (Êx 34:14) e que defende os seus contra o opressor (Na 1:2,13).', refs:'Êx 34:14; Na 1:2,13'},
  aplicar:'Leia Na 1:6-8 e repare onde está o verso 7. Agradeça em oração pelo abrigo que Cristo é no meio do juízo.'
 },
@@ -63,7 +63,7 @@ window.REFORCO = {
   segunda:'Mesmo perplexo, Habacuque se apoia no caráter de Deus: eterno, santo, Rocha (Hc 1:12). Quando não entendemos os caminhos de Deus, nos firmamos naquilo que sabemos dele.'
  },
  interp:{q:'O que a atitude de Habacuque ensina sobre a oração em tempos difíceis?',
-  ops:['Que podemos levar a Deus as nossas perguntas, com honestidade e fé','Que nunca devemos perguntar nada a Deus','Que é melhor reclamar com as pessoas'],
+  ops:['Que podemos levar a Deus as nossas perguntas, com honestidade e fé','Que é melhor não orar enquanto não entendermos o que está acontecendo','Que Deus fica irado com quem pergunta e só ouve quem fica em silêncio'],
   com:'Habacuque leva a sua dor ao Senhor e, ao mesmo tempo, confessa quem Deus é (Hc 1:2,12). A oração honesta é um caminho de fé, como nos salmos de lamento.', refs:'Hc 1:2,12; Sl 13'},
  aplicar:'Escreva uma oração honesta com a sua pergunta "até quando?" e termine com o que você sabe sobre Deus (Hc 1:12).'
 },
@@ -82,7 +82,7 @@ window.REFORCO = {
   ais:'Os cinco ais denunciam a ganância, a violência, a exploração, a embriaguez e a idolatria (Hc 2:6-19). No meio deles, Deus promete que a terra se encherá do conhecimento da sua glória (Hc 2:14): a última palavra não é do opressor.'
  },
  interp:{q:'O que Deus responde a quem acha que a promessa está demorando?',
-  ops:['Se tardar, espera-o, porque certamente virá','Esqueça a promessa','Faça você mesmo acontecer'],
+  ops:['Se tardar, espera-o, porque certamente virá','Se tardar, esquece-a, porque Deus mudou de plano','Se tardar, apressa-a com muitos sacrifícios e votos'],
   com:'A visão tem tempo determinado e não mentirá (Hc 2:3). Hebreus aplica isso à vinda de Cristo (Hb 10:37-38).', refs:'Hc 2:3; Hb 10:37-38'},
  aplicar:'Escolha uma promessa de Deus, escreva num papel e coloque onde você a leia todos os dias (Hc 2:2).'
 },
@@ -101,7 +101,7 @@ window.REFORCO = {
   figueira:'As cervas pisam com segurança em penhascos onde outros animais caem. Habacuque não pede que Deus tire os montes, mas que lhe dê pés firmes para andar sobre eles (Hc 3:19; Sl 18:33).'
  },
  interp:{q:'O que Habacuque pede em Hc 3:2?',
-  ops:['Que Deus avive a sua obra e, na ira, se lembre da misericórdia','Que Deus destrua Judá logo','Que Deus fique em silêncio'],
+  ops:['Que Deus avive a sua obra e, na ira, se lembre da misericórdia','Que Deus destrua logo a Babilônia e poupe todas as cidades de Judá do castigo','Que Deus lhe mostre o dia exato em que os inimigos chegarão à cidade'],
   com:'Ele não pede que o juízo seja cancelado, mas que a misericórdia não seja esquecida (Hc 3:2).', refs:'Hc 3:2'},
  aplicar:'Faça a sua própria lista de "ainda que" e termine com "todavia, eu me alegrarei no Senhor" (Hc 3:17-18).'
 },
@@ -121,7 +121,7 @@ window.REFORCO = {
   presente:'O mesmo pão e a mesma alegria que são vaidade quando buscados como fim tornam-se bênção quando recebidos "da mão de Deus" (Ec 2:24-25). Paulo diz que Deus nos dá abundantemente todas as coisas para delas gozarmos (1Tm 6:17).'
  },
  interp:{q:'Por que o Pregador olha a vida "debaixo do sol"?',
-  ops:['Para mostrar como tudo fica vazio quando se vive sem levantar os olhos para Deus','Porque ele não cria em Deus','Porque falava só do clima'],
+  ops:['Para mostrar como tudo fica vazio quando se vive sem levantar os olhos para Deus','Para ensinar que o sol era adorado em Israel e que isso explicava as injustiças da terra','Para mostrar que a vida ao ar livre é melhor do que a vida nos palácios de Jerusalém'],
   com:'"Debaixo do sol" é a vida vista só a partir da terra. Por esse caminho tudo é sopro; o livro nos leva a temer a Deus (Ec 12:13).', refs:'Ec 1:3,14; 12:13'},
  aplicar:'Liste três coisas que você busca para se sentir completo e agradeça a Deus por elas como presentes, não como deuses (Ec 2:24).'
 },
@@ -159,7 +159,7 @@ window.REFORCO = {
   dinheiro:'Ec 5:19 traz o contraponto: poder gozar dos bens que Deus deu é dom de Deus. O problema não é ter, mas amar o dinheiro; Paulo diz que o amor ao dinheiro é raiz de toda espécie de males (1Tm 6:10).'
  },
  interp:{q:'Quem consola os oprimidos que "não têm consolador" (Ec 4:1)?',
-  ops:['Deus, que em Cristo e pelo Espírito consola os seus','Os opressores','Ninguém, nunca'],
+  ops:['Deus, que em Cristo e pelo Espírito consola os seus','Ninguém: o Pregador ensina que Deus não vê a dor deles','O rei, que era obrigado por lei a cuidar de todos'],
   com:'Jesus prometeu outro Consolador (Jo 14:16), e Deus enxugará toda lágrima (Ap 21:4).', refs:'Ec 4:1; Jo 14:16; Ap 21:4'},
  aplicar:'Visite ou escreva para alguém que está sozinho nesta semana (Ec 4:10).'
 },
@@ -179,7 +179,7 @@ window.REFORCO = {
   temor3:'Ec 8:11 explica por que o pecado avança: como a sentença não se executa logo, o coração se enche de ousadia para fazer o mal. Pedro lembra que a demora é paciência de Deus, que quer que todos venham ao arrependimento (2Pe 3:9).'
  },
  interp:{q:'Como Ec 7:20 aponta para o evangelho?',
-  ops:['Mostra que todos pecam e precisam da justiça que vem de Deus','Mostra que alguns nunca pecam','Diz que o pecado não importa'],
+  ops:['Mostra que todos pecam e precisam da justiça que vem de Deus','Mostra que alguns homens são justos e não precisam de um Salvador','Mostra que o pecado é pequeno e pode ser vencido com esforço'],
   com:'Não há homem justo que nunca peque (Ec 7:20). Paulo conclui que todos pecaram e são justificados gratuitamente pela graça em Cristo (Rm 3:23-24).', refs:'Ec 7:20; Rm 3:23-24'},
  aplicar:'No próximo dia difícil, pare e "considere": escreva onde você viu a mão de Deus nele (Ec 7:14).'
 },
@@ -198,7 +198,7 @@ window.REFORCO = {
   mosca:'Ec 10 também fala da língua: as palavras do sábio são cheias de graça, mas os lábios do tolo o devoram (Ec 10:12). Tiago lembra que um pequeno fogo incendeia um grande bosque (Tg 3:5).'
  },
  interp:{q:'O que significa "o tempo e a sorte pertencem a todos" (Ec 9:11)?',
-  ops:['Que força e talento não garantem o resultado; a vida não está sob o nosso controle','Que tudo é acaso, sem Deus','Que os sábios sempre vencem'],
+  ops:['Que força e talento não garantem o resultado; a vida não está sob o nosso controle','Que tudo acontece por acaso e que Deus não governa os acontecimentos da vida','Que os mais fortes e inteligentes sempre vencem, cedo ou tarde na vida'],
   com:'Debaixo do sol, os resultados escapam ao nosso controle. Por isso confiamos no Senhor, que governa o que não vemos (Pv 16:9,33).', refs:'Ec 9:11; Pv 16:9,33'},
  aplicar:'Faça hoje, com todas as forças, uma tarefa que você vem adiando (Ec 9:10).'
 },
@@ -217,7 +217,7 @@ window.REFORCO = {
   pastor2:'A sabedoria do livro vem de "um só Pastor" (Ec 12:11). Jesus se apresenta como o bom Pastor (Jo 10:11) e como alguém maior do que Salomão (Mt 12:42): nele estão escondidos todos os tesouros da sabedoria (Cl 2:3).'
  },
  interp:{q:'Quem será o juiz de "tudo o que está encoberto" (Ec 12:14)?',
-  ops:['Deus, por meio de Jesus Cristo','Os reis da terra','Ninguém'],
+  ops:['Deus, por meio de Jesus Cristo','Os anciãos de Israel, reunidos no templo','O próprio Pregador, no fim da vida'],
   com:'Paulo diz que Deus julgará os segredos dos homens por Jesus Cristo (Rm 2:16). Para os que estão nele, não há condenação (Rm 8:1).', refs:'Ec 12:14; Rm 2:16; 8:1'},
  aplicar:'Se você é jovem, separe um tempo diário com o seu Criador; se não é, ore pelo nome de um jovem que você conhece (Ec 12:1).'
 },
@@ -237,7 +237,7 @@ window.REFORCO = {
   raposas:'Antes das raposas, o amado chama a pomba escondida nas fendas das rochas a mostrar o rosto e a voz (Ct 2:14). O amor deseja comunhão aberta, e Cristo também quer ouvir a voz dos seus em oração.'
  },
  interp:{q:'Como os cristãos leem Cantares à luz de Ef 5:31-32?',
-  ops:['O amor no casamento aponta para o amor de Cristo pela igreja','Como um livro sem relação com Deus','Como uma profecia só sobre Salomão'],
+  ops:['O amor no casamento aponta para o amor de Cristo pela igreja','O amor no casamento não tem valor para quem deseja servir a Deus','Cantares fala só da natureza e não tem relação com Cristo nem com a igreja'],
   com:'Paulo diz que o casamento é um grande mistério, referindo-se a Cristo e à igreja (Ef 5:32). Cantares celebra o amor no casamento e nos faz pensar no amor maior de Cristo.', refs:'Ct 1:1; Ef 5:25-32'},
  aplicar:'Escreva uma frase de gratidão pelo amor de Cristo usando a imagem da sombra da macieira (Ct 2:3).'
 },
@@ -256,7 +256,7 @@ window.REFORCO = {
   jardim2:'Um jardim fechado e uma fonte selada (Ct 4:12) falam de pureza guardada para o cônjuge. Paulo usa ideia parecida ao falar da igreja apresentada a Cristo como virgem pura (2Co 11:2).'
  },
  interp:{q:'O que a "fonte de águas vivas" lembra no Novo Testamento?',
-  ops:['A água viva que Jesus dá: o Espírito Santo','A água do Jordão','Apenas o poço de Jacó'],
+  ops:['A água viva que Jesus dá: o Espírito Santo','A água que Jesus transformou em vinho em Caná da Galileia','A água do Jordão, onde João batizava o povo'],
   com:'Jesus prometeu água que se torna fonte que salta para a vida eterna (Jo 4:14) e falou do Espírito como rios de água viva (Jo 7:38-39).', refs:'Ct 4:15; Jo 4:14; 7:38-39'},
  aplicar:'Ore por casais que você conhece, pedindo pureza e alegria no casamento deles (Ct 4:12).'
 },
@@ -275,7 +275,7 @@ window.REFORCO = {
   lirios:'Depois da crise, o amado não acusa; ele elogia (Ct 6:4-9). Assim é a restauração em Cristo: Pedro, depois de negar, ouve três vezes "apascenta as minhas ovelhas" (Jo 21:15-17).'
  },
  interp:{q:'Por que a esposa demorou a abrir a porta (Ct 5:3)?',
-  ops:['Por comodidade: já estava deitada e com os pés lavados','Porque não conhecia a voz','Porque a porta estava quebrada'],
+  ops:['Por comodidade: já estava deitada e com os pés lavados','Por medo: achava que eram os guardas que rondavam a cidade à noite','Por raiva: queria castigar o amado por ter chegado tão tarde'],
   com:'Pequenas desculpas atrasaram o encontro. Cristo também bate à porta e espera ser recebido (Ap 3:20).', refs:'Ct 5:2-6; Ap 3:20'},
  aplicar:'Identifique uma desculpa de comodidade que tem atrasado o seu tempo com Deus e troque-a por um encontro diário (Ct 5:3).'
 },
@@ -294,7 +294,7 @@ window.REFORCO = {
   selo:'Um selo era a marca pessoal de posse e garantia. Deus nos selou com o Espírito Santo da promessa (Ef 1:13). As muitas águas da morte não apagaram o amor de Cristo: ele passou por elas na cruz e ressuscitou.'
  },
  interp:{q:'Como o fim de Cantares (Ct 8:14) combina com o fim da Bíblia?',
-  ops:['Os dois terminam com um pedido para que o amado venha depressa','Os dois falam de guerra','Não têm relação'],
+  ops:['Os dois terminam com um pedido para que o amado venha depressa','Os dois terminam com uma lista das bênçãos de quem guarda a lei','Os dois terminam com uma despedida, sem esperança de reencontro'],
   com:'A esposa diz: vem depressa, amado meu (Ct 8:14). A igreja diz: ora, vem, Senhor Jesus (Ap 22:20).', refs:'Ct 8:14; Ap 22:17,20'},
  aplicar:'Termine as suas orações desta semana com "Ora, vem, Senhor Jesus" (Ap 22:20).'
 }

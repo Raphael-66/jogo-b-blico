@@ -49,12 +49,12 @@ CAPS.push({...EXILIO, id:'is-26', title:'Isaías 49: luz para os gentios', ref:'
   leitura:'Salmo 27:10; Isaías 49; Lucas 2:25-32; João 20:24-29; Atos 13:44-48; 2 Coríntios 6:1-2',
   interpretar:[
    {q:'Por que restaurar só Israel seria "pouco" para o Servo?',
-    ops:['Porque a sua missão era levar salvação a todas as nações','Porque Israel era pequeno','Porque Israel não queria'],
+    ops:['Porque a sua missão era levar salvação a todas as nações','Porque Israel já estava salvo e não precisava mais de restauração','Porque o Servo queria reinar sobre um território maior que o de Davi'],
     com:'Também te dei para luz dos gentios... até à extremidade da terra (Is 49:6).', refs:'Is 49:5-6; At 13:47'},
    {q:'Como Paulo usa Is 49:8?',
     com:'Diz que o "tempo aceitável" e o "dia da salvação" são agora, no tempo do evangelho (2Co 6:2).', refs:'Is 49:8; 2Co 6:1-2'},
    {q:'Como Deus responde à Sião que se sentia esquecida?',
-    ops:['Com um amor maior que o de mãe e o nome gravado nas mãos','Concordando que a esqueceu','Com silêncio'],
+    ops:['Com um amor maior que o de mãe e o nome gravado nas mãos','Com a promessa de que ela seria a cidade mais rica de toda a terra','Com uma repreensão dura por ter duvidado e um novo castigo'],
     com:'Ainda que esta se esquecesse, eu, todavia, me não esquecerei de ti (Is 49:15).', refs:'Is 49:14-16'}
   ],
   comparar:{t:'luz das nações', passagens:[
@@ -111,12 +111,12 @@ CAPS.push({...EXILIO, id:'is-27', title:'Isaías 50–51: o servo que dá as cos
   leitura:'Gênesis 12:1-3; Isaías 50–51; Mateus 26:59-68; 27:27-31; Lucas 9:51; Romanos 8:31-34',
   interpretar:[
    {q:'Como o Servo aprende, segundo Is 50:4?',
-    ops:['Deus o desperta toda manhã para ouvir','Ele aprende sozinho','Ele não precisa aprender'],
+    ops:['Deus o desperta toda manhã para ouvir','Os anciãos lhe ensinam a lei à noite','Ele lê os livros dos sábios da Babilônia'],
     com:'Ele desperta-me todas as manhãs; desperta-me o ouvido para que ouça como aqueles que aprendem (Is 50:4).', refs:'Is 50:4-5'},
    {q:'Como Is 50:6 se cumpre em Jesus?',
     com:'Jesus foi açoitado, esbofeteado e cuspido sem se esconder nem revidar (Mt 26:67; 27:26-30).', refs:'Is 50:6; Mt 26:67; 27:26-30'},
    {q:'Por que olhar para Abraão anima os exilados?',
-    ops:['Porque Deus fez de um só homem uma multidão','Porque Abraão era rico','Porque Abraão voltou do exílio'],
+    ops:['Porque Deus fez de um só homem uma multidão','Porque Abraão também morou no exílio até morrer','Porque Abraão venceu os reis da Babilônia'],
     com:'Era ele só quando eu o chamei, e o abençoei e o multipliquei (Is 51:2).', refs:'Is 51:1-3'}
   ],
   comparar:{t:'o rosto firme', passagens:[
@@ -173,12 +173,12 @@ CAPS.push({...EXILIO, id:'is-28', title:'Isaías 52:1-12: quão formosos são os
   leitura:'Êxodo 12:11; 13:21-22; Isaías 52:1-12; Naum 1:15; Marcos 1:14-15; Romanos 10:13-17',
   interpretar:[
    {q:'O que significa ser resgatado "sem dinheiro"?',
-    ops:['Que a salvação é dada por Deus, não comprada','Que não havia valor','Que foi um engano'],
+    ops:['Que a salvação é dada por Deus, não comprada','Que o povo fugiria sem pagar as suas dívidas','Que Ciro receberia um grande pagamento por isso'],
     com:'Sem dinheiro sereis resgatados (Is 52:3).', refs:'Is 52:3; 1Pe 1:18-19'},
    {q:'Qual é a mensagem do mensageiro sobre os montes?',
     com:'Paz, bem e salvação: o teu Deus reina! (Is 52:7).', refs:'Is 52:7-10'},
    {q:'Como esta saída é melhor que a do Egito?',
-    ops:['Não seria às pressas, e Deus iria à frente e atrás','Seria mais rápida','Seria sem Deus'],
+    ops:['Não seria às pressas, e Deus iria à frente e atrás','Seria mais rápida, porque Ciro daria cavalos a todos eles','Seria em segredo, de noite, sem que o rei ficasse sabendo'],
     com:'Não saireis apressadamente... o Senhor irá diante de vós, e o Deus de Israel será a vossa retaguarda (Is 52:12).', refs:'Is 52:11-12; Êx 12:11'}
   ],
   comparar:{t:'os pés que anunciam', passagens:[
@@ -236,12 +236,12 @@ CAPS.push({...EXILIO, id:'is-29', title:'Isaías 52:13 – 53:12: o Servo Sofred
   leitura:'Levítico 16:20-22; Isaías 52:13 – 53:12; Marcos 15:1-20; Lucas 22:37; Atos 8:26-35; 1 Pedro 2:21-25',
   interpretar:[
    {q:'O que o Servo carregou, segundo Is 53:4-6?',
-    ops:['As nossas dores, transgressões e iniquidades','Apenas a sua cruz de madeira','Os tesouros do templo'],
+    ops:['As nossas dores, transgressões e iniquidades','As armas, os tributos e os pecados dos reis de Israel','As suas próprias culpas, dores e enfermidades antigas'],
     com:'Verdadeiramente, ele tomou sobre si as nossas enfermidades... foi ferido pelas nossas transgressões (Is 53:4-5).', refs:'Is 53:4-6'},
    {q:'O que significa que "o Senhor fez cair sobre ele a iniquidade de nós todos"?',
     com:'Que Deus pôs sobre o Servo a culpa do seu povo, para que ele sofresse no lugar deles (Is 53:6; 2Co 5:21).', refs:'Is 53:6,10-12; 2Co 5:21'},
    {q:'Como termina o cântico do Servo?',
-    ops:['Com o Servo exaltado e muitos justificados','Com a sua derrota final','Com o seu esquecimento'],
+    ops:['Com o Servo exaltado e muitos justificados','Com o Servo esquecido e o povo sem resposta alguma','Com o Servo voltando para a terra do Egito'],
     com:'O meu servo, o justo, justificará a muitos... dar-lhe-ei a parte de muitos (Is 53:11-12).', refs:'Is 53:10-12'}
   ],
   comparar:{t:'o Cordeiro', passagens:[
@@ -297,12 +297,12 @@ CAPS.push({...EXILIO, id:'is-30', title:'Isaías 54: alarga o lugar da tua tenda
   leitura:'Gênesis 9:8-17; Isaías 53:10-12; 54; João 6:44-45; Gálatas 4:21-31; Apocalipse 21:9-21',
   interpretar:[
    {q:'Por que Is 54 vem logo depois de Is 53?',
-    ops:['Porque a família numerosa é o fruto do sofrimento do Servo','Por acaso','Porque fala de outra coisa'],
+    ops:['Porque a família numerosa é o fruto do sofrimento do Servo','Porque a família numerosa mostra que o Servo não precisava ter sofrido','Porque Isaías mudou de assunto e passou a falar da rainha de Judá'],
     com:'Verá a sua posteridade (Is 53:10); canta alegremente, ó estéril (Is 54:1).', refs:'Is 53:10-11; 54:1'},
    {q:'O que significa "o teu Criador é o teu marido"?',
     com:'Que Deus se liga ao seu povo com amor fiel de aliança, como um marido, e o traz de volta com compaixão (Is 54:5-8).', refs:'Is 54:4-8'},
    {q:'O que Jesus disse citando Is 54:13?',
-    ops:['Que os ensinados pelo Pai vêm a ele','Que ninguém aprende de Deus','Que só os sacerdotes aprendem'],
+    ops:['Que os ensinados pelo Pai vêm a ele','Que todos seriam mestres antes de crer','Que só os que sabiam ler o seguiriam'],
     com:'Está escrito nos Profetas: E serão todos ensinados por Deus (Jo 6:45).', refs:'Is 54:13; Jo 6:45'}
   ],
   comparar:{t:'o amor que não se afasta', passagens:[
@@ -360,12 +360,12 @@ CAPS.push({...EXILIO, id:'is-31', title:'Isaías 55: ó vós todos os que tendes
   leitura:'Isaías 55; João 4:7-14; 6:35; 7:37-38; Atos 13:32-34; Hebreus 4:12; Apocalipse 22:17',
   interpretar:[
    {q:'O que significa comprar "sem dinheiro e sem preço"?',
-    ops:['Receber de graça o que Deus oferece','Roubar','Pagar depois'],
+    ops:['Receber de graça o que Deus oferece','Pegar no mercado o que os outros deixaram','Pagar depois, quando tiver condições'],
     com:'Vinde e comprai, sem dinheiro e sem preço (Is 55:1).', refs:'Is 55:1-2'},
    {q:'Em que contexto Deus diz que os seus pensamentos são mais altos?',
     com:'No perdão: Deus se compadece e perdoa abundantemente de um jeito muito acima do nosso (Is 55:7-9).', refs:'Is 55:6-9'},
    {q:'O que a imagem da chuva ensina sobre a palavra de Deus?',
-    ops:['Que ela sempre produz o efeito que Deus quer','Que ela passa sem efeito','Que ela só serve para o campo'],
+    ops:['Que ela sempre produz o efeito que Deus quer','Que ela só dá fruto quando o tempo está bom','Que ela cai do céu e depois desaparece'],
     com:'Ela não voltará para mim vazia; antes, fará o que me apraz (Is 55:11).', refs:'Is 55:10-11'}
   ],
   comparar:{t:'água de graça', passagens:[

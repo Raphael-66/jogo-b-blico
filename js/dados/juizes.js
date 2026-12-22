@@ -56,12 +56,12 @@ CAPS.push({...ERA, id:'otniel', title:'O ciclo dos juízes e Otniel', ref:'Jz 2:
   leitura:'Juízes 2:6 – 3:11; Josué 15:13-19; Salmo 78:1-8; Tiago 4:4',
   interpretar:[
    {q:'Segundo Juízes 2:10, qual foi o começo do problema?',
-    ops:['Uma geração que não conhecia o Senhor nem as suas obras','A falta de exércitos','A seca na terra'],
+    ops:['Uma geração que não conhecia o Senhor nem as suas obras','Um rei que não quis ouvir o conselho dos anciãos do povo','Um inimigo mais forte do que os soldados da tribo de Judá'],
     com:'Outra geração se levantou, que não conhecia o Senhor, nem a obra que fizera a Israel (Jz 2:10). As pedras de memória de Gilgal deviam ter sido explicadas aos filhos (Js 4:6-7). Quando a fé não é passada adiante, a geração seguinte se perde.', refs:'Jz 2:7-10; Js 4:6-7; Sl 78:4-8'},
    {q:'O que estava errado em Israel "habitar no meio dos cananeus" (Jz 3:5-6)?',
     com:'Não era só morar perto: foi casar e servir aos deuses deles. Deus tinha avisado que isso desviaria o coração do povo (Dt 7:3-4). É o começo do que Block chama de "cananização" de Israel. Paulo aplica o princípio à igreja: não vos prendais a um jugo desigual com os infiéis (2Co 6:14).', refs:'Dt 7:3-4; Jz 3:5-6; 2Co 6:14-17'},
    {q:'Quem dava força a Otniel e aos outros juízes?',
-    ops:['O Espírito do Senhor','A sua própria tribo','Os reis vizinhos'],
+    ops:['O Espírito do Senhor','O voto dos anciãos','A espada de Josué, guardada em Siló'],
     com:'E veio sobre ele o Espírito do Senhor (Jz 3:10). A mesma frase aparece com Gideão, Jefté e Sansão (Jz 6:34; 11:29; 14:6). O libertador vem de Deus. Matthew Henry aplica: vença primeiro o pecado em casa, o pior inimigo, e os de fora serão vencidos mais fácil; seja Cristo o nosso Juiz e Legislador, e ele nos salvará.', refs:'Jz 3:10; 6:34; 11:29; 14:6; Is 11:2; Lc 4:18'}
   ],
   comparar:{t:'o Espírito sobre o libertador', passagens:[
@@ -128,12 +128,12 @@ CAPS.push({...ERA, id:'eude', title:'Eúde e Sangar', ref:'Jz 3:12-31',
   leitura:'Juízes 3:12-31; 5:6; 20:16; Hebreus 4:12-13; 1 Coríntios 1:26-31',
   interpretar:[
    {q:'Por que Deus deixou Moabe oprimir Israel dezoito anos?',
-    ops:['Porque Israel tornou a fazer o que parecia mal aos olhos do Senhor','Porque Moabe era mais justo que Israel','Porque Deus tinha esquecido o seu povo'],
+    ops:['Porque Israel tornou a fazer o que parecia mal aos olhos do Senhor','Porque Israel tinha se recusado a pagar o tributo prometido a Moabe','Porque Moabe era o povo mais forte e mais rico daquela região'],
     com:'Os filhos de Israel tornaram a fazer o que parecia mal... então, o Senhor esforçou a Eglom (Jz 3:12). A opressão era disciplina, e o objetivo era trazer o povo de volta. Quando clamaram, Deus respondeu (Jz 3:15). O Senhor corrige o que ama (Hb 12:6).', refs:'Jz 3:12-15; Hb 12:5-11'},
    {q:'Eúde era canhoto, Sangar tinha só uma aguilhada. O que isso mostra sobre os libertadores que Deus escolhe?',
     com:'Que Deus usa o que parece estranho, pequeno ou fraco. Um canhoto passou pela guarda porque a espada estava do lado "errado". Um lavrador venceu com uma ferramenta de campo. Não há muitos sábios segundo a carne, nem muitos poderosos... mas Deus escolheu as coisas fracas (1Co 1:26-27).', refs:'Jz 3:15-16,31; 1Co 1:26-31'},
    {q:'O que Eúde disse ao povo depois de voltar?',
-    ops:['Segui-me, porque o Senhor vos tem dado os inimigos','Fujam para os montes','Eu venci sozinho'],
+    ops:['Segui-me, porque o Senhor vos tem dado os inimigos','Escondei-vos, porque os moabitas virão nos buscar','Esperai aqui, porque irei lutar sozinho com eles'],
     com:'Segui-me, porque o Senhor vos tem dado a vossos inimigos (Jz 3:28). Eúde não reivindicou a vitória: o Senhor tinha dado. É a mesma linguagem de Josué (Js 6:16). O povo seguiu o libertador e participou da vitória que Deus já tinha garantido.', refs:'Js 6:16; Jz 3:27-30; Rm 8:37'}
   ],
   comparar:{t:'a palavra como espada', passagens:[
@@ -204,12 +204,12 @@ CAPS.push({...ERA, id:'abimeleque', title:'Abimeleque e a fábula de Jotão', re
   leitura:'Juízes 8:22 – 9:57; 1 Samuel 8:4-7; Mateus 20:25-28; Gálatas 6:7-8',
   interpretar:[
    {q:'Por que Abimeleque não está na lista dos juízes que Deus levantou?',
-    ops:['Porque ele tomou o poder por conta própria, com sangue e dinheiro de Baal','Porque ele era de outra nação','Porque ele nunca lutou'],
+    ops:['Porque ele tomou o poder por conta própria, com sangue e dinheiro de Baal','Porque governou por pouco tempo, e a lista só traz os que julgaram quarenta anos','Porque era estrangeiro, e só israelitas de pai e mãe podiam julgar o povo'],
     com:'Os juízes eram levantados pelo Senhor (Jz 2:16). Abimeleque se levantou sozinho: pegou setenta peças de prata do templo de Baal-Berite, contratou homens levianos e matou os irmãos (Jz 9:4-5). Ninguém consultou a Deus. É o contrário de tudo o que um libertador devia ser.', refs:'Jz 2:16; 9:1-6'},
    {q:'O que a fábula de Jotão ensina sobre liderança?',
     com:'Os que dão fruto, oliveira, figueira, videira, preferiram servir. Quem não tinha nada a oferecer, o espinheiro, quis o poder e ameaçou os outros com fogo (Jz 9:15). Jesus inverteu a lógica dos reis: quem quiser ser grande, seja servo (Mt 20:26-28).', refs:'Jz 9:8-15; Mt 20:25-28; 1Pe 5:2-3'},
    {q:'Segundo Juízes 9:56-57, quem fez justiça no fim da história?',
-    ops:['Deus, que fez tornar o mal sobre Abimeleque e Siquém','Os filisteus','Ninguém: o crime ficou sem resposta'],
+    ops:['Deus, que fez tornar o mal sobre Abimeleque e Siquém','Jotão, que voltou com um exército e queimou Siquém inteira','Os filisteus, que aproveitaram a divisão para invadir'],
     com:'Deus fez tornar sobre Abimeleque o mal que fizera a seu pai... e todo o mal dos homens de Siquém fez Deus tornar sobre a sua cabeça (Jz 9:56-57). A maldição de Jotão se cumpriu. Mesmo quando parece que o mal venceu, Deus é o Juiz.', refs:'Jz 9:20,56-57; Sl 7:15-16; Gl 6:7'}
   ],
   comparar:{t:'que rei?', passagens:[
@@ -273,12 +273,12 @@ CAPS.push({...ERA, id:'juizes-menores', title:'Os juízes menores: Tola, Jair, I
   leitura:'Juízes 10:1-5; 12:8-15; Juízes 5:10; Zacarias 9:9; Mateus 21:1-11; 1 Timóteo 2:1-2',
   interpretar:[
    {q:'Tola e Jair julgaram 45 anos e nenhuma guerra foi registrada. O que isso ensina?',
-    ops:['Que Deus também age por meio de tempos quietos e de líderes fiéis no dia a dia','Que eles não fizeram nada','Que Deus tinha abandonado Israel'],
+    ops:['Que Deus também age por meio de tempos quietos e de líderes fiéis no dia a dia','Que Deus se esqueceu do seu povo durante esses anos e por isso nada foi escrito','Que só os juízes que venceram grandes batalhas foram usados por Deus em Israel'],
     com:'Tola se levantou "para livrar Israel" logo depois do caos de Abimeleque (Jz 10:1). Pôr ordem e manter a paz também é livramento. Paulo pede uma vida quieta e sossegada (1Tm 2:2). Quem é fiel no mínimo também é fiel no muito (Lc 16:10).', refs:'Jz 10:1-5; Lc 16:10; 1Tm 2:1-2'},
    {q:'O que os trinta e setenta jumentinhos podem indicar sobre o rumo de Israel?',
     com:'Jumentos brancos eram montaria de nobres (Jz 5:10). Casas de juízes com dezenas de filhos montados parecem pequenas cortes. Pouco a pouco o povo se acostuma com famílias que vivem como reis, e logo pedirá: constitui-nos um rei, como o têm todas as nações (1Sm 8:5). O livro de Juízes vai preparando essa pergunta.', refs:'Jz 5:10; 8:30; 10:4; 12:9,14; 1Sm 8:5'},
    {q:'Como Jesus entrou em Jerusalém, segundo Mateus 21:5?',
-    ops:['Manso, montado num jumentinho','Num carro de guerra','A cavalo, com soldados'],
+    ops:['Manso, montado num jumentinho','Triunfante, num cavalo branco de guerra','Escondido, no meio de uma caravana'],
     com:'Eis que o teu Rei aí te vem, manso e assentado sobre uma jumenta e sobre um jumentinho (Mt 21:5; Zc 9:9). Os filhos dos juízes andavam de jumentinho como sinal de honra. Jesus montou num jumentinho emprestado como sinal de mansidão, a caminho da cruz.', refs:'Zc 9:9; Mt 21:1-11'}
   ],
   comparar:{t:'o jumentinho do Rei', passagens:[

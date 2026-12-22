@@ -55,12 +55,12 @@ CAPS.push({...ERA, id:'lv-01', title:'Levítico 1: o holocausto, tudo para Deus'
   leitura:'Levítico 1; Gênesis 22:1-14; Efésios 5:1-2; Hebreus 9:11-14; Romanos 12:1',
   interpretar:[
    {q:'Por que o holocausto era queimado inteiro?',
-    ops:['Porque era todo de Deus, uma entrega completa','Porque o sacerdote não podia comer carne','Porque sobrava lenha'],
+    ops:['Porque era todo de Deus, uma entrega completa','Porque a carne não prestava mais para comer','Porque o fogo precisava de muita gordura'],
     com:'O sacerdote tudo isso queimará sobre o altar (Lv 1:9). No holocausto nada ficava para o homem: tudo subia a Deus. É figura de Cristo, que se entregou inteiro ao Pai, e o modelo da nossa entrega (Rm 12:1).', refs:'Lv 1:9; Rm 12:1; Ef 5:2'},
    {q:'O que significava pôr a mão sobre a cabeça do animal?',
     com:'Identificar-se com ele: o animal morria no lugar do ofertante, e era aceito por ele para a sua expiação (Lv 1:4). Assim nos identificamos com Cristo pela fé: ele morreu em nosso lugar, e somos aceitos nele (Ef 1:6).', refs:'Lv 1:4; 16:21; Ef 1:6; 1Pe 2:24'},
    {q:'O que mostra a permissão de oferecer aves?',
-    ops:['Que Deus abre o caminho para os pobres também','Que as aves eram mais santas','Que o gado tinha acabado'],
+    ops:['Que Deus abre o caminho para os pobres também','Que os pobres pecavam menos que os ricos','Que as aves agradavam mais que os bois'],
     com:'Rolas ou pombinhos (Lv 1:14) eram a oferta dos pobres, a mesma que Maria e José levaram (Lc 2:24). Ninguém ficava de fora por ser pobre.', refs:'Lv 1:14; 12:8; Lc 2:24'}
   ],
   comparar:{t:'o holocausto', passagens:[
@@ -124,12 +124,12 @@ CAPS.push({...ERA, id:'lv-02', title:'Levítico 2: flor de farinha, azeite e sal
   leitura:'Levítico 2; 6:14-18; Números 18:19; Mateus 5:13; 1 Coríntios 5:6-8; Colossenses 4:6',
   interpretar:[
    {q:'O que a oferta de manjares representava, já que não tinha sangue?',
-    ops:['A entrega a Deus do fruto do trabalho e da vida diária','O perdão de um pecado grave','Uma festa dos sacerdotes'],
+    ops:['A entrega a Deus do fruto do trabalho e da vida diária','O pagamento pelos pecados mais graves de toda a família','A comida de que Deus precisava durante o tempo da colheita'],
     com:'Flor de farinha, o pão do trabalho, entregue a Deus (Lv 2:1). O holocausto falava da vida entregue na morte; a oferta de manjares, da vida do dia a dia consagrada. Mackintosh vê nela a vida perfeita de Cristo.', refs:'Lv 2:1-3; Nm 15:1-10; Cl 3:23'},
    {q:'Por que o fermento era proibido no altar?',
     com:'Porque o fermento corrompe e se espalha, imagem do pecado (1Co 5:6-8). A oferta queimada a Deus devia ser pura. Só a vida de Cristo, sem pecado, foi perfeitamente "sem fermento".', refs:'Lv 2:11; 1Co 5:6-8; 1Pe 2:22'},
    {q:'O que era o "sal do concerto"?',
-    ops:['Um sinal de aliança que não se corrompe','Um tempero para agradar os sacerdotes','Uma taxa paga em sal'],
+    ops:['Um sinal de aliança que não se corrompe','Um tempero que só os reis podiam usar','Um imposto pago ao templo todo ano'],
     com:'O sal preserva; a aliança de Deus é firme e perpétua, um concerto de sal (Nm 18:19). Toda oferta devia lembrar a aliança. Jesus chama os discípulos de sal da terra (Mt 5:13).', refs:'Lv 2:13; Nm 18:19; Mt 5:13'}
   ],
   comparar:{t:'o sal', passagens:[
@@ -192,12 +192,12 @@ CAPS.push({...ERA, id:'lv-03', title:'Levítico 3: a oferta pacífica, a mesa da
   leitura:'Levítico 3; 7:11-34; Deuteronômio 12:5-7; Romanos 5:1-2; Efésios 2:13-18; Hebreus 13:15',
   interpretar:[
    {q:'A oferta pacífica servia para conseguir a paz com Deus?',
-    ops:['Não; celebrava a paz que já existia, numa refeição com Deus','Sim, era a única forma de ser perdoado','Era só para os sacerdotes'],
+    ops:['Não; celebrava a paz que já existia, numa refeição com Deus','Sim; sem ela Deus continuaria em guerra com o seu povo','Não; ela servia só para sustentar os pobres da cidade'],
     com:'Ela era queimada sobre o holocausto (Lv 3:5) e terminava em refeição diante do Senhor (Dt 12:7). Era a festa de quem já estava em paz. Justificados pela fé, temos paz com Deus (Rm 5:1), e celebramos essa paz.', refs:'Lv 3:5; 7:15; Dt 12:7; Rm 5:1'},
    {q:'Por que a gordura e o sangue eram sempre de Deus?',
     com:'A gordura era o melhor do animal, e o sangue era a vida (Lv 3:16-17; 17:11). O melhor e a vida pertencem ao Senhor. Comer com Deus não era tomar o lugar dele: a parte dele vinha primeiro.', refs:'Lv 3:16-17; 17:11; 1Sm 2:15-17'},
    {q:'Por que a carne da ação de graças devia ser comida no mesmo dia?',
-    ops:['Porque a alegria pela bondade de Deus é para ser vivida agora, e partilhada','Porque não havia sal','Porque os sacerdotes mandavam'],
+    ops:['Porque a alegria pela bondade de Deus é para ser vivida agora, e partilhada','Porque era proibido guardar qualquer alimento em casa durante a noite','Porque a carne oferecida perdia a sua santidade quando o sol se punha'],
     com:'Nada se deixaria até a manhã (Lv 7:15). A gratidão se celebra no dia, à mesa, com a família e com quem quisesse chegar. Hebreus chama o louvor de sacrifício contínuo (Hb 13:15).', refs:'Lv 7:15; Dt 12:7; Hb 13:15'}
   ],
   comparar:{t:'a mesa', passagens:[
@@ -261,12 +261,12 @@ CAPS.push({...ERA, id:'lv-04', title:'Levítico 4–5: a oferta pelo pecado', re
   leitura:'Levítico 4:1 – 5:13; Salmo 32:1-5; 2 Coríntios 5:21; Hebreus 13:10-13; 1 João 1:7 – 2:2',
   interpretar:[
    {q:'Por que pecados "por erro" também precisavam de sacrifício?',
-    ops:['Porque todo pecado ofende a santidade de Deus, mesmo sem intenção','Porque Deus é exigente sem motivo','Porque os sacerdotes queriam mais animais'],
+    ops:['Porque todo pecado ofende a santidade de Deus, mesmo sem intenção','Porque a lei não fazia diferença entre pecado leve e pecado grave','Porque o povo precisava sustentar os sacerdotes com mais ofertas'],
     com:'Quando uma alma pecar por erro... (Lv 4:2). O pecado não depende só da intenção; é transgressão da lei de Deus. Davi orou: livra-me dos erros que me são ocultos (Sl 19:12).', refs:'Lv 4:2,13-14; Sl 19:12; Rm 3:23'},
    {q:'O que a queima do animal fora do arraial aponta?',
     com:'Que o pecado é levado para longe da presença de Deus. Hebreus diz que, assim como os corpos dos animais eram queimados fora do arraial, Jesus padeceu fora da porta, para santificar o povo pelo seu próprio sangue (Hb 13:11-12).', refs:'Lv 4:11-12,21; Hb 13:11-13'},
    {q:'O que mostra a regra das aves e da farinha para os pobres?',
-    ops:['Que nenhum pecador fica sem acesso ao perdão por ser pobre','Que pobres pecam menos','Que a farinha valia mais'],
+    ops:['Que nenhum pecador fica sem acesso ao perdão por ser pobre','Que Deus aceita qualquer coisa, mesmo o que não foi ordenado','Que os pobres não precisavam se arrepender como os ricos'],
     com:'Se não tivesse para uma cordeira, duas rolas; se nem isso, farinha (Lv 5:7,11). Deus abriu o caminho do perdão para todos. Em Cristo, a salvação é de graça (Is 55:1; Ef 2:8).', refs:'Lv 5:7-13; Is 55:1; Ef 2:8'}
   ],
   comparar:{t:'feito pecado por nós', passagens:[
@@ -329,12 +329,12 @@ CAPS.push({...ERA, id:'lv-05', title:'Levítico 5–6: a oferta pela culpa, rest
   leitura:'Levítico 5:14 – 6:7; Números 5:5-8; Isaías 53:10; Mateus 5:23-24; Lucas 19:1-10',
   interpretar:[
    {q:'Qual a diferença da oferta pela culpa para a oferta pelo pecado?',
-    ops:['A oferta pela culpa tratava o pecado como dívida, exigindo restituição','A oferta pela culpa era só para sacerdotes','Não havia diferença'],
+    ops:['A oferta pela culpa tratava o pecado como dívida, exigindo restituição','A oferta pela culpa era só para sacerdotes, e a outra para o povo','A oferta pela culpa não levava sangue, só dinheiro e farinha'],
     com:'Na oferta pela culpa, além do sacrifício, havia reparação: devolver e acrescentar a quinta parte (Lv 5:16; 6:5). O pecado causou um prejuízo que precisava ser pago.', refs:'Lv 5:16; 6:4-5; Is 53:10'},
    {q:'Por que roubar o próximo era chamado "transgressão contra o Senhor"?',
     com:'Porque Deus é o dono de tudo e o defensor do próximo. Lesar alguém é desprezar o Deus que o criou e que deu a lei (Lv 6:2). Jesus disse: o que fizestes a um destes pequeninos, a mim o fizestes (Mt 25:40).', refs:'Lv 6:2; Sl 51:4; Mt 25:40'},
    {q:'O que o exemplo de Zaqueu tem a ver com Levítico 6?',
-    ops:['Ele restituiu, como a lei mandava, e foi além','Ele ofereceu um carneiro no templo','Ele pediu para não devolver nada'],
+    ops:['Ele restituiu, como a lei mandava, e foi além','Ele comprou um carneiro e o ofereceu no templo','Ele disse que a lei já não valia para ele'],
     com:'Zaqueu disse: se nalguma coisa tenho defraudado alguém, o restituo quadruplicado (Lc 19:8). A graça de Jesus não o fez esquecer a reparação; fez com que reparasse com alegria e além do exigido.', refs:'Lv 6:5; Êx 22:1; Lc 19:8-10'}
   ],
   comparar:{t:'reconciliar e reparar', passagens:[

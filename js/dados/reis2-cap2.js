@@ -53,12 +53,12 @@ CAPS.push({...ERA, id:'r2-07', title:'2 Reis 9–10: Jeú e o fim da casa de Aca
   leitura:'1 Reis 19:15-17; 21:17-24; 2 Reis 9–10; Oseias 1:4; Mateus 22:37; Romanos 10:2',
   interpretar:[
    {q:'Por que Jorão caiu justamente no campo de Nabote?',
-    ops:['Para cumprir a palavra de Deus contra Acabe','Por acaso','Porque Jeú queria a vinha'],
+    ops:['Para cumprir a palavra de Deus contra Acabe','Porque era o campo mais perto da cidade','Porque Jorão tinha comprado aquela terra'],
     com:'Conforme a palavra do Senhor... neste mesmo campo te pagarei (2Rs 9:26; 1Rs 21:19).', refs:'1Rs 21:19; 2Rs 9:25-26'},
    {q:'O que estava certo e o que estava errado no zelo de Jeú?',
     com:'Ele acabou com Baal, como Deus mandou, mas manteve os bezerros e não andou de todo o coração na lei; havia ambição misturada (2Rs 10:28-31; Os 1:4).', refs:'2Rs 10:28-31'},
    {q:'O que a palavra cumprida em Jezabel ensina?',
-    ops:['Que o juízo de Deus pode tardar, mas vem','Que Jeú era profeta','Que Elias estava vivo'],
+    ops:['Que o juízo de Deus pode tardar, mas vem','Que o juízo de Deus só vem pela mão de reis','Que Deus castiga na hora todo pecado'],
     com:'Esta é a palavra do Senhor, que falou pelo ministério de Elias (2Rs 9:36).', refs:'2Rs 9:36-37; 10:10'}
   ],
   comparar:{t:'o coração inteiro', passagens:[
@@ -116,12 +116,12 @@ CAPS.push({...ERA, id:'r2-08', title:'2 Reis 11–12: Atalia e o menino rei Joá
   leitura:'2 Samuel 7:12-16; 2 Reis 11–12; 2 Crônicas 22:10 – 24:27; Deuteronômio 17:18-20; Mateus 2:13-18; Hebreus 13:7',
   interpretar:[
    {q:'O que estava em jogo quando Atalia destruiu a família real?',
-    ops:['A promessa de Deus a Davi e a linhagem do Messias','Só o trono de Judá','O tesouro do templo'],
+    ops:['A promessa de Deus a Davi e a linhagem do Messias','O direito de Joiada ser o próximo rei de Judá e de Israel','A paz com Israel, que dependia da rainha e dos seus filhos'],
     com:'Henry: ela destruiu todos os que sabia serem parentes da coroa. Mas Joás foi escondido (2Rs 11:1-2).', refs:'2Sm 7:16; 2Rs 11:1-3'},
    {q:'Por que Joiada deu ao rei o "testemunho"?',
     com:'Porque o rei devia governar com a lei de Deus nas mãos (Dt 17:18-19); a aliança renovada pôs o Senhor no centro (2Rs 11:12,17).', refs:'Dt 17:18-20; 2Rs 11:12,17'},
    {q:'Qual foi o ponto fraco de Joás?',
-    ops:['A sua fé dependia de Joiada','Não gostava do templo','Era velho demais'],
+    ops:['A sua fé dependia de Joiada','A sua idade o impedia de governar','O seu exército era menor que o da Síria'],
     com:'Fez o que era reto... em que o sacerdote Joiada o dirigia (2Rs 12:2; 2Cr 24:17-18).', refs:'2Rs 12:2; 2Cr 24:17-22'}
   ],
   comparar:{t:'o menino rei escondido', passagens:[
@@ -179,12 +179,12 @@ CAPS.push({...ERA, id:'r2-09', title:'2 Reis 13: a morte de Eliseu', ref:'2Rs 13
   leitura:'2 Reis 2:12; 13; Gênesis 17:7; Mateus 27:51-53; João 11:25; Tiago 1:5-8',
   interpretar:[
    {q:'O que significavam as mãos de Eliseu sobre as do rei?',
-    ops:['Que a vitória vinha do Senhor','Que Eliseu queria o arco','Que o rei estava doente'],
+    ops:['Que a vitória vinha do Senhor','Que Eliseu queria reinar no lugar dele','Que o rei não sabia usar um arco'],
     com:'Pôs Eliseu as suas mãos sobre as mãos do rei... a flecha do livramento do Senhor (2Rs 13:16-17).', refs:'2Rs 13:16-17'},
    {q:'Por que três golpes foram pouco?',
     com:'O gesto mostrava o tamanho da fé e do empenho; Henry diz que, desprezando o sinal, o rei perdeu o que ele significava (2Rs 13:18-19).', refs:'2Rs 13:18-19,25'},
    {q:'O que o milagre dos ossos ensina?',
-    ops:['Que a vida vem do Deus de Eliseu, mesmo depois da morte do profeta','Que ossos são mágicos','Que Eliseu ressuscitou'],
+    ops:['Que a vida vem do Deus de Eliseu, mesmo depois da morte do profeta','Que os ossos de qualquer homem justo têm poder de curar doenças e dar vida','Que Eliseu não tinha morrido de verdade e saiu andando do sepulcro'],
     com:'Henry: o corpo morto de Eliseu foi meio de dar vida a outro corpo morto (2Rs 13:21).', refs:'2Rs 13:20-21'}
   ],
   comparar:{t:'a vida que vem da morte', passagens:[
@@ -245,12 +245,12 @@ CAPS.push({...ERA, id:'r2-10', title:'2 Reis 14: Jeroboão II e o profeta Jonas'
   leitura:'2 Reis 14:23-29; Êxodo 3:7; Amós 1:1; 6:1-7; Oseias 1:1; 11:8; Jonas 1:1-2; 4:10-11; Lucas 11:29-32',
   interpretar:[
    {q:'Por que Deus deu vitória a um rei mau?',
-    ops:['Por compaixão do povo e fidelidade ao seu nome','Porque o rei pediu perdão','Por acaso'],
+    ops:['Por compaixão do povo e fidelidade ao seu nome','Por causa das ofertas que Jeroboão levou a Jerusalém','Porque os inimigos de Israel eram ainda mais fracos'],
     com:'Viu o Senhor que a miséria de Israel era muito amarga... ainda não falara em apagar o nome de Israel (2Rs 14:26-27).', refs:'2Rs 14:26-27'},
    {q:'Que perigo havia na prosperidade de Jeroboão II?',
     com:'O povo achou que estava tudo bem, mas Amós e Oseias mostraram a injustiça e a idolatria por trás do luxo (Am 6:1-7; Os 4:1-2).', refs:'Am 6:1-7; Os 4:1-2'},
    {q:'O que a missão de Jonas a Nínive revela?',
-    ops:['Que Deus se importa até com os inimigos de Israel','Que Nínive era cidade de Israel','Que Jonas gostava dos assírios'],
+    ops:['Que Deus se importa até com os inimigos de Israel','Que Deus tinha escolhido Nínive para ficar no lugar de Israel','Que Jonas era o único profeta que falava aquela língua'],
     com:'E não hei de eu ter compaixão da grande cidade de Nínive? (Jn 4:11).', refs:'Jn 4:10-11'}
   ],
   comparar:{t:'a compaixão de Deus', passagens:[
@@ -311,12 +311,12 @@ CAPS.push({...ERA, id:'r2-11', title:'2 Reis 15–16: Uzias, Jotão e Acaz', ref
   leitura:'2 Reis 15–16; 2 Crônicas 26–28; Isaías 6:1-8; 7:1-14; 9:1-7; Oseias 8:4; Mateus 1:22-23; 4:12-16',
   interpretar:[
    {q:'O que derrubou Uzias depois de tanto sucesso?',
-    ops:['O orgulho: quis fazer o que só os sacerdotes podiam','A guerra contra os filisteus','A Assíria'],
+    ops:['O orgulho: quis fazer o que só os sacerdotes podiam','A inveja: mandou matar os sacerdotes que eram amados pelo povo','A preguiça: deixou de cuidar do exército e das muralhas'],
     com:'Havendo-se já fortificado, exaltou-se o seu coração (2Cr 26:16).', refs:'2Rs 15:5; 2Cr 26:16-21'},
    {q:'Por que Israel teve tantos reis em tão pouco tempo?',
     com:'Os reis subiam por golpes, sem buscar a Deus: fizeram reis, mas não por mim (Os 8:4). A instabilidade abriu caminho para a Assíria (2Rs 15:8-31).', refs:'2Rs 15:8-31; Os 8:4'},
    {q:'Qual foi o erro de Acaz?',
-    ops:['Confiou na Assíria em vez de Deus e mudou o altar do templo','Construiu muros','Foi a Isaías'],
+    ops:['Confiou na Assíria em vez de Deus e mudou o altar do templo','Lutou sozinho contra a Síria e perdeu a arca para o rei de Damasco','Fechou as portas da cidade e deixou o rei da Assíria do lado de fora'],
     com:'Eu sou teu servo e teu filho; sobe e livra-me (2Rs 16:7). Henry: Acaz pôs outro altar no lugar do altar de Deus.', refs:'2Rs 16:7-18; Is 7:9'}
   ],
   comparar:{t:'o sinal dado ao rei', passagens:[
@@ -376,12 +376,12 @@ CAPS.push({...ERA, id:'r2-12', title:'2 Reis 17: a queda de Samaria', ref:'2Rs 1
   leitura:'Deuteronômio 28:15,36,64; 2 Reis 17; 18:9-12; Oseias 13:16; Amós 7:10-17; João 4:4-42; Atos 1:8; 8:4-8; Hebreus 3:7-15',
   interpretar:[
    {q:'Qual foi a verdadeira causa da queda de Samaria?',
-    ops:['O pecado de Israel contra o Senhor','Só a força da Assíria','A falta de muros'],
+    ops:['O pecado de Israel contra o Senhor','A traição do rei do Egito','A falta de água durante o cerco'],
     com:'E sucedeu isso porquanto os filhos de Israel pecaram contra o Senhor (2Rs 17:7).', refs:'2Rs 17:7-18'},
    {q:'Deus avisou antes de julgar?',
     com:'Sim, muitas vezes, pelo ministério de todos os profetas; mas eles endureceram a cerviz (2Rs 17:13-14). Henry: quando a medida do pecado se enche, o Senhor não espera mais.', refs:'2Rs 17:13-14'},
    {q:'Como surgiram os samaritanos?',
-    ops:['De povos trazidos pela Assíria que misturaram o culto ao Senhor com ídolos','De uma tribo de Israel que ficou fiel','Do Egito'],
+    ops:['De povos trazidos pela Assíria que misturaram o culto ao Senhor com ídolos','De judeus fiéis que fugiram de Jerusalém e guardaram a lei sem mudar nada','De soldados de Jeú que receberam terras em Samaria depois da guerra'],
     com:'Ao Senhor temiam e, também, a seus deuses serviam (2Rs 17:33).', refs:'2Rs 17:24-41; Jo 4:9'}
   ],
   comparar:{t:'Samaria', passagens:[

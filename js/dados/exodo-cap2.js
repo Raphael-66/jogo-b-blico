@@ -52,7 +52,7 @@ CAPS.push({...ERA, id:'ex-06', title:'Êxodo 4: a volta ao Egito', ref:'Êx 4:18
   leitura:'Êxodo 4:18-31; Gênesis 17:9-14; Oséias 11:1; Mateus 2:13-15; Gálatas 4:4-7',
   interpretar:[
    {q:'Por que Deus chamou Israel de "meu filho, meu primogênito"?',
-    ops:['Para mostrar o amor e o direito de Pai sobre o povo escravizado','Porque Israel era o povo mais antigo do mundo','Porque Faraó tinha adotado Israel'],
+    ops:['Para mostrar o amor e o direito de Pai sobre o povo escravizado','Para dizer que Israel era o povo mais antigo e mais numeroso da terra','Para lembrar que Moisés era o filho mais velho de Anrão e Joquebede'],
     com:'Israel não era apenas escravo de Faraó; era filho de Deus. Deixa ir o meu filho, para que me sirva (Êx 4:23). A palavra "servir" é a mesma para escravidão e para culto: o povo deixaria de servir Faraó para servir a Deus.', refs:'Êx 4:22-23; Os 11:1; Rm 8:15'},
    {q:'O que o episódio da circuncisão no caminho ensina?',
     com:'Que Deus leva a sério a sua aliança, também na casa do líder. Moisés ia anunciar a libertação do povo da aliança, mas o seu filho não tinha o sinal da aliança. Antes de falar a Faraó, a casa de Moisés precisava estar em ordem diante de Deus.', refs:'Gn 17:9-14; Êx 4:24-26; 1Tm 3:4-5'},
@@ -122,7 +122,7 @@ CAPS.push({...ERA, id:'ex-07', title:'Êxodo 5: mais palha, mais trabalho', ref:
   leitura:'Êxodo 5:1 – 6:1; Salmo 13; Lamentações 3:19-26; Filipenses 2:9-11',
   interpretar:[
    {q:'Faraó disse: não conheço o Senhor (Êx 5:2). Como o livro responde a isso?',
-    ops:['Com os sinais e juízos, para que Faraó e o Egito soubessem que ele é o Senhor','Deus deixou Faraó em paz','Moisés escreveu uma carta a Faraó'],
+    ops:['Com os sinais e juízos, para que Faraó e o Egito soubessem que ele é o Senhor','Com uma longa conversa em que Moisés convence Faraó pela sabedoria e pela paciência','Com a conversão de Faraó, que no fim passa a adorar o Senhor junto com Israel'],
     com:'Várias vezes Deus diz: para que saibas que eu sou o Senhor (Êx 7:17; 8:10,22; 9:14,29). Faraó aprenderia quem é o Senhor, por bem ou por mal. Paulo diz que todo joelho se dobrará e toda língua confessará que Jesus Cristo é o Senhor (Fp 2:10-11).', refs:'Êx 5:2; 7:5,17; 14:4,18; Fp 2:10-11'},
    {q:'Por que obedecer a Deus pareceu piorar a situação?',
     com:'Porque Faraó reagiu para manter o controle. A esperança de liberdade fez a opressão aumentar. Deus permitiu isso para mostrar o tamanho do poder de Faraó e, depois, o tamanho do seu próprio poder. A noite mais escura veio antes do livramento.', refs:'Êx 5:6-21; 6:1; Sl 30:5'},
@@ -192,12 +192,12 @@ CAPS.push({...ERA, id:'ex-08', title:'Êxodo 6: eu sou o Senhor, as promessas', 
   leitura:'Gênesis 17:1-8; Êxodo 6; Levítico 26:12; 2 Coríntios 6:16-18; Apocalipse 21:1-4',
   interpretar:[
    {q:'Qual é o alvo das promessas de Êxodo 6:6-8?',
-    ops:['Que Deus seja o Deus deles e eles sejam o seu povo','Que Israel fique rico','Que Faraó seja castigado e nada mais'],
+    ops:['Que Deus seja o Deus deles e eles sejam o seu povo','Que Israel se torne o povo mais rico de toda a terra','Que Moisés governe o Egito no lugar de Faraó'],
     com:'Eu vos tomarei por meu povo, e serei vosso Deus (Êx 6:7). A libertação tinha um alvo: a comunhão com Deus. Essa frase atravessa a Bíblia até o fim: eles serão o seu povo, e o mesmo Deus estará com eles (Ap 21:3).', refs:'Êx 6:7; Lv 26:12; Jr 31:33; Ap 21:3'},
    {q:'Por que o povo não ouviu a mensagem de Moisés (Êx 6:9)?',
     com:'Por causa da ânsia do espírito e da dura servidão. O sofrimento tinha esmagado a esperança. Deus não desistiu deles por isso: continuou agindo, e eles creriam depois de ver (Êx 14:31). Às vezes quem sofre não consegue ouvir boas notícias, e precisa ver o amor de Deus em ação.', refs:'Êx 6:9; 14:31; Is 42:3'},
    {q:'O que significa Deus resgatar "com braço estendido"?',
-    ops:['Com o seu próprio poder, visível e forte','Com a ajuda de outro rei','Com um preço em dinheiro pago a Faraó'],
+    ops:['Com o seu próprio poder, visível e forte','Com a ajuda dos exércitos vizinhos de Israel','Com a força dos braços do próprio Moisés'],
     com:'O braço estendido é imagem de poder em ação (Dt 4:34; 5:15). Deus mesmo faria a obra, à vista de todos. Isaías pergunta: a quem se manifestou o braço do Senhor? E responde falando do Servo que sofre (Is 53:1).', refs:'Êx 6:6; Dt 4:34; Is 53:1'}
   ],
   comparar:{t:'serei vosso Deus', passagens:[
@@ -261,12 +261,12 @@ CAPS.push({...ERA, id:'ex-09', title:'Êxodo 7: a vara de Arão e a água em san
   leitura:'Êxodo 7; Romanos 9:14-18; 2 Timóteo 3:8-9; Hebreus 3:7-15; Apocalipse 16:4-6',
   interpretar:[
    {q:'Quem endureceu o coração de Faraó?',
-    ops:['Faraó endureceu o seu coração, e Deus confirmou o juízo','Só Moisés','Os magos do Egito'],
+    ops:['Faraó endureceu o seu coração, e Deus confirmou o juízo','Moisés endureceu Faraó de propósito, com palavras duras','Os magos enfeitiçaram Faraó, e ele não teve escolha'],
     com:'O texto diz que Faraó endureceu o seu coração (Êx 8:15,32) e que o Senhor o endureceu (Êx 9:12). As duas coisas são verdade: Faraó resistiu de propósito, e Deus entregou Faraó à sua própria escolha. Hebreus avisa: não endureçais o vosso coração.', refs:'Êx 7:3,13; 8:15; 9:12; Rm 9:17-18; Hb 3:15'},
    {q:'Por que a primeira praga atingiu o Nilo?',
     com:'Porque o Nilo era a fonte de vida do Egito e era tratado como divino. E foi no Nilo que Faraó mandou lançar os meninos hebreus (Êx 1:22). Deus feriu o deus deles e mostrou que é o Senhor da criação.', refs:'Êx 1:22; 7:17-21; 12:12'},
    {q:'Por que os magos conseguiram imitar os primeiros sinais?',
-    ops:['Por encantamentos, permitidos por Deus até um limite','Porque eram mais fortes que Deus','Porque Moisés os ensinou'],
+    ops:['Por encantamentos, permitidos por Deus até um limite','Por serem enviados por Deus, como Moisés e Arão','Por terem aprendido os sinais com o próprio Moisés'],
     com:'Fizeram o mesmo com os seus encantamentos (Êx 7:11,22), mas a vara de Arão engoliu as deles, e logo não conseguiriam mais (Êx 8:18). O mal pode imitar, mas não pode vencer o poder de Deus.', refs:'Êx 7:11-12,22; 8:18-19; 2Ts 2:9'}
   ],
   comparar:{t:'águas em sangue', passagens:[
@@ -339,12 +339,12 @@ CAPS.push({...ERA, id:'ex-10', title:'Êxodo 8: rãs, piolhos e moscas', ref:'Ê
   leitura:'Êxodo 8; Salmo 78:43-51; Lucas 11:14-20; 2 Coríntios 6:1-2,14-18',
   interpretar:[
    {q:'Por que Faraó disse "amanhã" (Êx 8:10)?',
-    ops:['Porque não queria se humilhar logo, mesmo sofrendo','Porque Moisés estava cansado','Porque as rãs iam embora sozinhas'],
+    ops:['Porque não queria se humilhar logo, mesmo sofrendo','Porque precisava consultar antes os magos do Egito','Porque achava que o dia seguinte era sagrado'],
     com:'Faraó preferiu mais uma noite com as rãs a se humilhar já. É o retrato de quem adia a resposta a Deus. Paulo diz: eis aqui agora o tempo aceitável, eis aqui agora o dia da salvação (2Co 6:2).', refs:'Êx 8:9-10; Pv 27:1; 2Co 6:2; Hb 3:15'},
    {q:'O que significou a confissão dos magos, "isto é o dedo de Deus"?',
     com:'Que até os inimigos reconheceram que aquilo não era magia, mas poder divino. Os piolhos vieram do pó, e os magos não puderam imitar. Jesus usou a mesma expressão para mostrar que o Reino de Deus tinha chegado (Lc 11:20).', refs:'Êx 8:18-19; Lc 11:20'},
    {q:'Por que Moisés não aceitou sacrificar "nesta terra" (Êx 8:25-27)?',
-    ops:['Porque Deus mandou ir três dias ao deserto, e meia obediência não serve','Porque a terra era feia','Porque Faraó não pagaria os animais'],
+    ops:['Porque Deus mandou ir três dias ao deserto, e meia obediência não serve','Porque os egípcios queriam sacrificar junto com eles, e Moisés não gostava deles','Porque não havia animais em Gósen, e a terra ficara seca depois das rãs'],
     com:'Deus tinha mandado ir ao deserto (Êx 3:18). Faraó ofereceu um culto sem sair do Egito, depois um "não vades muito longe". Moisés respondeu: como ele nos disser (Êx 8:27). Servir a Deus é obedecer do jeito dele, não do jeito do mundo.', refs:'Êx 3:18; 8:25-28; 2Co 6:17'}
   ],
   comparar:{t:'o dedo de Deus', passagens:[

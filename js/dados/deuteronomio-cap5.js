@@ -53,12 +53,12 @@ CAPS.push({...ERA, id:'dt-23', title:'Deuteronômio 29: as coisas encobertas e a
   leitura:'Deuteronômio 29; Atos 1:6-8; Romanos 11:33-36; Hebreus 12:14-17',
   interpretar:[
    {q:'Por que Moisés diz que Deus "ainda não vos deu coração para entender" (Dt 29:4)?',
-    ops:['Porque viram milagres e ainda não tinham o coração transformado','Porque eram crianças','Porque Deus não queria'],
+    ops:['Porque viram milagres e ainda não tinham o coração transformado','Porque eram jovens demais e só entenderiam a lei depois dos quarenta anos de idade','Porque Moisés tinha explicado mal os milagres que viram na terra do Egito'],
     com:'Os olhos viram sinais, mas o coração continuava duro (Dt 29:2-4). Só Deus dá coração novo (Dt 30:6).', refs:'Dt 29:2-4; 30:6; Rm 11:8'},
    {q:'O que é a "raiz que dá fel"?',
     com:'Alguém que, por dentro, abandona Deus e ainda se acha seguro, contaminando os outros (Dt 29:18-19). Hebreus a chama de raiz de amargura (Hb 12:15).', refs:'Dt 29:18-21; Hb 12:15'},
    {q:'Qual o princípio de Dt 29:29?',
-    ops:['Confiar a Deus o que ele escondeu e obedecer ao que ele revelou','Descobrir todos os segredos de Deus','Não ler a Bíblia'],
+    ops:['Confiar a Deus o que ele escondeu e obedecer ao que ele revelou','Estudar os segredos de Deus até descobrir o que ele não quis contar','Deixar de lado o que Deus revelou, porque ninguém pode entendê-lo'],
     com:'As encobertas são para o Senhor; as reveladas, para nós e nossos filhos, para cumprirmos (Dt 29:29).', refs:'Dt 29:29; At 1:7'}
   ],
   comparar:{t:'o encoberto', passagens:[
@@ -114,12 +114,12 @@ CAPS.push({...ERA, id:'dt-24', title:'Deuteronômio 30: escolhe, pois, a vida', 
   leitura:'Deuteronômio 30; Jeremias 31:31-34; Ezequiel 36:24-27; João 10:10; Romanos 10:5-13',
   interpretar:[
    {q:'Qual a diferença entre Dt 10:16 e Dt 30:6?',
-    ops:['Em 10:16 Deus manda; em 30:6 Deus promete fazer','São a mesma coisa','Nenhum fala de coração'],
+    ops:['Em 10:16 Deus manda; em 30:6 Deus promete fazer','Em 10:16 Deus promete; em 30:6 Deus se arrepende','Em 10:16 fala ao rei; em 30:6 fala aos sacerdotes'],
     com:'Circuncidai o vosso coração (Dt 10:16); o Senhor circuncidará o teu coração (Dt 30:6). O que não conseguimos, Deus faz.', refs:'Dt 10:16; 30:6'},
    {q:'Como Paulo usa Dt 30:11-14?',
     com:'Para mostrar que a justiça da fé não exige subir ao céu nem descer ao abismo: Cristo já veio e ressuscitou. Basta confessar e crer (Rm 10:6-10).', refs:'Dt 30:11-14; Rm 10:6-10'},
    {q:'O que significa "ele é a tua vida"?',
-    ops:['A vida verdadeira é o próprio relacionamento com Deus','Que Deus dá dinheiro','Que a vida é curta'],
+    ops:['A vida verdadeira é o próprio relacionamento com Deus','A vida longa é o prêmio de quem nunca erra diante de Deus','A vida só começa depois que se entra na terra de Canaã'],
     com:'Amando ao Senhor... porquanto ele é a tua vida (Dt 30:20). Jesus disse: eu sou a vida (Jo 14:6).', refs:'Dt 30:20; Jo 14:6; 17:3'}
   ],
   comparar:{t:'perto', passagens:[
@@ -176,12 +176,12 @@ CAPS.push({...ERA, id:'dt-25', title:'Deuteronômio 31: esforça-te e tem bom â
   leitura:'Deuteronômio 31; Josué 1:1-9; Neemias 8:1-12; Hebreus 13:5-6; Colossenses 3:16',
   interpretar:[
    {q:'Por que animar Josué diante de todo o povo?',
-    ops:['Para que todos reconhecessem a liderança dele e a promessa de Deus','Para humilhá-lo','Para despedir-se só dele'],
+    ops:['Para que todos reconhecessem a liderança dele e a promessa de Deus','Para que Josué ficasse com vergonha se quisesse desistir da sua tarefa','Para que os inimigos ouvissem e fugissem antes da batalha de Jericó'],
     com:'Chamou Moisés a Josué e lhe disse aos olhos de todo o Israel (Dt 31:7). A transição foi pública e firmada na promessa.', refs:'Dt 31:7-8; Nm 27:18-23'},
    {q:'Por que incluir crianças e estrangeiros na leitura?',
     com:'Para que os filhos que não sabiam ouvissem e aprendessem a temer ao Senhor (Dt 31:13). A palavra é para toda a comunidade.', refs:'Dt 31:12-13; Ne 8:2-3'},
    {q:'Por que Deus mandou escrever um cântico?',
-    ops:['Porque o que se canta se guarda e testemunharia nas gerações futuras','Para festas','Para substituir a lei'],
+    ops:['Porque o que se canta se guarda e testemunharia nas gerações futuras','Porque Moisés gostava de música e queria deixar uma lembrança sua para o povo','Porque o povo não aceitava mais ouvir a leitura das leis em voz alta'],
     com:'Este cântico responderá contra ele como testemunha, pois não será esquecido da boca da sua semente (Dt 31:21).', refs:'Dt 31:19-22; Cl 3:16'}
   ],
   comparar:{t:'não te deixarei', passagens:[
@@ -237,12 +237,12 @@ CAPS.push({...ERA, id:'dt-26', title:'Deuteronômio 32: o cântico de Moisés, a
   leitura:'Deuteronômio 32; Êxodo 19:4; Salmo 18:1-3; 1 Coríntios 10:1-4; Apocalipse 15:3-4',
   interpretar:[
    {q:'Por que Deus é chamado de Rocha?',
-    ops:['Porque é firme, fiel e refúgio seguro','Porque é duro e frio','Porque mora em montes'],
+    ops:['Porque é firme, fiel e refúgio seguro','Porque morava no monte Sinai','Porque é frio e não se comove'],
     com:'A sua obra é perfeita... Deus é a verdade (Dt 32:4). A Rocha não muda, ao contrário do povo inconstante.', refs:'Dt 32:4,15,18; Sl 18:2'},
    {q:'O que a imagem da águia ensina?',
     com:'Deus desfaz o ninho confortável para ensinar a voar, mas está por baixo, pronto a carregar nas asas (Dt 32:11). A provação vem com cuidado.', refs:'Dt 32:10-12; Êx 19:4'},
    {q:'Como o cântico termina?',
-    ops:['Com as nações se alegrando com o povo de Deus','Com a destruição total de Israel','Sem esperança'],
+    ops:['Com as nações se alegrando com o povo de Deus','Com Israel sozinho, separado de todas as nações','Com a destruição final do povo de Deus'],
     com:'Alegrai-vos, nações, com o seu povo (Dt 32:43). Paulo cita isso sobre os gentios que louvam a Deus em Cristo (Rm 15:10).', refs:'Dt 32:43; Rm 15:9-10'}
   ],
   comparar:{t:'a Rocha', passagens:[
@@ -304,12 +304,12 @@ CAPS.push({...ERA, id:'dt-27', title:'Deuteronômio 33: a bênção das tribos',
   leitura:'Gênesis 49; Deuteronômio 33; Salmo 90:1-2; João 10:27-30; Efésios 1:3',
   interpretar:[
    {q:'Por que Levi é abençoado aqui, se foi repreendido em Gênesis 49?',
-    ops:['Porque ficou do lado do Senhor no bezerro de ouro','Porque era a tribo maior','Por acaso'],
+    ops:['Porque ficou do lado do Senhor no bezerro de ouro','Porque era a tribo mais numerosa e mais rica de Israel','Porque Moisés era levita e quis proteger os parentes'],
     com:'Os levitas ficaram com Moisés quando o povo fez o bezerro (Êx 32:26-29). A fidelidade transformou a história da tribo (Dt 33:8-11).', refs:'Gn 49:5-7; Êx 32:26-29; Dt 33:8-11'},
    {q:'O que significa "a tua força será como os teus dias"?',
     com:'Que Deus daria força na medida de cada dia (Dt 33:25), como o maná dado dia a dia. Paulo aprendeu: a minha graça te basta (2Co 12:9).', refs:'Dt 33:25; Mt 6:34; 2Co 12:9'},
    {q:'Qual é a última imagem de Moisés sobre Deus?',
-    ops:['Uma casa e braços eternos por baixo','Um juiz irado','Um exército'],
+    ops:['Uma casa e braços eternos por baixo','Um trono alto e uma espada na mão','Um mar aberto e um caminho no meio'],
     com:'O Deus eterno te seja por habitação, e por baixo sejam os braços eternos (Dt 33:27).', refs:'Dt 33:27; Sl 90:1'}
   ],
   comparar:{t:'nas mãos de Deus', passagens:[
@@ -367,12 +367,12 @@ CAPS.push({...ERA, id:'dt-28', title:'Deuteronômio 34: a morte de Moisés no Ne
   leitura:'Deuteronômio 34; Lucas 9:28-36; João 1:14-18; Hebreus 3:1-6; Judas 9',
   interpretar:[
    {q:'Por que Deus mostrou a terra se Moisés não entraria?',
-    ops:['Para que visse a promessa cumprida para o povo','Para aumentar a tristeza dele','Por acaso'],
+    ops:['Para que visse a promessa cumprida para o povo','Para que sentisse mais tristeza por ter pecado','Para que escolhesse o lugar da sua sepultura'],
     com:'Mostro-ta para a veres com os teus olhos (Dt 34:4). Moisés morreu vendo que Deus foi fiel.', refs:'Dt 34:1-4; Hb 11:13'},
    {q:'Por que ninguém sabe onde Moisés foi sepultado?',
     com:'Porque Deus mesmo o sepultou (Dt 34:6). Assim nenhum túmulo virou lugar de culto: a glória ficava com Deus, não com o servo.', refs:'Dt 34:6; Jd 9'},
    {q:'O que "nunca mais se levantou profeta como Moisés" deixa no ar?',
-    ops:['A espera pelo Profeta prometido em Dt 18','Que Deus parou de falar','Que Josué era maior'],
+    ops:['A espera pelo Profeta prometido em Dt 18','A certeza de que Josué seria maior que ele','A ideia de que Deus já não falaria ao povo'],
     com:'Deus tinha prometido um profeta como Moisés (Dt 18:15). O final do livro mostra que ele ainda não tinha vindo; os apóstolos o reconhecem em Jesus (At 3:22).', refs:'Dt 18:15; 34:10; At 3:22'}
   ],
   comparar:{t:'Moisés e Cristo', passagens:[

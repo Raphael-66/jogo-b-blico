@@ -51,12 +51,12 @@ CAPS.push({...EXILIO, id:'jr-26', title:'Jeremias 40–44: Gedalias e a fuga par
   leitura:'Deuteronômio 17:16; 2 Reis 25:22-26; Jeremias 40–44; Lucas 6:46-49; Tiago 1:22-25',
   interpretar:[
    {q:'Por que o povo queria fugir para o Egito?',
-    ops:['Por medo da vingança da Babilônia após a morte de Gedalias','Porque o Egito era a terra prometida','Porque Jeremias mandou'],
+    ops:['Por medo da vingança da Babilônia após a morte de Gedalias','Por causa de uma ordem que o Senhor deu a Jeremias em sonho','Por falta de comida em Judá depois de uma longa seca'],
     com:'Por causa dos caldeus, porque os temiam (Jr 41:18).', refs:'Jr 41:16-18'},
    {q:'Qual foi o erro do povo em Jr 42–43?',
     com:'Pediram a direção de Deus prometendo obedecer, mas rejeitaram a resposta porque não era o que queriam (Jr 42:5-6; 43:2).', refs:'Jr 42:1-22; 43:1-7'},
    {q:'O que o povo fez no Egito?',
-    ops:['Voltou a adorar a rainha dos céus','Construiu um templo ao Senhor','Arrependeu-se'],
+    ops:['Voltou a adorar a rainha dos céus','Construiu um templo ao Senhor em Mênfis','Arrependeu-se e queimou os ídolos'],
     com:'Queimaremos incenso à rainha dos céus (Jr 44:17).', refs:'Jr 44:15-19'}
   ],
   comparar:{t:'ouvir e não fazer', passagens:[
@@ -112,12 +112,12 @@ CAPS.push({...EXILIO, id:'jr-27', title:'Jeremias 45: a palavra a Baruque', ref:
   leitura:'Jeremias 36:1-8; 45; Mateus 6:25-34; 16:24-26; Filipenses 2:3-8',
   interpretar:[
    {q:'Por que Baruque estava desanimado?',
-    ops:['O peso do serviço e da mensagem difícil o deixou sem descanso','Estava doente','Tinha perdido dinheiro'],
+    ops:['O peso do serviço e da mensagem difícil o deixou sem descanso','A morte do seu irmão na guerra o deixou sem vontade de escrever','O rei lhe tomou a casa e proibiu que ele morasse em Jerusalém'],
     com:'Estou cansado do meu gemido e não acho descanso (Jr 45:3).', refs:'Jr 45:1-3'},
    {q:'O que Jr 45:4 revela sobre Deus?',
     com:'Que ele mesmo sofre ao derrubar o que construiu e arrancar o que plantou com amor (Jr 45:4).', refs:'Jr 45:4; 1:10'},
    {q:'O que significa "não busques grandezas"?',
-    ops:['Não buscar fama e sucesso pessoal num tempo de juízo, mas confiar em Deus','Não trabalhar','Não ter sonhos'],
+    ops:['Não buscar fama e sucesso pessoal num tempo de juízo, mas confiar em Deus','Não aceitar nenhum trabalho importante, porque Deus só usa quem é pobre e desconhecido','Não pedir nada a Deus em oração, porque ele já resolveu tudo e não quer ouvir'],
     com:'E procuras tu grandezas para ti mesmo? Não as busques (Jr 45:5).', refs:'Jr 45:5'}
   ],
   comparar:{t:'grandezas', passagens:[
@@ -173,12 +173,12 @@ CAPS.push({...EXILIO, id:'jr-28', title:'Jeremias 46–49: as nações em redor'
   leitura:'Jeremias 1:4-10; 46–49; Sofonias 1:12; Atos 2:5-11; Apocalipse 7:9-10',
   interpretar:[
    {q:'Por que Jeremias fala contra tantas nações?',
-    ops:['Porque foi chamado profeta às nações e Deus governa todas','Porque odiava os estrangeiros','Porque queria viajar'],
+    ops:['Porque foi chamado profeta às nações e Deus governa todas','Porque cada uma delas tinha maltratado Jeremias quando ele era jovem','Porque o rei de Judá lhe pagava para falar mal dos seus inimigos'],
     com:'Às nações te dei por profeta (Jr 1:5).', refs:'Jr 1:5,10; 46:1'},
    {q:'O que significa Moabe "não mudado de vasilha em vasilha"?',
     com:'Que Moabe ficou acomodado e orgulhoso, sem provas que o mudassem, como vinho parado na borra (Jr 48:11).', refs:'Jr 48:11-13,29'},
    {q:'Como terminam vários oráculos contra as nações?',
-    ops:['Com promessa de restauração nos últimos dias','Com destruição total sem esperança','Com aliança com o Egito'],
+    ops:['Com promessa de restauração nos últimos dias','Com a coroação de um rei estrangeiro em Jerusalém','Com o fim de todas elas, sem nenhuma esperança'],
     com:'Nos últimos dias, farei voltar os cativos de Moabe (Jr 48:47; 49:6,39).', refs:'Jr 48:47; 49:6,39'}
   ],
   comparar:{t:'as nações', passagens:[
@@ -235,12 +235,12 @@ CAPS.push({...EXILIO, id:'jr-29', title:'Jeremias 50–51: a queda da Babilônia
   leitura:'Rute 4:1-10; Isaías 47; Jeremias 50–51; Daniel 5:25-31; Apocalipse 18',
   interpretar:[
    {q:'Por que a Babilônia seria julgada, se foi instrumento de Deus?',
-    ops:['Por causa do seu orgulho e crueldade','Porque perdeu uma guerra','Porque adorava a Deus'],
+    ops:['Por causa do seu orgulho e crueldade','Por ter vencido Judá depressa demais','Porque libertou o povo cedo demais'],
     com:'Porque contra o Senhor se houve arrogantemente (Jr 50:29).', refs:'Jr 50:29-32; 51:24'},
    {q:'O que significa Deus ser o "Redentor forte"?',
     com:'Que ele é o parente que paga o resgate e defende a causa do seu povo contra os opressores (Jr 50:33-34).', refs:'Jr 50:33-34; Lv 25:48'},
    {q:'O que o livro afundado no Eufrates simbolizava?',
-    ops:['Que a Babilônia afundaria e não se levantaria','Que Jeremias desistiu','Que o livro estava errado'],
+    ops:['Que a Babilônia afundaria e não se levantaria','Que os judeus voltariam para casa de barco pelo rio','Que as palavras de Jeremias seriam esquecidas'],
     com:'Assim será afundada Babilônia e não se levantará (Jr 51:64).', refs:'Jr 51:59-64'}
   ],
   comparar:{t:'Babilônia afundada', passagens:[
@@ -296,12 +296,12 @@ CAPS.push({...EXILIO, id:'jr-30', title:'Jeremias 52: o fim de Jerusalém, segun
   leitura:'1 Reis 7:13-22; 2 Reis 25; Jeremias 22:24-30; 52; Mateus 1:1-17; Apocalipse 19:6-9',
   interpretar:[
    {q:'Por que Jeremias termina com um relato histórico?',
-    ops:['Para mostrar que tudo o que ele profetizou se cumpriu','Para preencher espaço','Porque esqueceu de profetizar'],
+    ops:['Para mostrar que tudo o que ele profetizou se cumpriu','Para corrigir os erros dos capítulos anteriores do livro','Para elogiar a força do exército do rei da Babilônia'],
     com:'Até aqui as palavras de Jeremias (Jr 51:64), seguidas do relato da queda (Jr 52).', refs:'Jr 51:64; 52:1-30'},
    {q:'O que a perda das colunas de bronze significava?',
     com:'Que a glória do templo de Salomão tinha acabado, como Jeremias tinha avisado (Jr 27:19-22; 52:17-23).', refs:'Jr 27:19-22; 52:17-23'},
    {q:'Por que a libertação de Joaquim é uma luz de esperança?',
-    ops:['Porque mostra que a linhagem de Davi continuava viva','Porque ele voltou a ser rei em Jerusalém','Porque destruiu a Babilônia'],
+    ops:['Porque mostra que a linhagem de Davi continuava viva','Porque mostra que os exilados não queriam mais voltar para casa','Porque mostra que a Babilônia tinha se convertido ao Senhor'],
     com:'Levantou a cabeça de Joaquim... e comeu pão sempre na sua presença (Jr 52:31-33).', refs:'Jr 52:31-34; Mt 1:12'}
   ],
   comparar:{t:'da prisão à mesa', passagens:[

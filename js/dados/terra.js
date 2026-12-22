@@ -65,7 +65,7 @@ CAPS.push({...ERA, id:'jerico', title:'Raabe e Jericó', ref:'Js 1–6',
   leitura:'Josué 1–6; Hebreus 11:30-31; Tiago 2:25; Mateus 1:5',
   interpretar:[
    {q:'Por que Raabe, uma cananeia, foi salva?',
-    ops:['Porque creu no Senhor e mostrou a fé escondendo os espias','Porque era a mulher mais importante da cidade','Porque fugiu antes da batalha'],
+    ops:['Porque creu no Senhor e mostrou a fé escondendo os espias','Porque era parente dos espias e conhecia a lei de Moisés','Porque comprou a sua vida com o ouro que tinha em casa'],
     com:'Raabe ouviu o que Deus tinha feito e creu (Js 2:9-11). Hebreus diz: pela fé Raabe não pereceu (Hb 11:31); Tiago acrescenta que a fé dela se mostrou nas obras, quando recolheu os mensageiros (Tg 2:25). A graça alcançou alguém de fora do povo e a pôs na linhagem do Messias (Mt 1:5).', refs:'Js 2:9-11; Hb 11:31; Tg 2:25'},
    {q:'Por que Deus mandou levantar pedras de memória no Jordão?',
     com:'Para que os filhos perguntassem e os pais contassem: Israel passou em seco este Jordão (Js 4:21-22). Deus sabe que esquecemos depressa. A Ceia do Senhor também é memória: fazei isto em memória de mim (Lc 22:19). Lembrar o que Deus fez sustenta a fé no presente.', refs:'Js 4:6-7,21-24; Lc 22:19'},
@@ -144,7 +144,7 @@ CAPS.push({...ERA, id:'terra-repartida', title:'Dá-me este monte: a terra repar
    {q:'Em que as cidades de refúgio apontam para Cristo?',
     com:'O homicida corria para a cidade e ficava a salvo enquanto vivesse o sumo sacerdote (Nm 35:25). O pecador foge para Cristo e está seguro, e o nosso Sumo Sacerdote vive para sempre (Hb 7:24-25). Hebreus usa a mesma linguagem: os que pomos o nosso refúgio na esperança (Hb 6:18).', refs:'Nm 35:9-28; Js 20; Hb 6:18; 7:24-25'},
    {q:'Segundo Hebreus 4:8-9, Josué deu ao povo o descanso final?',
-    ops:['Não: ainda resta um repouso para o povo de Deus','Sim: o descanso terminou em Josué','Hebreus não fala de Josué'],
+    ops:['Não: ainda resta um repouso para o povo de Deus','Sim: desde então o povo de Deus vive sem lutas','Não: o descanso final só veio no reinado de Salomão'],
     com:'Se Josué lhes houvesse dado repouso, não falaria depois disso de outro dia. Portanto, resta ainda um repouso para o povo de Deus (Hb 4:8-9). A terra era uma figura; o descanso verdadeiro está em Cristo.', refs:'Hb 4:1-11'}
   ],
   comparar:{t:'escolher a quem servir', passagens:[
@@ -214,12 +214,12 @@ CAPS.push({...ERA, id:'juizes', title:'Gideão: o Senhor é paz', ref:'Jz 6–8'
   leitura:'Juízes 6–8; 2 Coríntios 4:6-7; 12:9-10; Hebreus 11:32-34',
   interpretar:[
    {q:'Antes de enfrentar Midiã, que ordem Deus deu a Gideão?',
-    ops:['Derribar o altar de Baal da casa do seu pai','Fazer um éfode de ouro','Pedir ajuda ao Egito'],
+    ops:['Derribar o altar de Baal da casa do seu pai','Reunir trinta e dois mil homens no vale de Jezreel','Subir a Siló e oferecer um holocausto por Israel'],
     com:'Naquela mesma noite, Deus mandou derribar o altar de Baal e cortar o bosque (Jz 6:25-26). O problema de Israel não era só Midiã: era a idolatria dentro de casa. Gideão obedeceu com medo, de noite, mas obedeceu.', refs:'Jz 6:25-32; Êx 20:3-5'},
    {q:'Por que Deus escolheu Gideão, que era "o menor" (Jz 6:15)?',
     com:'Deus escolhe as coisas fracas deste mundo para confundir as fortes, para que nenhuma carne se glorie perante ele (1Co 1:27-29). A força de Gideão não era dele: vai nesta tua força... não te enviei eu? (Jz 6:14). O que tornava Gideão valoroso era o Senhor estar com ele.', refs:'Jz 6:12-16; 1Co 1:26-31'},
    {q:'Segundo 2 Coríntios 4:7, o que os vasos de barro mostram?',
-    ops:['Que a excelência do poder é de Deus e não de nós','Que devemos ter vergonha de ser fracos','Que o tesouro não tem valor'],
+    ops:['Que a excelência do poder é de Deus e não de nós','Que o corpo humano é mau e não tem valor para Deus','Que os fortes são os escolhidos para levar o tesouro'],
     com:'Temos esse tesouro em vasos de barro, para que a excelência do poder seja de Deus (2Co 4:7). Como os cântaros de Gideão, quebrados para que a tocha brilhasse, a fraqueza do crente deixa aparecer a luz de Cristo.', refs:'Jz 7:16-20; 2Co 4:6-7'}
   ],
   comparar:{t:'Deus vence com poucos', passagens:[
@@ -287,7 +287,7 @@ CAPS.push({...ERA, id:'sansao', title:'Sansão', ref:'Jz 13–16',
   leitura:'Juízes 13–16; Números 6:1-8; Hebreus 11:32-34; Hebreus 2:14-15',
   interpretar:[
    {q:'Onde estava a força de Sansão?',
-    ops:['No Senhor, de quem o cabelo era sinal','No cabelo, como se fosse mágico','Nos músculos que ele treinava'],
+    ops:['No Senhor, de quem o cabelo era sinal','Nos cabelos, que tinham poder próprio','Nos braços, treinados desde menino'],
     com:'O texto diz que o Espírito do Senhor se apossava dele (Jz 14:6,19; 15:14). Quando o sinal do voto foi quebrado, o Senhor se retirou (Jz 16:20). A força era um dom de Deus ligado à consagração, não um poder de Sansão.', refs:'Jz 14:6; 15:14; 16:17-20'},
    {q:'Por que Hebreus 11 põe Sansão na lista dos heróis da fé, apesar dos seus pecados?',
     com:'Porque a lista não é de pessoas perfeitas, mas de pessoas que, no fim, confiaram em Deus. Sansão clamou ao Senhor na hora mais escura (Jz 16:28), e Deus o ouviu. Da fraqueza tiraram forças (Hb 11:34). A graça de Deus é maior do que as falhas dos seus servos.', refs:'Jz 16:28-30; Hb 11:32-34'},
@@ -353,12 +353,12 @@ CAPS.push({...ERA, id:'terra-revisao', title:'Revisão: a terra e os juízes', r
   leitura:'Josué 21:43-45; 24:14-28; Juízes 2:7-19; 21:25; Rute 4:13-22; Hebreus 4:1-11; 11:30-34',
   interpretar:[
    {q:'O que Juízes 21:25 mostra sobre a necessidade do povo?',
-    ops:['Precisavam de um rei segundo o coração de Deus','Precisavam de mais terras','Precisavam voltar ao Egito'],
+    ops:['Precisavam de um rei segundo o coração de Deus','Precisavam de mais juízes para cada uma das tribos','Precisavam de um templo maior do que o de Siló'],
     com:'Naqueles dias não havia rei em Israel; cada um fazia o que parecia reto aos seus olhos (Jz 21:25). O problema era o coração sem governo. O próximo livro conta a chegada dos reis, e o melhor deles, Davi, aponta para Cristo, o Rei que reina sobre o coração.', refs:'Jz 21:25; 1Sm 16:1; Lc 1:32-33'},
    {q:'Raabe e Rute eram estrangeiras. O que a presença delas na genealogia de Jesus ensina?',
     com:'Que a graça de Deus alcança os de fora. Uma cananeia de Jericó e uma moabita entraram na família de onde veio o Messias (Mt 1:5). A promessa a Abraão era para que em ti sejam benditas todas as famílias da terra (Gn 12:3), e em Cristo isso se cumpre.', refs:'Gn 12:3; Js 2:11; Rt 1:16; Mt 1:5; Ef 2:11-13'},
    {q:'Segundo Hebreus 4:8-9, a terra de Canaã foi o descanso final?',
-    ops:['Não: resta ainda um repouso para o povo de Deus','Sim: o descanso terminou ali','A terra nunca foi dada'],
+    ops:['Não: resta ainda um repouso para o povo de Deus','Sim: quem entrou em Canaã já recebeu tudo o que Deus prometeu','Não: o descanso final foi o tempo dos juízes de Israel'],
     com:'Se Josué lhes houvesse dado repouso, não falaria depois de outro dia (Hb 4:8). A terra foi dada de verdade, mas apontava para o descanso que só Cristo dá. Vinde a mim... e eu vos aliviarei (Mt 11:28).', refs:'Hb 4:1-11; Mt 11:28-29'}
   ],
   comparar:{t:'libertadores', passagens:[

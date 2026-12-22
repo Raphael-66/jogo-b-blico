@@ -54,12 +54,12 @@ CAPS.push({...ERA, id:'jz-01', title:'Juízes 1: a conquista incompleta', ref:'J
   leitura:'Deuteronômio 7:1-5; Josué 17:16-18; Juízes 1; Gálatas 6:7; Colossenses 3:1-10',
   interpretar:[
    {q:'Por que Judá falhou nos vales, se o Senhor estava com ele?',
-    ops:['Recuou com medo dos carros, em vez de confiar na promessa','Deus o abandonou','Os carros eram invencíveis para Deus'],
+    ops:['Recuou com medo dos carros, em vez de confiar na promessa','Recuou por falta de comida, em vez de voltar para buscar mais','Foi traído por Simeão, em vez de receber a ajuda prometida'],
     com:'Foi o Senhor com Judá (Jz 1:19), e Josué tinha dito que os carros de ferro não impediriam (Js 17:18). Faltou fé, não poder.', refs:'Js 17:18; Jz 1:19'},
    {q:'O que a frase de Adoni-Bezeque ensina?',
     com:'Que Deus julga com justiça e o pecado volta sobre quem o pratica: assim como eu fiz, assim Deus me pagou (Jz 1:7).', refs:'Jz 1:7; Gl 6:7'},
    {q:'Qual era o perigo de fazer os cananeus pagar tributo?',
-    ops:['Conviver com eles levaria Israel aos seus deuses','Israel ficaria pobre','Os cananeus fugiriam'],
+    ops:['Conviver com eles levaria Israel aos seus deuses','Pagar tributo deixaria os cananeus mais ricos que Israel','Os cananeus fugiriam e a terra ficaria vazia'],
     com:'Serão por laço, e os seus deuses vos serão por laço (Jz 2:3). O que parecia vantagem virou armadilha.', refs:'Dt 7:2-4; Jz 1:28; 2:3'}
   ],
   comparar:{t:'obediência pela metade', passagens:[
@@ -116,12 +116,12 @@ CAPS.push({...ERA, id:'jz-02', title:'Juízes 2: Boquim e a geração que não c
   leitura:'Deuteronômio 6:4-9; Juízes 2; Salmo 78:1-8; Efésios 6:4; 2 Timóteo 1:5; 3:14-15',
   interpretar:[
    {q:'Por que a nova geração não conhecia o Senhor?',
-    ops:['Porque a fé e as obras de Deus não foram contadas aos filhos','Porque Deus se escondeu','Porque não sabiam ler'],
+    ops:['Porque a fé e as obras de Deus não foram contadas aos filhos','Porque Deus tinha se escondido de propósito dos mais jovens de Israel','Porque os livros da lei foram perdidos na travessia do rio Jordão'],
     com:'Deus mandara ensinar os filhos em casa e no caminho (Dt 6:7). Uma geração calada gerou outra que não conhecia (Jz 2:10).', refs:'Dt 6:6-9; Jz 2:10; Sl 78:4-6'},
    {q:'O choro de Boquim foi arrependimento verdadeiro?',
     com:'Houve choro e sacrifício (Jz 2:4-5), mas logo depois serviram aos baalins (Jz 2:11). Tristeza não basta: é preciso mudar de caminho (2Co 7:10).', refs:'Jz 2:4-5,11; 2Co 7:10'},
    {q:'O que o ciclo mostra sobre Deus?',
-    ops:['Que ele é fiel e se compadece, mesmo de um povo infiel','Que ele desiste fácil','Que ele não se importa com o pecado'],
+    ops:['Que ele é fiel e se compadece, mesmo de um povo infiel','Que ele se cansa depressa e abandona o povo depois do primeiro erro','Que ele só ajuda quando o povo promete nunca mais pecar'],
     com:'O Senhor se arrependia pelo seu gemido (Jz 2:18). Ele castiga, mas não abandona.', refs:'Jz 2:14-18; Ne 9:27-28'}
   ],
   comparar:{t:'contar às gerações', passagens:[
@@ -177,12 +177,12 @@ CAPS.push({...ERA, id:'jz-03', title:'Juízes 3:1-6: as nações que ficaram par
   leitura:'Deuteronômio 7:1-6; 8:2; Juízes 2:20 – 3:6; João 17:14-17; Romanos 12:1-2; 2 Coríntios 6:14-18',
   interpretar:[
    {q:'As nações que ficaram eram um castigo ou uma prova?',
-    ops:['As duas coisas: consequência da desobediência e prova da fidelidade','Só um acidente','Só uma bênção'],
+    ops:['As duas coisas: consequência da desobediência e prova da fidelidade','Só um castigo: Deus já tinha desistido daquele povo e da sua terra','Só uma prova: o povo não tinha feito nada de errado até ali'],
     com:'Por isso não as expulsarei (Jz 2:21), para provar Israel (Jz 3:1,4).', refs:'Jz 2:20-23; 3:1-4'},
    {q:'Por que os casamentos mistos eram tão graves?',
     com:'Porque levavam aos deuses dos cananeus (Dt 7:4). O coração vai para onde está a aliança mais próxima (Jz 3:6).', refs:'Dt 7:3-4; Jz 3:6'},
    {q:'Como isso se aplica ao cristão?',
-    ops:['Viver no mundo sem se conformar a ele','Fugir de todas as pessoas','Fazer tudo como todos fazem'],
+    ops:['Viver no mundo sem se conformar a ele','Viver longe de todos os que não creem','Viver como todos, para não ser rejeitado'],
     com:'Não peço que os tires do mundo, mas que os livres do mal (Jo 17:15).', refs:'Jo 17:15; Rm 12:2'}
   ],
   comparar:{t:'no mundo, não do mundo', passagens:[
@@ -245,12 +245,12 @@ CAPS.push({...ERA, id:'jz-04', title:'Juízes 4: Débora e Baraque, o Senhor vai
   leitura:'Josué 11:10-11; Juízes 4; 5:19-21; 1 Coríntios 1:26-31; Hebreus 11:32-34',
   interpretar:[
    {q:'Qual era o papel de Débora?',
-    ops:['Profetisa e juíza que transmitiu a palavra de Deus','Comandante do exército','Rainha de Israel'],
+    ops:['Profetisa e juíza que transmitiu a palavra de Deus','General que comandou os soldados com a espada','Sacerdotisa que cuidava da arca em Siló'],
     com:'Débora julgava e falava da parte de Deus: porventura, o Senhor não deu ordem? (Jz 4:4-6). Baraque comandou a batalha.', refs:'Jz 4:4-7,14'},
    {q:'Como Israel venceu carros de ferro a pé?',
     com:'O Senhor desbaratou Sísera (Jz 4:15); o cântico fala da chuva e do Quisom que arrastou os inimigos (Jz 5:20-21). A vitória foi de Deus.', refs:'Jz 4:15; 5:20-21'},
    {q:'Por que Baraque está em Hebreus 11, se hesitou?',
-    ops:['Porque, mesmo com medo, foi e confiou em Deus','Porque nunca teve medo','Porque matou Sísera'],
+    ops:['Porque, mesmo com medo, foi e confiou em Deus','Porque nunca teve medo e foi sozinho à batalha','Porque matou Sísera com as suas próprias mãos'],
     com:'A fé de Baraque foi pequena, mas obedeceu (Jz 4:10,14). Deus honra a fé verdadeira, mesmo fraca (Hb 11:32).', refs:'Jz 4:8-10; Hb 11:32'}
   ],
   comparar:{t:'Deus vai adiante', passagens:[
@@ -314,12 +314,12 @@ CAPS.push({...ERA, id:'jz-05', title:'Juízes 5: o cântico de Débora', ref:'Jz
   leitura:'Êxodo 15:1-21; Juízes 5; Salmo 68:7-10; Mateus 12:30; 13:43',
   interpretar:[
    {q:'Por que o cântico elogia o povo que "se ofereceu voluntariamente"?',
-    ops:['Porque foram de boa vontade, arriscando a vida','Porque eram muitos','Porque eram ricos'],
+    ops:['Porque foram de boa vontade, arriscando a vida','Porque foram os únicos que receberam pagamento','Porque lutaram sem que ninguém os visse'],
     com:'Quando o povo se ofereceu voluntariamente... louvai ao Senhor (Jz 5:2,9). Deus ama quem dá de coração.', refs:'Jz 5:2,9,18; 2Co 9:7'},
    {q:'O que a maldição de Meroz ensina?',
     com:'Que ficar de fora quando o Senhor chama é falta grave: não vieram ao socorro do Senhor (Jz 5:23). Neutralidade, aqui, é desobediência.', refs:'Jz 5:15-17,23; Mt 12:30'},
    {q:'O que significa "como o sol quando sai na sua força"?',
-    ops:['Uma vida que cresce em luz e força ao amar o Senhor','Que ficarão ricos','Que nunca terão problemas'],
+    ops:['Uma vida que cresce em luz e força ao amar o Senhor','Uma vida curta, que brilha um só dia e logo se apaga','Uma vida longe dos outros, sozinha no alto do céu'],
     com:'A vereda dos justos é como a luz da aurora, que vai brilhando mais e mais (Pv 4:18).', refs:'Jz 5:31; Pv 4:18'}
   ],
   comparar:{t:'cânticos de vitória', passagens:[
@@ -380,12 +380,12 @@ CAPS.push({...ERA, id:'jz-06', title:'Juízes 6:1-24: Gideão no lagar, o Senhor
   leitura:'Êxodo 3:10-12; Juízes 6:1-24; Romanos 5:1; 2 Coríntios 12:9-10; Efésios 2:14-17',
   interpretar:[
    {q:'Por que o Anjo chamou de "varão valoroso" um homem escondido?',
-    ops:['Porque Deus o via pelo que ele faria com a presença divina','Porque Gideão era famoso','Por ironia'],
+    ops:['Porque Deus o via pelo que ele faria com a presença divina','Porque Gideão já era conhecido como o melhor soldado de Manassés','Porque o Anjo o confundiu com o pai dele, Joás, homem de guerra'],
     com:'O Senhor é contigo, varão valoroso (Jz 6:12). A força estaria na presença do Senhor: eu hei de ser contigo (Jz 6:16).', refs:'Jz 6:12-16'},
    {q:'Como a pergunta de Gideão ("por que tudo isto?") é respondida?',
     com:'O profeta já tinha respondido: não destes ouvidos à minha voz (Jz 6:10). Deus não abandonou; o povo é que se afastou.', refs:'Jz 6:8-10,13'},
    {q:'Por que "o Senhor é paz" vem antes da batalha?',
-    ops:['Porque primeiro é preciso estar em paz com Deus','Porque não haveria batalha','Porque Gideão desistiu da guerra'],
+    ops:['Porque primeiro é preciso estar em paz com Deus','Porque os midianitas pediram paz naquele mesmo dia','Porque Gideão esperava não ter mais de lutar'],
     com:'Paz seja contigo, não morrerás (Jz 6:23). Reconciliado com Deus, Gideão pôde enfrentar o inimigo.', refs:'Jz 6:22-24; Rm 5:1'}
   ],
   comparar:{t:'eu serei contigo', passagens:[

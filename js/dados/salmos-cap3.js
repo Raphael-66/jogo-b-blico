@@ -50,12 +50,12 @@ CAPS.push({...REINO, id:'sl-15', title:'Salmos 42–45: como o cervo brama pelas
   leitura:'Salmos 42–45; João 4:13-14; 7:37-38; Romanos 8:35-39; Hebreus 1:8-9; Apocalipse 19:6-9',
   interpretar:[
    {q:'Por que o salmista se sentia abatido?',
-    ops:['Estava longe da casa de Deus e os inimigos zombavam','Porque estava rico','Porque não gostava de cantar'],
+    ops:['Estava longe da casa de Deus e os inimigos zombavam','Estava doente, e nenhum dos seus amigos foi visitá-lo','Tinha pecado contra o rei e esperava ser castigado'],
     com:'Onde está o teu Deus? ... Lembro-me... de como ia com a multidão à Casa de Deus (Sl 42:3-4).', refs:'Sl 42:3-6'},
    {q:'O que o refrão do Salmo 42 ensina?',
     com:'A falar com a própria alma e a mandá-la esperar em Deus, em vez de só ouvir os sentimentos (Sl 42:5,11).', refs:'Sl 42:5,11; 43:5'},
    {q:'Quem é o Rei do Salmo 45, segundo Hebreus?',
-    ops:['O Filho de Deus, Jesus','Salomão apenas','Um anjo'],
+    ops:['O Filho de Deus, Jesus','O rei Salomão, filho de Davi','O sumo sacerdote Arão'],
     com:'Do Filho, diz: Ó Deus, o teu trono subsiste pelos séculos dos séculos (Hb 1:8).', refs:'Sl 45:6-7; Hb 1:8-9'}
   ],
   comparar:{t:'a sede', passagens:[
@@ -113,12 +113,12 @@ CAPS.push({...JUDA, id:'sl-16', title:'Salmos 46–48: Deus é o nosso refúgio 
   leitura:'2 Reis 19:32-37; Salmos 46–48; Isaías 37:33-36; Mateus 28:18-20; Hebreus 12:22-24; Apocalipse 22:1-5',
   interpretar:[
    {q:'O que mantém a cidade firme quando tudo treme?',
-    ops:['Deus está no meio dela','Muros altos','Um grande exército'],
+    ops:['Deus está no meio dela','Os seus muros são altos','O seu rei nunca dorme'],
     com:'Deus está no meio dela; não será abalada (Sl 46:5).', refs:'Sl 46:4-7'},
    {q:'O que significa "aquietai-vos e sabei que eu sou Deus"?',
     com:'Parar de lutar com as próprias forças e reconhecer que Deus governa e será exaltado entre as nações (Sl 46:10).', refs:'Sl 46:8-11'},
    {q:'O que o povo devia contar às gerações seguintes?',
-    ops:['Que este Deus é o nosso Deus para sempre e nos guia','Quantas pedras havia no muro','A história dos inimigos'],
+    ops:['Que este Deus é o nosso Deus para sempre e nos guia','Que Sião tinha as torres mais altas de todas as cidades','Que os reis inimigos voltariam no ano seguinte'],
     com:'Para que o conteis à geração seguinte. Porque este Deus é o nosso Deus para sempre (Sl 48:13-14).', refs:'Sl 48:12-14'}
   ],
   comparar:{t:'Deus conosco', passagens:[
@@ -175,12 +175,12 @@ CAPS.push({...REINO, id:'sl-17', title:'Salmos 49–50: o resgate da alma e o ju
   leitura:'Salmos 49–50; Marcos 8:34-37; 10:45; Lucas 12:15-21; Hebreus 13:15-16; 1 Pedro 1:17-21',
   interpretar:[
    {q:'Por que ninguém pode resgatar o irmão?',
-    ops:['O preço da alma é alto demais para qualquer riqueza','Porque é proibido','Porque ninguém quer'],
+    ops:['O preço da alma é alto demais para qualquer riqueza','O irmão precisa pagar sozinho com o fruto do seu trabalho','A lei só deixava resgatar os parentes que eram pobres'],
     com:'A redenção da sua alma é caríssima, e cessará para sempre (Sl 49:8).', refs:'Sl 49:7-9'},
    {q:'Que esperança aparece em Salmo 49:15?',
     com:'Que Deus mesmo resgatará a alma da morte e receberá o justo (Sl 49:15).', refs:'Sl 49:15'},
    {q:'O que Deus quer do seu povo no Salmo 50?',
-    ops:['Gratidão, fidelidade e que o chamem na angústia','Mais animais no altar','Ouro'],
+    ops:['Gratidão, fidelidade e que o chamem na angústia','Mais bezerros e bodes, oferecidos todos os dias no altar','Um templo mais belo e um número maior de sacerdotes'],
     com:'Oferece a Deus sacrifício de louvor... e invoca-me no dia da angústia (Sl 50:14-15).', refs:'Sl 50:7-15,23'}
   ],
   comparar:{t:'o preço do resgate', passagens:[
@@ -239,12 +239,12 @@ CAPS.push({...REINO, id:'sl-18', title:'Salmos 52–55: salmos de Doegue e dos z
   leitura:'1 Samuel 21:1-9; 22:6-23; 23:14-29; 2 Samuel 15:12,31; Salmos 52–55; Mateus 26:47-50; 1 Pedro 5:6-7',
   interpretar:[
    {q:'Que contraste aparece no Salmo 52?',
-    ops:['O traidor será arrancado, mas Davi é oliveira verde na casa de Deus','Davi será arrancado','Não há contraste'],
+    ops:['O traidor será arrancado, mas Davi é oliveira verde na casa de Deus','O traidor é como oliveira na casa de Deus, mas Davi será arrancado da terra','O traidor é pobre e sem amigos, mas Davi é um rei com muitas riquezas'],
     com:'Deus te... arrancará da tua habitação... Mas eu sou como a oliveira verde na Casa de Deus (Sl 52:5,8).', refs:'Sl 52:5-8'},
    {q:'Por que a traição do Salmo 55 doeu tanto?',
     com:'Porque veio de um amigo íntimo que caminhava com Davi para a casa de Deus (Sl 55:12-14).', refs:'Sl 55:12-14,20-21'},
    {q:'O que Davi fez com o peso da traição?',
-    ops:['Lançou-o sobre o Senhor','Vingou-se','Fugiu para longe'],
+    ops:['Lançou-o sobre o Senhor','Guardou-o em segredo por anos','Vingou-se do seu amigo'],
     com:'Lança o teu cuidado sobre o Senhor, e ele te susterá (Sl 55:22).', refs:'Sl 55:16-23'}
   ],
   comparar:{t:'o amigo que trai', passagens:[
@@ -302,12 +302,12 @@ CAPS.push({...REINO, id:'sl-19', title:'Salmos 56–60: salmos da fuga, em Gate,
   leitura:'1 Samuel 19:11-17; 21:10-15; 22:1; 24:1-7; Salmos 56–60; Mateus 23:37; Apocalipse 21:3-4',
   interpretar:[
    {q:'Como Davi lidou com o medo em Gate?',
-    ops:['Decidiu confiar em Deus em qualquer momento de medo','Fingiu não ter medo','Desistiu'],
+    ops:['Decidiu confiar em Deus em qualquer momento de medo','Fingiu que não tinha medo e desafiou o rei Aquis para lutar','Prometeu a si mesmo que nunca mais voltaria a sentir medo'],
     com:'Em qualquer tempo em que eu temer, confiarei em ti (Sl 56:3).', refs:'Sl 56:3-4,11'},
    {q:'O que significa "põe as minhas lágrimas no teu odre"?',
     com:'Que Deus vê, guarda e registra cada sofrimento dos seus; nenhuma lágrima é perdida (Sl 56:8; Ap 21:4).', refs:'Sl 56:8'},
    {q:'O que Davi fez escondido na caverna?',
-    ops:['Abrigou-se sob as asas de Deus e decidiu cantar','Planejou matar Saul','Dormiu sem orar'],
+    ops:['Abrigou-se sob as asas de Deus e decidiu cantar','Reclamou de Deus e decidiu deixar de ser o ungido do Senhor','Preparou um ataque contra Saul para a manhã seguinte'],
     com:'À sombra das tuas asas me abrigo... preparado está o meu coração; cantarei (Sl 57:1,7).', refs:'Sl 57'}
   ],
   comparar:{t:'debaixo das asas', passagens:[
@@ -365,12 +365,12 @@ CAPS.push({...REINO, id:'sl-20', title:'Salmos 61–64: ó Deus, tu és o meu De
   leitura:'2 Samuel 15:23-28; Salmos 61–64; Mateus 5:6; João 4:13-14; Filipenses 1:21; 3:7-8',
   interpretar:[
    {q:'O que significa "leva-me para a rocha que é mais alta do que eu"?',
-    ops:['Pedir a Deus um refúgio que Davi sozinho não alcança','Subir um monte','Construir uma torre'],
+    ops:['Pedir a Deus um refúgio que Davi sozinho não alcança','Pedir a Deus que o leve de volta às montanhas de Judá onde nasceu','Pedir a Deus uma fortaleza de pedra maior do que a de Saul'],
     com:'Leva-me para a rocha que é mais alta do que eu (Sl 61:2).', refs:'Sl 61:1-4'},
    {q:'Por que a palavra "somente" é importante no Salmo 62?',
     com:'Porque mostra que Davi não divide a confiança: só Deus é rocha, salvação e descanso (Sl 62:1-2,5-7).', refs:'Sl 62:1-8'},
    {q:'O que Davi descobriu no deserto?',
-    ops:['Que a bondade de Deus é melhor que a própria vida','Que precisava de mais água','Que Deus estava longe'],
+    ops:['Que a bondade de Deus é melhor que a própria vida','Que uma vida longa e tranquila é o maior bem que existe','Que o deserto é um lugar sem a presença de Deus'],
     com:'Porque a tua benignidade é melhor do que a vida (Sl 63:3).', refs:'Sl 63:1-5'}
   ],
   comparar:{t:'melhor que a vida', passagens:[
@@ -428,12 +428,12 @@ CAPS.push({...REINO, id:'sl-21', title:'Salmos 65–68: levante-se Deus, a arca 
   leitura:'Números 6:24-26; 10:35; Salmos 65–68; Mateus 28:18-20; Atos 14:15-17; Efésios 4:7-12',
   interpretar:[
    {q:'Quem dá a chuva e a colheita, segundo o Salmo 65?',
-    ops:['Deus, que visita a terra','Baal','O rei'],
+    ops:['Deus, que visita a terra','O trabalho do lavrador','O rei, que cuida dos campos'],
     com:'Tu visitas a terra e a refrescas... preparas o trigo (Sl 65:9).', refs:'Sl 65:9-13'},
    {q:'Qual é o objetivo da bênção no Salmo 67?',
     com:'Que o caminho e a salvação de Deus sejam conhecidos entre todas as nações (Sl 67:1-2,7).', refs:'Sl 67; Gn 12:3'},
    {q:'Como Paulo usa o Salmo 68:18?',
-    ops:['Para falar de Jesus que subiu ao céu e deu dons à igreja','Para falar da guerra de Davi','Para falar de Moisés'],
+    ops:['Para falar de Jesus que subiu ao céu e deu dons à igreja','Para falar de Davi que levou a arca até o monte Sião','Para falar de Moisés que subiu ao Sinai e recebeu a lei'],
     com:'Subindo ao alto, levou cativo o cativeiro e deu dons aos homens (Ef 4:8).', refs:'Sl 68:18; Ef 4:8-12'}
   ],
   comparar:{t:'abençoados para abençoar', passagens:[

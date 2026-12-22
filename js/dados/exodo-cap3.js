@@ -62,12 +62,12 @@ CAPS.push({...ERA, id:'ex-11', title:'Êxodo 9: a peste, as úlceras e a saraiva
   leitura:'Êxodo 9; Salmo 105:26-36; Romanos 9:14-18; 2 Coríntios 7:9-11',
   interpretar:[
    {q:'Por que a confissão de Faraó, "esta vez pequei", não foi arrependimento verdadeiro?',
-    ops:['Porque veio do medo do castigo e passou quando o castigo parou','Porque Moisés não aceitou','Porque ele falou baixo demais'],
+    ops:['Porque veio do medo do castigo e passou quando o castigo parou','Porque ele disse isso em segredo e Moisés não pôde ouvir as suas palavras','Porque Deus já não aceitava o perdão de nenhum estrangeiro naquele tempo'],
     com:'Quando a saraiva parou, Faraó perseverou em pecar e agravou o coração (Êx 9:34). Ele lamentou o castigo, não o pecado. Paulo distingue a tristeza segundo Deus, que leva à salvação, da tristeza do mundo, que leva à morte (2Co 7:10).', refs:'Êx 9:27-35; 2Co 7:10'},
    {q:'Por que Deus manteve Faraó de pé (Êx 9:16)?',
     com:'Para mostrar o seu poder e para que o seu nome fosse anunciado em toda a terra. Deus poderia ter acabado com tudo de uma vez (Êx 9:15). O juízo prolongado tornou o nome do Senhor conhecido entre as nações (Js 2:10; 1Sm 4:8).', refs:'Êx 9:15-16; Js 2:10; Rm 9:17'},
    {q:'O que a reação dos servos de Faraó ao aviso da saraiva ensina?',
-    ops:['Que a palavra de Deus divide quem teme e quem despreza','Que todos os egípcios eram iguais','Que o aviso não serviu para nada'],
+    ops:['Que a palavra de Deus divide quem teme e quem despreza','Que Deus avisava somente os israelitas dos seus juízos','Que os servos de Faraó eram mais ricos que os hebreus'],
     com:'Quem temia a palavra do Senhor recolheu os servos e o gado; quem não aplicava o coração deixou-os no campo (Êx 9:20-21). Até no Egito houve quem ouvisse. Noé, pela fé, também foi avisado e preparou a arca (Hb 11:7).', refs:'Êx 9:19-21; Hb 11:7'}
   ],
   comparar:{t:'a separação', passagens:[
@@ -138,12 +138,12 @@ CAPS.push({...ERA, id:'ex-12', title:'Êxodo 10: gafanhotos e trevas', ref:'Êx 
   leitura:'Êxodo 10; Salmo 78:1-7; Joel 2:1-11; João 8:12; 1 Pedro 2:9',
   interpretar:[
    {q:'Por que Moisés não aceitou deixar as crianças nem o gado?',
-    ops:['Porque a adoração era do povo inteiro, sem deixar nada como refém no Egito','Porque as crianças sabiam o caminho','Porque o gado era mais importante que o povo'],
+    ops:['Porque a adoração era do povo inteiro, sem deixar nada como refém no Egito','Porque as crianças sabiam o caminho e o gado carregava as tendas do povo','Porque Faraó tinha prometido dar às crianças uma terra melhor no Egito'],
     com:'Faraó queria ficar com uma parte como garantia de que voltariam. Moisés disse: nem uma unha ficará (Êx 10:26). Servir a Deus não é dar uma parte e deixar o resto preso ao mundo.', refs:'Êx 10:9-11,24-26; Rm 12:1'},
    {q:'O que a nona praga, as trevas, mostrou sobre os deuses do Egito?',
     com:'O sol era adorado como o deus Rá, e Faraó era chamado filho de Rá. Por três dias, trevas espessas cobriram o Egito, mas Israel tinha luz. O Deus que criou a luz no primeiro dia (Gn 1:3) é quem governa o sol.', refs:'Gn 1:3,16; Êx 10:21-23; 12:12'},
    {q:'Por que as pragas deviam ser contadas aos filhos e netos?',
-    ops:['Para que as gerações seguintes soubessem que ele é o Senhor','Para assustar as crianças','Para que Israel se orgulhasse'],
+    ops:['Para que as gerações seguintes soubessem que ele é o Senhor','Para que as gerações seguintes odiassem os egípcios para sempre','Para que os netos soubessem a que família pertenciam'],
     com:'Para que saibais que eu sou o Senhor (Êx 10:2). A memória das obras de Deus contada em casa é o caminho pelo qual a fé passa de pais para filhos (Sl 78:4-7; Dt 6:20-25).', refs:'Êx 10:2; Dt 6:20-25; Sl 78:4-7'}
   ],
   comparar:{t:'luz e trevas', passagens:[
@@ -203,12 +203,12 @@ CAPS.push({...ERA, id:'ex-13', title:'Êxodo 11: o anúncio da última praga', r
   leitura:'Gênesis 15:13-14; Êxodo 4:22-23; 11; Mateus 25:1-13; 2 Pedro 3:8-10',
   interpretar:[
    {q:'Por que os egípcios deram prata e ouro aos israelitas?',
-    ops:['Porque o Senhor deu ao povo graça aos olhos deles, cumprindo a promessa','Porque Israel roubou à força','Porque Faraó mandou pagar'],
+    ops:['Porque o Senhor deu ao povo graça aos olhos deles, cumprindo a promessa','Porque os israelitas ameaçaram tomar tudo à força durante aquela noite','Porque Faraó mandou pagar os salários atrasados de todos os escravos'],
     com:'O Senhor deu ao povo graça aos olhos dos egípcios (Êx 11:3). Cumpria-se a palavra a Abraão: sairão com grande fazenda (Gn 15:14). Deus mudou o coração dos opressores.', refs:'Gn 15:14; Êx 3:21-22; 11:2-3; Pv 16:7'},
    {q:'O que significa a praga atingir "do trono até a mó"?',
     com:'Que ninguém escapa do juízo de Deus por ser importante, nem passa despercebido por ser pequeno. O primogênito de Faraó e o da serva estavam debaixo da mesma sentença, e só o sangue do cordeiro faria diferença (Êx 12:13).', refs:'Êx 11:5; 12:29; Rm 2:11; 3:22-23'},
    {q:'Por que a última praga foi anunciada primeiro (Êx 4:23) e executada só no fim?',
-    ops:['Porque Deus é tardio em irar-se e deu muitas chances','Porque Moisés esqueceu','Porque Faraó pediu mais tempo'],
+    ops:['Porque Deus é tardio em irar-se e deu muitas chances','Porque Moisés pediu mais tempo para preparar a saída','Porque Deus só decidiu o que fazer depois das trevas'],
     com:'Deus deu nove avisos antes do golpe final. É longânimo, não querendo que ninguém se perca (2Pe 3:9). Mas a paciência de Deus tem fim, e a meia-noite chegou.', refs:'Êx 4:23; 11:1; 2Pe 3:9-10'}
   ],
   comparar:{t:'a meia-noite', passagens:[
@@ -279,7 +279,7 @@ CAPS.push({...ERA, id:'ex-14', title:'Êxodo 12: o sangue nos umbrais', ref:'Êx
    {q:'Por que não bastava matar o cordeiro, mas era preciso pôr o sangue na porta?',
     com:'Porque o sacrifício precisava ser aplicado a cada casa. Da mesma forma, Cristo morreu uma vez por todos, mas cada um precisa receber pela fé o que ele fez. Henry chama a fé de "molho de hissopo" que aplica o sangue a nós.', refs:'Êx 12:7,22; Rm 3:25; 5:11'},
    {q:'Por que a Páscoa devia ser comida "apressadamente"?',
-    ops:['Porque o povo ia partir naquela noite e precisava estar pronto','Porque a comida esfriava','Porque havia pouca comida'],
+    ops:['Porque o povo ia partir naquela noite e precisava estar pronto','Porque a carne assada estragava logo no calor do Egito','Porque era pecado comer devagar diante do Senhor'],
     com:'Com lombos cingidos, sapatos nos pés e cajado na mão (Êx 12:11). Quem foi salvo pelo sangue não fica no Egito: está pronto para caminhar com Deus. Pedro diz: cingindo os lombos do vosso entendimento (1Pe 1:13).', refs:'Êx 12:11; 1Pe 1:13'}
   ],
   comparar:{t:'o Cordeiro', passagens:[
@@ -345,12 +345,12 @@ CAPS.push({...ERA, id:'ex-15', title:'Êxodo 12: a saída do Egito', ref:'Êx 12
   leitura:'Gênesis 15:13-16; Êxodo 12:29-51; João 19:31-37; Efésios 2:11-19; Gálatas 4:4-5',
   interpretar:[
    {q:'Por que o texto destaca que Israel saiu "naquele mesmo dia", depois de 430 anos?',
-    ops:['Para mostrar que Deus cumpre a palavra no tempo exato','Porque Moisés contou os dias','Porque Faraó marcou a data'],
+    ops:['Para mostrar que Deus cumpre a palavra no tempo exato','Para mostrar que Moisés calculou bem a data da viagem','Para mostrar que Faraó escolheu o dia da saída'],
     com:'Naquele mesmo dia saíram todos os exércitos do Senhor (Êx 12:41). Deus tinha anunciado a Abraão (Gn 15:13-14). Do mesmo modo, vindo a plenitude dos tempos, Deus enviou o seu Filho (Gl 4:4).', refs:'Gn 15:13-14; Êx 12:40-42; Gl 4:4'},
    {q:'O que a "mistura de gente" e a lei do estrangeiro ensinam?',
     com:'Que o povo de Deus nunca foi só de sangue: quem quisesse podia se unir pela aliança e comer a Páscoa, e haveria uma mesma lei para o natural e o estrangeiro (Êx 12:48-49). Em Cristo, gentios e judeus são um só povo (Ef 2:14-19).', refs:'Êx 12:38,48-49; Ef 2:11-19'},
    {q:'Como "nem dele quebrareis osso" se cumpriu em Jesus?',
-    ops:['Os soldados não quebraram as pernas de Jesus na cruz','Jesus nunca se machucou','Os discípulos protegeram o corpo dele'],
+    ops:['Os soldados não quebraram as pernas de Jesus na cruz','Os discípulos tiraram Jesus da cruz antes de ele morrer','Os soldados tiveram medo do povo que estava ao redor'],
     com:'Os soldados quebraram as pernas dos dois crucificados com ele, mas, vendo que Jesus já estava morto, não lhe quebraram as pernas. João diz que isso cumpriu a Escritura (Jo 19:33,36). Jesus é o Cordeiro da Páscoa.', refs:'Êx 12:46; Sl 34:20; Jo 19:31-36'}
   ],
   comparar:{t:'a noite da saída', passagens:[

@@ -55,12 +55,12 @@ CAPS.push({...ERA, id:'r2-01', title:'2 Reis 1–2: o carro de fogo', ref:'2Rs 1
   leitura:'2 Reis 1–2; Deuteronômio 21:17; Malaquias 4:5-6; Lucas 1:17; 9:51-56; 24:49-51; Atos 1:8-11',
   interpretar:[
    {q:'Por que Eliseu repetia "não te deixarei"?',
-    ops:['Queria ficar até o fim e receber a herança do ministério','Tinha medo de ficar sozinho em Jericó','Elias mandou que dissesse isso'],
+    ops:['Queria ficar até o fim e receber a herança do ministério','Tinha medo de voltar sozinho a Jericó, por causa dos ursos','Não acreditava que Elias seria levado e queria ver com os seus olhos'],
     com:'Henry: Eliseu seguira Elias por muito tempo e não o deixaria quando esperava a bênção da despedida (2Rs 2:2-6).', refs:'2Rs 2:1-6'},
    {q:'O que significava pedir porção dobrada?',
     com:'Era a parte do filho primogênito (Dt 21:17): Eliseu pedia ser o herdeiro do ministério de Elias, com o poder de Deus para continuá-lo.', refs:'Dt 21:17; 2Rs 2:9-15'},
    {q:'Onde estava o poder, na capa ou em Deus?',
-    ops:['Em Deus: Eliseu clamou pelo Senhor, Deus de Elias','Na capa','No rio Jordão'],
+    ops:['Em Deus: Eliseu clamou pelo Senhor, Deus de Elias','Na capa: ela abria as águas nas mãos de qualquer pessoa','No rio: as águas do Jordão obedeciam aos profetas'],
     com:'Onde está o Senhor, Deus de Elias? (2Rs 2:14).', refs:'2Rs 2:13-14'}
   ],
   comparar:{t:'o mestre que sobe', passagens:[
@@ -119,12 +119,12 @@ CAPS.push({...ERA, id:'r2-02', title:'2 Reis 3: Moabe e as covas cheias de água
   leitura:'2 Reis 3; Deuteronômio 12:31; Isaías 41:17-18; João 7:37-39; Efésios 3:20-21; Hebreus 11:1',
   interpretar:[
    {q:'Por que Josafá procurou um profeta?',
-    ops:['Queria saber a vontade do Senhor no aperto','Queria vingança','Queria ouro'],
+    ops:['Queria saber a vontade do Senhor no aperto','Queria alguém que amaldiçoasse o rei de Israel','Não confiava nos soldados do rei de Edom'],
     com:'Não há aqui algum profeta do Senhor, para que consultemos ao Senhor por ele? (2Rs 3:11).', refs:'2Rs 3:11-14'},
    {q:'O que as covas ensinam sobre a fé?',
     com:'Cavar no vale seco era agir conforme a palavra antes de ver o resultado. Henry: o pedido serviu para provar a fé e a obediência deles.', refs:'2Rs 3:16-20'},
    {q:'Como Deus usou a água também para vencer Moabe?',
-    ops:['O brilho vermelho enganou os moabitas','A água afogou o exército','A água ficou envenenada'],
+    ops:['O brilho vermelho enganou os moabitas','A enchente do vale afogou os moabitas','A sede fez os moabitas se renderem'],
     com:'Viram os moabitas as águas vermelhas como sangue (2Rs 3:22).', refs:'2Rs 3:21-24'}
   ],
   comparar:{t:'água no deserto', passagens:[
@@ -184,12 +184,12 @@ CAPS.push({...ERA, id:'r2-03', title:'2 Reis 4: o azeite da viúva e o filho da 
   leitura:'Levítico 25:39-41; 2 Reis 4; Lucas 7:11-17; Filipenses 4:19; Hebreus 11:35; 13:2',
   interpretar:[
    {q:'O que limitou o milagre do azeite?',
-    ops:['O número de vasos que ela preparou','O poder de Eliseu','O tamanho da botija'],
+    ops:['O número de vasos que ela preparou','O preço do azeite naquela cidade','A hora em que o sol se pôs naquele dia'],
     com:'Henry: o azeite continuou correndo enquanto havia vasos vazios para recebê-lo (2Rs 4:6).', refs:'2Rs 4:3-6'},
    {q:'O que a sunamita ensina sobre generosidade?',
     com:'Ela serviu o homem de Deus sem esperar nada em troca, e Deus a abençoou além do que ela pediu (2Rs 4:9-17).', refs:'2Rs 4:8-17; Mt 10:41'},
    {q:'Por que ela respondeu "vai bem" com o filho morto?',
-    ops:['Queria levar a dor direto ao homem de Deus, com fé','Não sabia que ele tinha morrido','Queria esconder de Eliseu'],
+    ops:['Queria levar a dor direto ao homem de Deus, com fé','Tinha perdido o juízo e não entendia o que havia acontecido','Achava que o menino só estava dormindo depois do calor'],
     com:'Henry: tudo vai bem, e o menino morto em casa! (2Rs 4:23-28).', refs:'2Rs 4:23-28'}
   ],
   comparar:{t:'filhos devolvidos às mães', passagens:[
@@ -252,12 +252,12 @@ CAPS.push({...ERA, id:'r2-04', title:'2 Reis 5: Naamã, o leproso', ref:'2Rs 5',
   leitura:'2 Reis 5; Levítico 13:45-46; Lucas 4:24-30; 17:11-19; Atos 8:18-24; Tito 3:4-7',
   interpretar:[
    {q:'Por que Naamã se irou?',
-    ops:['Esperava algo grandioso e achou a ordem humilhante','Porque o Jordão era longe','Porque Eliseu pediu dinheiro'],
+    ops:['Esperava algo grandioso e achou a ordem humilhante','Não queria deixar os seus cavalos do lado de fora','Achou que o preço pedido pela cura era alto demais'],
     com:'Eis que eu dizia comigo: certamente ele sairá... (2Rs 5:11). Não são o Abana e o Farpar melhores? (2Rs 5:12).', refs:'2Rs 5:10-12'},
    {q:'Quem ajudou Naamã a chegar à cura?',
     com:'Gente simples: uma menina escrava e os seus servos. Henry: ele não desprezou o que ela disse por ela ser humilde (2Rs 5:2-3,13).', refs:'2Rs 5:2-3,13'},
    {q:'Por que o pecado de Geazi foi tão grave?',
-    ops:['Mentiu e transformou a graça de Deus em negócio','Pediu pouco','Ajudou Naamã'],
+    ops:['Mentiu e transformou a graça de Deus em negócio','Roubou a capa de Eliseu e fugiu com ela para Damasco','Contou a Naamã um segredo de guerra do rei de Israel'],
     com:'Era isto ocasião para tomares prata...? (2Rs 5:26).', refs:'2Rs 5:20-27; At 8:20'}
   ],
   comparar:{t:'a purificação do leproso', passagens:[
@@ -317,12 +317,12 @@ CAPS.push({...ERA, id:'r2-05', title:'2 Reis 6–7: os olhos abertos em Dotã; o
   leitura:'2 Reis 6–7; Salmo 34:7; Mateus 10:29-31; Romanos 8:31; 10:13-15; 12:20-21; Hebreus 1:14',
   interpretar:[
    {q:'O que o moço precisava ver?',
-    ops:['A proteção de Deus que já estava ali','Um caminho de fuga','Mais soldados de Israel'],
+    ops:['A proteção de Deus que já estava ali','O caminho para fugir da cidade durante a noite','O número exato de soldados do exército sírio'],
     com:'Abre-lhe os olhos, para que veja... o monte estava cheio de cavalos e carros de fogo (2Rs 6:17).', refs:'2Rs 6:15-17; Sl 34:7'},
    {q:'Por que Eliseu alimentou os inimigos?',
     com:'Para vencer o mal com o bem: depois disso os bandos sírios não voltaram (2Rs 6:22-23; Rm 12:20-21).', refs:'2Rs 6:21-23'},
    {q:'O que os leprosos entenderam?',
-    ops:['Que guardar a boa notícia só para si era errado','Que deviam fugir','Que o rei os odiava'],
+    ops:['Que guardar a boa notícia só para si era errado','Que o arraial era uma armadilha e deviam fugir para longe','Que deviam ficar com tudo, porque ninguém os ajudara'],
     com:'Não fazemos bem; este dia é dia de boas-novas, e nós nos calamos (2Rs 7:9).', refs:'2Rs 7:3-11'}
   ],
   comparar:{t:'os olhos abertos', passagens:[
@@ -381,12 +381,12 @@ CAPS.push({...ERA, id:'r2-06', title:'2 Reis 8: a sunamita volta; Hazael', ref:'
   leitura:'1 Reis 11:36; 19:15-17; 2 Reis 8; Provérbios 16:9; Lucas 19:41-44; Romanos 8:28',
   interpretar:[
    {q:'Como a sunamita recuperou a terra?',
-    ops:['Deus fez ela chegar quando o rei ouvia a sua história','Ela lutou com os filisteus','Geazi pagou por ela'],
+    ops:['Deus fez ela chegar quando o rei ouvia a sua história','Ela pagou ao rei o valor dos sete anos de colheita da terra','Eliseu escreveu uma carta ao rei em nome dela e do filho'],
     com:'Eis que a mulher cujo filho ele ressuscitara clamou ao rei (2Rs 8:5).', refs:'2Rs 8:3-6'},
    {q:'O que o choro de Eliseu revela?',
     com:'Que o profeta sentia a dor do povo, como Jesus chorou sobre Jerusalém (2Rs 8:11-12; Lc 19:41).', refs:'2Rs 8:11-13; Lc 19:41'},
    {q:'Por que Judá não foi destruído com Jeorão?',
-    ops:['Por causa da promessa a Davi','Porque Jeorão era bom','Porque Edom ajudou'],
+    ops:['Por causa da promessa a Davi','Por causa da força do seu exército','Porque Jeorão se arrependeu'],
     com:'Por amor de Davi... lhe daria uma lâmpada, a ele e a seus filhos, para sempre (2Rs 8:19).', refs:'2Sm 7:16; 2Rs 8:19'}
   ],
   comparar:{t:'a lâmpada de Davi', passagens:[

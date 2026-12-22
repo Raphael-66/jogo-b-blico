@@ -28,6 +28,12 @@ with sync_playwright() as p:
         assert e and len(e['interpretar']) >= 3 and e.get('comparar') and e.get('cristo') and e.get('aplicar') and e.get('leitura'), cid + ': estudo incompleto'
         assert all(q.get('com') and (('ops' not in q) or len(q['ops']) >= 3) for q in e['interpretar']), cid + ': pergunta sem comentário'
         assert pg.evaluate("document.querySelectorAll('#p-int .ex').length") >= 4, cid
+    # a resposta certa não pode se entregar pelo tamanho (passo Interpretar) nem o "complete" ficar logo abaixo do verso
+    mc = pg.evaluate("__T.CAPS.flatMap(c => c.estudo.interpretar.filter(q => q.ops).map(q => q.ops))")
+    longa = sum(len(o[0]) > max(map(len, o[1:])) for o in mc); assert longa / len(mc) < .4, ('resposta certa é a mais comprida', longa, len(mc))
+    assert all(len(set(o)) == len(o) for o in mc), 'alternativas repetidas'
+    assert pg.evaluate("__E.abrirEstudo('queda'), !document.querySelector('.cena .exq') || ![...document.querySelectorAll('.cena .exq')].some(e => /^(Complete|Quem disse)/.test(e.textContent))"), 'exercício de memória junto do verso'
+    print(f'Interpretar: a certa é a mais comprida em {longa} de {len(mc)} perguntas')
     nfig = 0
     for cid in caps:
         pg.evaluate(f"__E.abrirEstudo('{cid}')"); nfig += pg.evaluate("document.querySelectorAll('details.reg .figg svg').length")

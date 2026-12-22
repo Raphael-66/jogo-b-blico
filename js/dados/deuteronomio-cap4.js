@@ -55,12 +55,12 @@ CAPS.push({...ERA, id:'dt-18', title:'Deuteronômio 19–20: as cidades de refú
   leitura:'Números 35:9-28; Deuteronômio 19–20; Juízes 7:1-8; Hebreus 6:17-20',
   interpretar:[
    {q:'Por que preparar o caminho até as cidades de refúgio?',
-    ops:['Para que ninguém morresse por estar longe','Para facilitar o comércio','Para o exército passar'],
+    ops:['Para que ninguém morresse por estar longe','Para que os comerciantes chegassem mais depressa','Para que os levitas pudessem viajar em paz'],
     com:'Preparar-te-ás o caminho... para que todo homicida se acolha ali (Dt 19:3). A misericórdia de Deus abre caminho.', refs:'Dt 19:3-6'},
    {q:'O que "olho por olho" queria dizer na lei?',
     com:'Era um limite para o juiz: a pena devia ser proporcional ao dano, nem mais nem menos (Dt 19:21). Não era licença para vingança pessoal; Jesus ensina a não revidar (Mt 5:38-39).', refs:'Dt 19:15-21; Mt 5:38-42'},
    {q:'Por que mandar os medrosos para casa?',
-    ops:['Para que o medo não contagiasse os irmãos e a vitória fosse de Deus','Porque eram inúteis','Para castigá-los'],
+    ops:['Para que o medo não contagiasse os irmãos e a vitória fosse de Deus','Para que cuidassem das lavouras enquanto os outros lutavam sozinhos','Para que passassem vergonha e fossem castigados pelos seus anciãos'],
     com:'Para que o coração de seus irmãos se não derreta (Dt 20:8). Deus vence com poucos (Jz 7:2).', refs:'Dt 20:1-8; Jz 7:2-3'}
   ],
   comparar:{t:'refúgio', passagens:[
@@ -116,12 +116,12 @@ CAPS.push({...ERA, id:'dt-19', title:'Deuteronômio 21: o pendurado no madeiro',
   leitura:'Deuteronômio 21; Mateus 27:24-25; João 19:31; Gálatas 3:10-14; 1 Pedro 2:24',
   interpretar:[
    {q:'O que o rito da novilha ensinava?',
-    ops:['Que o sangue inocente pesa sobre todos e exige perdão','Que a cidade era culpada','Que os anciãos eram juízes'],
+    ops:['Que o sangue inocente pesa sobre todos e exige perdão','Que o povo podia esquecer o crime se ninguém confessasse','Que a novilha tinha mais valor do que a vida humana'],
     com:'Não ponhas o sangue inocente no meio do teu povo (Dt 21:8). A comunidade inteira era responsável diante de Deus.', refs:'Dt 21:1-9; Nm 35:33'},
    {q:'Por que proteger o primogênito da mulher menos amada?',
     com:'Para que a preferência do pai não virasse injustiça (Dt 21:15-17). Deus defende quem tem menos força na família.', refs:'Dt 21:15-17; Gn 29:31'},
    {q:'Como Dt 21:23 aponta para a cruz?',
-    ops:['Cristo foi pendurado no madeiro e se fez maldição por nós','Mostra que Jesus era culpado','Não tem relação'],
+    ops:['Cristo foi pendurado no madeiro e se fez maldição por nós','Cristo foi enterrado no mesmo dia para que ninguém visse o seu corpo','Cristo desceu do madeiro para mostrar que a lei tinha terminado'],
     com:'Paulo diz que Cristo levou a maldição da lei sobre si no madeiro (Gl 3:13), para que a bênção de Abraão chegasse a nós (Gl 3:14).', refs:'Gl 3:13-14; At 5:30; 1Pe 2:24'}
   ],
   comparar:{t:'o madeiro', passagens:[
@@ -183,12 +183,12 @@ CAPS.push({...ERA, id:'dt-20', title:'Deuteronômio 22–25: leis de misericórd
   leitura:'Deuteronômio 22:1-8; 24:10-22; 25:1-4; Rute 2; 1 Coríntios 9:7-14; Tiago 5:1-6',
   interpretar:[
    {q:'O que "não te esconderás" ensina?',
-    ops:['Que não podemos ignorar a necessidade do próximo','Que devemos nos esconder do perigo','Que o vizinho resolva sozinho'],
+    ops:['Que não podemos ignorar a necessidade do próximo','Que não devemos ter segredos com os nossos vizinhos','Que é errado guardar dinheiro ou comida em casa'],
     com:'Vendo o boi... não te esconderás deles (Dt 22:1). Omissão também é pecado.', refs:'Dt 22:1-4; Lc 10:31-32; Tg 4:17'},
    {q:'Por que pagar o jornaleiro no mesmo dia?',
     com:'Porque ele é pobre e a vida dele depende disso; se clamar a Deus, haverá pecado em ti (Dt 24:15). Tiago repete a advertência aos ricos (Tg 5:4).', refs:'Dt 24:14-15; Tg 5:4'},
    {q:'Como Paulo usa a lei do boi?',
-    ops:['Para dizer que quem trabalha no evangelho deve ser sustentado','Para proibir carne','Para falar de agricultura'],
+    ops:['Para dizer que quem trabalha no evangelho deve ser sustentado','Para dizer que os animais devem comer melhor do que o povo','Para dizer que quem prega o evangelho não deve receber nada'],
     com:'Não o diz certamente por nós? (1Co 9:10). O princípio: o trabalhador é digno do seu salário (1Tm 5:18).', refs:'1Co 9:9-14; 1Tm 5:17-18'}
   ],
   comparar:{t:'o fraco', passagens:[
@@ -247,12 +247,12 @@ CAPS.push({...ERA, id:'dt-21', title:'Deuteronômio 26: as primícias e a confis
   leitura:'Deuteronômio 26; Gênesis 28:1-5; Salmo 136; 1 Coríntios 15:20-23; 1 Pedro 2:9-10',
   interpretar:[
    {q:'Por que levar o primeiro fruto, e não o último?',
-    ops:['Para reconhecer que tudo vem de Deus, antes de usar o resto','Porque era o pior','Porque sobrava'],
+    ops:['Para reconhecer que tudo vem de Deus, antes de usar o resto','Porque o primeiro fruto era o mais doce e agradava mais ao sacerdote','Para pagar a Deus uma dívida pela compra da terra de Canaã'],
     com:'As primícias honravam a Deus como dono da colheita (Dt 26:2,10; Pv 3:9).', refs:'Dt 26:2,10; Pv 3:9-10'},
    {q:'Por que a oferta vinha com uma história?',
     com:'Para que o ofertante lembrasse que não era dono de nada por mérito: era descendente de um arameu errante, salvo pela graça (Dt 26:5-9). Gratidão nasce da memória.', refs:'Dt 26:5-10; Sl 136'},
    {q:'Como a aliança aparece em Dt 26:17-18?',
-    ops:['Deus e o povo declaram um ao outro: tu és meu Deus, vós sois meu povo','Só o povo fala','Só Deus fala'],
+    ops:['Deus e o povo declaram um ao outro: tu és meu Deus, vós sois meu povo','Deus promete tudo e o povo não responde nada, porque não havia entendido as palavras','O povo escolhe Deus como rei, e Deus aceita com a condição de receber um templo'],
     com:'Hoje fizeste dizer ao Senhor que te será por Deus; e o Senhor te fez dizer que lhe serás por povo (Dt 26:17-18).', refs:'Dt 26:16-19; Jr 31:33'}
   ],
   comparar:{t:'as primícias', passagens:[
@@ -313,12 +313,12 @@ CAPS.push({...ERA, id:'dt-22', title:'Deuteronômio 27–28: Ebal e Gerizim, a b
   leitura:'Deuteronômio 27–28; Josué 8:30-35; Daniel 9:4-14; Gálatas 3:10-14; Efésios 1:3',
   interpretar:[
    {q:'Por que o povo dizia amém às maldições?',
-    ops:['Para concordar publicamente com a justiça de Deus','Porque queria ser amaldiçoado','Por costume sem sentido'],
+    ops:['Para concordar publicamente com a justiça de Deus','Para mostrar que tinham medo dos levitas armados','Para terminar mais depressa aquela longa cerimônia'],
     com:'Dizer amém era assumir a aliança diante de todos (Dt 27:15-26). Ninguém podia alegar que não sabia.', refs:'Dt 27:14-26; Ne 8:6'},
    {q:'As maldições de Dt 28 se cumpriram?',
     com:'Sim. A Assíria e a Babilônia levaram o povo ao exílio, como Moisés advertiu (Dt 28:36,64; 2Rs 17:6-23; 25). Daniel reconheceu isso na sua oração (Dn 9:11-13).', refs:'Dt 28:36,64; 2Rs 17:23; Dn 9:11-13'},
    {q:'Como Paulo resolve Dt 27:26?',
-    ops:['Cristo se fez maldição por nós para nos dar a bênção de Abraão','Diz que a lei não importa','Diz que somos amaldiçoados para sempre'],
+    ops:['Cristo se fez maldição por nós para nos dar a bênção de Abraão','Cristo anulou a lei, e por isso ela nunca amaldiçoou ninguém de fato','Cristo cumpriu metade da lei, e nós devemos cumprir a outra metade'],
     com:'Ninguém cumpre a lei perfeitamente (Gl 3:10). Cristo levou a maldição no madeiro (Gl 3:13) para que a bênção chegasse aos gentios (Gl 3:14).', refs:'Gl 3:10-14'}
   ],
   comparar:{t:'maldição e bênção', passagens:[

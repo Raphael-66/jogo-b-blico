@@ -56,12 +56,12 @@ CAPS.push({...ERA, id:'ex-36', title:'Êxodo 30: o altar do incenso, a pia e o �
   leitura:'Êxodo 30; Salmo 141:1-2; João 13:3-10; Hebreus 7:24-25; 1 Pedro 1:18-19; Apocalipse 8:3-4',
   interpretar:[
    {q:'O que o incenso de manhã e à tarde representava?',
-    ops:['As orações que sobem continuamente a Deus','Um perfume para o povo','Um sinal de festa'],
+    ops:['As orações que sobem continuamente a Deus','A comida que o povo oferecia a Deus','O perfume que enfeitava o sacerdote'],
     com:'Suba a minha oração perante a tua face como incenso (Sl 141:2). No Apocalipse, o incenso sobe com as orações dos santos (Ap 8:3-4). E Cristo, junto ao Pai, intercede por nós sempre (Hb 7:25).', refs:'Êx 30:7-8; Sl 141:2; Ap 8:3-4; Hb 7:25'},
    {q:'Por que o resgate era o mesmo para ricos e pobres?',
     com:'Porque toda alma tem o mesmo valor e a mesma necessidade diante de Deus. O rico não podia comprar mais salvação, nem o pobre ficava de fora. Todos pecaram, e todos são resgatados do mesmo modo (Rm 3:22-24).', refs:'Êx 30:15; Rm 3:22-24; 1Pe 1:18-19'},
    {q:'Por que os sacerdotes precisavam se lavar toda vez que entravam?',
-    ops:['Porque quem serve a um Deus santo precisa estar purificado sempre','Porque o deserto era sujo','Porque era costume egípcio'],
+    ops:['Porque quem serve a um Deus santo precisa estar purificado sempre','Porque a poeira do deserto estragaria os panos bordados do santuário','Porque a água da pia tinha poder para apagar qualquer pecado'],
     com:'Lavar-se-ão com água, para que não morram (Êx 30:20). Mesmo consagrados, precisavam se lavar de novo. Jesus disse a Pedro: quem está lavado precisa lavar só os pés (Jo 13:10): já somos limpos em Cristo, mas confessamos as quedas de cada dia (1Jo 1:9).', refs:'Êx 30:19-21; Jo 13:10; 1Jo 1:9'}
   ],
   comparar:{t:'o incenso', passagens:[
@@ -123,12 +123,12 @@ CAPS.push({...ERA, id:'ex-37', title:'Êxodo 31: Bezalel e o sábado como sinal'
   leitura:'Êxodo 31; Ezequiel 36:26-27; 1 Coríntios 12:4-11; 2 Coríntios 3:2-6; Hebreus 4:9-11',
   interpretar:[
    {q:'O que o chamado de Bezalel ensina sobre os dons?',
-    ops:['Que o Espírito de Deus também capacita para trabalhos práticos e artísticos','Que só sacerdotes têm o Espírito','Que artistas não servem a Deus'],
+    ops:['Que o Espírito de Deus também capacita para trabalhos práticos e artísticos','Que os artesãos valem mais do que os sacerdotes diante de Deus','Que só quem trabalha com ouro pode receber o Espírito de Deus'],
     com:'Enchi-o do Espírito de Deus... para lavrar ouro, prata e cobre (Êx 31:3-4). O trabalho de mãos, feito para Deus, é serviço sagrado. Há diversidade de dons, mas o Espírito é o mesmo (1Co 12:4).', refs:'Êx 31:1-6; 1Co 12:4-7; Cl 3:23'},
    {q:'Por que o sábado é lembrado justo depois das instruções da obra?',
     com:'Para que nem a construção do santuário fosse desculpa para não descansar (Êx 35:2-3). A obra de Deus não é feita às pressas, passando por cima do que ele mandou. E o sábado lembra que é Deus quem santifica, não o nosso esforço (Êx 31:13).', refs:'Êx 31:12-17; 35:1-3; Sl 127:1-2'},
    {q:'O que significa a lei "escrita pelo dedo de Deus"?',
-    ops:['Que a lei vem do próprio Deus, não de Moisés','Que Moisés tinha boa letra','Que as tábuas eram leves'],
+    ops:['Que a lei vem do próprio Deus, não de Moisés','Que a lei foi copiada das leis do rei do Egito','Que a lei só podia ser lida pelos sacerdotes'],
     com:'A lei vem do próprio Deus (Êx 31:18; 32:16). E na nova aliança, Deus escreve a lei no coração pelo seu Espírito (Jr 31:33; 2Co 3:3).', refs:'Êx 31:18; 32:16; Jr 31:33; 2Co 3:3'}
   ],
   comparar:{t:'o dedo de Deus', passagens:[
@@ -198,12 +198,12 @@ CAPS.push({...ERA, id:'ex-38', title:'Êxodo 32: o bezerro de ouro', ref:'Êx 32
   leitura:'Êxodo 32:1-29; Deuteronômio 9:7-21; Salmo 106:19-23; Atos 7:38-41; 1 Coríntios 10:6-14',
   interpretar:[
    {q:'O povo disse "festa ao Senhor" diante do bezerro. Que pecado era esse?',
-    ops:['Adorar o Senhor do jeito proibido, com uma imagem','Esquecer de fazer a festa','Dar ouro demais'],
+    ops:['Adorar o Senhor do jeito proibido, com uma imagem','Adorar um deus do Egito, esquecendo o nome do Senhor','Fazer a festa num dia que não estava no calendário'],
     com:'Arão chamou de "festa ao Senhor" (Êx 32:5), mas era um bezerro. Quebrar o segundo mandamento é querer adorar a Deus do nosso jeito, por imagens. Isso também é idolatria.', refs:'Êx 20:4-5; 32:4-5; Jo 4:24'},
    {q:'Por que Moisés recusou a oferta de Deus de fazer dele um grande povo?',
     com:'Porque amava o povo e a glória de Deus mais do que a própria fama. Ele lembrou a Deus a sua promessa e o seu nome entre as nações (Êx 32:11-13). O verdadeiro intercessor busca o bem do povo e a honra de Deus.', refs:'Êx 32:10-13; Nm 14:13-19; Sl 106:23'},
    {q:'O que a desculpa de Arão mostra?',
-    ops:['Como o pecador tenta fugir da responsabilidade','Que o fogo fez o bezerro sozinho','Que Arão estava certo'],
+    ops:['Como o pecador tenta fugir da responsabilidade','Como o fogo pode criar uma imagem sozinho','Como Arão tentou proteger Moisés do povo'],
     com:'Lancei-o no fogo, e saiu este bezerro (Êx 32:24). Arão culpou o povo e o fogo, como Adão culpou Eva (Gn 3:12). Mas ele mesmo o formou com um buril (Êx 32:4).', refs:'Gn 3:12-13; Êx 32:4,21-24; Pv 28:13'}
   ],
   comparar:{t:'a intercessão', passagens:[
@@ -265,12 +265,12 @@ CAPS.push({...ERA, id:'ex-39', title:'Êxodo 32: risca-me do teu livro', ref:'Ê
   leitura:'Êxodo 32:30-35; Romanos 9:1-5; Gálatas 3:13; Hebreus 9:11-14; 1 João 2:1-2',
   interpretar:[
    {q:'Por que Moisés disse "porventura farei propiciação"?',
-    ops:['Porque não tinha certeza de que Deus aceitaria a sua intercessão','Porque estava cansado','Porque queria assustar o povo'],
+    ops:['Porque não tinha certeza de que Deus aceitaria a sua intercessão','Porque duvidava de que o povo merecesse mais uma chance dele','Porque ele não sabia ainda qual animal devia oferecer'],
     com:'Moisés não tinha sacrifício que bastasse para tamanho pecado. Subiu sem garantia, só com amor pelo povo. Cristo, ao contrário, entrou no santuário com o seu próprio sangue e obteve uma eterna redenção (Hb 9:12).', refs:'Êx 32:30; Hb 9:11-14'},
    {q:'Por que Deus não aceitou que Moisés fosse riscado no lugar do povo?',
     com:'Porque Moisés também era pecador: não podia pagar pelos outros (Êx 32:33; Ez 18:20). Só alguém sem pecado poderia tomar o lugar dos culpados. Por isso Cristo, o justo, morreu pelos injustos (1Pe 3:18).', refs:'Êx 32:33; Ez 18:20; 2Co 5:21; 1Pe 3:18'},
    {q:'O que Moisés e Paulo têm em comum (Êx 32:32; Rm 9:3)?',
-    ops:['Amavam tanto o povo que se ofereceram para perder tudo por ele','Os dois escreveram a lei','Os dois foram reis'],
+    ops:['Amavam tanto o povo que se ofereceram para perder tudo por ele','Queriam deixar o povo e começar em outro lugar uma nova nação','Pediram a Deus que castigasse logo os culpados no meio do povo'],
     com:'Moisés disse "risca-me", e Paulo desejou ser separado de Cristo por amor dos irmãos (Rm 9:3). Os dois mostram o coração de Cristo, que de fato se fez maldição por nós (Gl 3:13).', refs:'Êx 32:32; Rm 9:3; Gl 3:13'}
   ],
   comparar:{t:'no lugar do povo', passagens:[
@@ -333,7 +333,7 @@ CAPS.push({...ERA, id:'ex-40', title:'Êxodo 33: a tenda fora do arraial', ref:'
   leitura:'Êxodo 33:1-11; Números 12:6-8; João 15:13-15; Hebreus 13:12-14; Tiago 4:8-10',
   interpretar:[
    {q:'Por que a terra sem a presença de Deus era uma "má palavra"?',
-    ops:['Porque o maior bem não era a terra, mas Deus no meio deles','Porque a terra era ruim','Porque o anjo era fraco'],
+    ops:['Porque o maior bem não era a terra, mas Deus no meio deles','Porque a terra prometida estava ocupada por gigantes e era seca','Porque o povo já não queria sair de perto do monte Sinai'],
     com:'O povo entendeu que sem Deus nem a terra prometida valia a pena (Êx 33:4). Moisés diria logo depois: se a tua presença não for conosco, não nos faças subir daqui (Êx 33:15).', refs:'Êx 33:3-4,15; Sl 73:25-26'},
    {q:'Por que a tenda ficava fora do arraial?',
     com:'Porque o arraial estava contaminado pela idolatria. A presença de Deus se afastou, mas não sumiu: quem quisesse buscá-lo podia sair até ela (Êx 33:7). Hebreus chama os crentes a sair a Cristo fora do arraial (Hb 13:13).', refs:'Êx 33:7; Hb 13:12-13'},

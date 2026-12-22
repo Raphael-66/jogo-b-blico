@@ -50,12 +50,12 @@ CAPS.push({...JUDA, id:'na-01', title:'Naum 1: o Senhor é bom, uma fortaleza no
   leitura:'Êxodo 34:6-7; Salmo 46; Jonas 3:10 – 4:2; Naum 1; Isaías 52:7; Romanos 10:13-15',
   interpretar:[
    {q:'Por que Nínive seria julgada se antes tinha sido poupada?',
-    ops:['Porque voltou à crueldade, e Deus não deixa o culpado impune para sempre','Porque Deus mudou de caráter','Porque Jonas pediu'],
+    ops:['Porque voltou à crueldade, e Deus não deixa o culpado impune para sempre','Porque Deus se arrependeu do perdão que tinha dado no tempo do profeta Jonas','Porque Judá pediu ao rei da Babilônia que atacasse a cidade no lugar dela'],
     com:'O Senhor é tardio em irar-se, mas grande em força e ao culpado não tem por inocente (Na 1:3).', refs:'Na 1:2-3; Jn 3:10'},
    {q:'Como o mesmo Deus pode ser vingador e fortaleza?',
     com:'Sua justiça derruba o opressor e, ao mesmo tempo, protege os que confiam nele (Na 1:2,7).', refs:'Na 1:2-8'},
    {q:'Como Paulo usa a imagem de Na 1:15?',
-    ops:['Para os que pregam o evangelho','Para falar de Nínive','Para falar de soldados'],
+    ops:['Para os que pregam o evangelho','Para os anjos que servem no céu','Para os viajantes da fé'],
     com:'Quão formosos os pés dos que anunciam a paz (Rm 10:15).', refs:'Rm 10:14-15'}
   ],
   comparar:{t:'o refúgio na angústia', passagens:[
@@ -111,12 +111,12 @@ CAPS.push({...JUDA, id:'na-02', title:'Naum 2–3: a queda de Nínive', ref:'Na 
   leitura:'Isaías 10:5-19; Jonas 3–4; Naum 2–3; Romanos 12:17-21; Apocalipse 18:1-10',
   interpretar:[
    {q:'Por que Deus estava contra Nínive?',
-    ops:['Pela sua violência, mentira e opressão das nações','Porque era pequena','Porque adorava ao Senhor'],
+    ops:['Pela sua violência, mentira e opressão das nações','Pela sua pobreza e pela falta de um templo ao Senhor','Pela aliança que fez com o reino de Judá'],
     com:'Ai da cidade ensanguentada! Ela está toda cheia de mentiras e de rapina! (Na 3:1).', refs:'Na 3:1-4'},
    {q:'O que Jonas e Naum juntos ensinam sobre Deus?',
     com:'Que Deus é misericordioso com quem se arrepende e justo com quem persiste no mal (Jn 3:10; Na 1:3).', refs:'Jn 3:10; Na 1:3; 3:19'},
    {q:'Por que a queda de Nínive era boa notícia para Judá?',
-    ops:['Porque o opressor que os esmagava seria derrubado','Porque Judá ficaria com Nínive','Porque Judá era inocente'],
+    ops:['Porque o opressor que os esmagava seria derrubado','Porque Judá ficaria com todo o ouro e a prata da cidade','Porque os ninivitas passariam a morar em Jerusalém'],
     com:'Sobre quem não passou continuamente a tua malícia? (Na 3:19).', refs:'Na 1:13-15; 3:19'}
   ],
   comparar:{t:'a queda das cidades orgulhosas', passagens:[
@@ -172,12 +172,12 @@ CAPS.push({...JUDA, id:'hc-01', title:'Habacuque 1: até quando, Senhor?', ref:'
   leitura:'Salmos 13; 73; Habacuque 1; Lucas 18:1-8; Atos 13:38-41',
   interpretar:[
    {q:'A quem Habacuque dirige a sua queixa?',
-    ops:['Diretamente a Deus','Ao rei','Ao povo'],
+    ops:['Diretamente a Deus','Aos sacerdotes do templo','Ao rei da Babilônia'],
     com:'Até quando, Senhor, clamarei eu, e tu não me escutarás? (Hc 1:2).', refs:'Hc 1:2-4'},
    {q:'Por que a resposta de Deus em Hc 1:5-11 era tão difícil?',
     com:'Porque Deus usaria os babilônios, um povo ainda mais cruel, para julgar Judá (Hc 1:6-11).', refs:'Hc 1:5-11'},
    {q:'O que Habacuque afirma antes de fazer a segunda pergunta?',
-    ops:['Que Deus é eterno e santo, e que o povo não morreria','Que Deus não existe','Que os babilônios eram bons'],
+    ops:['Que Deus é eterno e santo, e que o povo não morreria','Que Deus tinha se esquecido do pacto feito com o seu povo','Que a Babilônia era mais justa do que o povo de Judá'],
     com:'Não és tu desde sempre, ó Senhor, meu Deus, meu Santo? Nós não morreremos (Hc 1:12).', refs:'Hc 1:12'}
   ],
   comparar:{t:'até quando?', passagens:[
@@ -234,12 +234,12 @@ CAPS.push({...JUDA, id:'hc-02', title:'Habacuque 2: o justo, pela sua fé, viver
   leitura:'Gênesis 15:6; Habacuque 2; Romanos 1:16-17; Gálatas 3:6-14; Hebreus 10:35-39',
   interpretar:[
    {q:'O que Deus manda fazer com a visão?',
-    ops:['Escrever com clareza e esperar o seu tempo','Esquecer','Guardar em segredo'],
+    ops:['Escrever com clareza e esperar o seu tempo','Guardar segredo até o fim da sua vida','Contar só ao rei e aos seus sacerdotes'],
     com:'Escreve a visão e torna-a bem legível sobre tábuas... Se tardar, espera-o (Hc 2:2-3).', refs:'Hc 2:2-3'},
    {q:'Qual o contraste de Hc 2:4?',
     com:'O orgulhoso tem a alma inchada e torta; o justo vive confiando em Deus (Hc 2:4).', refs:'Hc 2:4'},
    {q:'Como Paulo usa Hc 2:4?',
-    ops:['Para mostrar que somos justificados pela fé, não pelas obras da lei','Para falar de Babilônia','Não usa'],
+    ops:['Para mostrar que somos justificados pela fé, não pelas obras da lei','Para mostrar que a fé só vale quando vem junto com a circuncisão da lei','Para mostrar que os justos nunca passam por dúvidas nem por sofrimento'],
     com:'O justo viverá da fé (Rm 1:17; Gl 3:11).', refs:'Rm 1:17; Gl 3:11'}
   ],
   comparar:{t:'o justo viverá da fé', passagens:[
@@ -295,12 +295,12 @@ CAPS.push({...JUDA, id:'hc-03', title:'Habacuque 3: ainda que a figueira não fl
   leitura:'Salmos 18:30-33; 77:11-20; Habacuque 3; Filipenses 4:4-13; 2 Coríntios 4:7-18',
   interpretar:[
    {q:'Por que Habacuque lembra o Êxodo em Hc 3:3-15?',
-    ops:['Para fortalecer a fé lembrando como Deus salvou no passado','Para contar uma história bonita','Porque esqueceu o presente'],
+    ops:['Para fortalecer a fé lembrando como Deus salvou no passado','Para mostrar que Deus agia no passado, mas já não age do mesmo modo hoje','Para convencer o povo a deixar Judá e fazer outra viagem pelo deserto'],
     com:'Tu saíste para salvamento do teu povo (Hc 3:13).', refs:'Hc 3:3-15'},
    {q:'O que Hc 3:17 descreve?',
     com:'A perda completa de colheitas e rebanhos, todo o sustento de uma família em Judá (Hc 3:17).', refs:'Hc 3:17'},
    {q:'Em que se baseia a alegria de Habacuque?',
-    ops:['No Senhor, o Deus da sua salvação','Na colheita','No rei'],
+    ops:['No Senhor, o Deus da sua salvação','Na boa colheita que esperava ter','Na derrota da Babilônia, já marcada'],
     com:'Todavia, eu me alegrarei no Senhor, exultarei no Deus da minha salvação (Hc 3:18).', refs:'Hc 3:18-19'}
   ],
   comparar:{t:'alegria apesar de tudo', passagens:[
@@ -357,12 +357,12 @@ CAPS.push({...JUDA, id:'sf-01', title:'Sofonias 1: o grande dia do Senhor', ref:
   leitura:'2 Crônicas 34:1-7; Sofonias 1; 1 Tessalonicenses 5:1-11; 1 Pedro 1:17-19; 2 Pedro 3:3-13',
   interpretar:[
    {q:'Qual era o problema religioso de Judá em Sf 1:5?',
-    ops:['Misturavam o culto ao Senhor com o culto a ídolos','Não tinham templo','Não sabiam orar'],
+    ops:['Misturavam o culto ao Senhor com o culto a ídolos','Recusavam-se a oferecer sacrifícios nas grandes festas do ano','Adoravam só o Senhor, mas em lugares pequenos e distantes'],
     com:'Os que se inclinam jurando ao Senhor e juram por Milcom (Sf 1:5).', refs:'Sf 1:4-6'},
    {q:'O que significa estar "assentado sobre as suas fezes"?',
     com:'Estar acomodado e indiferente, achando que Deus não age (Sf 1:12).', refs:'Sf 1:12'},
    {q:'O que nada pode comprar no dia do Senhor?',
-    ops:['A salvação: nem prata nem ouro livram','Comida','Terras'],
+    ops:['A salvação: nem prata nem ouro livram','A comida: não haverá pão para vender','O perdão dos inimigos babilônios'],
     com:'Nem a sua prata nem o seu ouro os poderá livrar (Sf 1:18).', refs:'Sf 1:18'}
   ],
   comparar:{t:'o dia do Senhor', passagens:[
@@ -418,12 +418,12 @@ CAPS.push({...JUDA, id:'sf-02', title:'Sofonias 2: buscai ao Senhor, vós todos 
   leitura:'Salmo 37:7-11; Isaías 47:8-11; Sofonias 2; Mateus 5:3-5; 11:28-30; Colossenses 3:1-4',
   interpretar:[
    {q:'O que os mansos deviam buscar?',
-    ops:['O Senhor, a justiça e a mansidão','Riquezas','Proteção da Assíria'],
+    ops:['O Senhor, a justiça e a mansidão','O rei, o exército e os aliados','O ouro, a fama e a segurança'],
     com:'Buscai ao Senhor... buscai a justiça, buscai a mansidão (Sf 2:3).', refs:'Sf 2:3'},
    {q:'O que há de surpreendente em Sf 2:11?',
     com:'Que, depois do juízo sobre os ídolos, as nações das ilhas adorariam o Senhor, cada uma no seu lugar (Sf 2:11).', refs:'Sf 2:11'},
    {q:'Qual era o pecado de Nínive em Sf 2:15?',
-    ops:['O orgulho de se achar única e segura, como se fosse Deus','Ser pequena','Adorar ao Senhor'],
+    ops:['O orgulho de se achar única e segura, como se fosse Deus','A preguiça de não construir muros para se defender dos seus inimigos','A mentira de dizer aos outros povos que adorava o Deus de Israel'],
     com:'Eu sou, e não há outra além de mim (Sf 2:15).', refs:'Sf 2:15; Is 45:5'}
   ],
   comparar:{t:'os mansos', passagens:[
@@ -479,12 +479,12 @@ CAPS.push({...JUDA, id:'sf-03', title:'Sofonias 3: o Senhor se deleitará em ti 
   leitura:'Gênesis 11:1-9; Sofonias 3; Isaías 62:1-5; Lucas 15:1-24; Atos 2:1-11',
   interpretar:[
    {q:'Quais eram os pecados de Jerusalém em Sf 3:2?',
-    ops:['Não ouvir, não aceitar correção, não confiar e não se aproximar de Deus','Não ter dinheiro','Não ter rei'],
+    ops:['Não ouvir, não aceitar correção, não confiar e não se aproximar de Deus','Não plantar, não pagar o dízimo, não jejuar e não cuidar dos muros da cidade','Não lutar, não obedecer ao rei, não vender e não receber os estrangeiros'],
     com:'Não atende a voz, não aceita o ensino, não confia no Senhor, nem se aproxima do seu Deus (Sf 3:2).', refs:'Sf 3:1-4'},
    {q:'Que relação há entre Sf 3:9 e Babel?',
     com:'Em Babel as línguas foram confundidas; aqui Deus dá lábios puros para que todos os povos o invoquem juntos (Gn 11; Sf 3:9).', refs:'Sf 3:9; Gn 11:7-9'},
    {q:'O que Sf 3:17 revela sobre o coração de Deus?',
-    ops:['Que ele se alegra e canta sobre o seu povo','Que ele está sempre irado','Que ele está longe'],
+    ops:['Que ele se alegra e canta sobre o seu povo','Que ele se cansou de ouvir as orações do povo','Que ele fica distante até o povo ser perfeito'],
     com:'Ele se deleitará em ti com alegria... regozijar-se-á em ti com júbilo (Sf 3:17).', refs:'Sf 3:14-17'}
   ],
   comparar:{t:'a alegria de Deus', passagens:[

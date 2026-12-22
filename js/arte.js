@@ -556,5 +556,5 @@ MAPS.exodo = { proj:(lat,lon)=>[(lon-30.4)*68,(32.2-lat)*120+60], places:{
     const [nx,ny]=P(28.6,30.9), [mx,my]=P(31.85,31.3); s += `<text x="${nx+8}" y="${ny}" font-size="11" fill="#3e5866" font-family="system-ui">Nilo</text><text x="${mx}" y="${my}" font-size="12" fill="#3e5866" font-family="system-ui">Mar Grande</text>`;
     return s; } };
 for(const k of Object.keys(BG)){ const f0 = BG[k]; BG[k] = f => { EXPR = (f && f.ex) || {}; const r = f0(f); EXPR = {}; return r; }; }
-return { DEFS, BG, person, mapSVG, MAPS, titleArt, rng };
+return { DEFS, BG, person, mapSVG, MAPS, titleArt, rng, bichos: {sheep, donkey, camel, bode, oak} };
 })();

@@ -56,12 +56,12 @@ CAPS.push({...ERA, id:'nm-12', title:'Números 13: os doze espias e o cacho de E
   leitura:'Números 13; Deuteronômio 1:19-33; Romanos 8:31-39; 2 Coríntios 5:7; Hebreus 3:16-19',
   interpretar:[
    {q:'Onde estava o erro dos dez espias?',
-    ops:['Olharam para os gigantes e esqueceram a promessa','Mentiram sobre o fruto','Não foram até a terra'],
+    ops:['Olharam para os gigantes e esqueceram a promessa','Mentiram sobre os frutos e esconderam as uvas','Contaram menos cidades do que havia na terra'],
     com:'Eles confirmaram que a terra era boa (Nm 13:27), mas mediram a luta pela própria força: éramos como gafanhotos (Nm 13:33). Deus nem entrou na conta.', refs:'Nm 13:27-33; Hb 3:19'},
    {q:'O que deu coragem a Calebe?',
     com:'A promessa de Deus. A terra era aquela "que eu hei de dar" (Nm 13:2). Calebe tinha "outro espírito" e perseverou em seguir o Senhor (Nm 14:24).', refs:'Nm 13:2,30; 14:24'},
    {q:'Por que o nome de Josué é importante?',
-    ops:['Significa "o Senhor salva", o mesmo nome de Jesus','Significa "gigante"','Era o nome de um rei egípcio'],
+    ops:['Significa "o Senhor salva", o mesmo nome de Jesus','Significa "homem de guerra", o mesmo nome de Calebe','Significa "filho de Num", o mesmo nome de Moisés'],
     com:'Moisés mudou Oseias para Josué (Nm 13:16). Josué levou o povo à terra; Jesus, o maior Josué, nos leva ao descanso de Deus (Hb 4:8-10).', refs:'Nm 13:16; Mt 1:21; Hb 4:8-10'}
   ],
   comparar:{t:'vista e fé', passagens:[
@@ -124,12 +124,12 @@ CAPS.push({...ERA, id:'nm-13', title:'Números 14: a revolta e os quarenta anos'
   leitura:'Êxodo 34:6-7; Números 14; Salmo 95; 1 Coríntios 10:1-13; Hebreus 3:7-19',
   interpretar:[
    {q:'Por que o povo quis voltar ao Egito?',
-    ops:['Porque acreditou mais no medo que na promessa','Porque o Egito tinha mudado','Porque Moisés mandou'],
+    ops:['Porque acreditou mais no medo que na promessa','Porque sentiu saudade dos amigos que ficaram lá','Porque Faraó mandou mensageiros com promessas'],
     com:'Disseram que morreriam à espada e os filhos seriam presa (Nm 14:3). A incredulidade fez a escravidão parecer melhor que a promessa.', refs:'Nm 14:1-4; Hb 3:19'},
    {q:'Deus perdoou o povo? Então por que eles morreram no deserto?',
     com:'Deus perdoou: não destruiu a nação, como tinha dito (Nm 14:12,20). Mas a geração incrédula colheu a consequência: não entraria na terra (Nm 14:22-23). Perdão não significa ausência de disciplina (Hb 12:6).', refs:'Nm 14:20-23; Hb 12:6-11'},
    {q:'O que aconteceu quando o povo subiu no dia seguinte?',
-    ops:['Foi derrotado, porque o Senhor não estava com eles','Conquistou a terra','Encontrou a terra vazia'],
+    ops:['Foi derrotado, porque o Senhor não estava com eles','Foi vencedor, mas perdeu a arca durante a batalha','Foi perdoado, e entrou na terra naquela semana'],
     com:'Moisés avisou: não subais, pois o Senhor não está no meio de vós (Nm 14:42). Coragem sem obediência também é rebeldia (Nm 14:44-45).', refs:'Nm 14:40-45; Dt 1:41-44'}
   ],
   comparar:{t:'hoje', passagens:[
@@ -191,12 +191,12 @@ CAPS.push({...ERA, id:'nm-14', title:'Números 15: quando entrardes na terra', r
   leitura:'Números 15; Salmo 19:12-14; Mateus 9:20-22; Efésios 2:11-19; Hebreus 10:26-31',
   interpretar:[
    {q:'O que "quando entrardes" mostrava logo depois do juízo?',
-    ops:['Que Deus manteria a promessa para os filhos','Que Deus tinha esquecido o pecado','Que ninguém entraria'],
+    ops:['Que Deus manteria a promessa para os filhos','Que Deus tinha mudado de ideia sobre o castigo','Que os filhos seriam castigados junto com os pais'],
     com:'Os pais morreriam no deserto, mas os filhos entrariam (Nm 14:31). As leis de Nm 15 já contam com isso. O juízo não cancelou a promessa.', refs:'Nm 14:31; 15:2,18'},
    {q:'Por que o pecado à mão levantada era tão grave?',
     com:'Porque não era fraqueza nem erro: era desafio aberto, desprezo da palavra do Senhor (Nm 15:30-31). Davi pediu: guarda o teu servo da soberba (Sl 19:13).', refs:'Nm 15:30-31; Sl 19:13; Hb 10:26-29'},
    {q:'Para que serviam as franjas?',
-    ops:['Para lembrar os mandamentos e não seguir o próprio coração','Para enfeitar a roupa','Para mostrar riqueza'],
+    ops:['Para lembrar os mandamentos e não seguir o próprio coração','Para mostrar a tribo e a riqueza de cada família do povo','Para enfeitar as roupas nos dias de festa e de casamento'],
     com:'Vendo-as, vos lembreis... e não seguireis após o vosso coração (Nm 15:39). Era um lembrete visível da aliança na roupa de todo dia.', refs:'Nm 15:38-40; Dt 6:6-9'}
   ],
   comparar:{t:'a orla da veste', passagens:[
@@ -258,12 +258,12 @@ CAPS.push({...ERA, id:'nm-15', title:'Números 16: a rebelião de Corá', ref:'N
   leitura:'Números 16; Salmo 106:16-18; Hebreus 5:1-6; Hebreus 7:23-27; Judas 11',
   interpretar:[
    {q:'O argumento de Corá era "todo o povo é santo". Onde estava o erro?',
-    ops:['Usava uma verdade para esconder ambição','Era mentira que o povo era santo','Não havia erro'],
+    ops:['Usava uma verdade para esconder ambição','Citava uma lei que ainda não existia','Esquecia que ele não era levita'],
     com:'Israel era um povo santo (Êx 19:6), mas Deus tinha escolhido Arão para o sacerdócio (Nm 16:5,10). Corá usou uma verdade para tomar o que não lhe foi dado.', refs:'Êx 19:6; Nm 16:3-11; Hb 5:4'},
    {q:'Por que Moisés mandou o povo se afastar das tendas?',
     com:'Para que ninguém perecesse junto com os rebeldes (Nm 16:26). Juntar-se ao pecado de outros é compartilhar o juízo (Ap 18:4).', refs:'Nm 16:24-27; 2Co 6:17; Ap 18:4'},
    {q:'O que a corrida de Arão com o incensário mostra?',
-    ops:['Que o sacerdote escolhido por Deus salva o povo da morte','Que Arão queria se exibir','Que o incenso era mágico'],
+    ops:['Que o sacerdote escolhido por Deus salva o povo da morte','Que o incenso tinha poder próprio contra qualquer doença','Que Arão queria provar ao povo que era mais corajoso'],
     com:'O povo tinha acusado Arão, e foi ele que correu para salvá-los (Nm 16:41-48). O sacerdote que Deus escolheu ficou entre os mortos e os vivos.', refs:'Nm 16:46-48; Hb 7:25'}
   ],
   comparar:{t:'o mediador', passagens:[
@@ -323,12 +323,12 @@ CAPS.push({...ERA, id:'nm-16', title:'Números 17: a vara de Arão floresceu', r
   leitura:'Números 17; Jeremias 1:11-12; Romanos 1:4; Hebreus 5:1-10; Hebreus 9:1-5',
   interpretar:[
    {q:'Por que Deus usou varas secas?',
-    ops:['Porque só ele pode dar vida a madeira morta','Porque eram fáceis de carregar','Porque as tribos pediram'],
+    ops:['Porque só ele pode dar vida a madeira morta','Porque eram leves e cabiam dentro do tabernáculo','Porque cada tribo tinha só uma vara para dar'],
     com:'Ninguém podia fingir aquele sinal. Pau seco florescer e dar fruto numa noite mostrava, sem dúvida, a escolha de Deus (Nm 17:5,8).', refs:'Nm 17:5-8'},
    {q:'O que a vara florida dizia aos rebeldes?',
     com:'Que a questão do sacerdócio estava decidida por Deus, não por votação (Nm 17:5,10). O sinal ficou guardado para que não houvesse mais murmuração e morte.', refs:'Nm 17:10; Hb 5:4'},
    {q:'Como a vara de Arão aponta para Cristo?',
-    ops:['Vida que sai da morte confirma o sacerdote escolhido','Cristo usava uma vara','Não aponta'],
+    ops:['Vida que sai da morte confirma o sacerdote escolhido','Vara que vira serpente assusta os inimigos do povo','Madeira que dá fruto mostra a riqueza da terra'],
     com:'A vara morta que floresceu confirmou Arão. Jesus foi declarado Filho de Deus em poder pela ressurreição (Rm 1:4) e é o Sumo Sacerdote escolhido pelo Pai (Hb 5:5-6).', refs:'Rm 1:4; Hb 5:5-10'}
   ],
   comparar:{t:'o escolhido', passagens:[

@@ -50,7 +50,7 @@ CAPS.push({...EXILIO, id:'dn-01', title:'Daniel 1: Daniel propôs no seu coraç�
   leitura:'2 Reis 24:1-2; Isaías 39:5-7; Daniel 1; Romanos 12:1-2; 1 Timóteo 4:12; Tiago 1:5',
   interpretar:[
    {q:'Por que os nomes dos jovens foram trocados?',
-    ops:['Para apagar a lembrança do Deus de Israel e torná-los babilônios','Porque eram difíceis de pronunciar','Por acaso'],
+    ops:['Para apagar a lembrança do Deus de Israel e torná-los babilônios','Porque os nomes hebreus eram difíceis de escrever e de falar na Babilônia','Porque eles mesmos pediram nomes novos para ter cargos melhores'],
     com:'O chefe dos eunucos lhes pôs outros nomes (Dn 1:7).', refs:'Dn 1:6-7'},
    {q:'Como Daniel mostrou firmeza e respeito ao mesmo tempo?',
     com:'Decidiu não se contaminar, mas pediu com educação e propôs um teste, em vez de se rebelar (Dn 1:8-14).', refs:'Dn 1:8-14'},
@@ -111,12 +111,12 @@ CAPS.push({...EXILIO, id:'dn-02', title:'Daniel 2: a estátua e a pedra cortada 
   leitura:'Gênesis 41:14-16; Daniel 2; Mateus 13:31-33; 21:42-44; Marcos 1:14-15; Apocalipse 11:15',
   interpretar:[
    {q:'Como Daniel reagiu à ameaça de morte?',
-    ops:['Pediu tempo e orou com os amigos','Fugiu','Inventou uma interpretação'],
+    ops:['Pediu tempo e orou com os amigos','Fugiu da cidade com os três amigos','Pediu ao rei que matasse os magos'],
     com:'Pediram misericórdia ao Deus do céu sobre este segredo (Dn 2:18).', refs:'Dn 2:14-19'},
    {q:'O que a estátua representava?',
     com:'Reinos humanos que se sucederiam, começando pela Babilônia, a cabeça de ouro (Dn 2:37-43).', refs:'Dn 2:36-43'},
    {q:'O que é a pedra cortada sem mãos?',
-    ops:['O reino eterno de Deus, que não é obra humana','Um novo exército babilônio','Uma montanha real'],
+    ops:['O reino eterno de Deus, que não é obra humana','O templo que Herodes ia construir em Jerusalém','A muralha da Babilônia, que ninguém derrubou'],
     com:'O Deus do céu levantará um reino que não será jamais destruído (Dn 2:44).', refs:'Dn 2:44-45'}
   ],
   comparar:{t:'o reino que cresce', passagens:[
@@ -173,12 +173,12 @@ CAPS.push({...EXILIO, id:'dn-03', title:'Daniel 3: a fornalha ardente', ref:'Dn 
   leitura:'Êxodo 20:3-6; Isaías 43:1-3; Daniel 3; Atos 5:27-32; Hebreus 11:32-40; 1 Pedro 4:12-14',
   interpretar:[
    {q:'Por que os três jovens não se curvaram?',
-    ops:['Porque adorar a estátua era idolatria contra o mandamento de Deus','Porque estavam cansados','Porque não ouviram a música'],
+    ops:['Porque adorar a estátua era idolatria contra o mandamento de Deus','Porque estavam longe demais da estátua e não ouviram a ordem do rei','Porque queriam governar a Babilônia no lugar de Nabucodonosor'],
     com:'Não serviremos a teus deuses nem adoraremos a estátua de ouro (Dn 3:18).', refs:'Dn 3:12-18; Êx 20:3-5'},
    {q:'O que significa o "e, se não" de Dn 3:18?',
     com:'Que eles confiavam no poder de Deus, mas seriam fiéis mesmo que ele não os livrasse da morte (Dn 3:17-18).', refs:'Dn 3:16-18'},
    {q:'O que aconteceu na fornalha?',
-    ops:['Um quarto homem andou com eles, e saíram ilesos','Eles morreram','Fugiram antes'],
+    ops:['Um quarto homem andou com eles, e saíram ilesos','O fogo se apagou antes que eles fossem jogados lá dentro','O rei se arrependeu a tempo e mandou abrir a porta'],
     com:'Eu vejo quatro homens soltos, que andam passeando dentro do fogo (Dn 3:25).', refs:'Dn 3:24-27'}
   ],
   comparar:{t:'Deus no fogo', passagens:[
@@ -236,12 +236,12 @@ CAPS.push({...EXILIO, id:'dn-04', title:'Daniel 4: Nabucodonosor e o Altíssimo'
   leitura:'Provérbios 16:18-19; Daniel 4; Lucas 1:46-55; Atos 12:20-23; Tiago 4:6-10; 1 Pedro 5:5-7',
   interpretar:[
    {q:'O que a árvore cortada com o tronco preservado significava?',
-    ops:['Que o rei seria humilhado, mas restaurado depois','Que o reino acabaria para sempre','Que viria uma seca'],
+    ops:['Que o rei seria humilhado, mas restaurado depois','Que o rei morreria e o seu filho reinaria no lugar dele','Que a Babilônia seria destruída naquele mesmo ano'],
     com:'Deixai na terra o tronco com as suas raízes (Dn 4:15); o teu reino tornará a ser teu (Dn 4:26).', refs:'Dn 4:15,26'},
    {q:'Qual foi o pecado de Nabucodonosor em Dn 4:30?',
     com:'O orgulho de atribuir a si mesmo a grandeza da Babilônia, para a sua própria glória (Dn 4:30).', refs:'Dn 4:29-30'},
    {q:'Quando a razão do rei voltou?',
-    ops:['Quando ele levantou os olhos ao céu','Quando comeu bem','Quando voltou ao palácio sozinho'],
+    ops:['Quando ele levantou os olhos ao céu','Quando Daniel lhe deu um remédio','Quando os sábios oraram por ele'],
     com:'Levantei os meus olhos ao céu, e tornou-me a vir o meu entendimento (Dn 4:34).', refs:'Dn 4:34-37'}
   ],
   comparar:{t:'Deus humilha o soberbo', passagens:[
@@ -298,12 +298,12 @@ CAPS.push({...EXILIO, id:'dn-05', title:'Daniel 5: a escrita na parede', ref:'Dn
   leitura:'Isaías 13:17-19; Jeremias 51:57; Daniel 4:28-37; 5; Lucas 12:16-21,47-48; Romanos 3:23-24',
   interpretar:[
    {q:'Por que beber nos vasos do templo foi tão grave?',
-    ops:['Porque desprezava o Deus de Israel louvando ídolos com objetos santos','Porque os vasos eram frágeis','Porque era proibido beber vinho'],
+    ops:['Porque desprezava o Deus de Israel louvando ídolos com objetos santos','Porque os vasos eram muito antigos e podiam se quebrar durante aquela festa','Porque a lei da Babilônia proibia o uso de vasos de ouro em banquetes'],
     com:'Beberam neles, e deram louvores aos deuses de ouro e de prata (Dn 5:4).', refs:'Dn 5:2-4,23'},
    {q:'Por que Belsazar era mais culpado?',
     com:'Porque conhecia a história de Nabucodonosor e mesmo assim não se humilhou (Dn 5:22).', refs:'Dn 5:18-23; Lc 12:47-48'},
    {q:'O que aconteceu naquela mesma noite?',
-    ops:['Belsazar foi morto e a Babilônia caiu diante dos medos e persas','Belsazar se arrependeu','Daniel virou rei'],
+    ops:['Belsazar foi morto e a Babilônia caiu diante dos medos e persas','Belsazar se arrependeu e devolveu os vasos aos sacerdotes judeus','Daniel foi coroado rei, e o povo judeu voltou para Jerusalém'],
     com:'Mesmo naquela noite, foi morto Belsazar, rei dos caldeus (Dn 5:30).', refs:'Dn 5:30-31'}
   ],
   comparar:{t:'achado em falta', passagens:[

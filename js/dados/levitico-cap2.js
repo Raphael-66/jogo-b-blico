@@ -57,12 +57,12 @@ CAPS.push({...ERA, id:'lv-06', title:'Levítico 6–7: a lei das ofertas, o fogo
   leitura:'Levítico 6:8 – 7:38; Números 18:8-20; Romanos 12:11; 1 Coríntios 11:23-32; 1 Tessalonicenses 5:16-19',
   interpretar:[
    {q:'Por que o fogo do altar nunca podia se apagar?',
-    ops:['Porque o sacrifício diante de Deus devia ser contínuo','Porque era difícil acender de novo','Porque iluminava o arraial'],
+    ops:['Porque o sacrifício diante de Deus devia ser contínuo','Porque era difícil acender um fogo novo no deserto','Porque o povo se aquecia ali nas noites frias'],
     com:'O fogo arderá continuamente (Lv 6:13). O povo vivia sempre debaixo de um sacrifício aceito. Para nós, a obra de Cristo vale continuamente, e somos chamados a manter vivo o fervor (Rm 12:11).', refs:'Lv 6:12-13; Rm 12:11; Hb 7:25'},
    {q:'Por que os sacerdotes comiam parte das ofertas?',
     com:'Porque não tinham herança de terra: o Senhor era a sua herança, e eles viviam do altar (Nm 18:20). Comer a oferta pelo pecado também mostrava que o pecado fora tratado e aceito.', refs:'Lv 6:16,26; Nm 18:8-20; 1Co 9:13'},
    {q:'O que Levítico 7:20 ensina sobre a comunhão com Deus?',
-    ops:['Que não se pode participar dela com descuido e impureza','Que só sacerdotes podiam comer','Que a oferta pacífica era proibida'],
+    ops:['Que não se pode participar dela com descuido e impureza','Que a comunhão com Deus é só para quem nasceu em Israel','Que quem está limpo não precisa mais de sacrifício'],
     com:'Quem comesse estando imundo seria extirpado (Lv 7:20). Paulo aplica à Ceia: cada um se examine antes de participar (1Co 11:28).', refs:'Lv 7:20-21; 1Co 11:27-29'}
   ],
   comparar:{t:'o fogo', passagens:[
@@ -123,12 +123,12 @@ CAPS.push({...ERA, id:'lv-07', title:'Levítico 8: a consagração de Arão e se
   leitura:'Êxodo 29:1-37; Levítico 8; Salmo 133; Hebreus 5:1-10; Hebreus 7:23-28',
   interpretar:[
    {q:'Por que a consagração foi feita diante de toda a congregação?',
-    ops:['Para que todos soubessem que Deus mesmo tinha escolhido os sacerdotes','Para fazer uma festa','Porque não cabia na tenda'],
+    ops:['Para que todos soubessem que Deus mesmo tinha escolhido os sacerdotes','Para que o povo pudesse votar e escolher quem seria o sumo sacerdote','Para que as outras tribos aprendessem a fazer a mesma cerimônia'],
     com:'Ajunta toda a congregação à porta da tenda (Lv 8:3). O povo viu que Arão não se fez sacerdote sozinho; foi chamado por Deus (Hb 5:4).', refs:'Lv 8:3-5; Nm 16:5; Hb 5:4'},
    {q:'Por que Arão precisou de um sacrifício pelo pecado antes de servir?',
     com:'Porque também era pecador (Lv 8:14; Hb 5:3). O sacerdote humano precisava ser perdoado antes de interceder pelos outros. Cristo não precisou disso, porque não tinha pecado (Hb 7:27).', refs:'Lv 8:14-17; Hb 5:3; 7:26-27'},
    {q:'O que o azeite derramado sobre Arão aponta?',
-    ops:['A unção do Espírito Santo, plena em Cristo','Um remédio para a pele','Uma coroa de rei'],
+    ops:['A unção do Espírito Santo, plena em Cristo','A riqueza que os sacerdotes teriam em Canaã','A força física de que Arão ia precisar'],
     com:'Henry diz que era figura de Cristo ungido com o Espírito, sem medida (Jo 3:34). E os crentes recebem a unção do Santo (1Jo 2:20).', refs:'Lv 8:12; Jo 3:34; At 10:38; 1Jo 2:20'}
   ],
   comparar:{t:'o sacerdote', passagens:[
@@ -190,12 +190,12 @@ CAPS.push({...ERA, id:'lv-08', title:'Levítico 9: o primeiro culto, a glória a
   leitura:'Levítico 9; Números 6:22-27; 1 Reis 18:36-39; Lucas 24:50-53; Hebreus 7:26-28',
   interpretar:[
    {q:'Qual foi a ordem das ofertas no primeiro culto?',
-    ops:['Pelo pecado, holocausto, manjares e pacífica','Pacífica primeiro, pecado por último','Só o holocausto'],
+    ops:['Pelo pecado, holocausto, manjares e pacífica','Pacífica, manjares, holocausto e pelo pecado','Holocausto, pacífica, pelo pecado e manjares'],
     com:'Primeiro tratar do pecado, depois a entrega, depois a comunhão (Lv 9:8-18). Não há comunhão com Deus sem antes tratar o pecado.', refs:'Lv 9:8-21; 1Jo 1:7'},
    {q:'O que o fogo que saiu de diante do Senhor significou?',
     com:'Que Deus aceitou o sacrifício e o sacerdócio (Lv 9:24). Era um fogo de aprovação. E foi desse fogo que o altar devia arder continuamente (Lv 6:13).', refs:'Lv 6:13; 9:24; 1Rs 18:38; 2Cr 7:1'},
    {q:'Por que o povo "jubilou e caiu sobre as suas faces"?',
-    ops:['Porque viu a glória de Deus com alegria e temor','Porque estava com medo de morrer','Porque estava cansado'],
+    ops:['Porque viu a glória de Deus com alegria e temor','Porque teve medo de morrer como os egípcios','Porque Moisés mandou todos se ajoelharem'],
     com:'Alegria e reverência juntas: é a resposta certa à presença de Deus. Hebreus diz: sirvamos a Deus agradavelmente, com reverência e piedade (Hb 12:28).', refs:'Lv 9:24; Sl 2:11; Hb 12:28-29'}
   ],
   comparar:{t:'mãos levantadas para abençoar', passagens:[
@@ -257,12 +257,12 @@ CAPS.push({...ERA, id:'lv-09', title:'Levítico 10: Nadabe e Abiú, o fogo estra
   leitura:'Levítico 10; Números 3:1-4; 2 Samuel 6:1-11; João 4:21-24; Hebreus 12:25-29',
   interpretar:[
    {q:'Por que um pecado aparentemente pequeno foi punido tão duramente?',
-    ops:['Porque era desprezar a santidade de Deus logo no começo do culto','Porque Deus estava de mau humor','Porque eram jovens'],
+    ops:['Porque era desprezar a santidade de Deus logo no começo do culto','Porque os filhos de Arão eram jovens demais para o serviço sagrado','Porque Moisés já os tinha avisado três vezes sobre aquele mesmo erro'],
     com:'Trouxeram o que o Senhor "não ordenara" (Lv 10:1), justo no dia em que a glória apareceu. Deus estava ensinando, desde o início, que ele é santo e que o culto é do jeito dele. Algo parecido aconteceu com Uzá (2Sm 6:6-7) e com Ananias e Safira no começo da igreja (At 5:1-11).', refs:'Lv 10:1-3; 2Sm 6:6-7; At 5:1-11'},
    {q:'O que o silêncio de Arão ensina?',
     com:'Que diante da santidade de Deus, mesmo na dor mais profunda, a resposta certa é a humildade, e não a revolta. Arão não acusou Deus de injustiça (Lv 10:3). Jó também disse: o Senhor o deu e o Senhor o tomou (Jó 1:21).', refs:'Lv 10:3; Jó 1:20-22; Sl 39:9'},
    {q:'Por que era importante "fazer diferença entre o santo e o profano"?',
-    ops:['Porque o sacerdote devia ensinar o povo a reconhecer o que é de Deus','Porque o vinho era caro','Porque o povo não sabia ler'],
+    ops:['Porque o sacerdote devia ensinar o povo a reconhecer o que é de Deus','Porque os sacerdotes não podiam morar perto das pessoas comuns do povo','Porque as coisas comuns eram más e deviam ser todas destruídas'],
     com:'Os sacerdotes deviam distinguir e ensinar (Lv 10:10-11). Ezequiel acusa os sacerdotes do seu tempo de não fazerem essa diferença (Ez 22:26).', refs:'Lv 10:10-11; Ez 22:26; 44:23'}
   ],
   comparar:{t:'o culto do jeito de Deus', passagens:[
@@ -324,12 +324,12 @@ CAPS.push({...ERA, id:'lv-10', title:'Levítico 11: limpo e imundo, os animais',
   leitura:'Levítico 11; Marcos 7:14-23; Atos 10:9-16,28; 1 Pedro 1:13-19',
   interpretar:[
    {q:'Qual é o motivo principal das leis do limpo e do imundo?',
-    ops:['Que Israel fosse santo, porque Deus é santo','Que Israel tivesse comida mais gostosa','Que os sacerdotes vendessem animais'],
+    ops:['Que Israel fosse santo, porque Deus é santo','Que Israel não adoecesse com carne estragada','Que Israel vendesse os animais aos vizinhos'],
     com:'Sereis santos, porque eu sou santo (Lv 11:44). As leis separavam Israel das nações e ensinavam, em cada refeição, que eles pertenciam a um Deus santo.', refs:'Lv 11:44-45; 20:24-26'},
    {q:'Por que os cristãos não seguem essas leis de comida?',
     com:'Jesus declarou puros todos os alimentos e mostrou que a impureza vem do coração (Mc 7:18-23). Em Atos 10, Deus usou os animais imundos para ensinar que os gentios também são purificados em Cristo (At 10:28).', refs:'Mc 7:18-23; At 10:9-16,28; Rm 14:14'},
    {q:'Se as leis de comida passaram, o que continua?',
-    ops:['O chamado a ser santo em toda a maneira de viver','Nada, a santidade acabou','Só a proibição do porco'],
+    ops:['O chamado a ser santo em toda a maneira de viver','A obrigação de separar os pratos da casa','A proibição de sentar à mesa com gentios'],
     com:'Pedro cita Levítico 11:44 para a igreja: sede vós também santos em toda a vossa maneira de viver (1Pe 1:15-16). A santidade passou da mesa para o coração e a vida inteira.', refs:'1Pe 1:15-16; 2Co 7:1'}
   ],
   comparar:{t:'sede santos', passagens:[

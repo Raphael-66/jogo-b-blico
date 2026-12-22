@@ -56,12 +56,12 @@ CAPS.push({...ERA, id:'js-01', title:'Josué 1: esforça-te e tem bom ânimo', r
   leitura:'Deuteronômio 31:7-8; Josué 1; Salmo 1; Hebreus 13:5-6',
   interpretar:[
    {q:'Por que Deus repete "esforça-te e tem bom ânimo"?',
-    ops:['Porque a tarefa era grande e Josué precisava de coragem vinda de Deus','Porque Josué era fraco','Para encher o texto'],
+    ops:['Porque a tarefa era grande e Josué precisava de coragem vinda de Deus','Porque Josué tinha desobedecido e precisava ser repreendido várias vezes','Porque o povo não ouviu da primeira vez e pediu que ele repetisse'],
     com:'Três vezes Deus diz isso (Js 1:6,7,9), e o povo repete (Js 1:18). A coragem vem de saber que Deus está junto.', refs:'Js 1:6-9,18'},
    {q:'Qual a relação entre a palavra e a coragem?',
     com:'A coragem de Josué não era otimismo, mas obediência: cumprir a lei sem desviar à direita nem à esquerda (Js 1:7-8). Quem anda na palavra anda seguro.', refs:'Js 1:7-8; Sl 119:105'},
    {q:'Por que Rúben, Gade e Manassés tinham de lutar?',
-    ops:['Para cumprir o que prometeram a Moisés e ajudar os irmãos','Porque perderam a terra','Por castigo'],
+    ops:['Para cumprir o que prometeram a Moisés e ajudar os irmãos','Para merecer a terra que ainda não tinham recebido de Moisés','Para não ficarem com fama de medrosos entre os cananeus'],
     com:'Eles já tinham terra a leste, mas prometeram lutar com os irmãos (Js 1:12-15; Nm 32).', refs:'Nm 32:16-32; Js 1:12-15'}
   ],
   comparar:{t:'não te deixarei', passagens:[
@@ -119,12 +119,12 @@ CAPS.push({...ERA, id:'js-02', title:'Josué 2: Raabe e o cordão de escarlata',
   leitura:'Êxodo 12:21-23; Josué 2; 6:22-25; Mateus 1:1-6; Hebreus 11:31; Tiago 2:25',
   interpretar:[
    {q:'Por que Raabe creu, se toda Jericó ouviu as mesmas notícias?',
-    ops:['Porque transformou o medo em fé no Deus de Israel','Porque era israelita','Porque os espias pagaram'],
+    ops:['Porque transformou o medo em fé no Deus de Israel','Porque foi a única que viu com os próprios olhos o mar se abrir','Porque os espias lhe prometeram ouro e uma casa na cidade'],
     com:'Todos ouviram e se derreteram de medo (Js 2:11). Raabe confessou: o Senhor é Deus (Js 2:11) e agiu.', refs:'Js 2:9-13; Hb 11:31'},
    {q:'O que o cordão de escarlata lembra?',
     com:'O sangue nos umbrais na Páscoa: quem estava dentro da casa marcada era poupado (Êx 12:13; Js 2:19). A salvação vinha pelo sinal combinado, não pelo mérito.', refs:'Êx 12:13,22; Js 2:18-19'},
    {q:'O que aconteceu com Raabe depois?',
-    ops:['Foi salva, viveu em Israel e entrou na genealogia de Jesus','Voltou à vida antiga','Morreu em Jericó'],
+    ops:['Foi salva, viveu em Israel e entrou na genealogia de Jesus','Foi salva, mas voltou para os cananeus e morreu sem conhecer a Deus','Foi esquecida pelos espias e morreu quando os muros caíram'],
     com:'Habitou no meio de Israel (Js 6:25) e foi mãe de Boaz (Mt 1:5).', refs:'Js 6:25; Rt 4:21; Mt 1:5'}
   ],
   comparar:{t:'a fé de Raabe', passagens:[
@@ -182,12 +182,12 @@ CAPS.push({...ERA, id:'js-03', title:'Josué 3: a travessia do Jordão', ref:'Js
   leitura:'Êxodo 14:21-31; Josué 3; Salmo 114; Hebreus 6:17-20',
   interpretar:[
    {q:'Por que guardar distância da arca?',
-    ops:['Para respeitar a santidade de Deus e todos verem o caminho','Porque a arca era perigosa de cair','Para andar mais devagar'],
+    ops:['Para respeitar a santidade de Deus e todos verem o caminho','Para evitar que a água do rio respingasse na arca do Senhor','Para que o povo não ouvisse o que os sacerdotes diziam ali'],
     com:'Haja distância entre vós e ela... para que saibais o caminho (Js 3:4).', refs:'Js 3:3-4; 2Sm 6:6-7'},
    {q:'O que a cheia do Jordão acrescenta ao milagre?',
     com:'O rio estava no ponto mais alto do ano (Js 3:15). Deus escolheu o momento em que atravessar era impossível, para que ninguém duvidasse de quem abriu o caminho.', refs:'Js 3:15-17; 4:23-24'},
    {q:'Qual a semelhança com o mar Vermelho?',
-    ops:['Deus abriu as águas e confirmou o líder diante do povo','Os egípcios perseguiam de novo','Moisés estendeu a vara'],
+    ops:['Deus abriu as águas e confirmou o líder diante do povo','Deus afogou o exército inimigo e deu ao povo as suas armas e carros','Deus mandou um vento forte soprar durante toda a noite sobre o rio'],
     com:'Assim como fui com Moisés, assim serei contigo (Js 3:7). O mar marcou a saída; o Jordão, a entrada (Js 4:23).', refs:'Js 3:7; 4:23; Sl 114:3'}
   ],
   comparar:{t:'as águas abertas', passagens:[
@@ -243,12 +243,12 @@ CAPS.push({...ERA, id:'js-04', title:'Josué 4: as doze pedras de Gilgal', ref:'
   leitura:'Êxodo 12:24-27; Josué 4; Salmo 78:1-7; Lucas 22:19-20; 1 Pedro 2:4-5',
   interpretar:[
    {q:'Por que uma pedra por tribo?',
-    ops:['Porque todas as tribos passaram e todas deviam lembrar','Porque eram pesadas','Para dividir o trabalho'],
+    ops:['Porque todas as tribos passaram e todas deviam lembrar','Porque eram precisas doze pedras para fazer uma ponte','Porque cada tribo queria mostrar que era a mais forte'],
     com:'Um homem de cada tribo (Js 4:2,4). O milagre era de todo o povo.', refs:'Js 4:1-8'},
    {q:'Qual o papel das perguntas dos filhos?',
     com:'O memorial servia para abrir a conversa e passar a fé adiante (Js 4:6-7,21-22). A memória de Deus se ensina em família.', refs:'Js 4:6-7,21-24; Sl 78:4-7'},
    {q:'O que liga Josué 4:19 à Páscoa?',
-    ops:['O dia dez do primeiro mês, quando se escolhia o cordeiro','O nome Gilgal','O número doze'],
+    ops:['O dia dez do primeiro mês, quando se escolhia o cordeiro','O dia catorze do sétimo mês, quando soavam as trombetas do templo','O dia primeiro do ano, quando os pães sem fermento eram assados'],
     com:'No dia dez se separava o cordeiro (Êx 12:3); quatro dias depois Israel celebrou a Páscoa em Gilgal (Js 5:10).', refs:'Êx 12:3; Js 4:19; 5:10'}
   ],
   comparar:{t:'memoriais', passagens:[
@@ -306,12 +306,12 @@ CAPS.push({...ERA, id:'js-05', title:'Josué 5: a circuncisão e o fim do maná'
   leitura:'Gênesis 17:9-14; Josué 5:1-12; João 6:31-35; 1 Coríntios 5:7-8; Colossenses 2:11-14',
   interpretar:[
    {q:'Por que circuncidar os homens antes da guerra?',
-    ops:['Porque a aliança com Deus vinha antes da conquista','Por medicina','Para enfraquecer o exército'],
+    ops:['Porque a aliança com Deus vinha antes da conquista','Porque os cananeus também faziam isso antes das batalhas','Porque os soldados precisavam de alguns dias de descanso'],
     com:'Antes de pegar em armas, o povo precisava levar o sinal da aliança (Js 5:2-8). A vitória viria de Deus, não da força.', refs:'Gn 17:10-11; Js 5:2-8'},
    {q:'O que era o "opróbrio do Egito"?',
     com:'A vergonha de escravos, e talvez a zombaria de que Deus não os levaria à terra (Êx 32:12). Com a aliança renovada na terra, isso foi "rolado" (Js 5:9).', refs:'Êx 32:12; Nm 14:13-16; Js 5:9'},
    {q:'Por que o maná cessou naquele momento?',
-    ops:['Porque já podiam comer o fruto da terra','Porque o povo pecou','Porque Moisés morreu'],
+    ops:['Porque já podiam comer o fruto da terra','Porque o povo reclamou do gosto mais uma vez','Porque Moisés já não estava ali para pedir'],
     com:'Comeram do trigo da terra, e cessou o maná no dia seguinte (Js 5:11-12). Deus supriu exatamente pelo tempo necessário.', refs:'Êx 16:35; Js 5:11-12'}
   ],
   comparar:{t:'a circuncisão', passagens:[
@@ -372,12 +372,12 @@ CAPS.push({...ERA, id:'js-06', title:'Josué 5: o Príncipe do exército do Senh
   leitura:'Êxodo 3:1-6; Josué 5:13 – 6:2; Daniel 10:4-9; Hebreus 2:10; Apocalipse 19:11-16',
   interpretar:[
    {q:'Por que o Príncipe respondeu "não"?',
-    ops:['Porque não veio tomar partido, mas assumir o comando','Porque era inimigo','Porque não ouviu'],
+    ops:['Porque não veio tomar partido, mas assumir o comando','Porque não entendeu a pergunta que Josué tinha feito','Porque tinha vindo lutar ao lado dos moradores de Jericó'],
     com:'Não, mas venho agora como Príncipe do exército do Senhor (Js 5:14). A questão não era se Deus estava do lado de Israel, mas se Israel estava do lado de Deus.', refs:'Js 5:13-14'},
    {q:'Por que muitos veem aqui o Filho de Deus?',
     com:'Josué o adorou e ele aceitou (Js 5:14), algo que anjos recusam (Ap 22:8-9). Ele fala como o Senhor (Js 6:2) e repete as palavras da sarça (Êx 3:5).', refs:'Êx 3:2-6; Js 5:14-15; 6:2; Ap 22:8-9'},
    {q:'O que a ordem "descalça os sapatos" ligava?',
-    ops:['A experiência de Josué à de Moisés na sarça','A Jericó','Ao Jordão'],
+    ops:['A experiência de Josué à de Moisés na sarça','A luta de Josué à de Jacó no vau do Jaboque','A coroação de Josué à dos reis de Canaã'],
     com:'As mesmas palavras ditas a Moisés (Êx 3:5). Deus estava com Josué como esteve com Moisés (Js 1:5).', refs:'Êx 3:5; Js 1:5; 5:15'}
   ],
   comparar:{t:'chão santo', passagens:[

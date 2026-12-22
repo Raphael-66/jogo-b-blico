@@ -97,7 +97,7 @@ CAPS.push({...ERA, id:'mana', num:28, title:'Maná, codornizes e a rocha', ref:'
   leitura:'Êxodo 15:22 – 17:16; Deuteronômio 8:2-3; João 6:30-51; 1 Coríntios 10:1-4',
   interpretar:[
    {q:'Segundo Deuteronômio 8:3, por que Deus deixou o povo ter fome e depois deu o maná?',
-    ops:['Para ensinar que o homem não vive só de pão, mas de tudo o que sai da boca do Senhor','Para castigar o povo pela murmuração','Para mostrar que o deserto era fértil'],
+    ops:['Para ensinar que o homem não vive só de pão, mas de tudo o que sai da boca do Senhor','Para castigar o povo pelo bezerro de ouro, fazendo-o comer só um pouco de cada vez','Para mostrar que o corpo não importa e que o homem de fé pode viver sem comer nada'],
     com:'Deuteronômio 8:3: te afligiu, e te deixou ter fome, e te sustentou com o maná... para te dar a entender que o homem não viverá só de pão. A fome e o maná eram uma escola de confiança: depender de Deus a cada manhã, pela sua palavra.', refs:'Dt 8:2-3; Mt 4:4'},
    {q:'Em Mara, o povo murmurou e Moisés clamou ao Senhor (Êx 15:24-25). Qual é a diferença entre murmurar e clamar?',
     com:'Murmurar é reclamar contra Deus e contra os seus servos, como se ele tivesse falhado. Clamar é levar a necessidade a Deus, esperando nele. A mesma sede pode levar a qualquer dos dois. Paulo lembra o deserto e diz: não murmureis, como também alguns deles murmuraram (1Co 10:10).', refs:'Êx 15:24-25; 16:7-8; 1Co 10:10'},
@@ -185,12 +185,12 @@ CAPS.push({...ERA, id:'sinai', num:29, title:'O Sinai e os Dez Mandamentos', ref
   leitura:'Êxodo 19–20; Deuteronômio 5:1-33; Mateus 22:34-40; Gálatas 3:19-24; Hebreus 12:18-24',
   interpretar:[
    {q:'A lei veio antes ou depois da libertação do Egito? Por que isso importa?',
-    ops:['Depois: Deus salvou primeiro, e a lei mostra como vive o povo salvo','Antes: o povo precisou cumprir a lei para sair do Egito','Ao mesmo tempo: a lei foi a condição para atravessar o mar'],
+    ops:['Depois: Deus salvou primeiro, e a lei mostra como vive o povo salvo','Antes: Deus deu a lei primeiro, e o povo saiu porque a cumpriu bem','No mesmo dia: a lei foi o preço que o povo pagou para poder sair'],
     com:'Êxodo 20:2 vem antes de 20:3. O povo não foi salvo por guardar a lei; recebeu a lei porque já tinha sido salvo. Na fé reformada, a lei tem três usos: mostra o pecado (Rm 3:20), conduz a Cristo (Gl 3:24) e guia a vida de quem já foi salvo (Sl 119:105).', refs:'Êx 19:4; 20:2; Rm 3:20; Gl 3:24'},
    {q:'Jesus disse que toda a lei depende de dois mandamentos (Mt 22:37-40). Como isso ajuda a ler os Dez Mandamentos?',
     com:'As dez palavras não são uma lista solta: começam pelo amor a Deus (não ter outros deuses, não fazer imagens, honrar o seu nome e o seu dia) e seguem para o amor ao próximo (família, vida, casamento, bens, verdade, desejos). O último, "não cobiçarás", mostra que a lei alcança o coração, não só as mãos (Rm 7:7).', refs:'Êx 20:3-17; Mt 22:37-40; Rm 7:7; 13:9-10'},
    {q:'Segundo Hebreus 12:18-24, a que monte o cristão chegou?',
-    ops:['Ao monte Sião, a Jesus, o Mediador de uma nova aliança','Ao monte Sinai, para receber a lei de novo','A nenhum monte, porque a fé não tem lugar'],
+    ops:['Ao monte Sião, a Jesus, o Mediador de uma nova aliança','Ao monte Sinai, a Moisés, o mediador da primeira aliança','Ao monte Moriá, a Abraão, o pai de todos os que creem'],
     com:'O Sinai era fogo, escuridão e medo; ninguém podia tocar o monte. Em Cristo, o crente chega ao monte Sião, à cidade do Deus vivo, e a Jesus, cujo sangue fala melhor do que o de Abel. O mesmo Deus santo, agora com acesso aberto pelo Mediador.', refs:'Hb 12:18-24'}
   ],
   comparar:{t:'Deus fala do monte', passagens:[
@@ -271,7 +271,7 @@ CAPS.push({...ERA, id:'tabernaculo', num:30, title:'O tabernáculo', ref:'Êx 25
    {q:'Por que o altar do holocausto ficava logo na entrada, antes de tudo?',
     com:'Ninguém chegava à presença de Deus sem sacrifício. A ordem das peças conta o evangelho em forma de lugar: primeiro o sangue no altar, depois a purificação, e só então a aproximação. Hebreus diz que sem derramamento de sangue não há remissão (Hb 9:22), e que Cristo, com uma só oblação, aperfeiçoou para sempre os que são santificados (Hb 10:14).', refs:'Êx 27:1-8; 40:6,29; Hb 9:22; 10:10-14'},
    {q:'O que aconteceu com o véu do templo quando Jesus morreu?',
-    ops:['Rasgou-se em dois, de alto a baixo','Foi levado para Roma','Ficou intacto, como antes'],
+    ops:['Rasgou-se em dois, de alto a baixo','Pegou fogo e foi apagado pelos sacerdotes','Ficou inteiro, mas mudou de lugar no templo'],
     com:'Mateus 27:51: o véu do templo se rasgou em dois, de alto a baixo. De cima para baixo: foi Deus quem abriu. Hebreus 10:19-20 explica que agora temos ousadia para entrar no Santuário, pelo sangue de Jesus, pelo novo e vivo caminho que ele nos consagrou, pelo véu, isto é, pela sua carne.', refs:'Mt 27:50-51; Hb 10:19-22'}
   ],
   comparar:{t:'Deus habita com o seu povo', passagens:[
@@ -357,12 +357,12 @@ CAPS.push({...ERA, id:'bezerro', num:31, title:'O bezerro de ouro', ref:'Êx 32�
   leitura:'Êxodo 32–34; Salmo 106:19-23; 1 Coríntios 10:6-14; 2 Coríntios 3:7-18; João 1:14-18',
   interpretar:[
    {q:'Qual mandamento o povo quebrou ao fazer o bezerro e chamá-lo de "teus deuses que te tiraram do Egito"?',
-    ops:['Não farás para ti imagem de escultura (o segundo)','Não furtarás (o oitavo)','Honra a teu pai e a tua mãe (o quinto)'],
+    ops:['Não farás para ti imagem de escultura (o segundo)','Lembra-te do dia do sábado, para o santificar (o quarto)','Não cobiçarás coisa alguma do teu próximo (o décimo)'],
     com:'Eles quebraram o primeiro e o segundo: puseram outro deus no lugar do Senhor e tentaram representar o Deus invisível com uma imagem (Êx 20:3-5). Arão chegou a chamar a festa de "festa ao Senhor" (Êx 32:5). A idolatria muitas vezes não troca o nome de Deus; troca Deus por um deus que se pode ver e controlar.', refs:'Êx 20:3-5; 32:4-5; Rm 1:23'},
    {q:'Moisés pediu: perdoa o seu pecado; se não, risca-me do teu livro (Êx 32:32). Em que isso aponta para Cristo, e em que é diferente?',
     com:'Moisés se ofereceu no lugar do povo, mas não podia expiar o pecado de ninguém: ele mesmo era pecador, e Deus respondeu que cada um responde pelo seu pecado (Êx 32:33). Cristo fez o que Moisés não podia: sendo sem pecado, foi feito maldição por nós (Gl 3:13) e deu a sua vida em resgate de muitos (Mc 10:45). Paulo sente o mesmo peso de Moisés pelo seu povo (Rm 9:3).', refs:'Êx 32:30-34; Rm 9:1-5; Gl 3:13'},
    {q:'Moisés pediu para ver a glória de Deus (Êx 33:18). Segundo João 1:14-18, onde ela foi vista?',
-    ops:['Em Jesus, o Verbo feito carne, cheio de graça e de verdade','Só no monte Sinai','Em nenhum lugar: a glória de Deus nunca pode ser vista'],
+    ops:['Em Jesus, o Verbo feito carne, cheio de graça e de verdade','No templo de Salomão, coberto de ouro e cheio de uma nuvem','No rosto de Arão, quando saiu do santuário em festa'],
     com:'Deus nunca foi visto por alguém. O Filho unigênito, que está no seio do Pai, este o fez conhecer (Jo 1:18). As palavras "graça e verdade" ecoam Êxodo 34:6, "beneficência e verdade". O que Moisés viu de costas, na fenda da penha, nós vemos na face de Jesus Cristo (2Co 4:6).', refs:'Êx 33:18-23; 34:6; Jo 1:14-18; 2Co 4:6'}
   ],
   comparar:{t:'o nome do Senhor', passagens:[

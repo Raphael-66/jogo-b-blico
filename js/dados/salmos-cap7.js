@@ -49,12 +49,12 @@ CAPS.push({...RET, id:'sl-43', title:'Salmos 135–136: a sua benignidade dura p
   leitura:'1 Crônicas 16:34; 2 Crônicas 7:3; Esdras 3:11; Salmos 115:3-8; 135–136; 1 Tessalonicenses 1:9-10; 1 João 5:21',
   interpretar:[
    {q:'Por que os ídolos não merecem confiança?',
-    ops:['São obra de mãos humanas e não falam, não veem, não ouvem','Porque são caros','Porque são pequenos'],
+    ops:['São obra de mãos humanas e não falam, não veem, não ouvem','São caros demais e só os reis e os ricos podem ter um em casa','São deuses mais fracos, que só ajudam quem mora perto deles'],
     com:'Têm boca, mas não falam; têm olhos, mas não veem (Sl 135:16).', refs:'Sl 135:15-18'},
    {q:'Como o Salmo 136 era cantado?',
     com:'Em resposta: um grupo lembrava uma obra de Deus e o outro respondia com o refrão (Sl 136; Ed 3:11).', refs:'Sl 136; Ed 3:11'},
    {q:'Onde a história do Salmo 136 chega no fim?',
-    ops:['Ao povo humilhado de quem Deus se lembrou','Ao trono de Salomão','Ao dilúvio'],
+    ops:['Ao povo humilhado de quem Deus se lembrou','Ao templo construído pelo rei Salomão','À volta do povo para a terra do Egito'],
     com:'O qual se lembrou de nós em nosso abatimento (Sl 136:23).', refs:'Sl 136:23-26'}
   ],
   comparar:{t:'o refrão eterno', passagens:[
@@ -111,12 +111,12 @@ CAPS.push({...EXILIO, id:'sl-44', title:'Salmo 137: junto aos rios da Babilônia
   leitura:'2 Reis 25:8-21; Salmo 137; Jeremias 29:4-14; 51:24; Daniel 6:10; Obadias 1:10-14; Romanos 12:17-21; Hebreus 11:13-16; 13:14',
   interpretar:[
    {q:'Por que os exilados penduraram as harpas?',
-    ops:['Estavam de luto pela destruição de Jerusalém e do templo','Porque estavam quebradas','Porque os babilônios mandaram'],
+    ops:['Estavam de luto pela destruição de Jerusalém e do templo','Tinham esquecido as músicas depois de tantos anos longe','Os babilônios tinham proibido qualquer instrumento musical'],
     com:'Chorávamos, lembrando-nos de Sião. Sobre os salgueiros... penduramos as nossas harpas (Sl 137:1-2).', refs:'Sl 137:1-2'},
    {q:'O que significa "como cantaremos em terra estranha"?',
     com:'Que os cânticos do Senhor não eram espetáculo para os inimigos e que, longe do templo, era difícil louvar; mesmo assim, Deus continuava com eles (Sl 137:4; Jr 29:7).', refs:'Sl 137:3-4; Jr 29:7'},
    {q:'Como entender os versos duros do fim?',
-    ops:['Como um lamento honesto por justiça, entregue a Deus, não como ordem de vingança','Como uma ordem para os cristãos','Como um erro na Bíblia'],
+    ops:['Como um lamento honesto por justiça, entregue a Deus, não como ordem de vingança','Como uma regra que o povo de Deus deve seguir sempre que for atacado por outra nação','Como palavras de um inimigo de Israel, que foram postas no salmo por engano'],
     com:'Não vos vingueis a vós mesmos... minha é a vingança (Rm 12:19).', refs:'Sl 137:7-9; Rm 12:19'}
   ],
   comparar:{t:'a cidade que se busca', passagens:[
@@ -174,12 +174,12 @@ CAPS.push({...REINO, id:'sl-45', title:'Salmos 138–145: Senhor, tu me sondaste
   leitura:'1 Samuel 22:1; Salmos 138–145; Jeremias 1:5; João 4:34; Efésios 2:10; Hebreus 4:13',
   interpretar:[
    {q:'O que o Salmo 139 ensina sobre Deus?',
-    ops:['Que ele conhece tudo, está em todo lugar e criou cada pessoa','Que ele está longe','Que ele só conhece os reis'],
+    ops:['Que ele conhece tudo, está em todo lugar e criou cada pessoa','Que ele conhece só os justos e está presente apenas no templo','Que ele criou o mundo, mas não vê o que fazemos no escuro'],
     com:'Tu me sondaste e me conheces... para onde fugirei da tua face?... entreteceste-me no ventre (Sl 139:1,7,13).', refs:'Sl 139:1-16'},
    {q:'Por que Davi pede "sonda-me"?',
     com:'Porque quer que Deus mostre o que há de errado no seu coração e o guie no caminho eterno (Sl 139:23-24).', refs:'Sl 139:23-24'},
    {q:'Qual é o tema do Salmo 145?',
-    ops:['A grandeza e a bondade de Deus, contadas de geração em geração','A guerra contra os filisteus','A morte de Saul'],
+    ops:['A grandeza e a bondade de Deus, contadas de geração em geração','A tristeza de Davi no fim da vida, contada aos seus filhos','As guerras de Israel e os nomes dos seus heróis antigos'],
     com:'Grande é o Senhor... uma geração louvará as tuas obras à outra (Sl 145:3-4).', refs:'Sl 145'}
   ],
   comparar:{t:'formados por Deus', passagens:[
@@ -237,12 +237,12 @@ CAPS.push({...RET, id:'sl-46', title:'Salmos 146–150: tudo quanto tem fôlego 
   leitura:'Salmos 1; 146–150; Isaías 40:25-31; 61:1-3; Lucas 4:16-21; 7:18-23; Apocalipse 5:11-14; 19:1-7',
   interpretar:[
    {q:'Por que não confiar em príncipes, segundo o Salmo 146?',
-    ops:['Porque são homens mortais, em quem não há salvação','Porque são pobres','Porque são estrangeiros'],
+    ops:['Porque são homens mortais, em quem não há salvação','Porque são ricos demais para se importar com os outros','Porque os príncipes de Israel eram todos estrangeiros'],
     com:'Não confieis em príncipes... sai-lhe o espírito, e ele volta para a terra (Sl 146:3-4).', refs:'Sl 146:3-5'},
    {q:'O que o Salmo 147:3-4 mostra sobre Deus?',
     com:'Que o Deus que conta as estrelas é o mesmo que cuida de cada coração ferido: grandeza e ternura (Sl 147:3-5).', refs:'Sl 147:2-6'},
    {q:'Como o livro dos Salmos termina?',
-    ops:['Com todo ser vivo chamado a louvar ao Senhor','Com uma lamentação','Com uma lista de leis'],
+    ops:['Com todo ser vivo chamado a louvar ao Senhor','Com um pedido de perdão feito por todo o povo','Com a coroação de Davi em Jerusalém'],
     com:'Tudo quanto tem fôlego louve ao Senhor. Louvai ao Senhor! (Sl 150:6).', refs:'Sl 150'}
   ],
   comparar:{t:'o louvor final', passagens:[

@@ -49,12 +49,12 @@ CAPS.push({...REINO, id:'sl-08', title:'Salmo 22: Deus meu, por que me desampara
   leitura:'Salmo 22; Isaías 53; Mateus 27:33-50; João 19:23-30; Hebreus 2:10-12',
   interpretar:[
    {q:'Por que Jesus gritou o Salmo 22:1 na cruz?',
-    ops:['Sentiu o abandono do Pai ao carregar o nosso pecado e apontou para todo o salmo','Porque esqueceu outras palavras','Porque estava com raiva de Deus'],
+    ops:['Sentiu o abandono do Pai ao carregar o nosso pecado e apontou para todo o salmo','Queria mostrar que tinha se arrependido de ter vindo ao mundo e pedia ajuda aos discípulos','Tinha esquecido a promessa do Pai e achava que tudo estava perdido para sempre'],
     com:'Deus meu, Deus meu, por que me desamparaste? (Mt 27:46; 2Co 5:21).', refs:'Sl 22:1; Mt 27:46; 2Co 5:21'},
    {q:'Que detalhes do salmo se cumpriram na cruz?',
     com:'Zombaria (22:7-8), mãos e pés traspassados (22:16), sede (22:15) e vestes sorteadas (22:18) (Mt 27:39-43; Jo 19:23-28).', refs:'Sl 22:7-18; Jo 19:23-28'},
    {q:'Como o salmo termina?',
-    ops:['Com louvor e as nações voltando-se para o Senhor','Com morte e silêncio','Com vingança'],
+    ops:['Com louvor e as nações voltando-se para o Senhor','Com um lamento e o justo sozinho no meio dos inimigos','Com vingança e as nações sendo todas destruídas'],
     com:'Todos os limites da terra se lembrarão e se converterão ao Senhor (Sl 22:27).', refs:'Sl 22:22-31'}
   ],
   comparar:{t:'a túnica sorteada', passagens:[
@@ -112,12 +112,12 @@ CAPS.push({...REINO, id:'sl-09', title:'Salmos 23–24: o Senhor é o meu pastor
   leitura:'1 Samuel 17:34-37; Salmos 23–24; Ezequiel 34:11-16; João 10:1-30; Hebreus 13:20-21; 1 Pedro 2:25',
   interpretar:[
    {q:'Por que Davi escolheu a imagem do pastor?',
-    ops:['Porque foi pastor e sabia como uma ovelha depende do pastor','Porque gostava de lã','Porque era rico em ovelhas'],
+    ops:['Porque foi pastor e sabia como uma ovelha depende do pastor','Porque era a imagem preferida dos reis do Egito e de toda a região','Porque queria que o povo voltasse a criar ovelhas em Israel'],
     com:'O Senhor é o meu pastor; nada me faltará (Sl 23:1; 1Sm 17:34-35).', refs:'Sl 23:1; 1Sm 17:34-35'},
    {q:'O que muda no verso 4?',
     com:'Davi passa a falar diretamente com Deus: "tu estás comigo". No vale escuro, a presença é o que mais importa (Sl 23:4).', refs:'Sl 23:4'},
    {q:'Quem pode subir ao monte do Senhor, segundo o Salmo 24?',
-    ops:['O limpo de mãos e puro de coração','Qualquer um','Só os reis'],
+    ops:['O limpo de mãos e puro de coração','O forte de braços e rico de bens','O filho de sacerdote e de levita'],
     com:'Aquele que é limpo de mãos e puro de coração (Sl 24:3-4).', refs:'Sl 24:3-6'}
   ],
   comparar:{t:'o Pastor', passagens:[
@@ -175,12 +175,12 @@ CAPS.push({...REINO, id:'sl-10', title:'Salmos 25–28: a ti, Senhor, levanto a 
   leitura:'Salmos 25–28; 84:10; Isaías 40:28-31; Lucas 10:38-42; João 8:12; Filipenses 3:7-14',
   interpretar:[
    {q:'Que tipo de oração é o Salmo 25?',
-    ops:['Um pedido para aprender os caminhos de Deus e ser perdoado','Um hino de guerra','Uma lista de leis'],
+    ops:['Um pedido para aprender os caminhos de Deus e ser perdoado','Um agradecimento pela vitória de Davi sobre os filisteus','Um cântico de festa para a coroação de um novo rei'],
     com:'Faze-me saber os teus caminhos... não te lembres dos pecados da minha mocidade (Sl 25:4,7).', refs:'Sl 25:4-11'},
    {q:'Por que Davi não temia, mesmo cercado de inimigos?',
     com:'Porque o Senhor era a sua luz, salvação e força (Sl 27:1-3).', refs:'Sl 27:1-3'},
    {q:'O que significa "esperar no Senhor"?',
-    ops:['Confiar com coragem enquanto Deus age','Ficar sem fazer nada','Desistir'],
+    ops:['Confiar com coragem enquanto Deus age','Ficar parado e não fazer mais nada','Marcar um prazo para Deus responder'],
     com:'Espera no Senhor, anima-te, e ele fortalecerá o teu coração (Sl 27:14).', refs:'Sl 27:13-14; Is 40:31'}
   ],
   comparar:{t:'a luz', passagens:[
@@ -238,12 +238,12 @@ CAPS.push({...REINO, id:'sl-11', title:'Salmos 29–31: o choro dura uma noite; 
   leitura:'Salmos 29–31; Marcos 4:35-41; Lucas 23:44-46; João 16:20-22; Atos 7:59; 2 Coríntios 4:16-18',
   interpretar:[
    {q:'O que o Salmo 29 ensina sobre o poder de Deus?',
-    ops:['Que ele governa até a tempestade e dá paz ao seu povo','Que o trovão é Baal','Que Deus tem medo do mar'],
+    ops:['Que ele governa até a tempestade e dá paz ao seu povo','Que ele mora nas nuvens e só desce quando há tempestade','Que ele criou os raios, mas não consegue mais contê-los'],
     com:'O Senhor se assentou sobre o dilúvio... O Senhor abençoará o seu povo com paz (Sl 29:10-11).', refs:'Sl 29:3-11'},
    {q:'O que o Salmo 30:5 promete?',
     com:'Que a tristeza tem limite e a alegria de Deus vem depois; o favor dele dura a vida inteira (Sl 30:5).', refs:'Sl 30:5,11-12'},
    {q:'Por que Jesus orou o Salmo 31:5 na cruz?',
-    ops:['Para entregar a sua vida com confiança nas mãos do Pai','Porque estava confuso','Porque queria fugir'],
+    ops:['Para entregar a sua vida com confiança nas mãos do Pai','Para mostrar que tinha perdido a esperança de ver o Pai','Para pedir ao Pai que mandasse os anjos tirá-lo dali'],
     com:'Pai, nas tuas mãos entrego o meu espírito (Lc 23:46; Sl 31:5).', refs:'Sl 31:5; Lc 23:46'}
   ],
   comparar:{t:'nas tuas mãos', passagens:[
@@ -301,12 +301,12 @@ CAPS.push({...REINO, id:'sl-12', title:'Salmos 32 e 51: bem-aventurado o perdoad
   leitura:'2 Samuel 11–12; Salmos 32; 51; Ezequiel 36:25-27; Lucas 18:9-14; Romanos 4:5-8; 1 João 1:8-9',
   interpretar:[
    {q:'O que esconder o pecado fazia com Davi?',
-    ops:['Pesava sobre ele e secava as suas forças','Deixava-o tranquilo','Nada'],
+    ops:['Pesava sobre ele e secava as suas forças','Deixava Davi em paz, sem pensar mais no assunto','Dava-lhe mais coragem para lutar na guerra'],
     com:'Enquanto eu me calei, envelheceram os meus ossos... o meu humor se tornou em sequidão de estio (Sl 32:3-4).', refs:'Sl 32:3-4'},
    {q:'Em que Davi se apoiou para pedir perdão?',
     com:'Na benignidade e na multidão das misericórdias de Deus, não nos próprios méritos (Sl 51:1).', refs:'Sl 51:1-4'},
    {q:'O que Davi pediu além do perdão?',
-    ops:['Um coração puro e um espírito reto, criados por Deus','Um novo palácio','Que Natã fosse embora'],
+    ops:['Um coração puro e um espírito reto, criados por Deus','Um reino maior e um filho forte, para governar depois dele','Um lugar longe de Jerusalém, onde ninguém o conhecesse'],
     com:'Cria em mim, ó Deus, um coração puro e renova em mim um espírito reto (Sl 51:10).', refs:'Sl 51:10-12; Ez 36:26'}
   ],
   comparar:{t:'o coração novo', passagens:[
@@ -365,12 +365,12 @@ CAPS.push({...REINO, id:'sl-13', title:'Salmos 33–37: deleita-te também no Se
   leitura:'1 Samuel 21:10-15; Salmos 33–37; Mateus 5:5; João 4:10-14; 19:36; 1 Pedro 2:3; 5:6-7',
   interpretar:[
    {q:'Em que situação Davi escreveu o Salmo 34?',
-    ops:['Depois de escapar do rei de Gate, fingindo-se de louco','Na coroação','No templo'],
+    ops:['Depois de escapar do rei de Gate, fingindo-se de louco','Depois de vencer Golias, voltando para casa com a cabeça dele','Depois de ser coroado em Hebrom, no meio de uma grande festa'],
     com:'Salmo de Davi, quando mudou o seu semblante perante Abimeleque (Sl 34:título; 1Sm 21:13).', refs:'Sl 34:título; 1Sm 21:10-15'},
    {q:'O que significa "na tua luz veremos a luz"?',
     com:'Que só com Deus enxergamos a verdade e a vida; longe dele estamos no escuro (Sl 36:9; Jo 8:12).', refs:'Sl 36:9'},
    {q:'Quais conselhos Davi dá no Salmo 37?',
-    ops:['Confiar, deleitar-se, entregar o caminho e esperar no Senhor','Vingar-se dos maus','Ficar rico'],
+    ops:['Confiar, deleitar-se, entregar o caminho e esperar no Senhor','Lutar, juntar riquezas, vigiar os maus e pagar o mal com o mal','Fugir, esconder-se, calar a dor e não esperar nada de ninguém'],
     com:'Confia no Senhor... deleita-te... entrega o teu caminho... descansa no Senhor (Sl 37:3-7).', refs:'Sl 37:1-7'}
   ],
   comparar:{t:'os mansos herdarão', passagens:[
@@ -428,12 +428,12 @@ CAPS.push({...REINO, id:'sl-14', title:'Salmos 38–41: salmos do sofrimento e d
   leitura:'Salmos 38–41; 1 Samuel 15:22; João 13:18-30; Hebreus 10:1-10; Tiago 4:13-15',
   interpretar:[
    {q:'Por que Davi pediu para conhecer a sua fragilidade?',
-    ops:['Para pôr a sua esperança em Deus, não na vida curta','Para ter medo','Para planejar riquezas'],
+    ops:['Para pôr a sua esperança em Deus, não na vida curta','Para saber o dia da sua morte e repartir os bens com os filhos','Para convencer Deus a lhe dar mais trinta anos de vida'],
     com:'Para que eu sinta quanto sou frágil... a minha esperança está em ti (Sl 39:4,7).', refs:'Sl 39:4-7'},
    {q:'O que acontece depois de esperar com paciência no Salmo 40?',
     com:'Deus se inclina, ouve, tira do lodo, firma na rocha e dá um cântico novo que leva outros a confiar (Sl 40:1-3).', refs:'Sl 40:1-3'},
    {q:'Como Hebreus usa o Salmo 40:6-8?',
-    ops:['Como palavras de Jesus, que veio fazer a vontade de Deus e oferecer o seu corpo','Como regra de sacrifícios','Como profecia sobre Davi apenas'],
+    ops:['Como palavras de Jesus, que veio fazer a vontade de Deus e oferecer o seu corpo','Como palavras de Moisés, que mandou o povo oferecer mais sacrifícios pelo pecado','Como palavras dos anjos, que anunciaram aos pastores o nascimento de Jesus'],
     com:'Eis aqui venho, para fazer, ó Deus, a tua vontade... pela oblação do corpo de Jesus Cristo (Hb 10:7,10).', refs:'Sl 40:6-8; Hb 10:5-10'}
   ],
   comparar:{t:'eis aqui venho', passagens:[

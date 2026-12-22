@@ -7,10 +7,10 @@ const E = {
   leitura: 'Gênesis 23; 24; 25:1-11; Hebreus 11:13-16',
   interpretar: [
    {q:'Qual foi o único pedaço de Canaã que Abraão possuiu enquanto viveu?',
-    ops:['O campo e a cova de Macpela, comprados para sepultar Sara','A campina do Jordão','O monte Moriá'],
+    ops:['O campo e a cova de Macpela, comprados para sepultar Sara','O vale de Siquém, tomado dos cananeus depois de uma guerra','O poço de Berseba, dado por Abimeleque em troca de Sara'],
     com:'Gênesis 23:17-20: o campo de Efrom, com a cova de Macpela, em frente de Manre, ficou para Abraão por possessão de sepultura. Estêvão lembra que Deus não lhe deu herança nem ainda o espaço de um pé (At 7:5). Abraão morreu possuindo só uma sepultura, mas na fé.', refs:'Gn 23:17-20; At 7:5'},
    {q:'Por que Abraão não quis que Isaque fosse para a terra de Naor?',
-    ops:['Porque Deus tinha jurado dar a terra de Canaã à sua descendência','Porque Naor era inimigo de Abraão','Porque Isaque não queria casar'],
+    ops:['Porque Deus tinha jurado dar a terra de Canaã à sua descendência','Porque a família de Naor tinha jurado matar os filhos de Abraão','Porque Isaque era fraco e não aguentaria uma viagem tão longa'],
     com:'Gênesis 24:6-7: guarda-te que não faças lá tornar o meu filho. O Deus que o tirou da casa do pai jurou dar esta terra à sua semente. A esposa deveria vir até a promessa, e não o herdeiro voltar para trás.', refs:'Gn 24:6-8'},
    {q:'O servo ora antes de agir e adora quando vê a resposta (Gn 24:12,26-27). O que esse capítulo ensina sobre como Deus guia?',
     com:'Deus guia por meio da oração, de passos comuns (ir ao poço, oferecer água) e da sua providência, que arranja os detalhes. O servo reconhece: o Senhor me guiou no caminho (Gn 24:27). E a família de Rebeca conclui: do Senhor procedeu este negócio (Gn 24:50).', refs:'Gn 24:12-27,50'}
@@ -27,10 +27,10 @@ const E = {
   leitura: 'Gênesis 25:19-34; 26; 27; Romanos 9:10-13; Hebreus 12:16-17',
   interpretar: [
    {q:'Segundo Romanos 9:11-12, quando Deus disse que o maior serviria ao menor?',
-    ops:['Antes de os gêmeos nascerem e de fazerem bem ou mal','Depois que Esaú vendeu a primogenitura','Depois que Jacó enganou Isaque'],
+    ops:['Antes de os gêmeos nascerem e de fazerem bem ou mal','Depois que Esaú vendeu a primogenitura por um guisado','Quando Isaque, já velho, abençoou Jacó em Berseba'],
     com:'Paulo diz: não tendo eles ainda nascido, nem tendo feito bem ou mal, para que o propósito de Deus, segundo a eleição, ficasse firme, não por causa das obras, mas por aquele que chama. A escolha de Jacó é graça, não prêmio.', refs:'Rm 9:11-12; Gn 25:23'},
    {q:'Como Hebreus descreve Esaú?',
-    ops:['Profano, que por um manjar vendeu o seu direito de primogenitura','Fiel, que perdeu a bênção por engano','Pacificador, que perdoou logo o irmão'],
+    ops:['Profano, que por um manjar vendeu o seu direito de primogenitura','Valente, que por amor ao pai abriu mão da bênção para o irmão mais novo','Enganado, que perdeu a primogenitura sem ter tido nenhuma culpa'],
     com:'Hebreus 12:16-17: profano. Esaú desprezou o que era sagrado (Gn 25:34) em troca de satisfação imediata. Depois quis herdar a bênção e foi rejeitado, ainda que a buscasse com lágrimas.', refs:'Hb 12:16-17; Gn 25:34'},
    {q:'Deus tinha prometido que o maior serviria ao menor. Rebeca e Jacó tentaram garantir isso com uma mentira. O que veio depois?',
     com:'O fim prometido não justifica os meios. A mentira trouxe o ódio de Esaú (Gn 27:41), a fuga de Jacó e a separação de Rebeca do filho que amava; o texto não registra que ela o tenha visto de novo. Deus cumpriu a promessa, mas o engano custou caro à família.', refs:'Gn 27:41-45'}
@@ -47,10 +47,10 @@ const E = {
   leitura: 'Gênesis 28; João 1:47-51',
   interpretar: [
    {q:'Quem estava no alto da escada no sonho de Jacó?',
-    ops:['O Senhor, que lhe falou','Abraão, seu avô','Um anjo com uma espada'],
+    ops:['O Senhor, que lhe falou','Um anjo que vigiava a porta','Abraão, o seu avô já morto'],
     com:'Gênesis 28:13: o Senhor estava em cima dela e disse: Eu sou o Senhor, o Deus de Abraão. Jacó fugia por causa do próprio pecado; Deus vai ao encontro dele sem exigir nada antes e repete a promessa feita a Abraão.', refs:'Gn 28:13-14'},
    {q:'O que Deus prometeu a Jacó além da terra e da descendência?',
-    ops:['Estar com ele, guardá-lo e trazê-lo de volta','Fazê-lo rei de Padã-Arã','Livrá-lo de todo trabalho'],
+    ops:['Estar com ele, guardá-lo e trazê-lo de volta','Torná-lo rei em Harã e dar-lhe o rebanho de Labão','Livrá-lo de todo trabalho e de toda tristeza'],
     com:'Gênesis 28:15: eis que estou contigo, e te guardarei por onde quer que fores, e te farei tornar a esta terra. Vinte anos depois, Jacó reconhece que Deus cumpriu (Gn 31:42).', refs:'Gn 28:15; 31:42'},
    {q:'Jacó faz um voto: se Deus for comigo e me guardar... o Senhor será o meu Deus (Gn 28:20-21). O que esse "se" revela sobre a fé de Jacó nesse momento?',
     com:'Deus fez promessas sem condições; Jacó responde com condições. A fé dele ainda é pequena e negociadora. A história de Jacó mostra Deus sendo fiel antes de Jacó ser fiel, e transformando o negociador em Israel.', refs:'Gn 28:20-22'}
@@ -67,10 +67,10 @@ const E = {
   leitura: 'Gênesis 29–31',
   interpretar: [
    {q:'O que o Senhor viu, segundo Gênesis 29:31?',
-    ops:['Que Lia era desprezada, e lhe abriu a madre','Que Raquel era mais formosa','Que Labão era rico'],
+    ops:['Que Lia era desprezada, e lhe abriu a madre','Que Raquel era orgulhosa, e a fez sofrer','Que Jacó era injusto, e o mandou embora'],
     com:'O Senhor viu que Lia era desprezada. Os nomes dos filhos contam a sua dor (Rúben: o Senhor atendeu à minha aflição), até que, com Judá, ela diz: esta vez louvarei ao Senhor (Gn 29:32-35).', refs:'Gn 29:31-35'},
    {q:'Por que Jacó prosperou nos anos com Labão?',
-    ops:['Porque Deus estava com ele, como prometeu em Betel','Porque Labão foi generoso','Porque Jacó trabalhou menos que os outros'],
+    ops:['Porque Deus estava com ele, como prometeu em Betel','Porque Labão era um patrão justo que pagava bem','Porque descobriu um truque para enganar Labão'],
     com:'Labão mudou o salário de Jacó dez vezes, mas Deus não permitiu que lhe fizesse mal (Gn 31:7). Jacó reconhece: se o Deus de meu pai não fora comigo, certamente me enviarias agora vazio (Gn 31:42).', refs:'Gn 31:7,42'},
    {q:'Raquel furtou os ídolos do pai (Gn 31:19). O que isso revela sobre a família de Jacó nesse momento?',
     com:'Mesmo na família da promessa havia apego aos deuses da casa de Labão. Esses ídolos só serão enterrados em Gênesis 35:2-4, quando Jacó volta a Betel. A obra de Deus na família é real, mas gradual.', refs:'Gn 31:19,34; 35:2-4'}
@@ -88,10 +88,10 @@ const E = {
   leitura: 'Gênesis 32–33; Oseias 12:3-4',
   interpretar: [
    {q:'Como Jacó orou antes de encontrar Esaú?',
-    ops:['Lembrou a promessa de Deus, confessou ser indigno e pediu livramento','Pediu que Deus destruísse Esaú','Pediu riquezas para comprar a paz'],
+    ops:['Lembrou a promessa de Deus, confessou ser indigno e pediu livramento','Lembrou a Deus os seus dízimos, contou os seus servos e pediu um exército','Prometeu devolver a primogenitura, pediu perdão e quis voltar para Harã'],
     com:'Em Gênesis 32:9-12, Jacó ora com base no que Deus disse (tu disseste, versos 9 e 12) e confessa: menor sou eu que todas as beneficências e toda a fidelidade que fizeste ao teu servo. O negociador de Betel agora ora com humildade.', refs:'Gn 32:9-12'},
    {q:'Que nome Jacó deu ao lugar da luta, e por quê?',
-    ops:['Peniel, porque viu Deus face a face e a sua vida foi salva','Betel, porque ali era a casa de Deus','Maanaim, porque ali estava o exército de Deus'],
+    ops:['Peniel, porque viu Deus face a face e a sua vida foi salva','Maanaim, porque os anjos de Deus o ajudaram a vencer Esaú','Betel, porque viu ali a escada que ia da terra ao céu'],
     com:'Gênesis 32:30: Peniel quer dizer face de Deus. Oseias 12:4 explica a luta: Jacó lutou com o anjo e prevaleceu; chorou e lhe suplicou. A vitória de Jacó foi agarrar-se a Deus pedindo bênção.', refs:'Gn 32:30; Os 12:4'},
    {q:'Jacó saiu de Peniel coxeando (Gn 32:31). Por que a bênção veio junto com uma ferida?',
     com:'Jacó, que sempre venceu pela esperteza e pela própria força, foi tocado na coxa e passou a depender. O novo nome, Israel, veio com fraqueza. Paulo aprendeu o mesmo: o poder de Deus se aperfeiçoa na fraqueza (2Co 12:9).', refs:'Gn 32:25,31; 2Co 12:9'}
@@ -108,7 +108,7 @@ const E = {
   leitura: 'Gênesis 34–35; Miqueias 5:2; Mateus 2:16-18',
   interpretar: [
    {q:'O que Jacó mandou a família fazer antes de subir a Betel?',
-    ops:['Tirar os deuses estranhos, purificar-se e mudar as roupas','Oferecer um sacrifício em Siquém','Construir uma cidade em Betel'],
+    ops:['Tirar os deuses estranhos, purificar-se e mudar as roupas','Juntar pedras, afiar as espadas e vigiar as estradas','Vender os rebanhos, jejuar e voltar para Harã'],
     com:'Gênesis 35:2-4: a família entregou os deuses estranhos e as arrecadas, e Jacó os escondeu debaixo do carvalho perto de Siquém. Adorar ao Deus verdadeiro exige abandonar os ídolos.', refs:'Gn 35:2-4'},
    {q:'Que nome Deus confirmou a Jacó em Betel?',
     ops:['Israel','Abraão','Edom'],
@@ -129,7 +129,7 @@ const E = {
   leitura: 'Gênesis 37; Atos 7:9-10',
   interpretar: [
    {q:'Segundo Gênesis 37:3-4, por que os irmãos odiavam José?',
-    ops:['Porque o pai o amava mais do que a todos os irmãos','Porque José era o mais velho','Porque José tinha roubado a bênção'],
+    ops:['Porque o pai o amava mais do que a todos os irmãos','Porque José se recusava a cuidar das ovelhas da família','Porque o pai tinha deixado para José toda a sua herança'],
     com:'Israel amava José mais que a todos os filhos e lhe fez uma túnica de várias cores. O favoritismo do pai alimentou o ódio dos irmãos, e os sonhos aumentaram a inveja (Gn 37:5-11).', refs:'Gn 37:3-11'},
    {q:'Quem propôs vender José em vez de matá-lo?',
     ops:['Judá','Rúben','Simeão'],
@@ -149,10 +149,10 @@ const E = {
   leitura: 'Gênesis 39–41; Salmo 105:16-22',
   interpretar: [
    {q:'Com que argumento José recusou a mulher de Potifar?',
-    ops:['Como faria eu tamanha maldade e pecaria contra Deus?','Potifar me castigaria se soubesse','Ela era egípcia e eu sou hebreu'],
+    ops:['Como faria eu tamanha maldade e pecaria contra Deus?','Que ganharia eu com isso se todos os servos soubessem?','O meu pai me ensinou a nunca confiar em egípcios'],
     com:'Gênesis 39:9: José vê o pecado, antes de tudo, como ofensa contra Deus. Não era só medo do castigo ou lealdade ao patrão. E o texto repete: o Senhor estava com José (Gn 39:2,21,23).', refs:'Gn 39:9'},
    {q:'O que o Salmo 105 diz sobre o tempo de José na prisão?',
-    ops:['A palavra do Senhor o provou até que chegou o tempo','José foi esquecido por Deus na prisão','José fugiu da prisão sozinho'],
+    ops:['A palavra do Senhor o provou até que chegou o tempo','O Senhor se esqueceu dele até que o copeiro o lembrou','Os irmãos se arrependeram e oraram por ele'],
     com:'Salmo 105:18-19: apertaram os seus pés com grilhões; foi posto em ferros, até ao tempo em que chegou a sua palavra; a palavra do Senhor o provou. Os anos de espera fizeram parte do plano, não foram esquecimento.', refs:'Sl 105:17-19'},
    {q:'O copeiro esqueceu José por dois anos (Gn 40:23; 41:1). O que José fez quando finalmente foi chamado diante de Faraó?',
     com:'A primeira coisa que José disse foi: isso não está em mim; Deus dará resposta de paz a Faraó (Gn 41:16). Depois de anos de injustiça, ele não fala de si, nem se queixa: aponta para Deus.', refs:'Gn 41:14-16'}
@@ -170,10 +170,10 @@ const E = {
   leitura: 'Gênesis 42–45',
   interpretar: [
    {q:'O que os irmãos disseram uns aos outros quando José os tratou como espias?',
-    ops:['Na verdade somos culpados acerca de nosso irmão','Este governador é José','O nosso pai nos enganou'],
+    ops:['Na verdade somos culpados acerca de nosso irmão','O pai nos enviou para sermos castigados aqui','Este homem quer tomar os nossos jumentos'],
     com:'Gênesis 42:21: vinte anos depois, a consciência deles ainda lembrava a angústia de José quando lhes rogava. José os prova para ver se o coração deles mudou.', refs:'Gn 42:21-22'},
    {q:'O que Judá ofereceu quando o copo foi achado no saco de Benjamim?',
-    ops:['Ficar como escravo no lugar de Benjamim','Pagar o dobro em prata','Voltar com Simeão para Canaã'],
+    ops:['Ficar como escravo no lugar de Benjamim','Pagar o dobro do valor do copo de prata','Entregar Simeão como refém no Egito'],
     com:'Gênesis 44:33: o homem que propôs vender José (Gn 37:26-27) agora se oferece para ficar escravo no lugar do irmão, por amor ao pai. Era o sinal de mudança que José esperava, e ele não pôde mais se conter (Gn 45:1).', refs:'Gn 44:18-34; 45:1'},
    {q:'José diz três vezes que foi Deus quem o enviou ao Egito (Gn 45:5,7,8). Isso diminui a culpa dos irmãos?',
     com:'Não. José não diz que os irmãos não pecaram: diz que Deus estava acima do pecado deles e o usou para conservar a vida. A Bíblia afirma as duas coisas ao mesmo tempo: a responsabilidade humana e a soberania de Deus (Gn 50:20; At 2:23).', refs:'Gn 45:5-8; 50:20'}
@@ -191,10 +191,10 @@ const E = {
   leitura: 'Gênesis 46–50; Hebreus 11:21-22',
   interpretar: [
    {q:'O que Deus disse a Jacó em Berseba antes de ele descer ao Egito?',
-    ops:['Não temas descer ao Egito; eu descerei contigo e te farei tornar a subir','Não desças ao Egito; fica em Canaã','Vai ao Egito e esquece Canaã'],
+    ops:['Não temas descer ao Egito; eu descerei contigo e te farei tornar a subir','Não desças ao Egito agora; fica nesta terra até que eu te chame de novo','Vai depressa ao Egito; tu governarás ali ao lado do teu filho José'],
     com:'Gênesis 46:3-4: lá te farei uma grande nação. Eu descerei contigo ao Egito e certamente te farei tornar a subir. A descida ao Egito, anunciada a Abraão (Gn 15:13), faz parte do plano.', refs:'Gn 46:1-4'},
    {q:'Ao abençoar os filhos de José, o que Jacó fez com as mãos?',
-    ops:['Cruzou as mãos e pôs a direita sobre Efraim, o mais novo','Pôs as duas mãos sobre Manassés','Recusou abençoar os meninos'],
+    ops:['Cruzou as mãos e pôs a direita sobre Efraim, o mais novo','Pôs as duas mãos sobre Manassés, por ele ser o primogênito','Levantou as mãos ao céu e não tocou em nenhum dos dois'],
     com:'Gênesis 48:14,19: mais uma vez o mais novo recebe a bênção maior. Deus não segue a ordem natural do primogênito; ele escolhe por graça. Hebreus destaca esse gesto como fé (Hb 11:21).', refs:'Gn 48:13-20; Hb 11:21'},
    {q:'José disse aos irmãos: não temais; porventura estou eu em lugar de Deus? (Gn 50:19). O que essa frase ensina sobre perdão?',
     com:'José não se coloca como juiz para vingar o mal: a vingança pertence a Deus (Rm 12:19). Ele confia que Deus tornou o mal em bem (Gn 50:20) e por isso promete sustentar os irmãos e os filhos deles (Gn 50:21).', refs:'Gn 50:15-21'}
@@ -211,7 +211,7 @@ const E = {
   leitura: 'Gênesis 3:15; 12:1-3; Gálatas 3:8,16,29',
   interpretar: [
    {q:'Qual é o fio que une Abraão, Isaque, Jacó e José?',
-    ops:['A promessa de Deus, que ele mesmo guardou apesar das falhas deles','A virtude dos patriarcas','A riqueza da família'],
+    ops:['A promessa de Deus, que ele mesmo guardou apesar das falhas deles','A esperteza da família, que soube escapar de todos os perigos','A riqueza de Abraão, que passou de pai para filho até o Egito'],
     com:'Cada geração falha: medo, engano, favoritismo, inveja. E em cada uma Deus guarda a promessa. Gênesis não é a história de heróis, mas do Deus fiel.', refs:'Gn 12:3; 26:3-4; 28:13-15; 50:20'},
    {q:'Em Gênesis, várias vezes o mais novo recebe a bênção maior: Isaque, Jacó, José, Judá, Efraim. O que essa repetição ensina?',
     com:'Deus não segue a lógica humana do primogênito ou do mais forte. Ele escolhe as coisas fracas e desprezadas, para que nenhuma carne se glorie perante ele (1Co 1:27-29). A mesma graça chama hoje os que não têm mérito.', refs:'1Co 1:27-29'},

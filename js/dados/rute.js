@@ -62,12 +62,12 @@ CAPS.push({...ERA, id:'rute', title:'Rute 1: o teu Deus é o meu Deus', ref:'Rt 
   leitura:'Rute 1; Gênesis 19:36-38; Deuteronômio 23:3; Mateus 1:1-6; Efésios 2:11-13',
   interpretar:[
    {q:'Rute era moabita, e a lei dizia que moabitas não entrariam na congregação (Dt 23:3). Como ela entrou?',
-    ops:['Pela fé no Deus de Israel, acolhida pela graça','Escondendo de onde vinha','Pagando para entrar'],
+    ops:['Pela fé no Deus de Israel, acolhida pela graça','Pelo casamento com Boaz, que pagou a multa prevista na lei','Porque a lei tinha sido cancelada no tempo dos juízes'],
     com:'Rute declarou: o teu Deus é o meu Deus (Rt 1:16). Não era só amor pela sogra; era uma conversão. Ela jurou pelo nome do Senhor (Rt 1:17). A graça a acolheu e a pôs na linhagem do Messias (Mt 1:5). Em Cristo, os que estavam longe são aproximados (Ef 2:13).', refs:'Dt 23:3; Rt 1:16-17; Ef 2:11-13'},
    {q:'Orfa e Rute amavam Noemi. O que fez a diferença entre as duas?',
     com:'Orfa chorou e beijou, mas voltou "ao seu povo e aos seus deuses" (Rt 1:15). Rute se apegou: a palavra é a mesma de Gênesis 2:24, o homem que se une à sua mulher. Matthew Henry diz que Orfa não amava Noemi o bastante para deixar Moabe por ela. E que quem anda nos caminhos de Deus sem firmeza é como uma porta meio aberta, que convida o ladrão.', refs:'Gn 2:24; Rt 1:14-18; Lc 9:62'},
    {q:'Noemi disse: vazia o Senhor me fez tornar (Rt 1:21). O que o próximo versículo mostra que ela não via?',
-    ops:['Que Rute estava com ela e que a colheita estava começando','Que Elimeleque estava vivo','Que Orfa tinha voltado'],
+    ops:['Que Rute estava com ela e que a colheita estava começando','Que Noemi ainda tinha muito dinheiro guardado em Moabe para recomeçar a vida','Que Elimeleque estava vivo e já vinha a caminho de Belém'],
     com:'Chegaram a Belém no princípio da sega das cevadas (Rt 1:22). Noemi se via vazia, mas Deus já tinha posto ao seu lado uma nora fiel e uma colheita a caminho. Matthew Henry escreve que a terra se torna amarga para nós para que o céu se torne precioso.', refs:'Rt 1:20-22; Rm 8:28; 2Co 4:17-18'}
   ],
   comparar:{t:'apegar-se', passagens:[
@@ -143,7 +143,7 @@ CAPS.push({...ERA, id:'rute-campo', title:'Rute 2: no campo de Boaz', ref:'Rt 2'
    {q:'Por que Boaz é um exemplo de alguém que vive a lei de Deus?',
     com:'A lei mandava deixar as espigas caídas para o pobre e o estrangeiro (Lv 19:9-10). Boaz foi além: deixou Rute colher entre as gavelas e mandou deixar cair punhados de propósito (Rt 2:15-16). E saudava os trabalhadores em nome do Senhor (Rt 2:4). Matthew Henry diz: na bondade de Boaz para com Rute, notemos a bondade do Senhor Jesus Cristo para com os pobres pecadores.', refs:'Lv 19:9-10; Rt 2:4-16; Tg 2:15-17'},
    {q:'Boaz disse que Rute veio se abrigar sob as asas do Senhor (Rt 2:12). Quem usou essa mesma imagem para si mesmo?',
-    ops:['Jesus, chorando sobre Jerusalém','Faraó, no Egito','Golias, contra Israel'],
+    ops:['Jesus, chorando sobre Jerusalém','Moisés, ao se despedir do povo de Israel','Davi, chorando sobre a morte de Saul'],
     com:'Quantas vezes quis eu ajuntar os teus filhos, como a galinha ajunta os seus pintos debaixo das asas (Mt 23:37). A imagem das asas fala de abrigo, cuidado e proteção (Sl 91:4). Rute se abrigou sob as asas do Deus de Israel, e Jesus é esse abrigo.', refs:'Rt 2:12; Sl 91:4; Mt 23:37'}
   ],
   comparar:{t:'sob as asas', passagens:[
@@ -210,12 +210,12 @@ CAPS.push({...ERA, id:'rute-eira', title:'Rute 3: na eira, estende a tua aba', r
   leitura:'Rute 3; Rute 2:12; Ezequiel 16:8; Provérbios 31:10; Mateus 11:28-30; Efésios 5:25-27',
   interpretar:[
    {q:'Rute pediu: estende a tua aba sobre a tua serva (Rt 3:9). O que ela estava pedindo?',
-    ops:['Casamento e proteção, que Boaz agisse como remidor','Que Boaz lhe desse uma roupa nova','Que Boaz a mandasse de volta a Moabe'],
+    ops:['Casamento e proteção, que Boaz agisse como remidor','Comida e trabalho, que Boaz lhe desse uma parte do campo','Perdão e esmola, que Boaz esquecesse que ela era de Moabe'],
     com:'Estender a aba era sinal de casamento e proteção (Ez 16:8). Rute pediu porque tu és o remidor (Rt 3:9): ela apelou ao direito e ao dever de Boaz como parente. E a palavra "aba" é a mesma de "asas" em Rute 2:12. Boaz tinha falado das asas de Deus; agora ele mesmo é chamado a ser o abrigo dela.', refs:'Rt 2:12; 3:9; Ez 16:8'},
    {q:'Boaz chamou Rute de "mulher virtuosa" (Rt 3:11). Onde mais aparece essa expressão?',
     com:'Mulher virtuosa, quem a achará? (Pv 31:10). Na Bíblia hebraica, o livro de Rute vem logo depois de Provérbios, como se Rute fosse o exemplo vivo da mulher de Provérbios 31. E Boaz também é chamado de homem valente (Rt 2:1), com a mesma palavra: os dois são descritos com o mesmo valor.', refs:'Rt 2:1; 3:11; Pv 31:10-31'},
    {q:'Por que Noemi disse a Rute: sossega (Rt 3:18)?',
-    ops:['Porque Boaz não descansaria até concluir o negócio','Porque não havia mais nada a fazer','Porque Boaz tinha desistido'],
+    ops:['Porque Boaz não descansaria até concluir o negócio','Porque a colheita já tinha acabado e era tempo de descansar','Porque Boaz já tinha decidido casar com outra mulher'],
     com:'Aquele homem não descansará até que conclua hoje este negócio (Rt 3:18). Rute fez a sua parte; o resto estava com o remidor. Cristo é o Remidor que não descansou até poder dizer na cruz: está consumado (Jo 19:30). Por isso o crente pode sossegar.', refs:'Rt 3:18; Jo 19:30; Hb 4:9-10'}
   ],
   comparar:{t:'estende a tua aba', passagens:[
@@ -286,12 +286,12 @@ CAPS.push({...ERA, id:'rute-porta', title:'Rute 4: à porta, o remidor e o rei',
   leitura:'Rute 4; Levítico 25:23-28; Deuteronômio 25:5-10; Miquéias 5:2; Mateus 1:1-6; 1 Pedro 1:18-19',
   interpretar:[
    {q:'O outro remidor disse: para mim não a poderei redimir, para que não cause dano à minha herança (Rt 4:6). O que isso mostra?',
-    ops:['Que ele pôs o próprio interesse acima do resgate da família','Que ele era pobre demais para comprar','Que a lei proibia o resgate'],
+    ops:['Que ele pôs o próprio interesse acima do resgate da família','Que ele era pobre demais e não tinha como pagar nem uma parte daquele campo','Que a lei proibia o resgate quando a viúva era de um povo estrangeiro'],
     com:'Ele queria a terra, mas não a viúva moabita e o nome do falecido. Resgatar custava caro. O nome dele nem ficou registrado. Matthew Henry aplica: muitos rejeitam a salvação de Cristo com medo de estragar a sua herança.', refs:'Rt 4:3-8; Mc 8:35-36; Fp 3:7-8'},
    {q:'Em que Boaz é uma figura de Cristo?',
     com:'O remidor precisava ser parente, poder pagar e querer resgatar. Boaz era parente, tinha recursos e quis resgatar a herança e Rute, mesmo com custo (Rt 4:9-10). Cristo se fez nosso parente na carne (Hb 2:14) e pagou o preço com o seu sangue (1Pe 1:18-19). E quis nos salvar: amou a igreja e se entregou por ela (Ef 5:25).', refs:'Rt 3:12-13; 4:9-10; Hb 2:14-17; 1Pe 1:18-19'},
    {q:'Como termina o livro de Rute?',
-    ops:['Com a genealogia que leva a Davi','Com Rute voltando para Moabe','Com a morte de Boaz'],
+    ops:['Com a genealogia que leva a Davi','Com a volta de Rute para Moabe','Com a morte de Boaz na guerra'],
     com:'Obede gerou a Jessé, e Jessé gerou a Davi (Rt 4:22). Uma história escondida, nos dias dos juízes, preparava o rei de Israel. E de Davi viria, em Belém, o Rei maior (Mt 1:1; Lc 2:11). Matthew Henry diz que Rute, sendo antepassada de Cristo, serviu à felicidade de todos os que serão salvos por ele, também dos gentios.', refs:'Rt 4:17-22; Mt 1:1-6; Lc 2:11'}
   ],
   comparar:{t:'o remidor', passagens:[

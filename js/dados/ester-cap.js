@@ -50,12 +50,12 @@ CAPS.push({...RET, id:'et-01', title:'Ester 1: o banquete de Assuero e a rainha 
   leitura:'Ester 1; Esdras 4:6; Daniel 6:8; Provérbios 16:32; 21:1; Romanos 8:28',
   interpretar:[
    {q:'O que o banquete mostra sobre Assuero?',
-    ops:['Um rei que queria exibir a sua riqueza e glória','Um rei humilde','Um rei que temia a Deus'],
+    ops:['Um rei que queria exibir a sua riqueza e glória','Um rei que queria ajudar os pobres da cidade de Susã','Um rei que temia a Deus e honrava as suas leis'],
     com:'Para mostrar as riquezas da glória do seu reino (Et 1:4).', refs:'Et 1:3-8'},
    {q:'Por que o nome de Deus não aparece no livro?',
     com:'O livro mostra Deus agindo escondido, pela providência, por trás das escolhas e dos acasos (Et 4:14; Pv 21:1).', refs:'Et 4:14; Pv 21:1'},
    {q:'Por que a lei dos medos e persas importa?',
-    ops:['Não podia ser revogada, o que será decisivo na história','Era escrita em ouro','Só valia em Susã'],
+    ops:['Não podia ser revogada, o que será decisivo na história','Só podia ser lida pelo próprio rei, o que atrasaria as notícias','Mudava a cada novo ano, o que confundia todo o povo'],
     com:'Se escreva nas leis da Pérsia e da Média e não se revogue (Et 1:19; 8:8).', refs:'Et 1:19; 8:8'}
   ],
   comparar:{t:'Deus por trás dos reis', passagens:[
@@ -113,12 +113,12 @@ CAPS.push({...RET, id:'et-02', title:'Ester 2: Ester se torna rainha', ref:'Et 2
   leitura:'Ester 2; Gênesis 39:1-6,21; Daniel 1:8-9; Salmo 68:5-6; Tiago 1:27; Hebreus 6:10',
   interpretar:[
    {q:'Que papel Mardoqueu teve na vida de Ester?',
-    ops:['Criou-a como filha e continuou cuidando dela no palácio','Foi seu marido','Foi seu inimigo'],
+    ops:['Criou-a como filha e continuou cuidando dela no palácio','Entregou-a ao rei em troca de um cargo importante no palácio','Conheceu-a só depois que ela já era rainha da Pérsia'],
     com:'Mardoqueu a tomou por sua filha... e passeava cada dia diante do pátio (Et 2:7,11).', refs:'Et 2:7,11,20'},
    {q:'Como Ester se parece com José e Daniel?',
     com:'Os três eram exilados que alcançaram graça diante de autoridades estrangeiras e chegaram a posições onde Deus os usaria (Et 2:15-17; Gn 39:21; Dn 1:9).', refs:'Gn 39:21; Dn 1:9; Et 2:15-17'},
    {q:'Por que o registro nas crônicas é importante?',
-    ops:['Deus usará esse favor esquecido para salvar Mardoqueu','Porque era o primeiro livro da Pérsia','Porque Ester o escreveu'],
+    ops:['Deus usará esse favor esquecido para salvar Mardoqueu','Deus usará essa prova para acusar Mardoqueu diante do rei','Nele estava escrito que Ester era judia desde o início'],
     com:'Foi escrito nas crônicas perante o rei (Et 2:23; 6:1-3).', refs:'Et 2:23; 6:1-3'}
   ],
   comparar:{t:'graça diante dos reis', passagens:[
@@ -178,12 +178,12 @@ CAPS.push({...RET, id:'et-03', title:'Ester 3: Hamã e o decreto', ref:'Et 3',
   leitura:'Êxodo 17:8-16; 1 Samuel 15; Ester 3; Salmo 2; Provérbios 16:33; Daniel 3:12-18; Atos 5:29',
   interpretar:[
    {q:'Por que Mardoqueu não se prostrava?',
-    ops:['Por fidelidade a Deus e ao seu povo, contra a honra exigida por Hamã','Porque estava doente','Porque não viu Hamã'],
+    ops:['Por fidelidade a Deus e ao seu povo, contra a honra exigida por Hamã','Por inveja, porque queria para si o cargo que o rei tinha dado a Hamã','Por não saber que o rei tinha dado aquela ordem a todos os servos'],
     com:'Ele lhes tinha declarado que era judeu (Et 3:4); como os amigos de Daniel, não se curvou (Dn 3:18).', refs:'Et 3:2-4; Dn 3:18'},
    {q:'O que a reação de Hamã revela?',
     com:'Um orgulho ferido que queria destruir não só um homem, mas um povo inteiro (Et 3:5-6).', refs:'Et 3:5-6'},
    {q:'O que a data sorteada mostra?',
-    ops:['Que até a sorte está nas mãos de Deus, que deu tempo para agir','Que Hamã tinha poderes','Que Deus não estava lá'],
+    ops:['Que até a sorte está nas mãos de Deus, que deu tempo para agir','Que Hamã sabia escolher bem as datas e teve sorte naquele mês','Que o rei queria adiar o decreto para ajudar o povo judeu'],
     com:'A sorte se lança no regaço, mas do Senhor procede toda a sua disposição (Pv 16:33).', refs:'Et 3:7; Pv 16:33'}
   ],
   comparar:{t:'não se curvar', passagens:[
@@ -241,12 +241,12 @@ CAPS.push({...RET, id:'et-04', title:'Ester 4: para tal tempo como este', ref:'E
   leitura:'Ester 4; Gênesis 50:20; Joel 2:12-13; João 15:13; Filipenses 2:3-8; Hebreus 4:14-16',
   interpretar:[
    {q:'Por que Ester hesitou?',
-    ops:['Entrar sem ser chamada podia custar a vida','Ela não se importava','O rei estava viajando'],
+    ops:['Entrar sem ser chamada podia custar a vida','Não acreditava na notícia de Mardoqueu','Preferia que outra pessoa salvasse os judeus'],
     com:'Uma só lei há: que morra, salvo se o rei estender para ele o cetro de ouro (Et 4:11).', refs:'Et 4:10-11'},
    {q:'O que a frase de Mardoqueu mostra sobre a fé dele?',
     com:'Ele confiava que Deus salvaria o povo de qualquer forma, e via a posição de Ester como parte do plano de Deus (Et 4:14).', refs:'Et 4:13-14'},
    {q:'Como Ester se preparou para o risco?',
-    ops:['Jejuou três dias com todo o povo e se entregou nas mãos de Deus','Fugiu','Pediu ajuda ao Egito'],
+    ops:['Jejuou três dias com todo o povo e se entregou nas mãos de Deus','Mandou preparar as suas melhores joias e estudou as leis do palácio','Escreveu uma carta ao rei e esperou a resposta durante três dias'],
     com:'Jejuai por mim... e, perecendo, pereço (Et 4:16).', refs:'Et 4:15-17'}
   ],
   comparar:{t:'o lugar certo na hora certa', passagens:[
@@ -305,12 +305,12 @@ CAPS.push({...RET, id:'et-05', title:'Ester 5: Ester diante do rei', ref:'Et 5',
   leitura:'Ester 5; Salmo 7:14-16; Provérbios 15:23; 16:18; Eclesiastes 5:10; 1 Timóteo 6:6-10; Hebreus 4:14-16',
   interpretar:[
    {q:'O que o cetro estendido significou?',
-    ops:['Que o rei aceitava Ester e a sua vida estava poupada','Que ela seria presa','Que o rei estava zangado'],
+    ops:['Que o rei aceitava Ester e a sua vida estava poupada','Que o rei daria a Ester o lugar de Hamã','Que a rainha devia sair dali imediatamente'],
     com:'Alcançou ela graça aos seus olhos; e o rei estendeu para Ester o cetro de ouro (Et 5:2).', refs:'Et 4:11; 5:2'},
    {q:'Por que Ester esperou para fazer o pedido?',
     com:'Agiu com prudência, preparando o momento; e a espera deu espaço para Deus agir naquela noite (Et 5:4-8; 6:1).', refs:'Et 5:4-8; 6:1'},
    {q:'O que a frase "tudo isto não me satisfaz" revela?',
-    ops:['Que o orgulho nunca se contenta, mesmo com tudo','Que Hamã era pobre','Que Hamã era humilde'],
+    ops:['Que o orgulho nunca se contenta, mesmo com tudo','Que Hamã era generoso e só queria mais para poder repartir','Que Hamã estava com pena de Mardoqueu e do seu povo'],
     com:'Tudo isto não me satisfaz, enquanto vejo o judeu Mardoqueu (Et 5:13).', refs:'Et 5:11-13; Ec 5:10'}
   ],
   comparar:{t:'o caminho até o trono', passagens:[

@@ -49,12 +49,12 @@ CAPS.push({...EXILIO, id:'ez-15', title:'Ezequiel 38–39: Gogue e Magogue', ref
   leitura:'Gênesis 10:1-3; Ezequiel 38–39; Joel 2:28-32; Atos 2:14-21; Apocalipse 20:7-10',
   interpretar:[
    {q:'Quem é Gogue em Ezequiel 38?',
-    ops:['O líder de uma coalizão de nações contra o povo de Deus nos últimos dias','Um rei de Israel','Um anjo de Deus'],
+    ops:['O líder de uma coalizão de nações contra o povo de Deus nos últimos dias','O profeta que substituiria Ezequiel e guiaria o povo de volta para a terra de Israel','O rei da Pérsia que deu aos judeus a permissão de reconstruir o templo de Jerusalém'],
     com:'Dirige o teu rosto contra Gogue, terra de Magogue (Ez 38:2).', refs:'Ez 38:1-16'},
    {q:'Por que Deus permite o ataque de Gogue?',
     com:'Para mostrar a sua grandeza e santidade diante das nações, vencendo ele mesmo os inimigos (Ez 38:16,23).', refs:'Ez 38:16-23'},
    {q:'Qual é a última promessa de Ez 39?',
-    ops:['Deus não esconderá mais o rosto e derramará o seu Espírito','Haverá outra guerra','Israel será esquecido'],
+    ops:['Deus não esconderá mais o rosto e derramará o seu Espírito','Deus dará a Israel as riquezas de todas as nações da terra','Deus destruirá também os que voltaram do cativeiro'],
     com:'Não esconderei mais deles o meu rosto, pois derramarei o meu Espírito (Ez 39:29).', refs:'Ez 39:25-29'}
   ],
   comparar:{t:'Gogue e Magogue', passagens:[
@@ -110,12 +110,12 @@ CAPS.push({...EXILIO, id:'ez-16', title:'Ezequiel 40–42: a visão do novo temp
   leitura:'1 Reis 6:14-22; Ezequiel 40–42; João 2:18-22; 1 Coríntios 3:16-17; Apocalipse 21:9-27',
   interpretar:[
    {q:'Quando e onde Ezequiel viu o novo templo?',
-    ops:['No 25º ano do exílio, em visão, num monte alto','No templo de Salomão','Depois de voltar a Jerusalém'],
+    ops:['No 25º ano do exílio, em visão, num monte alto','No 1º ano do exílio, acordado, junto ao rio Quebar','No dia em que voltou a Jerusalém, com os seus próprios olhos'],
     com:'No ano vigésimo quinto do nosso cativeiro... me pôs sobre um monte muito alto (Ez 40:1-2).', refs:'Ez 40:1-2'},
    {q:'Por que tantas medidas detalhadas?',
     com:'Para mostrar que Deus planeja com cuidado o lugar da sua morada e que a sua santidade está no centro (Ez 40–42).', refs:'Ez 40:5 – 42:20'},
    {q:'Qual era a função do muro ao redor?',
-    ops:['Separar o santo do profano','Proteger contra inimigos','Enfeitar o templo'],
+    ops:['Separar o santo do profano','Proteger a cidade dos inimigos','Dar sombra aos sacerdotes'],
     com:'Para fazer separação entre o santo e o profano (Ez 42:20).', refs:'Ez 42:20; 22:26'}
   ],
   comparar:{t:'a visão medida', passagens:[
@@ -171,12 +171,12 @@ CAPS.push({...EXILIO, id:'ez-17', title:'Ezequiel 43–44: a glória volta à ca
   leitura:'Ezequiel 10:18-19; 11:22-23; 43–44; João 1:14; Apocalipse 1:12-16; 21:1-3',
   interpretar:[
    {q:'Como a volta da glória se liga a Ez 10–11?',
-    ops:['Ela volta pelo mesmo caminho do oriente por onde tinha saído','É uma glória diferente','Não tem ligação'],
+    ops:['Ela volta pelo mesmo caminho do oriente por onde tinha saído','Ela volta por outro caminho, o do norte, porque o oriente ficou impuro','Ela não volta mais, e o templo da visão fica vazio para sempre'],
     com:'A glória do Deus de Israel vinha do caminho do oriente (Ez 43:2; compare Ez 11:23).', refs:'Ez 11:22-23; 43:1-5'},
    {q:'O que Deus promete em Ez 43:7?',
     com:'Que aquele lugar seria o seu trono e que ele habitaria no meio do povo para sempre (Ez 43:7).', refs:'Ez 43:6-9'},
    {q:'Por que só os filhos de Zadoque serviriam no altar?',
-    ops:['Porque foram fiéis quando outros se desviaram','Porque eram mais altos','Porque eram ricos'],
+    ops:['Porque foram fiéis quando outros se desviaram','Porque eram os mais ricos entre os levitas','Porque eram os únicos que voltaram do exílio'],
     com:'Os filhos de Zadoque, que guardaram a guarda do meu santuário (Ez 44:15).', refs:'Ez 44:10-16'}
   ],
   comparar:{t:'Deus habitando com o seu povo', passagens:[
@@ -232,12 +232,12 @@ CAPS.push({...EXILIO, id:'ez-18', title:'Ezequiel 45–46: o príncipe e as ofer
   leitura:'1 Reis 21:1-19; Ezequiel 45–46; Miqueias 6:8-11; Marcos 10:42-45; Lucas 22:24-27; 1 Coríntios 5:7-8',
   interpretar:[
    {q:'Por que o príncipe recebeu uma porção própria de terra?',
-    ops:['Para não precisar tomar a terra do povo','Para ficar mais rico','Para fazer guerra'],
+    ops:['Para não precisar tomar a terra do povo','Para plantar as uvas e o trigo do templo','Para construir ali um segundo santuário'],
     com:'E os meus príncipes nunca mais oprimirão o meu povo (Ez 45:8).', refs:'Ez 45:7-8; 46:18'},
    {q:'O que Deus exigia dos líderes em Ez 45:9-10?',
     com:'Parar a violência, praticar a justiça e usar balanças e medidas honestas (Ez 45:9-10).', refs:'Ez 45:9-12'},
    {q:'Como o príncipe se comportaria nas festas?',
-    ops:['Entrando e saindo no meio do povo','Ficando separado no palácio','Mandando o povo embora'],
+    ops:['Entrando e saindo no meio do povo','Ficando sentado num trono mais alto','Entrando antes de todos e sozinho'],
     com:'O príncipe entrará no meio deles, quando eles entrarem (Ez 46:10).', refs:'Ez 46:9-10'}
   ],
   comparar:{t:'o líder que serve', passagens:[
@@ -293,12 +293,12 @@ CAPS.push({...EXILIO, id:'ez-19', title:'Ezequiel 47: o rio que sai do templo', 
   leitura:'Gênesis 2:8-14; Salmo 46:4-5; Ezequiel 47; Zacarias 14:8; João 7:37-39; Apocalipse 22:1-5',
   interpretar:[
    {q:'De onde vinha o rio da visão?',
-    ops:['Do templo, a casa de Deus','Das montanhas do Líbano','Do mar Mediterrâneo'],
+    ops:['Do templo, a casa de Deus','Do palácio, a casa do rei','De uma fonte junto ao mar Morto'],
     com:'Saíam umas águas por debaixo do umbral da casa (Ez 47:1).', refs:'Ez 47:1-2'},
    {q:'O que o rio fazia com o mar Morto?',
     com:'Curava as suas águas e enchia o mar de vida e de peixes (Ez 47:8-10).', refs:'Ez 47:6-11'},
    {q:'Como Jesus usou a imagem do rio?',
-    ops:['Disse que de quem crê nele correriam rios de água viva, falando do Espírito','Disse para não beber água','Não usou'],
+    ops:['Disse que de quem crê nele correriam rios de água viva, falando do Espírito','Disse que quem bebesse da água do Jordão ficaria curado de todas as suas doenças','Disse que o rio secaria quando o templo fosse destruído pelos exércitos romanos'],
     com:'Rios de água viva correrão do seu ventre. E isso disse ele do Espírito (Jo 7:38-39).', refs:'Jo 7:37-39'}
   ],
   comparar:{t:'o rio de Deus', passagens:[
@@ -354,12 +354,12 @@ CAPS.push({...EXILIO, id:'ez-20', title:'Ezequiel 48: o Senhor está ali', ref:'
   leitura:'Êxodo 33:12-16; Ezequiel 1:1-3; 48; Mateus 1:21-23; 28:20; Apocalipse 21:1-14; 22:3-5',
   interpretar:[
    {q:'O que a divisão da terra entre as doze tribos mostra?',
-    ops:['O povo de Deus inteiro reunido de novo','Que haveria guerra entre as tribos','Que só Judá ficaria'],
+    ops:['O povo de Deus inteiro reunido de novo','Que cada tribo viveria separada e com um rei próprio','Que Judá recebeu mais terra que as outras tribos'],
     com:'Esta é a terra que sorteareis em herança às tribos de Israel (Ez 48:29).', refs:'Ez 48:1-29'},
    {q:'Como o fim de Ezequiel se liga ao começo do livro?',
     com:'O livro começa com a glória de Deus vista longe, no exílio, e termina com a cidade chamada "O Senhor está ali" (Ez 1:1-3; 48:35).', refs:'Ez 1:1-3,28; 48:35'},
    {q:'Onde o Apocalipse retoma Ez 48?',
-    ops:['Na nova Jerusalém de doze portas com os nomes das tribos','Na descrição de Babilônia','Nas cartas às igrejas'],
+    ops:['Na nova Jerusalém de doze portas com os nomes das tribos','Nas cartas às sete igrejas que ficavam na província da Ásia','Na visão dos quatro cavaleiros que saem pela terra'],
     com:'Tinha doze portas... os nomes das doze tribos dos filhos de Israel (Ap 21:12).', refs:'Ap 21:10-14'}
   ],
   comparar:{t:'Deus conosco', passagens:[

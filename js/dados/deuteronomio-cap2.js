@@ -58,7 +58,7 @@ CAPS.push({...ERA, id:'dt-06', title:'Deuteronômio 6: ouve, Israel', ref:'Dt 6'
    {q:'Onde se aprende a fé, segundo Dt 6?',
     com:'Em casa, no caminho, ao deitar e ao levantar (Dt 6:7). A família é a primeira escola da fé; os pais contam e vivem a palavra.', refs:'Dt 6:6-9,20-25; 2Tm 1:5; 3:15'},
    {q:'Como Jesus usou Deuteronômio 6?',
-    ops:['Respondeu à tentação e resumiu a lei com ele','Nunca citou','Disse que estava superado'],
+    ops:['Respondeu à tentação e resumiu a lei com ele','Mostrou que aquela lei já não tinha valor algum','Leu o capítulo inteiro na sinagoga de Nazaré'],
     com:'Contra o diabo, citou Dt 6:13 e 6:16 (Mt 4:7,10); e chamou Dt 6:4-5 de primeiro mandamento (Mc 12:29-30).', refs:'Mt 4:7,10; Mc 12:29-30'}
   ],
   comparar:{t:'o primeiro mandamento', passagens:[
@@ -114,12 +114,12 @@ CAPS.push({...ERA, id:'dt-07', title:'Deuteronômio 7: um povo santo, escolhido 
   leitura:'Deuteronômio 7; 1 Coríntios 1:26-31; Efésios 1:3-6; 1 Pedro 2:9-10',
   interpretar:[
    {q:'Por que o casamento com os cananeus era proibido?',
-    ops:['Porque desviaria o coração para outros deuses','Por causa da raça deles','Porque eram pobres'],
+    ops:['Porque desviaria o coração para outros deuses','Porque os cananeus eram pobres e não tinham terras','Porque os casamentos deviam ser só dentro da família'],
     com:'Fariam desviar teus filhos de mim (Dt 7:4). A questão era a fé; estrangeiras convertidas, como Rute, foram acolhidas.', refs:'Dt 7:3-4; Rt 1:16; 2Co 6:14'},
    {q:'O que Dt 7:7-8 ensina sobre a escolha de Deus?',
     com:'Que ela não se baseia no valor do escolhido, mas no amor e na fidelidade de quem escolhe. Ninguém pode se orgulhar (1Co 1:29).', refs:'Dt 7:7-8; 1Co 1:26-31'},
    {q:'Que consolo há em "pouco a pouco"?',
-    ops:['A vitória é certa, mesmo que gradual','Que nunca haverá vitória','Que Deus é lento por fraqueza'],
+    ops:['A vitória é certa, mesmo que gradual','A vitória depende de ter bastante paciência','A demora prova que Deus se cansou'],
     com:'Deus tinha razões para o ritmo (Dt 7:22). Assim também na santificação: a obra começada será completada (Fp 1:6).', refs:'Dt 7:22; Fp 1:6'}
   ],
   comparar:{t:'escolhidos', passagens:[
@@ -180,12 +180,12 @@ CAPS.push({...ERA, id:'dt-08', title:'Deuteronômio 8: não só de pão viverá 
   leitura:'Deuteronômio 8; Mateus 4:1-4; Lucas 12:15-21; 1 Coríntios 4:7; 1 Timóteo 6:6-10,17-19',
   interpretar:[
    {q:'Por que Deus deixou o povo passar fome?',
-    ops:['Para humilhar, provar e ensinar a viver da palavra','Porque não tinha pão','Para que voltassem ao Egito'],
+    ops:['Para humilhar, provar e ensinar a viver da palavra','Para castigar os que tinham saído do Egito com ouro','Para que as crianças crescessem fortes no deserto'],
     com:'Para te humilhar, para te tentar, para saber o que estava no teu coração (Dt 8:2-3).', refs:'Dt 8:2-3; Hb 12:10-11'},
    {q:'Como Jesus usou Dt 8:3?',
     com:'Com fome, depois de quarenta dias no deserto, respondeu ao diabo: nem só de pão viverá o homem (Mt 4:4). Onde Israel murmurou, Jesus confiou.', refs:'Mt 4:1-4'},
    {q:'O que é perigoso na prosperidade?',
-    ops:['Esquecer que Deus dá a força e achar que tudo veio de nós','Ter comida','Morar em casa boa'],
+    ops:['Esquecer que Deus dá a força e achar que tudo veio de nós','Ter mais gado do que é possível alimentar e perder parte dele na seca','Dar aos pobres mais do que se deve e acabar sem nada para a família'],
     com:'A minha força me adquiriu este poder (Dt 8:17). O antídoto é lembrar e louvar (Dt 8:10,18).', refs:'Dt 8:10-18; 1Tm 6:17'}
   ],
   comparar:{t:'o pão', passagens:[
@@ -241,12 +241,12 @@ CAPS.push({...ERA, id:'dt-09', title:'Deuteronômio 9–10: não por causa da tu
   leitura:'Êxodo 32; Deuteronômio 9:1 – 10:11; Salmo 106:19-23; Tito 3:3-7; Hebreus 7:25',
   interpretar:[
    {q:'Por que Moisés insiste que não era pela justiça de Israel?',
-    ops:['Para impedir o orgulho e mostrar a graça de Deus','Para humilhar sem motivo','Porque Israel era pior que todos'],
+    ops:['Para impedir o orgulho e mostrar a graça de Deus','Para que o povo deixasse de guardar os mandamentos','Para mostrar que os cananeus eram um povo inocente'],
     com:'Não digas no teu coração: por causa da minha justiça (Dt 9:4). A terra era presente da graça.', refs:'Dt 9:4-6; Ef 2:8-9'},
    {q:'Por que a intercessão de Moisés foi tão importante?',
     com:'Deus disse que destruiria o povo e Arão (Dt 9:14,20). Moisés se prostrou quarenta dias, apelando à honra de Deus e à promessa aos pais (Dt 9:25-29), e foi ouvido (Dt 10:10).', refs:'Dt 9:13-29; 10:10'},
    {q:'O que significa guardar as novas tábuas na arca?',
-    ops:['A aliança renovada ficou no centro, sob o propiciatório','Que a lei foi escondida para sempre','Que as tábuas eram perigosas'],
+    ops:['A aliança renovada ficou no centro, sob o propiciatório','As tábuas ficaram escondidas para que ninguém as lesse','A aliança anterior foi esquecida e trocada por outra'],
     com:'As tábuas ficaram na arca, debaixo do lugar onde se aspergia o sangue (Dt 10:5; Êx 25:21-22). A lei e a expiação, juntas.', refs:'Dt 10:1-5; Êx 25:16-22'}
   ],
   comparar:{t:'não por mérito', passagens:[
@@ -311,7 +311,7 @@ CAPS.push({...ERA, id:'dt-10', title:'Deuteronômio 10: que é que o Senhor pede
    {q:'O que significa circuncidar o coração?',
     com:'Tirar a dureza, o orgulho e a rebeldia, deixando o coração sensível a Deus (Dt 10:16). O sinal exterior não bastava sem o coração mudado (Rm 2:29).', refs:'Dt 10:16; 30:6; Rm 2:28-29'},
    {q:'Por que lembrar que "fostes estrangeiros"?',
-    ops:['Para tratar os fracos como Deus os tratou','Para ter vergonha do passado','Para se vingar do Egito'],
+    ops:['Para tratar os fracos como Deus os tratou','Para que Israel nunca mais recebesse estranhos','Para que o povo sentisse vergonha dos pais'],
     com:'Quem foi acolhido por Deus quando era fraco deve acolher os fracos (Dt 10:18-19).', refs:'Dt 10:18-19; Êx 23:9; Ef 2:12-13'}
   ],
   comparar:{t:'o que Deus pede', passagens:[
@@ -367,12 +367,12 @@ CAPS.push({...ERA, id:'dt-11', title:'Deuteronômio 11: a terra que bebe a chuva
   leitura:'Deuteronômio 11; 1 Reis 17:1; 18:41-45; Joel 2:21-27; Tiago 5:7-18',
   interpretar:[
    {q:'Por que a dependência da chuva era uma lição?',
-    ops:['Ensinava a confiar em Deus todos os anos','Mostrava que a terra era ruim','Fazia o povo voltar ao Egito'],
+    ops:['Ensinava a confiar em Deus todos os anos','Ensinava a guardar água em cisternas no verão','Mostrava que o Egito era melhor do que Canaã'],
     com:'No Egito, o rio parecia garantir tudo; em Canaã, era preciso olhar para o céu (Dt 11:10-12).', refs:'Dt 11:10-12; Sl 65:9-13'},
    {q:'Por que a idolatria ligava-se à seca?',
     com:'Os cananeus adoravam Baal como deus da chuva. Ao fechar os céus, o Senhor mostrava que ele, e não Baal, dá a chuva (Dt 11:16-17; 1Rs 17:1; 18:38-45).', refs:'Dt 11:16-17; 1Rs 17–18'},
    {q:'Onde a bênção e a maldição seriam proclamadas?',
-    ops:['Nos montes Gerizim e Ebal','No Sinai e no Nebo','No Jordão'],
+    ops:['Nos montes Gerizim e Ebal','Nos montes Sinai e Horebe','Nos montes Nebo e Carmelo'],
     com:'Bênção sobre o monte Gerizim, maldição sobre o monte Ebal (Dt 11:29), o que Josué fez (Js 8:33-34).', refs:'Dt 11:29-30; Js 8:30-35'}
   ],
   comparar:{t:'a chuva', passagens:[

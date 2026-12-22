@@ -51,12 +51,12 @@ CAPS.push({...ERA, id:'js-07', title:'Josué 6: os muros de Jericó', ref:'Js 6'
   leitura:'Josué 6; Hebreus 11:30-31; 2 Coríntios 10:3-5; Mateus 1:5',
   interpretar:[
    {q:'Por que Deus deu um plano tão estranho?',
-    ops:['Para que a vitória fosse claramente dele, pela fé e obediência','Porque o exército era pequeno','Para cansar os moradores'],
+    ops:['Para que a vitória fosse claramente dele, pela fé e obediência','Para que Jericó tivesse tempo de se render sem precisar de luta','Para que os soldados descansassem durante sete dias seguidos'],
     com:'Pela fé caíram os muros (Hb 11:30). Ninguém poderia dizer que foi força ou estratégia de Israel.', refs:'Js 6:2-5; Hb 11:30'},
    {q:'O que significava Jericó ser "anátema"?',
     com:'A cidade, primeiro fruto da conquista, foi inteiramente consagrada ao Senhor: o povo não podia ficar com nada para si (Js 6:17-19). Era como as primícias da terra.', refs:'Js 6:17-19; 7:1'},
    {q:'Como a salvação de Raabe mostra a graça?',
-    ops:['Uma estrangeira pecadora foi salva pela fé no meio do juízo','Ela mereceu por ser boa','Foi por acaso'],
+    ops:['Uma estrangeira pecadora foi salva pela fé no meio do juízo','Uma mulher rica foi salva porque pagou aos espias pela sua proteção','Uma israelita perdida foi achada pela família no meio dos cananeus'],
     com:'A casa com o cordão foi poupada (Js 6:22-25), e Raabe entrou no povo de Deus (Mt 1:5).', refs:'Js 6:22-25; Hb 11:31'}
   ],
   comparar:{t:'muralhas', passagens:[
@@ -117,12 +117,12 @@ CAPS.push({...ERA, id:'js-08', title:'Josué 7: o pecado de Acã', ref:'Js 7',
   leitura:'Josué 7; Salmo 32:1-5; Provérbios 28:13; Tiago 1:13-15; 1 João 1:8-9',
   interpretar:[
    {q:'Por que o pecado de um homem afetou todo o povo?',
-    ops:['Porque Israel era um só povo em aliança com Deus','Porque todos pecaram juntos','Por injustiça de Deus'],
+    ops:['Porque Israel era um só povo em aliança com Deus','Porque todos tinham roubado alguma coisa em Jericó','Porque Josué se recusou a orar pelos culpados'],
     com:'Israel pecou (Js 7:11). A comunidade era um corpo; o pecado escondido enfraquecia todos (1Co 5:6).', refs:'Js 7:1,11-12; 1Co 5:6-7'},
    {q:'Como o pecado de Acã se desenvolveu?',
     com:'Vi, cobicei, tomei, escondi (Js 7:21): o mesmo caminho de Eva (Gn 3:6) e de Davi (2Sm 11:2). O olhar alimentou o desejo, e o desejo virou ação e mentira.', refs:'Gn 3:6; Js 7:21; Tg 1:14-15'},
    {q:'Que esperança o vale de Acor ganha depois?',
-    ops:['Oseias diz que vai virar porta de esperança','Nenhuma','Vira um templo'],
+    ops:['Oseias diz que vai virar porta de esperança','Isaías diz que ali será construído o novo templo','Jeremias diz que ali nascerá o Rei de Israel'],
     com:'Darei o vale de Acor por porta de esperança (Os 2:15). Deus transforma o lugar do juízo em lugar de recomeço.', refs:'Os 2:15; Is 65:10'}
   ],
   comparar:{t:'esconder ou confessar', passagens:[
@@ -178,12 +178,12 @@ CAPS.push({...ERA, id:'js-09', title:'Josué 8: a conquista de Ai', ref:'Js 8:1-
   leitura:'Êxodo 17:8-13; Josué 8:1-29; Salmo 51:10-13; 1 João 1:9',
   interpretar:[
    {q:'O que a segunda batalha de Ai ensina sobre restauração?',
-    ops:['Deus volta a dar vitória quando o pecado é tratado','Que Deus esquece o pecado sem arrependimento','Que Ai era fraca'],
+    ops:['Deus volta a dar vitória quando o pecado é tratado','Deus só dá uma chance, e a vitória dependeu das armas','Deus esquece o pecado sem que ninguém precise tratá-lo'],
     com:'A mesma cidade que venceu Israel no pecado foi vencida depois do arrependimento (Js 7:5; 8:1).', refs:'Js 7:11-13; 8:1'},
    {q:'Por que desta vez o povo podia ficar com o despojo?',
     com:'Porque Deus permitiu (Js 8:2,27). Acã quis antes o que Deus daria depois; a impaciência e a cobiça roubam o que Deus planejava dar.', refs:'Js 7:21; 8:2,27'},
    {q:'O que a mão estendida de Josué lembra?',
-    ops:['As mãos erguidas de Moisés em Refidim','A vara no mar','A arca no Jordão'],
+    ops:['As mãos erguidas de Moisés em Refidim','A mão de Abraão erguida sobre Isaque','As mãos de Jacó cruzadas sobre os netos'],
     com:'Como Moisés com as mãos erguidas (Êx 17:11), Josué não abaixou a mão até o fim (Js 8:26).', refs:'Êx 17:11-12; Js 8:26'}
   ],
   comparar:{t:'recomeço', passagens:[
@@ -239,12 +239,12 @@ CAPS.push({...ERA, id:'js-10', title:'Josué 8: o altar no monte Ebal', ref:'Js 
   leitura:'Deuteronômio 27:1-13; Josué 8:30-35; Neemias 8:1-8; Colossenses 3:16',
   interpretar:[
    {q:'Por que parar a conquista para adorar?',
-    ops:['Porque a aliança com Deus era a base de toda vitória','Porque o exército estava cansado','Por acaso'],
+    ops:['Porque a aliança com Deus era a base de toda vitória','Porque os soldados estavam cansados e pediram uma pausa','Porque Josué queria pedir perdão aos moradores da terra'],
     com:'Josué fez exatamente o que Moisés mandou (Dt 27:2-8). A adoração e a palavra vinham antes de continuar a guerra.', refs:'Dt 27:2-8; Js 8:30-31'},
    {q:'Por que pedras sem ferro?',
     com:'Para que nada da arte humana "melhorasse" o altar (Êx 20:25). A aproximação de Deus é do jeito dele.', refs:'Êx 20:24-25; Dt 27:5-6'},
    {q:'Quem ouviu a lei?',
-    ops:['Todo o povo, até as crianças e os estrangeiros','Só os sacerdotes','Só os homens de guerra'],
+    ops:['Todo o povo, até as crianças e os estrangeiros','Só os anciãos, os juízes e os oficiais de Israel','Só os homens que tinham lutado contra a cidade de Ai'],
     com:'Palavra nenhuma houve que Josué não lesse perante toda a congregação, mulheres, meninos e estrangeiros (Js 8:35).', refs:'Js 8:35; Dt 31:12'}
   ],
   comparar:{t:'a leitura pública', passagens:[
@@ -302,12 +302,12 @@ CAPS.push({...ERA, id:'js-11', title:'Josué 9: o engano dos gibeonitas', ref:'J
   leitura:'Deuteronômio 20:10-18; Josué 9; 2 Samuel 21:1-6; Provérbios 3:5-6; Tiago 1:5',
   interpretar:[
    {q:'Por que os gibeonitas fingiram vir de longe?',
-    ops:['Porque a lei permitia aliança com cidades distantes','Porque eram viajantes','Para vender pão'],
+    ops:['Porque a lei permitia aliança com cidades distantes','Porque queriam vender pão e vinho aos israelitas','Porque tinham saído de Canaã muitos anos antes'],
     com:'Eles sabiam que Deus mandara destruir os povos de Canaã (Js 9:24) e que a paz só era permitida com os de longe (Dt 20:15).', refs:'Dt 20:10-18; Js 9:24'},
    {q:'Qual a lição de Js 9:14?',
     com:'Decisões que parecem óbvias também precisam de oração. Israel confiou nos olhos e nas provas, e foi enganado.', refs:'Js 9:14; Pv 3:5-6; Tg 1:5'},
    {q:'Por que Israel manteve o juramento?',
-    ops:['Porque juraram pelo Senhor, e a palavra dada a Deus não se quebra','Porque gostaram dos gibeonitas','Porque tinham medo deles'],
+    ops:['Porque juraram pelo Senhor, e a palavra dada a Deus não se quebra','Porque precisavam de lenhadores e não queriam perder aquela ajuda','Porque os gibeonitas eram mais fortes e ameaçaram começar uma guerra'],
     com:'Juramos pelo Senhor; por isso não lhes podemos tocar (Js 9:19). Quando Saul quebrou o juramento, houve juízo (2Sm 21:1).', refs:'Js 9:19-20; 2Sm 21:1; Sl 15:4'}
   ],
   comparar:{t:'consultar a Deus', passagens:[
@@ -364,12 +364,12 @@ CAPS.push({...ERA, id:'js-12', title:'Josué 10: o dia em que o sol parou', ref:
   leitura:'Josué 10; 2 Samuel 1:17-18; Habacuque 3:10-11; Tiago 5:16-18; Hebreus 1:3',
   interpretar:[
    {q:'O que a defesa de Gibeom mostra?',
-    ops:['Que Israel cumpriu a aliança, mesmo feita por engano','Que Israel queria terras','Que Gibeom era rica'],
+    ops:['Que Israel cumpriu a aliança, mesmo feita por engano','Que Israel se arrependeu da aliança e quis voltar atrás','Que os gibeonitas eram parentes distantes de Israel'],
     com:'Os gibeonitas pediram socorro e Josué subiu (Js 10:6-7). Deus abençoou a fidelidade à palavra dada (Js 10:8).', refs:'Js 9:19; 10:6-8'},
    {q:'Como entender o sol parado?',
     com:'O texto descreve o que se viu da terra, como nós dizemos "o sol nasce" (Js 10:13). O ponto é que o Senhor, Criador do céu, ouviu a oração de um homem e estendeu o dia da vitória (Js 10:14).', refs:'Js 10:12-14; Sl 74:16-17; Hb 1:3'},
    {q:'Qual a conclusão do capítulo?',
-    ops:['O Senhor pelejava por Israel','Josué era o maior general','Os amorreus eram fracos'],
+    ops:['O Senhor pelejava por Israel','O sol obedecia a Josué','Israel lutava com armas melhores'],
     com:'Tomou Josué todos estes reis... porquanto o Senhor, Deus de Israel, pelejava por Israel (Js 10:42).', refs:'Js 10:14,42'}
   ],
   comparar:{t:'o Senhor peleja', passagens:[

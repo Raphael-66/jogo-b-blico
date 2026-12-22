@@ -55,12 +55,12 @@ CAPS.push({...ERA, id:'dt-12', title:'Deuteronômio 12: o lugar que o Senhor esc
   leitura:'Deuteronômio 12; 1 Reis 8:27-30; João 4:19-24; 1 Coríntios 10:31',
   interpretar:[
    {q:'Por que um só lugar de sacrifício?',
-    ops:['Para proteger a adoração pura e unir o povo','Para dar trabalho aos levitas','Porque o povo era pequeno'],
+    ops:['Para proteger a adoração pura e unir o povo','Para que os sacerdotes controlassem o dinheiro','Para que as outras cidades não crescessem'],
     com:'Nos altos, o culto ao Senhor logo se misturava com Baal (Dt 12:4,30). Um só lugar, escolhido por Deus, guardava a adoração verdadeira.', refs:'Dt 12:4-14,29-31'},
    {q:'O que a alegria tem a ver com adoração?',
     com:'Deus mandou comer e se alegrar perante ele, com toda a casa, os servos e o levita (Dt 12:7,12,18). A adoração bíblica é celebração da bondade de Deus.', refs:'Dt 12:7,12,18; Sl 100:2'},
    {q:'Qual o princípio de Dt 12:32?',
-    ops:['Não acrescentar nem tirar nada do que Deus ordenou','Fazer o que parecer melhor','Seguir os costumes dos vizinhos'],
+    ops:['Não acrescentar nem tirar nada do que Deus ordenou','Mudar o que for preciso, conforme o costume de cada lugar','Guardar só os mandamentos que fazem sentido para nós'],
     com:'Tudo o que eu te ordeno... nada lhe acrescentarás, nem diminuirás (Dt 12:32). A adoração segue a palavra de Deus.', refs:'Dt 4:2; 12:32; Ap 22:18-19'}
   ],
   comparar:{t:'o lugar', passagens:[
@@ -116,12 +116,12 @@ CAPS.push({...ERA, id:'dt-13', title:'Deuteronômio 13: o falso profeta e a sedu
   leitura:'Deuteronômio 13; Mateus 24:23-25; Gálatas 1:6-9; 1 João 4:1-6',
   interpretar:[
    {q:'Qual o critério para provar um profeta em Dt 13?',
-    ops:['Se ele leva ao Deus verdadeiro e à sua palavra','Se faz sinais','Se é popular'],
+    ops:['Se ele leva ao Deus verdadeiro e à sua palavra','Se os sinais que ele faz acontecem mesmo, venham de onde vierem','Se o povo gosta dele e muitos o seguem'],
     com:'Mesmo com sinal cumprido, se diz "vamos após outros deuses", é falso (Dt 13:1-3).', refs:'Dt 13:1-5; Gl 1:8'},
    {q:'Por que Deus permitiria um falso sinal?',
     com:'Para provar o amor do povo: se amais o Senhor de todo o coração (Dt 13:3). A fidelidade se mostra quando algo impressionante tenta nos afastar.', refs:'Dt 8:2; 13:3; Tg 1:12'},
    {q:'Como essa lei se aplica hoje?',
-    ops:['Pela disciplina espiritual e pela firmeza na verdade, não pela espada','Pela violência contra quem pensa diferente','Não se aplica'],
+    ops:['Pela disciplina espiritual e pela firmeza na verdade, não pela espada','Pela força da lei e pelo castigo físico de quem ensina o erro','Pelo silêncio diante do erro, para que haja paz entre todos'],
     com:'A igreja não executa ninguém; ela ensina, adverte e, se preciso, disciplina (1Co 5:12-13; Tt 3:10).', refs:'1Co 5:11-13; Tt 3:10'}
   ],
   comparar:{t:'falsos profetas', passagens:[
@@ -182,12 +182,12 @@ CAPS.push({...ERA, id:'dt-14', title:'Deuteronômio 14–15: dízimos e o ano da
   leitura:'Deuteronômio 14:22 – 15:18; Mateus 6:12; 18:21-35; 2 Coríntios 9:6-9',
   interpretar:[
    {q:'O que o dízimo ensinava?',
-    ops:['A temer a Deus e a se alegrar com ele, cuidando dos pobres','A pagar imposto ao rei','A guardar dinheiro'],
+    ops:['A temer a Deus e a se alegrar com ele, cuidando dos pobres','A guardar uma reserva para a velhice, sem depender de ninguém','A sustentar o rei e o seu exército nos tempos de guerra'],
     com:'Para que aprendas a temer ao Senhor (Dt 14:23); e o terceiro ano alimentava o levita, o órfão, a viúva e o estrangeiro (Dt 14:29).', refs:'Dt 14:22-29'},
    {q:'Qual era o perigo que Deus previu em Dt 15:9?',
     com:'Um coração mesquinho que deixasse de emprestar porque o ano da remissão estava perto. Deus via o coração, não só a regra.', refs:'Dt 15:7-11'},
    {q:'Por que lembrar do Egito ao libertar o servo?',
-    ops:['Porque Deus resgatou Israel da servidão','Para odiar os egípcios','Para guardar história'],
+    ops:['Porque Deus resgatou Israel da servidão','Porque os servos hebreus tinham vindo de lá','Porque o Egito também libertava os servos'],
     com:'Lembrar-te-ás de que foste servo... e o Senhor te resgatou (Dt 15:15). A graça recebida vira generosidade.', refs:'Dt 15:15; Mt 18:32-33'}
   ],
   comparar:{t:'perdão de dívidas', passagens:[
@@ -244,12 +244,12 @@ CAPS.push({...ERA, id:'dt-15', title:'Deuteronômio 16: as três festas de pereg
   leitura:'Levítico 23; Deuteronômio 16:1-17; Lucas 22:7-20; Atos 2:1-11; 2 Coríntios 9:6-8',
   interpretar:[
    {q:'O que as três festas tinham em comum?',
-    ops:['Eram no lugar escolhido e com alegria diante de Deus','Eram jejuns tristes','Eram só para sacerdotes'],
+    ops:['Eram no lugar escolhido e com alegria diante de Deus','Eram só para os sacerdotes, dentro do santuário','Eram no inverno, quando não havia trabalho no campo'],
     com:'Todas eram no lugar que o Senhor escolhesse (Dt 16:2,11,15) e marcadas por lembrança e alegria.', refs:'Dt 16:1-17'},
    {q:'Por que incluir o órfão, a viúva e o estrangeiro?',
     com:'Porque a alegria de Israel nascia da graça recebida no Egito; quem foi servo deve abrir a mesa (Dt 16:11-12).', refs:'Dt 16:11-14; Lc 14:12-14'},
    {q:'O que significa "não aparecerá vazio"?',
-    ops:['Cada um traz uma oferta conforme a bênção recebida','Era preciso ir com muita gente','Não ir com fome'],
+    ops:['Cada um traz uma oferta conforme a bênção recebida','Todos trazem a mesma quantia, sejam ricos ou pobres','Ninguém entra na festa se não vestir uma roupa nova'],
     com:'Cada um conforme o dom da sua mão, conforme a bênção do Senhor (Dt 16:17).', refs:'Dt 16:16-17; 2Co 9:7'}
   ],
   comparar:{t:'as festas', passagens:[
@@ -310,12 +310,12 @@ CAPS.push({...ERA, id:'dt-16', title:'Deuteronômio 16–17: juízes, sacerdotes
   leitura:'Deuteronômio 16:18 – 17:20; 1 Samuel 8; 1 Reis 10:26 – 11:6; Marcos 14:55-59',
   interpretar:[
    {q:'Por que a lei exigia duas ou três testemunhas?',
-    ops:['Para proteger contra acusações falsas','Para atrasar o juízo','Para encher o tribunal'],
+    ops:['Para proteger contra acusações falsas','Para que o julgamento durasse mais tempo','Para que os juízes pudessem descansar'],
     com:'Por boca de uma só testemunha, não morrerá (Dt 17:6). A vida humana exigia prova séria.', refs:'Dt 17:6-7; 19:15-19'},
    {q:'Quais as três tentações do rei?',
     com:'Cavalos (força militar e dependência do Egito), mulheres (alianças que desviam o coração) e ouro (riqueza que gera orgulho) (Dt 17:16-17). Salomão caiu nas três.', refs:'Dt 17:16-17; 1Rs 10:26 – 11:4'},
    {q:'Para que o rei devia ler a lei todos os dias?',
-    ops:['Para temer a Deus e não se elevar sobre os irmãos','Para decorar para o povo','Para impressionar estrangeiros'],
+    ops:['Para temer a Deus e não se elevar sobre os irmãos','Para ensinar os escribas a copiar o texto sem errar','Para poder mudar as leis que o povo não cumpria'],
     com:'Para que aprenda a temer ao Senhor... e não se levante o seu coração sobre os seus irmãos (Dt 17:19-20).', refs:'Dt 17:18-20; Js 1:8'}
   ],
   comparar:{t:'o rei', passagens:[
@@ -375,12 +375,12 @@ CAPS.push({...ERA, id:'dt-17', title:'Deuteronômio 18: um profeta como eu', ref
   leitura:'Deuteronômio 18; Isaías 8:19-20; João 6:14; Atos 3:19-26; Hebreus 1:1-2',
   interpretar:[
    {q:'Por que Deus proíbe adivinhação e consulta aos mortos?',
-    ops:['Porque ele mesmo fala ao seu povo e não quer que busquem outros poderes','Porque não funcionavam','Porque eram caras'],
+    ops:['Porque ele mesmo fala ao seu povo e não quer que busquem outros poderes','Porque os adivinhos cobravam caro e deixavam o povo sem dinheiro para as ofertas','Porque só os sacerdotes podiam consultar os mortos em nome de todo o povo'],
     com:'Não te permitiu o Senhor assim; o Senhor te despertará um profeta (Dt 18:14-15). Buscar o oculto é desconfiar da palavra de Deus.', refs:'Dt 18:9-15; Is 8:19-20'},
    {q:'Como reconhecer um falso profeta, segundo Dt 18?',
     com:'Se a palavra que ele diz em nome do Senhor não se cumpre, o Senhor não falou (Dt 18:21-22). Somado a Dt 13: se leva a outros deuses, também é falso.', refs:'Dt 13:1-5; 18:20-22'},
    {q:'Quem é o profeta como Moisés?',
-    ops:['Jesus, segundo Pedro e Estêvão','Josué','Elias'],
+    ops:['Jesus, segundo Pedro e Estêvão','Josué, segundo Estêvão e Paulo','Elias, segundo Pedro e João'],
     com:'Pedro cita Dt 18:15 sobre Jesus (At 3:22-23), e Estêvão também (At 7:37). No monte, o Pai disse: a ele ouvi (Mt 17:5).', refs:'At 3:22-23; 7:37; Mt 17:5'}
   ],
   comparar:{t:'a ele ouvireis', passagens:[

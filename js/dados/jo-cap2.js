@@ -49,12 +49,12 @@ CAPS.push({...PAT, id:'jo-08', title:'Jó 18–19: eu sei que o meu Redentor viv
   leitura:'Levítico 25:25; Rute 4:1-10; Jó 18–19; Isaías 59:20; 1 Coríntios 15:51-57; 1 João 3:2; Apocalipse 1:17-18',
   interpretar:[
    {q:'Por que as palavras de Bildade feriam Jó?',
-    ops:['Descreviam o fim do ímpio com as perdas que Jó tinha sofrido','Eram elogios','Falavam de outra pessoa conhecida'],
+    ops:['Descreviam o fim do ímpio com as perdas que Jó tinha sofrido','Contavam aos vizinhos os segredos que Jó lhe tinha confiado antes','Diziam que Jó não era o verdadeiro pai dos filhos que morreram'],
     com:'A luz do ímpio se apagará... não terá filho nem neto (Jó 18:5,19).', refs:'Jó 18:5-21'},
    {q:'O que significa "Redentor" (goel)?',
     com:'O parente próximo que resgata e defende o familiar, como Boaz fez com Rute (Rt 4:4-6). Jó crê que tem um defensor vivo (Jó 19:25).', refs:'Lv 25:25; Rt 4:4-6; Jó 19:25'},
    {q:'Que esperança Jó expressou em Jó 19:26-27?',
-    ops:['Ver a Deus com os próprios olhos, mesmo depois da morte','Voltar a ser rico','Ser vingado dos amigos'],
+    ops:['Ver a Deus com os próprios olhos, mesmo depois da morte','Ver os seus inimigos castigados antes do fim daquele ano','Ver os seus filhos de volta, vivos, na sua antiga casa'],
     com:'Depois de consumida a minha pele, ainda em minha carne verei a Deus (Jó 19:26).', refs:'Jó 19:26-27'}
   ],
   comparar:{t:'o Redentor vivo', passagens:[
@@ -111,12 +111,12 @@ CAPS.push({...PAT, id:'jo-09', title:'Jó 20–21: a prosperidade do ímpio', re
   leitura:'Jó 20–21; Salmo 37; 73; Jeremias 12:1-2; Eclesiastes 8:12-14; Lucas 13:1-5; 2 Coríntios 5:10',
   interpretar:[
    {q:'Qual era a ideia de Zofar?',
-    ops:['O ímpio prospera pouco tempo e logo é castigado nesta vida','Todos prosperam igual','Deus não castiga'],
+    ops:['O ímpio prospera pouco tempo e logo é castigado nesta vida','O ímpio prospera a vida toda e só o justo sofre neste mundo','Deus não vê a diferença entre o ímpio e o justo nesta vida'],
     com:'O júbilo dos ímpios é breve, e a alegria dos hipócritas, momentânea (Jó 20:5).', refs:'Jó 20:4-29'},
    {q:'Como Jó desmontou essa ideia?',
     com:'Mostrou que muitos ímpios vivem bem até o fim e morrem em paz; a regra simples não explica a vida (Jó 21:7-26).', refs:'Jó 21:7-26'},
    {q:'Onde a Bíblia coloca a resposta final para a injustiça?',
-    ops:['No juízo de Deus, que vê tudo e julgará no tempo certo','Na riqueza','Na sorte'],
+    ops:['No juízo de Deus, que vê tudo e julgará no tempo certo','Na força dos reis justos, que castigam todo o mal ainda nesta vida','Na sorte de cada um, que muda sem motivo de um dia para o outro'],
     com:'Até que entrei no santuário de Deus; então, entendi eu o fim deles (Sl 73:17).', refs:'Sl 73:16-20; 2Co 5:10'}
   ],
   comparar:{t:'a prosperidade dos ímpios', passagens:[
@@ -174,12 +174,12 @@ CAPS.push({...PAT, id:'jo-10', title:'Jó 22–24: ah! se eu soubesse que o pode
   leitura:'Jó 22–24; Salmo 66:10-12; Provérbios 17:3; Mateus 4:4; 1 Pedro 1:3-9',
   interpretar:[
    {q:'Por que Elifaz inventou pecados para Jó?',
-    ops:['Porque a sua teoria exigia que quem sofre tivesse pecado','Porque Jó confessou','Porque viu Jó pecar'],
+    ops:['Porque a sua teoria exigia que quem sofre tivesse pecado','Porque alguns servos de Jó contaram a ele o que tinham visto','Porque Deus lhe mostrou num sonho a vida secreta de Jó'],
     com:'Penhoraste a teus irmãos sem causa... ao faminto retiveste o pão (Jó 22:6-7).', refs:'Jó 22:5-9'},
    {q:'O que mostra que Jó, mesmo reclamando, buscava a Deus?',
     com:'Ele queria achar Deus e se aproximar do seu tribunal, não fugir dele (Jó 23:3-5).', refs:'Jó 23:3-9'},
    {q:'O que Jó entendeu sobre a prova em Jó 23:10?',
-    ops:['Que Deus conhecia o seu caminho e a prova o purificaria','Que a prova o destruiria','Que Deus não o via'],
+    ops:['Que Deus conhecia o seu caminho e a prova o purificaria','Que Deus tinha perdido o seu caminho de vista durante a prova','Que a prova só terminaria quando ele confessasse os pecados'],
     com:'Ele sabe o meu caminho; prove-me, e sairei como o ouro (Jó 23:10).', refs:'Jó 23:10-12'}
   ],
   comparar:{t:'como o ouro', passagens:[
@@ -238,12 +238,12 @@ CAPS.push({...PAT, id:'jo-11', title:'Jó 25–28: onde se achará a sabedoria?'
   leitura:'Jó 25–28; Provérbios 1:7; 3:13-20; 8:22-31; 1 Coríntios 1:18-31; Colossenses 2:2-3; Tiago 1:5',
   interpretar:[
    {q:'O que mostra que os amigos ficaram sem argumentos?',
-    ops:['Bildade fala só seis versículos e Zofar nem fala mais','Pediram desculpas','Foram embora'],
+    ops:['Bildade fala só seis versículos e Zofar nem fala mais','Elifaz pede perdão a Jó e os outros dois voltam para casa','Bildade repete palavra por palavra o discurso de Zofar'],
     com:'A terceira rodada encolhe: Bildade (Jó 25) e Zofar ausente.', refs:'Jó 25'},
    {q:'Qual é o contraste de Jó 28?',
     com:'O homem consegue achar tesouros no fundo da terra, mas não consegue achar a sabedoria sozinho; ela vem de Deus (Jó 28:1-12,23).', refs:'Jó 28'},
    {q:'Onde está a sabedoria, segundo Jó 28:28?',
-    ops:['No temor do Senhor e em se afastar do mal','Nas minas de ouro','Nos livros dos sábios do Oriente'],
+    ops:['No temor do Senhor e em se afastar do mal','No fundo da terra, junto com o ouro e as pedras preciosas','Na experiência dos mais velhos e nos livros dos sábios'],
     com:'Eis que o temor do Senhor é a sabedoria, e apartar-se do mal é a inteligência (Jó 28:28).', refs:'Jó 28:28; Pv 1:7'}
   ],
   comparar:{t:'o tesouro da sabedoria', passagens:[
@@ -301,12 +301,12 @@ CAPS.push({...PAT, id:'jo-12', title:'Jó 29–31: Jó defende a sua integridade
   leitura:'Jó 29–31; Rute 4:1-2; Salmo 15; Mateus 5:27-30; 11:2-6; 25:31-46; Tiago 1:27',
   interpretar:[
    {q:'O que Jó 29 mostra sobre as acusações de Elifaz?',
-    ops:['Eram falsas: Jó cuidava dos pobres, órfãos e viúvas','Eram verdadeiras','Jó não respondeu'],
+    ops:['Eram falsas: Jó cuidava dos pobres, órfãos e viúvas','Eram certas: Jó tinha ficado rico tirando a terra dos pobres','Eram exageradas: Jó ajudava só os seus parentes e amigos'],
     com:'Eu livrava o miserável que clamava, e o órfão... eu me fazia de olhos para o cego (Jó 29:12-15).', refs:'Jó 22:6-9; 29:12-17'},
    {q:'Qual era a maior dor de Jó no capítulo 30?',
     com:'O silêncio de Deus: clamava e não tinha resposta (Jó 30:20).', refs:'Jó 30:20-23'},
    {q:'O que mostra a pureza de Jó em Jó 31:1?',
-    ops:['Fez aliança com os olhos para não cobiçar','Tinha muitos bens','Era sacerdote'],
+    ops:['Fez aliança com os olhos para não cobiçar','Fez voto de nunca mais sair de sua casa','Fechou os olhos para não ver a pobreza'],
     com:'Fiz concerto com os meus olhos; como, pois, os fixaria numa virgem? (Jó 31:1).', refs:'Jó 31:1; Mt 5:28'}
   ],
   comparar:{t:'olhos para o cego', passagens:[
@@ -364,12 +364,12 @@ CAPS.push({...PAT, id:'jo-13', title:'Jó 32–34: Eliú, Deus é maior do que o
   leitura:'Jó 32–34; Salmo 49:7-15; Marcos 10:45; 1 Timóteo 2:5-6; Hebreus 12:5-11; 1 Pedro 1:18-19',
   interpretar:[
    {q:'Por que Eliú esperou para falar?',
-    ops:['Por respeito aos mais velhos, até ver que não tinham resposta','Porque estava dormindo','Porque Jó pediu'],
+    ops:['Por respeito aos mais velhos, até ver que não tinham resposta','Por medo de ser castigado, já que era servo na casa de Elifaz','Por não ter ouvido a conversa, já que chegou só no último dia'],
     com:'Eu sou de menos idade, e vós sois idosos; arreceei-me e temi de vos declarar a minha opinião (Jó 32:6).', refs:'Jó 32:4-10'},
    {q:'Que ideia nova Eliú traz sobre o sofrimento?',
     com:'Que Deus pode usar a dor para falar, tirar o orgulho e livrar da cova; nem sempre é castigo, pode ser disciplina amorosa (Jó 33:14-30).', refs:'Jó 33:14-30; Hb 12:5-11'},
    {q:'O que é o "resgate" de Jó 33:24?',
-    ops:['Um preço que livra da morte, providenciado por Deus','Um tesouro escondido','Um castigo'],
+    ops:['Um preço que livra da morte, providenciado por Deus','Um preço que Jó devia pagar aos seus três amigos','Uma oferta que o anjo pediu a Eliú para levar'],
     com:'Livra-o, que não desça à cova; já achei resgate (Jó 33:24).', refs:'Jó 33:23-28; Mc 10:45'}
   ],
   comparar:{t:'o resgate', passagens:[
@@ -427,12 +427,12 @@ CAPS.push({...PAT, id:'jo-14', title:'Jó 35–36: Eliú, Deus é grande, e nós
   leitura:'Jó 35–37; Salmo 29; 42:8; 119:67-71; Atos 16:22-26; Romanos 11:33-36; Hebreus 12:5-11',
   interpretar:[
    {q:'O que Eliú quis dizer com "salmos durante a noite"?',
-    ops:['Que Deus dá esperança e cânticos mesmo no tempo escuro','Que se deve cantar só à noite','Que a noite é ruim'],
+    ops:['Que Deus dá esperança e cânticos mesmo no tempo escuro','Que é pecado dormir sem cantar pelo menos um salmo','Que só de noite Deus ouve as orações de quem sofre'],
     com:'Onde está Deus, que me fez, que dá salmos durante a noite? (Jó 35:10).', refs:'Jó 35:9-11'},
    {q:'Como Eliú vê o sofrimento em Jó 36?',
     com:'Como uma forma de Deus ensinar e livrar o aflito, abrindo os seus ouvidos (Jó 36:8-15,22).', refs:'Jó 36:8-22'},
    {q:'O que a tempestade no fim da fala de Eliú prepara?',
-    ops:['A voz de Deus falando do meio do redemoinho','O fim do mundo','Uma enchente'],
+    ops:['A voz de Deus falando do meio do redemoinho','A fuga de Jó e dos amigos para longe da tempestade','A chegada de uma nova prova enviada por Satanás'],
     com:'Então, o Senhor respondeu a Jó de um redemoinho (Jó 38:1).', refs:'Jó 36:27 – 38:1'}
   ],
   comparar:{t:'Deus que ensina na dor', passagens:[

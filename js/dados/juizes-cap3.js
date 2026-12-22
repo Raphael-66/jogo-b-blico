@@ -55,12 +55,12 @@ CAPS.push({...ERA, id:'jz-13', title:'Juízes 11:29-40: o voto de Jefté e a sua
   leitura:'Levítico 27:1-8; Deuteronômio 12:31; 23:21-23; Juízes 11:29-40; Eclesiastes 5:2-5; Mateus 5:33-37',
   interpretar:[
    {q:'Deus precisava do voto de Jefté para dar a vitória?',
-    ops:['Não: o Espírito já estava sobre ele, e a vitória veio do Senhor','Sim, o voto garantiu a vitória','Sim, Deus pediu o voto'],
+    ops:['Não: o Espírito já estava sobre ele, e a vitória veio do Senhor','Sim: Deus só ajudou depois de receber a promessa de um sacrifício','Sim: sem o voto, o Espírito teria deixado Jefté sozinho na batalha'],
     com:'O Espírito do Senhor veio sobre Jefté (Jz 11:29), e o Senhor os deu na sua mão (Jz 11:32). O voto foi um acréscimo humano.', refs:'Jz 11:29-32'},
    {q:'O que a lei dizia sobre votos e sobre sacrifício humano?',
     com:'Votos deviam ser cumpridos (Dt 23:21), mas podiam ser resgatados (Lv 27:1-8); e sacrifício humano era abominação (Dt 12:31). Um voto contra a lei de Deus não obriga a pecar.', refs:'Lv 27:1-8; Dt 12:31; 23:21-23'},
    {q:'O que a filha de Jefté nos ensina?',
-    ops:['A pôr a honra do Senhor acima de si mesma','Que os pais sempre acertam','Que votos são brincadeira'],
+    ops:['A pôr a honra do Senhor acima de si mesma','A fugir dos deveres quando eles são difíceis','A fazer votos iguais aos que o seu pai fez'],
     com:'Pai meu... faze de mim como saiu da tua boca, pois o Senhor te vingou (Jz 11:36).', refs:'Jz 11:36-37'}
   ],
   comparar:{t:'falar diante de Deus', passagens:[
@@ -117,12 +117,12 @@ CAPS.push({...ERA, id:'jz-14', title:'Juízes 12:1-7: Chibolete, Efraim contra J
   leitura:'Juízes 8:1-3; 12:1-15; Provérbios 13:10; 15:1; Gálatas 5:13-15; Filipenses 2:1-4',
   interpretar:[
    {q:'Qual era a raiz da queixa de Efraim?',
-    ops:['Orgulho ferido por não ter a honra da vitória','Medo de Amom','Fome'],
+    ops:['Orgulho ferido por não ter a honra da vitória','Medo de que Amom voltasse a atacar as suas cidades','Zelo pela lei, que Jefté tinha quebrado no voto'],
     com:'Pela soberba só vem a contenda (Pv 13:10). Efraim queria a glória sem ter lutado.', refs:'Jz 12:1; Pv 13:10'},
    {q:'Por que a resposta de Gideão funcionou e a de Jefté não?',
     com:'Gideão foi brando e honrou Efraim (Jz 8:2-3). Jefté se defendeu, e ambos os lados partiram para a guerra (Jz 12:2-4). A brandura apaga o fogo (Pv 15:1).', refs:'Jz 8:1-3; 12:2-4; Pv 15:1'},
    {q:'O que o Chibolete revela sobre Israel nessa época?',
-    ops:['As tribos se tratavam como inimigas, por um sotaque','Havia paz entre as tribos','Todos falavam igual'],
+    ops:['As tribos se tratavam como inimigas, por um sotaque','As tribos falavam línguas totalmente diferentes','As tribos se uniam para vigiar o rio Jordão'],
     com:'Irmãos usaram uma diferença de pronúncia para matar irmãos (Jz 12:6). A unidade do povo estava quebrada.', refs:'Jz 12:4-6'}
   ],
   comparar:{t:'contenda entre irmãos', passagens:[
@@ -185,12 +185,12 @@ CAPS.push({...ERA, id:'jz-15', title:'Juízes 13: o Anjo anuncia Sansão, o nome
   leitura:'Números 6:1-8; Juízes 13; Isaías 9:6; Lucas 1:5-17; Efésios 6:4',
   interpretar:[
    {q:'O que era um nazireu?',
-    ops:['Alguém separado para Deus: sem vinho, sem tocar mortos, sem cortar o cabelo','Um sacerdote do tabernáculo','Um soldado de elite'],
+    ops:['Alguém separado para Deus: sem vinho, sem tocar mortos, sem cortar o cabelo','Um sacerdote da tribo de Levi: servia no templo desde os trinta anos de idade','Um morador da cidade de Nazaré, conhecido por ser muito forte na guerra'],
     com:'Nazireu quer dizer "separado" (Nm 6:2-8). Sansão seria assim desde o ventre (Jz 13:5).', refs:'Nm 6:1-8; Jz 13:5'},
    {q:'O que a oração de Manoá ensina aos pais?',
     com:'Que precisamos de Deus para criar os filhos que ele dá: nos ensine o que devemos fazer ao menino (Jz 13:8).', refs:'Jz 13:8,12; Ef 6:4'},
    {q:'Quem é o Anjo de nome "maravilhoso"?',
-    ops:['Muitos veem aqui o Filho de Deus antes da encarnação','Um anjo comum','Um profeta de Israel'],
+    ops:['Muitos veem aqui o Filho de Deus antes da encarnação','Muitos veem aqui o profeta Elias antes do seu tempo','Muitos veem aqui um dos juízes anteriores a Sansão'],
     com:'Ele aceita adoração e sobe na chama (Jz 13:20); Manoá diz que viu a Deus (Jz 13:22). E Isaías chama o Messias de Maravilhoso (Is 9:6).', refs:'Jz 13:18-22; Is 9:6'}
   ],
   comparar:{t:'nascimentos anunciados', passagens:[
@@ -249,12 +249,12 @@ CAPS.push({...ERA, id:'jz-16', title:'Juízes 14: Sansão, o leão e o enigma', 
   leitura:'Números 6:1-8; Deuteronômio 7:3-4; Juízes 14; 1 Pedro 5:8; 1 João 2:15-17',
   interpretar:[
    {q:'Como entender "isto vinha do Senhor" (Jz 14:4)?',
-    ops:['Deus usou a escolha errada de Sansão para os seus propósitos, sem aprová-la','Deus mandou Sansão pecar','A lei não valia para Sansão'],
+    ops:['Deus usou a escolha errada de Sansão para os seus propósitos, sem aprová-la','Deus mandou Sansão desobedecer aos pais e aprovou o casamento com a filisteia','Sansão mentiu aos pais, dizendo que Deus tinha escolhido aquela mulher'],
     com:'Deus é soberano até sobre as nossas falhas (Gn 50:20), mas a lei continuava proibindo esse casamento (Dt 7:3).', refs:'Gn 50:20; Dt 7:3; Jz 14:4'},
    {q:'Que fronteiras do voto Sansão foi ultrapassando?',
     com:'Foi às vinhas (Nm 6:3-4), tocou num cadáver (Nm 6:6) e, provavelmente, deu um banquete de bebida (Jz 14:10). Cada passo parecia pequeno.', refs:'Nm 6:3-6; Jz 14:5-10'},
    {q:'De onde vinha a força de Sansão?',
-    ops:['Do Espírito do Senhor','Dos músculos','Do mel'],
+    ops:['Do Espírito do Senhor','Do mel que comeu no leão','Da comida pura dos nazireus'],
     com:'O Espírito do Senhor se apossou dele (Jz 14:6,19).', refs:'Jz 14:6,19; 15:14'}
   ],
   comparar:{t:'os olhos', passagens:[
@@ -313,12 +313,12 @@ CAPS.push({...ERA, id:'jz-17', title:'Juízes 15: as raposas e a queixada de jum
   leitura:'Êxodo 17:1-7; Juízes 15; João 1:10-12; 4:13-14; 7:37-39; Romanos 12:17-21',
   interpretar:[
    {q:'O que motivou as ações de Sansão neste capítulo?',
-    ops:['Vingança pessoal, que Deus usou contra os filisteus','Zelo pela lei de Deus','Ordem direta de um profeta'],
+    ops:['Vingança pessoal, que Deus usou contra os filisteus','Amor pelo seu povo, que o pediu como juiz e libertador','Obediência a uma ordem clara que Deus lhe deu antes'],
     com:'Assim como eles me fizeram a mim, eu lhes fiz a eles (Jz 15:11). Deus usou um homem falho para enfraquecer o opressor.', refs:'Jz 15:3,7,11'},
    {q:'O que a atitude de Judá revela?',
     com:'Que Israel preferia viver em paz debaixo dos filisteus a ser livre: entregaram o próprio libertador (Jz 15:11-13). Eles nem clamaram por livramento (Jz 13:1).', refs:'Jz 13:1; 15:9-13'},
    {q:'O que muda em Sansão na fonte de En-Hacoré?',
-    ops:['Ele reconhece que a salvação veio de Deus e clama','Ele desiste de lutar','Ele volta para casa'],
+    ops:['Ele reconhece que a salvação veio de Deus e clama','Ele decide deixar de lutar e volta para a casa dos pais','Ele percebe que já não precisa da ajuda de ninguém'],
     com:'Tu deste esta grande salvação (Jz 15:18). A fraqueza o levou à oração.', refs:'Jz 15:16-19'}
   ],
   comparar:{t:'água na rocha', passagens:[
@@ -377,12 +377,12 @@ CAPS.push({...ERA, id:'jz-18', title:'Juízes 16: Dalila e a morte de Sansão em
   leitura:'Números 6:1-8; Juízes 16; Provérbios 7:21-27; Lucas 23:39-43; Hebreus 11:32-34',
   interpretar:[
    {q:'De onde vinha, de fato, a força de Sansão?',
-    ops:['Do Senhor; o cabelo era sinal do voto','Do cabelo mágico','Da comida especial'],
+    ops:['Do Senhor; o cabelo era sinal do voto','Do cabelo, que guardava uma força mágica','De Dalila, que lhe dava coragem para lutar'],
     com:'O Senhor se tinha retirado dele (Jz 16:20). Quando o voto se quebrou, o Senhor se retirou.', refs:'Jz 13:25; 14:6; 16:20'},
    {q:'Por que "ele não sabia" é a frase mais triste do capítulo?',
     com:'Porque é possível perder a presença de Deus aos poucos, sem perceber, por costume (Jz 16:20; Os 7:9). Sansão achou que seria "como dantes".', refs:'Jz 16:20; Os 7:9'},
    {q:'O que a oração final de Sansão mostra?',
-    ops:['Que Deus ouve o arrependido mesmo depois de grandes quedas','Que Deus aprova a vingança','Que a força voltou sozinha'],
+    ops:['Que Deus ouve o arrependido mesmo depois de grandes quedas','Que Deus só ouve quem nunca quebrou os seus votos','Que Sansão morreu sem lembrar do nome do Senhor'],
     com:'Lembra-te de mim e esforça-me (Jz 16:28). E o cabelo começou a crescer (Jz 16:22): sinal da graça que recomeça.', refs:'Jz 16:22,28-30; Hb 11:32-34'}
   ],
   comparar:{t:'lembra-te de mim', passagens:[

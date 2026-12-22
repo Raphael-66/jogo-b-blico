@@ -57,12 +57,12 @@ CAPS.push({...ERA, id:'lv-11', title:'Levítico 12: o parto e a purificação', 
   leitura:'Gênesis 17:9-14; Levítico 12; Salmo 127:3; Lucas 2:21-24; 2 Coríntios 8:9',
   interpretar:[
    {q:'Ser "imunda" depois do parto queria dizer que a mãe tinha pecado?',
-    ops:['Não; queria dizer que, por um tempo, não podia entrar no culto','Sim, ter filhos era pecado','Sim, e precisava ser castigada'],
+    ops:['Não; queria dizer que, por um tempo, não podia entrar no culto','Sim; todo parto era tratado pela lei como um pecado grave','Não; queria dizer que ela estava doente e ia contagiar outros'],
     com:'Filhos são herança do Senhor (Sl 127:3). A impureza era ritual, ligada ao sangue, e terminava com a purificação (Lv 12:4,8). Não era vergonha, mas um tempo separado.', refs:'Lv 12:2-4; Sl 127:3'},
    {q:'Por que havia uma oferta para os pobres?',
     com:'Para que nenhuma mãe ficasse impedida de voltar ao culto por falta de dinheiro (Lv 12:8). Deus cuida dos pobres na sua lei.', refs:'Lv 5:7; 12:8; Lc 2:24'},
    {q:'O que a oferta de Maria no templo revela?',
-    ops:['Que Jesus nasceu numa família pobre','Que Maria era rica','Que ela não cumpriu a lei'],
+    ops:['Que Jesus nasceu numa família pobre','Que Maria tinha pressa de voltar a Nazaré','Que Maria era filha de um sacerdote'],
     com:'Ela ofereceu duas aves, a oferta de quem não podia comprar um cordeiro (Lc 2:24). O Filho de Deus se fez pobre por nós (2Co 8:9).', refs:'Lv 12:8; Lc 2:22-24; 2Co 8:9'}
   ],
   comparar:{t:'a oferta dos pobres', passagens:[
@@ -124,7 +124,7 @@ CAPS.push({...ERA, id:'lv-12', title:'Levítico 13: a lepra, o sacerdote examina
   leitura:'Levítico 13; Números 12:9-15; Isaías 1:4-6; Lucas 5:12-16; Lucas 17:11-19',
   interpretar:[
    {q:'Por que era o sacerdote, e não um médico, quem examinava?',
-    ops:['Porque a questão era a pureza para o culto e a vida no povo de Deus','Porque não existiam médicos','Porque o sacerdote tinha remédios'],
+    ops:['Porque a questão era a pureza para o culto e a vida no povo de Deus','Porque os médicos de Israel tinham medo de pegar a doença do enfermo','Porque os sacerdotes tinham aprendido no Egito a curar a lepra'],
     com:'A lepra tornava a pessoa imunda para o culto e para a convivência (Lv 13:46). O sacerdote declarava, diante de Deus, quem podia voltar. A cura vinha de Deus (2Rs 5:7).', refs:'Lv 13:2-8,46; 2Rs 5:7'},
    {q:'Por que a lepra é uma boa imagem do pecado?',
     com:'Começa pequena, se espalha, desfigura, separa da comunidade e de Deus, e ninguém cura a si mesmo. Henry diz que ela mancha tudo o que o pecador tem e faz.', refs:'Lv 13:45-46; Is 1:5-6; Rm 3:23'},
@@ -186,12 +186,12 @@ CAPS.push({...ERA, id:'lv-13', title:'Levítico 14: a purificação do leproso, 
   leitura:'Levítico 14; 2 Reis 5:1-14; Lucas 5:12-14; Romanos 4:24-25; Hebreus 9:13-14',
   interpretar:[
    {q:'Por que o sacerdote tinha de sair do arraial?',
-    ops:['Porque o leproso não podia entrar até ser purificado','Porque o sacerdote morava fora','Para fugir do povo'],
+    ops:['Porque o leproso não podia entrar até ser purificado','Porque o sacerdote morava sempre do lado de fora','Porque ali ficava a água usada para a cura'],
     com:'O sacerdote sairá fora do arraial (Lv 14:3). A iniciativa vinha de quem estava dentro. Jesus também veio até nós, fora, onde estávamos (Lc 19:10; Hb 13:12).', refs:'Lv 14:3; Lc 19:10; Hb 13:12'},
    {q:'O que as duas aves juntas representam?',
     com:'Uma morre, e o seu sangue serve para purificar; a outra, marcada por esse sangue, voa livre. Henry vê aí Cristo morrendo pelos pecadores e ressuscitando e subindo ao céu (Rm 4:25).', refs:'Lv 14:4-7; Rm 4:25'},
    {q:'Por que o ex-leproso recebia sangue e azeite como um sacerdote?',
-    ops:['Porque não era só limpo, mas consagrado a Deus','Porque ia virar sacerdote de fato','Porque era costume egípcio'],
+    ops:['Porque não era só limpo, mas consagrado a Deus','Porque depois de curado ele virava levita','Porque o azeite acabava de curar a pele'],
     com:'O mesmo rito da consagração dos sacerdotes (Lv 8:23-24; 14:14). Deus não só tira a impureza; ele consagra quem foi purificado para servi-lo.', refs:'Lv 8:23-24; 14:14-18; 1Pe 2:9'}
   ],
   comparar:{t:'a purificação', passagens:[
@@ -253,12 +253,12 @@ CAPS.push({...ERA, id:'lv-14', title:'Levítico 15: as impurezas do corpo', ref:
   leitura:'Levítico 15; Marcos 5:25-34; 1 Coríntios 6:18-20; 2 Coríntios 7:1',
   interpretar:[
    {q:'A impureza de Levítico 15 era pecado?',
-    ops:['Não; era impureza ritual ligada ao corpo, que passava com água, tempo ou oferta','Sim, sempre','Só para as mulheres'],
+    ops:['Não; era impureza ritual ligada ao corpo, que passava com água, tempo ou oferta','Sim; era um pecado oculto, e só a morte de um animal podia tirar a culpa dele','Não; era uma doença contagiosa que os sacerdotes tratavam com remédios e azeite'],
     com:'Valia para homens e mulheres, e na maioria dos casos passava até a tarde (Lv 15:5-18). Não era culpa moral, mas um impedimento temporário para o culto.', refs:'Lv 15:2-18,31'},
    {q:'Por que Deus se importava com isso?',
     com:'Porque ele morava no meio do povo: para que não morram nas suas imundícias, contaminando o meu tabernáculo (Lv 15:31). A presença de Deus é santa e precisava ser respeitada até nos detalhes da vida.', refs:'Lv 15:31; Nm 5:3'},
    {q:'O que a cura da mulher em Marcos 5 mostra?',
-    ops:['Que Jesus não ficou impuro; ele purificou a mulher','Que a lei estava errada','Que ela foi castigada por tocar'],
+    ops:['Que Jesus não ficou impuro; ele purificou a mulher','Que a mulher devia ter ficado em casa até sarar','Que Jesus precisou se lavar depois de ser tocado'],
     com:'Pela lei, ela o tornaria impuro (Lv 15:27). Mas o poder saiu de Jesus, e ela foi curada (Mc 5:29-30). Ele a chamou de filha e a mandou em paz.', refs:'Lv 15:25-27; Mc 5:25-34'}
   ],
   comparar:{t:'o toque', passagens:[
@@ -319,12 +319,12 @@ CAPS.push({...ERA, id:'lv-15', title:'Levítico 17: o sangue é a vida', ref:'Lv
   leitura:'Gênesis 9:3-6; Levítico 17; Mateus 26:26-28; Hebreus 9:11-22; 1 João 1:7',
   interpretar:[
    {q:'Qual é a explicação de Levítico 17:11 para os sacrifícios?',
-    ops:['A vida está no sangue, e o sangue dado no altar faz expiação','Deus gosta do cheiro de sangue','Os sacerdotes precisavam de carne'],
+    ops:['A vida está no sangue, e o sangue dado no altar faz expiação','O sangue alimenta a Deus, e por isso deve ser posto no altar','A carne é a parte santa, e o sangue deve ser jogado fora'],
     com:'A alma da carne está no sangue... é o sangue que fará expiação pela alma (Lv 17:11). Cada sacrifício era uma vida entregue no lugar de outra.', refs:'Lv 17:11; Hb 9:22'},
    {q:'Por que todos os sacrifícios tinham de ir à porta da tenda?',
     com:'Para que o povo não sacrificasse aos ídolos e demônios no campo (Lv 17:7). Um só altar, um só Deus. O culto não é do jeito de cada um.', refs:'Lv 17:3-9; Dt 12:13-14; 1Co 10:20'},
    {q:'Por que o sangue de Cristo faz o que o sangue dos animais não fazia?',
-    ops:['Porque é o sangue do Filho de Deus, oferecido uma vez para sempre','Porque era mais abundante','Porque foi derramado em Jerusalém'],
+    ops:['Porque é o sangue do Filho de Deus, oferecido uma vez para sempre','Porque foi derramado em Jerusalém, e não no deserto do Sinai','Porque é oferecido de novo toda vez que alguém comete pecado'],
     com:'É impossível que o sangue dos touros e dos bodes tire pecados (Hb 10:4). Cristo, pelo seu próprio sangue, entrou uma vez no santuário, havendo efetuado uma eterna redenção (Hb 9:12).', refs:'Hb 9:12-14; 10:4; 1Jo 1:7'}
   ],
   comparar:{t:'o sangue', passagens:[

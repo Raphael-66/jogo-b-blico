@@ -53,12 +53,12 @@ CAPS.push({...PAT, id:'jo-01', title:'Jó 1: íntegro e reto; o acusador diante 
   leitura:'Jó 1; Ezequiel 14:14; Lucas 22:31-32; 1 Timóteo 6:6-8; Tiago 5:10-11; 1 Pedro 1:6-7',
   interpretar:[
    {q:'Qual é a grande pergunta do livro de Jó?',
-    ops:['Alguém teme a Deus de graça, ou só pelas bênçãos?','Quem era o homem mais rico?','Onde fica Uz?'],
+    ops:['Alguém teme a Deus de graça, ou só pelas bênçãos?','Quantos filhos e bens um homem justo pode ter?','Por que os amigos falam mais do que Deus?'],
     com:'Porventura, teme Jó a Deus debalde? (Jó 1:9).', refs:'Jó 1:9-11'},
    {q:'O que o capítulo mostra sobre o poder de Satanás?',
     com:'Que ele só age dentro do limite que Deus estabelece: somente contra ele não estendas a tua mão (Jó 1:12).', refs:'Jó 1:12; 2:6'},
    {q:'Como Jó reagiu às perdas?',
-    ops:['Chorou, prostrou-se e adorou, sem pecar','Amaldiçoou a Deus','Fingiu que não sentia nada'],
+    ops:['Chorou, prostrou-se e adorou, sem pecar','Ficou irado e culpou os seus servos pelas perdas','Riu, saiu de casa e nunca mais orou'],
     com:'Rasgou o seu manto... e se lançou em terra, e adorou (Jó 1:20-22).', refs:'Jó 1:20-22'}
   ],
   comparar:{t:'o acusador limitado', passagens:[
@@ -117,12 +117,12 @@ CAPS.push({...PAT, id:'jo-02', title:'Jó 2: a segunda prova; os três amigos ch
   leitura:'Jó 2; Isaías 45:7; Lamentações 3:31-39; Romanos 12:15; 2 Coríntios 12:7-10; Gálatas 6:2',
   interpretar:[
    {q:'O que Satanás disse na segunda acusação?',
-    ops:['Que Jó amaldiçoaria a Deus se perdesse a saúde','Que Jó era rico demais','Que Jó não tinha filhos'],
+    ops:['Que Jó amaldiçoaria a Deus se perdesse a saúde','Que Jó voltaria a ser rico se ficasse calado','Que Jó já tinha pecado em segredo muitas vezes'],
     com:'Toca-lhe nos ossos e na carne, e verás se te não blasfema na tua face (Jó 2:5).', refs:'Jó 2:4-6'},
    {q:'Como entender a resposta de Jó à mulher?',
     com:'Jó reconhece que Deus é soberano no bem e no mal, e continua confiando sem pecar com os lábios (Jó 2:10).', refs:'Jó 2:9-10'},
    {q:'O que os amigos fizeram bem no começo?',
-    ops:['Choraram e ficaram calados com Jó sete dias','Explicaram tudo','Foram embora logo'],
+    ops:['Choraram e ficaram calados com Jó sete dias','Trouxeram remédios e curaram as suas feridas','Defenderam Jó diante de todos os vizinhos'],
     com:'Nenhum lhe dizia palavra alguma, porque viam que a dor era muito grande (Jó 2:13).', refs:'Jó 2:11-13'}
   ],
   comparar:{t:'estar junto na dor', passagens:[
@@ -179,12 +179,12 @@ CAPS.push({...PAT, id:'jo-03', title:'Jó 3: pereça o dia em que nasci', ref:'J
   leitura:'Jó 3; Jeremias 20:14-18; Salmo 13; 22:1-11; 88; Mateus 11:28-30; 27:46; Hebreus 5:7',
   interpretar:[
    {q:'Jó amaldiçoou a Deus?',
-    ops:['Não; amaldiçoou o dia do seu nascimento','Sim, como Satanás queria','Ele ficou calado'],
+    ops:['Não; amaldiçoou o dia do seu nascimento','Sim; disse que Deus não era justo com ninguém','Sim; seguiu o conselho da sua mulher'],
     com:'Abriu Jó a sua boca e amaldiçoou o seu dia (Jó 3:1).', refs:'Jó 3:1-3'},
    {q:'Por que a Bíblia guarda lamentos tão duros?',
     com:'Porque Deus quer que levemos a ele a dor real; o lamento é uma forma de fé que fala com Deus mesmo sem entender (Jó 3; Sl 88).', refs:'Jó 3; Sl 13; 88'},
    {q:'O que Jó mais desejava naquele momento?',
-    ops:['Descanso e alívio do sofrimento','Riquezas de volta','Vingança'],
+    ops:['Descanso e alívio do sofrimento','Vingança contra os sabeus e os caldeus','Recuperar logo os seus rebanhos'],
     com:'Ali os cansados repousam... nunca estive descansado (Jó 3:17,26).', refs:'Jó 3:13,17,26'}
   ],
   comparar:{t:'o clamor dos que sofrem', passagens:[
@@ -242,12 +242,12 @@ CAPS.push({...PAT, id:'jo-04', title:'Jó 4–7: Elifaz e a resposta de Jó', re
   leitura:'Jó 4–7; Provérbios 3:11-12; 17:17; Salmo 8; João 9:1-3; Hebreus 2:6-9; 12:5-11',
   interpretar:[
    {q:'Qual era a regra de Elifaz?',
-    ops:['Quem sofre é porque pecou; quem planta o mal colhe o mal','Todo sofrimento vem de Satanás','Deus não se importa com os homens'],
+    ops:['Quem sofre é porque pecou; quem planta o mal colhe o mal','Quem sofre é porque Deus o ama; quem é rico foi esquecido','Quem é justo sofre mais, para poder ensinar os outros'],
     com:'Os que lavram iniquidade e semeiam o mal segam isso mesmo (Jó 4:8).', refs:'Jó 4:7-8'},
    {q:'Por que a regra de Elifaz não servia para Jó?',
     com:'Porque Jó era justo e sofria por outro motivo que ninguém na terra conhecia (Jó 1:8; 42:7). Nem todo sofrimento é castigo (Jo 9:3).', refs:'Jó 1:8; 42:7; Jo 9:1-3'},
    {q:'O que Jó pediu aos amigos?',
-    ops:['Compaixão e que mostrassem onde tinha errado','Dinheiro','Que fossem embora'],
+    ops:['Compaixão e que mostrassem onde tinha errado','Dinheiro e ajuda para reconstruir a sua casa','Que fossem embora e não voltassem mais'],
     com:'Ao que desfalece devia o amigo mostrar compaixão... ensinai-me, e eu me calarei (Jó 6:14,24).', refs:'Jó 6:14,24'}
   ],
   comparar:{t:'sofrimento e pecado', passagens:[
@@ -304,12 +304,12 @@ CAPS.push({...PAT, id:'jo-05', title:'Jó 8–10: Bildade; quem dera houvesse um
   leitura:'Jó 8–10; Salmo 139:13-16; Romanos 5:1; 1 Timóteo 2:5-6; Hebreus 8:6; 1 João 2:1-2',
   interpretar:[
    {q:'Qual foi o erro de Bildade?',
-    ops:['Usou uma verdade sobre Deus para ferir Jó, acusando os filhos dele','Negou que Deus é justo','Ficou calado'],
+    ops:['Usou uma verdade sobre Deus para ferir Jó, acusando os filhos dele','Ficou calado diante de Jó, sem dizer nada que pudesse consolá-lo na dor','Disse que Deus não se importa com o que acontece na terra'],
     com:'Se teus filhos pecaram contra ele, também ele os lançou na mão da sua transgressão (Jó 8:4).', refs:'Jó 8:2-4'},
    {q:'Qual é a grande pergunta de Jó 9:2?',
     com:'Como um homem pode ser justo diante de Deus? É a pergunta que o Evangelho responde: justificados pela fé (Rm 5:1).', refs:'Jó 9:2; Rm 3:21-26; 5:1'},
    {q:'O que é o "árbitro" que Jó desejou?',
-    ops:['Um mediador que tocasse em Deus e no homem ao mesmo tempo','Um juiz humano','Um anjo guerreiro'],
+    ops:['Um mediador que tocasse em Deus e no homem ao mesmo tempo','Um juiz da cidade que obrigasse os três amigos a lhe pedir perdão','Um anjo que contasse a Satanás que a prova já tinha acabado'],
     com:'Não há entre nós árbitro que ponha a mão sobre nós ambos (Jó 9:33).', refs:'Jó 9:32-35; 1Tm 2:5'}
   ],
   comparar:{t:'o mediador', passagens:[
@@ -367,12 +367,12 @@ CAPS.push({...PAT, id:'jo-06', title:'Jó 11–14: Zofar; morrendo o homem, torn
   leitura:'Jó 11–14; Salmo 103:15-17; Habacuque 3:17-18; João 11:25-26; Romanos 8:35-39; 11:33; 1 Coríntios 15:20-22',
   interpretar:[
    {q:'O que Zofar disse de verdadeiro e o que disse de errado?',
-    ops:['Verdadeiro: Deus é insondável; errado: que Jó merecia mais castigo','Tudo verdadeiro','Tudo errado'],
+    ops:['Verdadeiro: Deus é insondável; errado: que Jó merecia mais castigo','Verdadeiro: Jó tinha pecado em segredo; errado: Deus sabe de todas as coisas','Verdadeiro: Deus castiga sempre na hora; errado: Deus é maior que os céus'],
     com:'Como as alturas dos céus é a sua sabedoria... Deus te exige menos do que merece a tua iniquidade (Jó 11:6-8).', refs:'Jó 11:6-8'},
    {q:'Por que Jó 13:15 é tão importante?',
     com:'Porque mostra a fé de Jó: mesmo sem entender e sentindo-se atacado por Deus, ele continua esperando nele (Jó 13:15).', refs:'Jó 13:15-16'},
    {q:'Que esperança aparece em Jó 14?',
-    ops:['Que Deus se lembraria dele depois da morte','Que ficaria rico de novo logo','Que os amigos mudariam'],
+    ops:['Que Deus se lembraria dele depois da morte','Que os seus filhos voltariam para casa um dia','Que ele voltaria a ser jovem sem precisar morrer'],
     com:'Morrendo o homem, porventura tornará a viver? ... até que viesse a minha mudança (Jó 14:13-15).', refs:'Jó 14:7-15'}
   ],
   comparar:{t:'a esperança que não larga Deus', passagens:[
@@ -430,12 +430,12 @@ CAPS.push({...PAT, id:'jo-07', title:'Jó 15–17: consoladores molestos', ref:'
   leitura:'Jó 15–17; Provérbios 18:13; 2 Coríntios 1:3-7; 1 Tessalonicenses 5:14; Hebreus 7:25; 1 João 2:1-2',
   interpretar:[
    {q:'O que aconteceu com o tom dos amigos na segunda rodada?',
-    ops:['Ficaram mais duros e acusadores','Ficaram mais gentis','Pararam de falar'],
+    ops:['Ficaram mais duros e acusadores','Ficaram calados e pensativos','Ficaram gentis e pediram perdão'],
     com:'A tua boca te condena, e não eu (Jó 15:6).', refs:'Jó 15:4-6'},
    {q:'O que Jó disse que faria no lugar dos amigos?',
     com:'Fortaleceria e aliviaria com palavras de consolo, em vez de acusar (Jó 16:4-5).', refs:'Jó 16:4-5'},
    {q:'Que esperança Jó expressou em Jó 16:19-21?',
-    ops:['Uma testemunha no céu que defenderia a sua causa','Que os amigos mudariam','Que ficaria curado no dia seguinte'],
+    ops:['Uma testemunha no céu que defenderia a sua causa','Um profeta na terra que contaria a sua história aos filhos','Um amigo novo que chegaria de longe para o consolar'],
     com:'A minha testemunha está no céu... se se pudesse contender com Deus pelo homem (Jó 16:19-21).', refs:'Jó 16:18-21'}
   ],
   comparar:{t:'o defensor no céu', passagens:[

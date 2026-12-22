@@ -52,12 +52,12 @@ CAPS.push({...ERA, id:'rs-01', title:'1 Reis 1–2: Salomão no trono', ref:'1Rs
   leitura:'2 Samuel 7:12-16; 1 Reis 1–2; 1 Crônicas 22:6-13; 28:1-10; Lucas 1:30-33',
   interpretar:[
    {q:'Por que Adonias tentou tomar o trono?',
-    ops:['Era o mais velho e o pai nunca o corrigira','Deus o mandou','Salomão tinha morrido'],
+    ops:['Era o mais velho e o pai nunca o corrigira','Era o filho mais novo e tinha sido ungido pelo profeta Natã','Recebeu do pai a promessa de reinar no lugar de Salomão'],
     com:'Nunca seu pai o tinha contrariado (1Rs 1:6). Mas o Senhor já escolhera Salomão (1Cr 22:9-10).', refs:'1Rs 1:5-6; 1Cr 22:9-10'},
    {q:'Quem garantiu que a palavra de Deus fosse cumprida?',
     com:'O profeta Natã agiu com sabedoria, e Davi cumpriu o juramento (1Rs 1:11-30). Deus usa pessoas fiéis para fazer a sua vontade acontecer.', refs:'1Rs 1:11-35'},
    {q:'O que Davi colocou em primeiro lugar nas últimas ordens?',
-    ops:['Guardar os caminhos e a lei do Senhor','Vencer os filisteus','Construir o palácio'],
+    ops:['Guardar os caminhos e a lei do Senhor','Aumentar o exército e os muros de Jerusalém','Guardar o ouro do reino para o seu neto'],
     com:'Guarda a observância do Senhor... para que prosperes em tudo quanto fizeres (1Rs 2:3).', refs:'1Rs 2:2-4; Js 1:7-8'}
   ],
   comparar:{t:'o Filho de Davi no trono', passagens:[
@@ -120,12 +120,12 @@ CAPS.push({...ERA, id:'rs-02', title:'1 Reis 3: Salomão pede sabedoria', ref:'1
   leitura:'1 Reis 3:1-15; 2 Crônicas 1:1-12; Provérbios 2:1-6; Mateus 6:33; 1 Coríntios 1:24,30; Tiago 1:5-8',
   interpretar:[
    {q:'Por que Salomão pediu sabedoria?',
-    ops:['Reconheceu que era pequeno diante de uma tarefa grande','Queria ficar famoso','Tinha medo de Adonias'],
+    ops:['Reconheceu que era pequeno diante de uma tarefa grande','Queria ser mais famoso do que os reis das outras nações vizinhas','Já tinha riqueza e vida longa e só lhe faltava ser sábio'],
     com:'Sou ainda menino pequeno... quem poderia julgar a este teu tão grande povo? (1Rs 3:7-9).', refs:'1Rs 3:7-9'},
    {q:'Por que o pedido agradou a Deus?',
     com:'Porque Salomão não pediu para si vida longa, riquezas ou vingança, mas entendimento para servir o povo de Deus (1Rs 3:10-11).', refs:'1Rs 3:10-12'},
    {q:'Que condição veio junto com a promessa?',
-    ops:['Andar nos caminhos de Deus como Davi','Construir mil altares','Vencer todas as guerras'],
+    ops:['Andar nos caminhos de Deus como Davi','Vencer todos os inimigos em sete anos','Construir um templo em cada tribo'],
     com:'Se andares nos meus caminhos... prolongarei os teus dias (1Rs 3:14).', refs:'1Rs 3:14; 9:4'}
   ],
   comparar:{t:'pedir sabedoria', passagens:[
@@ -188,12 +188,12 @@ CAPS.push({...ERA, id:'rs-03', title:'1 Reis 3–4: o juízo de Salomão e a gl�
   leitura:'1 Reis 3:16 – 4:34; Salmo 72:1-4; Provérbios 1:1-7; Isaías 11:1-5; Mateus 12:42',
   interpretar:[
    {q:'Como Salomão descobriu a verdade?',
-    ops:['Revelou o coração da mãe com um teste','Chamou testemunhas','Tirou a sorte'],
+    ops:['Revelou o coração da mãe com um teste','Perguntou aos vizinhos quem tinha visto o parto','Pediu a Urim que apontasse a mãe verdadeira'],
     com:'O amor da mãe se moveu pelo filho (1Rs 3:26). Henry: a sinceridade da mãe seria provada quando o filho estivesse em perigo.', refs:'1Rs 3:23-27'},
    {q:'O que o povo entendeu com esse julgamento?',
     com:'Que havia nele a sabedoria de Deus, para fazer justiça (1Rs 3:28): o sonho de Gibeom tinha se cumprido.', refs:'1Rs 3:9-12,28'},
    {q:'O que a paz do reino lembra?',
-    ops:['As promessas a Abraão e a paz do Reino messiânico','Que Salomão não tinha inimigos','Que ninguém trabalhava'],
+    ops:['As promessas a Abraão e a paz do Reino messiânico','O tempo do deserto e a paz que veio depois da morte de Moisés','A vida no Egito e a paz de José com todos os seus irmãos'],
     com:'Numerosos como a areia do mar (1Rs 4:20; Gn 22:17); cada um debaixo da sua videira (1Rs 4:25; Mq 4:4).', refs:'Gn 22:17; 1Rs 4:20-25; Mq 4:4'}
   ],
   comparar:{t:'o rei que julga com justiça', passagens:[
@@ -251,12 +251,12 @@ CAPS.push({...ERA, id:'rs-04', title:'1 Reis 5–7: a construção do templo', r
   leitura:'Êxodo 25:8-9; 1 Reis 5–7; 1 Crônicas 22:6-10; 2 Crônicas 2–4; João 2:18-22; 1 Pedro 2:4-6',
   interpretar:[
    {q:'Por que Salomão, e não Davi, edificou o templo?',
-    ops:['Deus disse que o filho, homem de paz, o edificaria','Davi não tinha dinheiro','Hirão não gostava de Davi'],
+    ops:['Deus disse que o filho, homem de paz, o edificaria','Davi se recusou a edificar, porque achava a obra cara demais','Salomão era mais velho e já tinha experiência com templos'],
     com:'Tu és homem de guerra... teu filho... edificará casa ao meu nome (1Cr 22:8-10; 1Rs 5:3-5).', refs:'1Rs 5:3-5; 1Cr 22:8-10'},
    {q:'O que a ausência de barulho no templo ensina?',
     com:'As pedras eram preparadas longe e encaixadas no lugar (1Rs 6:7). Henry: a obra de Deus se faz com muito cuidado e pouco barulho.', refs:'1Rs 6:7; 1Pe 2:5'},
    {q:'O que Deus disse no meio da construção?',
-    ops:['Que a sua presença dependia de andar nos seus caminhos','Que o templo devia ser maior','Que o ouro era demais'],
+    ops:['Que a sua presença dependia de andar nos seus caminhos','Que ele moraria ali para sempre, mesmo se o rei o abandonasse','Que a obra devia parar até chegar mais ouro da terra de Ofir'],
     com:'Se andares nos meus estatutos... habitarei no meio dos filhos de Israel (1Rs 6:12-13).', refs:'1Rs 6:11-13'}
   ],
   comparar:{t:'a casa de Deus', passagens:[
@@ -313,12 +313,12 @@ CAPS.push({...ERA, id:'rs-05', title:'1 Reis 8: a glória enche a casa', ref:'1R
   leitura:'Êxodo 40:34-38; 1 Reis 8; 2 Crônicas 5–7; Salmo 132; João 1:14; 4:21-24; Atos 7:47-50',
   interpretar:[
    {q:'O que significava a nuvem que encheu o templo?',
-    ops:['Que Deus aceitava a casa e estava presente nela','Que ia chover','Que o templo estava pegando fogo'],
+    ops:['Que Deus aceitava a casa e estava presente nela','Que ia chover muito e a festa precisava terminar mais cedo','Que Deus estava irado e não queria que ninguém entrasse'],
     com:'A glória do Senhor enchera a Casa do Senhor (1Rs 8:11), como no tabernáculo (Êx 40:34).', refs:'Êx 40:34-35; 1Rs 8:10-11'},
    {q:'O que Salomão entendeu sobre Deus e a casa?',
     com:'Que Deus é grande demais para caber numa casa (1Rs 8:27); o templo era o lugar onde ele punha o seu nome e ouvia as orações (1Rs 8:29-30).', refs:'1Rs 8:27-30'},
    {q:'Por quem Salomão também orou?',
-    ops:['Pelo estrangeiro que viesse orar ali','Só pelos sacerdotes','Só pela sua família'],
+    ops:['Pelo estrangeiro que viesse orar ali','Pelos reis inimigos que cercavam Israel','Pelos anjos que cuidavam do templo'],
     com:'Também ao estrangeiro... ouve tu, para que todos os povos da terra conheçam o teu nome (1Rs 8:41-43).', refs:'1Rs 8:41-43,60'}
   ],
   comparar:{t:'a glória que habita', passagens:[
@@ -380,12 +380,12 @@ CAPS.push({...ERA, id:'rs-06', title:'1 Reis 9: o Senhor aparece de novo a Salom
   leitura:'Deuteronômio 17:14-20; 28:1-14,36-37; 1 Reis 9; 2 Crônicas 7:11-22; Lucas 12:48; João 14:15',
   interpretar:[
    {q:'Como Deus respondeu à oração da dedicação?',
-    ops:['Santificou a casa e prometeu ter ali olhos e coração','Mandou fogo para destruir a casa','Não respondeu'],
+    ops:['Santificou a casa e prometeu ter ali olhos e coração','Disse que a casa era pequena e mandou construir uma outra maior','Aceitou os sacrifícios, mas não respondeu nada à oração de Salomão'],
     com:'Ouvi a tua oração... os meus olhos e o meu coração estarão ali todos os dias (1Rs 9:3).', refs:'1Rs 9:3; 2Cr 7:12-16'},
    {q:'Por que Deus repetiu a condição?',
     com:'Porque o templo e a riqueza não garantiam a bênção; só andar com inteireza de coração (1Rs 9:4-7). Henry: nada compra licença para pecar.', refs:'1Rs 9:4-9'},
    {q:'Que sinal de perigo aparece no fim do capítulo?',
-    ops:['O acúmulo de ouro, que a lei proibia ao rei','A falta de soldados','A pobreza do povo'],
+    ops:['O acúmulo de ouro, que a lei proibia ao rei','A revolta do povo, que se recusava a pagar os tributos do rei','A falta de madeira, que fez parar as obras do palácio'],
     com:'Nem multiplicará muito para si prata ou ouro (Dt 17:17); os navios trouxeram 420 talentos de ouro (1Rs 9:28).', refs:'Dt 17:17; 1Rs 9:28'}
   ],
   comparar:{t:'os dois caminhos', passagens:[
@@ -442,12 +442,12 @@ CAPS.push({...ERA, id:'rs-07', title:'1 Reis 10: a rainha de Sabá', ref:'1Rs 10
   leitura:'Deuteronômio 17:14-20; 1 Reis 10; 2 Crônicas 9; Salmo 72:8-15; Isaías 60:3-6; Mateus 12:42',
   interpretar:[
    {q:'O que atraiu a rainha de Sabá?',
-    ops:['A fama de Salomão ligada ao nome do Senhor','As guerras de Israel','Um convite de Hirão'],
+    ops:['A fama de Salomão ligada ao nome do Senhor','O desejo de se casar com o rei mais rico do mundo','A notícia de que havia fome na sua terra'],
     com:'Ouvindo a fama de Salomão, acerca do nome do Senhor, veio prová-lo (1Rs 10:1).', refs:'1Rs 10:1'},
    {q:'O que ela fez depois de ver tudo?',
     com:'Reconheceu que a realidade superava a fama e bendisse o Senhor (1Rs 10:6-9). A sabedoria de Salomão a levou a Deus.', refs:'1Rs 10:6-9'},
    {q:'Que perigos o capítulo já mostra?',
-    ops:['Multiplicar ouro e cavalos do Egito, contra a lei','Falta de sabedoria','Guerra com Sabá'],
+    ops:['Multiplicar ouro e cavalos do Egito, contra a lei','Dar todo o seu ouro à rainha de Sabá, contra o conselho dos anciãos','Deixar de receber as visitas dos reis de outras nações da terra'],
     com:'Não multiplicará para si cavalos... nem prata ou ouro (Dt 17:16-17; 1Rs 10:14,26-29).', refs:'Dt 17:16-17; 1Rs 10:14-29'}
   ],
   comparar:{t:'as nações que vêm ao rei', passagens:[
@@ -506,12 +506,12 @@ CAPS.push({...ERA, id:'rs-08', title:'1 Reis 11: o coração de Salomão se desv
   leitura:'Deuteronômio 7:1-6; 17:14-20; 1 Reis 11; Neemias 13:26; Provérbios 4:23; Eclesiastes 12:13-14; 1 Coríntios 10:12; 2 Timóteo 2:13',
   interpretar:[
    {q:'Como Salomão se desviou?',
-    ops:['Aos poucos, por alianças e casamentos que a lei proibia','De repente, num só dia','Por falta de sabedoria'],
+    ops:['Aos poucos, por alianças e casamentos que a lei proibia','De uma vez, por medo de perder uma guerra contra o Egito e a Síria','Sem perceber, porque a lei de Moisés tinha sido perdida no templo'],
     com:'Suas mulheres lhe perverteram o coração... no tempo da velhice (1Rs 11:4). A lei avisara: para que o seu coração se não desvie (Dt 17:17).', refs:'Dt 17:17; 1Rs 11:1-4'},
    {q:'Por que a sabedoria não protegeu Salomão?',
     com:'Saber não é o mesmo que obedecer. Ele sabia o que era certo, mas deixou de guardar o coração (Pv 4:23; Ne 13:26).', refs:'1Rs 11:4-10; Pv 4:23; Ne 13:26'},
    {q:'Como a graça aparece no juízo?',
-    ops:['Deus deixou uma tribo por amor de Davi','Deus não puniu ninguém','Salomão perdeu tudo na hora'],
+    ops:['Deus deixou uma tribo por amor de Davi','Deus esqueceu o pecado por amor do templo','Deus deu ao filho dele as doze tribos'],
     com:'Não rasgarei o reino todo; uma tribo darei a teu filho, por amor de Davi (1Rs 11:13).', refs:'1Rs 11:11-13,34-36'}
   ],
   comparar:{t:'o coração', passagens:[

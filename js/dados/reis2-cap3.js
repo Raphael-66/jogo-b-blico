@@ -52,12 +52,12 @@ CAPS.push({...ERA, id:'r2-13', title:'2 Reis 18–19: Ezequias e Senaqueribe', r
   leitura:'Números 21:4-9; 2 Reis 18–19; 2 Crônicas 32:1-23; Isaías 36–37; Salmo 46; João 3:14-15; Filipenses 4:6-7',
   interpretar:[
    {q:'O que tornava Ezequias diferente dos outros reis?',
-    ops:['Confiou no Senhor e tirou até os ídolos "bons"','Tinha o maior exército','Fez aliança com o Egito'],
+    ops:['Confiou no Senhor e tirou até os ídolos "bons"','Aumentou o ouro do templo e fez as pazes com a Assíria','Reinou sobre as doze tribos e reconstruiu Samaria'],
     com:'No Senhor, Deus de Israel, confiou (2Rs 18:5). Quebrou até a serpente de Moisés (2Rs 18:4).', refs:'2Rs 18:3-7'},
    {q:'Qual era a estratégia do Rabsaqué?',
     com:'Fazer o povo duvidar de Deus e do rei: que confiança é essa? Henry: ele tentou convencer os judeus de que resistir não adiantava (2Rs 18:19-35).', refs:'2Rs 18:19-35'},
    {q:'Qual foi o centro da oração de Ezequias?',
-    ops:['A glória de Deus diante de todos os reinos','A própria fama','Vingança pessoal'],
+    ops:['A glória de Deus diante de todos os reinos','O pedido de um exército maior do que o assírio','A lembrança de tudo o que ele tinha feito de bom'],
     com:'Saberão todos os reinos da terra que só tu és o Senhor Deus (2Rs 19:19).', refs:'2Rs 19:15-19'}
   ],
   comparar:{t:'a oração no aperto', passagens:[
@@ -117,12 +117,12 @@ CAPS.push({...ERA, id:'r2-14', title:'2 Reis 20: a doença de Ezequias e os mens
   leitura:'2 Reis 20; 2 Crônicas 32:24-33; Isaías 38–39; Salmo 56:8; Mateus 6:19-21; Tiago 4:6; 5:13-16',
   interpretar:[
    {q:'O que Deus fez com a oração e as lágrimas de Ezequias?',
-    ops:['Ouviu, viu e acrescentou quinze anos','Ignorou','Mandou Ezequias esperar a morte'],
+    ops:['Ouviu, viu e acrescentou quinze anos','Ouviu, mas disse que já era tarde','Não respondeu até que Isaías orasse'],
     com:'Ouvi a tua oração e vi as tuas lágrimas; eis que eu te sararei (2Rs 20:5).', refs:'2Rs 20:1-6; Sl 56:8'},
    {q:'Por que o sinal da sombra era especial?',
     com:'Avançar seria comum; voltar era contra a natureza, só Deus faria (2Rs 20:10). O filho de Acaz recebeu o sinal que o pai recusou.', refs:'2Rs 20:8-11; Is 7:12'},
    {q:'O que estava errado em mostrar os tesouros?',
-    ops:['Orgulho: Ezequias exibiu a sua glória, não a de Deus','Foi falta de educação','Os tesouros eram falsos'],
+    ops:['Orgulho: Ezequias exibiu a sua glória, não a de Deus','Imprudência: os tesouros eram do Egito, não de Ezequias','Mentira: as salas estavam vazias, e ele fingiu ser rico'],
     com:'Deus o desamparou, para tentá-lo, para saber tudo o que havia no seu coração (2Cr 32:31).', refs:'2Rs 20:12-19; 2Cr 32:25-31'}
   ],
   comparar:{t:'as lágrimas diante de Deus', passagens:[
@@ -180,12 +180,12 @@ CAPS.push({...ERA, id:'r2-15', title:'2 Reis 21: Manassés', ref:'2Rs 21',
   leitura:'2 Reis 21; 23:26; 24:3-4; 2 Crônicas 33; Jeremias 15:4; Lucas 15:11-24; 1 Timóteo 1:12-16',
   interpretar:[
    {q:'Por que Manassés foi o pior rei de Judá?',
-    ops:['Desfez a reforma do pai e encheu Jerusalém de ídolos e sangue','Perdeu muitas batalhas','Reinou pouco tempo'],
+    ops:['Desfez a reforma do pai e encheu Jerusalém de ídolos e sangue','Perdeu a guerra contra a Assíria e entregou o templo ao inimigo','Dividiu o reino em dois e fugiu com o ouro para o Egito'],
     com:'Henry: fez muita maldade, como se fosse de propósito para provocar o Senhor (2Rs 21:2-16).', refs:'2Rs 21:2-16'},
    {q:'Que consequência o pecado dele trouxe?',
     com:'O juízo sobre Jerusalém ficou decidido; mesmo a reforma de Josias não o anulou (2Rs 23:26; 24:3-4).', refs:'2Rs 21:10-15; 23:26; 24:3-4'},
    {q:'O que o arrependimento de Manassés ensina?',
-    ops:['Que ninguém está longe demais para a graça de Deus','Que o pecado não tinha importância','Que Deus esquece sem arrependimento'],
+    ops:['Que ninguém está longe demais para a graça de Deus','Que o perdão apaga todas as consequências do pecado','Que só um rei pode ser perdoado de pecados tão grandes'],
     com:'Deus se aplacou para com ele, e ouviu a sua súplica (2Cr 33:13).', refs:'2Cr 33:10-16; 1Tm 1:15-16'}
   ],
   comparar:{t:'o pior dos pecadores', passagens:[
@@ -244,12 +244,12 @@ CAPS.push({...ERA, id:'r2-16', title:'2 Reis 22–23: Josias e o livro da lei ac
   leitura:'Deuteronômio 6:4-9; 28; 1 Reis 13:1-3; 2 Reis 22–23; 2 Crônicas 34–35; Neemias 8:1-12; 2 Timóteo 3:14-17; Hebreus 4:12',
   interpretar:[
    {q:'Por que o livro da lei estava perdido?',
-    ops:['Foi esquecido nos anos de idolatria de Manassés e Amom','Estava em Babilônia','Josias o escondeu'],
+    ops:['Foi esquecido nos anos de idolatria de Manassés e Amom','Foi levado para a Babilônia no tempo do rei Ezequias','Foi escondido por Salomão numa parede secreta do templo'],
     com:'Henry: ao reparar o templo, o livro da lei foi achado e levado ao rei (2Rs 22:8).', refs:'2Rs 21; 22:8'},
    {q:'O que a reação de Josias ensina sobre ouvir a Palavra?',
     com:'Ele não só ouviu: rasgou as vestes, buscou a Deus, leu para o povo e obedeceu (2Rs 22:11-13; 23:1-3).', refs:'2Rs 22:11-20; 23:1-3; Tg 1:22'},
    {q:'Por que, mesmo assim, o juízo sobre Judá não foi anulado?',
-    ops:['Por causa das provocações de Manassés','Porque Josias falhou','Porque Hulda errou'],
+    ops:['Por causa das provocações de Manassés','Porque Josias parou a reforma pela metade','Porque a Babilônia já tinha partido'],
     com:'Contudo, o Senhor se não demoveu do ardor da sua grande ira... por todas as provocações de Manassés (2Rs 23:26).', refs:'2Rs 23:26-27'}
   ],
   comparar:{t:'a Palavra lida ao povo', passagens:[
@@ -308,12 +308,12 @@ CAPS.push({...ERA, id:'r2-17', title:'2 Reis 24–25: a queda de Jerusalém', re
   leitura:'2 Reis 24–25; 2 Crônicas 36; Jeremias 25:8-11; 29:10-14; 39; 52; Lamentações 1; 3:19-33; Mateus 23:37 – 24:2',
   interpretar:[
    {q:'Por que Jerusalém caiu?',
-    ops:['Por mandado do Senhor, por causa dos pecados acumulados','Só porque Babilônia era forte','Porque o templo estava velho'],
+    ops:['Por mandado do Senhor, por causa dos pecados acumulados','Por falta de água e de soldados para vigiar os seus muros','Por uma traição do rei do Egito, que era aliado de Judá'],
     com:'Conforme o mandado do Senhor, assim sucedeu a Judá... por causa dos pecados de Manassés (2Rs 24:3).', refs:'2Rs 24:2-4,20; 2Cr 36:15-16'},
    {q:'O que foi perdido em 586 a.C.?',
     com:'O templo, o palácio, os muros, o rei, a terra e os objetos sagrados; Henry pensa que provavelmente até a arca (2Rs 25:9-17).', refs:'2Rs 25:8-21'},
    {q:'A promessa a Davi acabou ali?',
-    ops:['Não: o livro ainda termina com Joaquim vivo','Sim, para sempre','Sim, porque Zedequias morreu'],
+    ops:['Não: o livro ainda termina com Joaquim vivo','Sim: o último rei morreu sem deixar filhos','Sim: Deus deu o trono à casa de Saul'],
     com:'O livro não termina no incêndio, mas com Joaquim tirado da prisão (2Rs 25:27-30).', refs:'2Sm 7:16; 2Rs 25:27-30'}
   ],
   comparar:{t:'a cidade chorada', passagens:[
@@ -369,12 +369,12 @@ CAPS.push({...ERA, id:'r2-18', title:'2 Reis 25: Joaquim liberto, a lâmpada nã
   leitura:'2 Samuel 7:12-16; 9:7-13; 2 Reis 25:27-30; Jeremias 22:24-30; 52:31-34; Ageu 2:20-23; Mateus 1:11-16; Lucas 15:22-24',
   interpretar:[
    {q:'Por que o livro termina com Joaquim e não com o incêndio?',
-    ops:['Para mostrar que a promessa a Davi continuava viva','Porque o autor esqueceu o resto','Porque Joaquim era o melhor rei'],
+    ops:['Para mostrar que a promessa a Davi continuava viva','Para mostrar que a Babilônia era um lugar melhor','Porque o autor não sabia o que houve com o templo'],
     com:'Levantou a cabeça de Joaquim... e ele comia pão sempre na sua presença (2Rs 25:27-29).', refs:'2Sm 7:16; 2Rs 25:27-30'},
    {q:'O que a troca de roupas e a mesa do rei lembram?',
     com:'A graça dada a Mefibosete (2Sm 9:13) e ao filho pródigo, que recebeu a melhor roupa e um banquete (Lc 15:22-24).', refs:'2Sm 9:7-13; Lc 15:22-24'},
    {q:'Como a linhagem de Joaquim chegou a Jesus?',
-    ops:['Por Salatiel e Zorobabel, até José, marido de Maria','Por Zedequias','Por Gedalias'],
+    ops:['Por Salatiel e Zorobabel, até José, marido de Maria','Por Absalão e Roboão, até Zacarias, pai de João Batista','Por Zedequias e Gedalias, até José, governador do Egito'],
     com:'Jeconias gerou a Salatiel, e Salatiel gerou a Zorobabel... José, marido de Maria, da qual nasceu Jesus (Mt 1:12-16).', refs:'Mt 1:11-16'}
   ],
   comparar:{t:'a mesa do rei', passagens:[
@@ -432,12 +432,12 @@ CAPS.push({...ERA, id:'r2-revisao', title:'Revisão: os reis, de Salomão ao ex�
   leitura:'1 Reis 8:56-61; 9:1-9; 11:36; 2 Reis 17:7-23; 18:5-7; 23:25-27; 25:27-30; Mateus 1:1-17; Lucas 1:30-33',
   interpretar:[
    {q:'Qual é a pergunta que os livros dos Reis fazem sobre cada rei?',
-    ops:['Fez o que era reto ou mau aos olhos do Senhor?','Quantas batalhas venceu?','Quanto ouro juntou?'],
+    ops:['Fez o que era reto ou mau aos olhos do Senhor?','Quantas batalhas venceu e quanto ouro deixou ao seu filho?','Era amado pelo povo e respeitado pelas outras nações?'],
     com:'Fez o que era reto aos olhos do Senhor, como Davi... (2Rs 18:3); fez o que era mau (2Rs 21:2).', refs:'1Rs 15:11; 2Rs 18:3; 21:2'},
    {q:'Por que Deus mandou o exílio?',
     com:'Porque o povo pecou e não ouviu os profetas, depois de muitos avisos (2Rs 17:13-14; 24:3-4).', refs:'2Rs 17:7-23; 24:3-4'},
    {q:'Onde está a esperança no fim?',
-    ops:['Na promessa a Davi, que chega a Jesus','No poder de Babilônia','Na volta de Zedequias'],
+    ops:['Na promessa a Davi, que chega a Jesus','Na força do rei da Babilônia','Na volta das dez tribos do norte'],
     com:'A lâmpada de Davi (2Rs 8:19) continua em Joaquim liberto (2Rs 25:27-30) e chega a Jesus (Mt 1:12-16).', refs:'2Rs 8:19; 25:27-30; Mt 1:12-16'}
   ],
   comparar:{t:'o Rei que não falha', passagens:[

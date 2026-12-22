@@ -55,12 +55,12 @@ CAPS.push({...RET, id:'ne-01', title:'Neemias 1–2: Neemias chora e ora diante 
   leitura:'Neemias 1–2; Deuteronômio 30:1-5; Daniel 9:3-19; Provérbios 21:1; 1 Tessalonicenses 5:17; 1 Coríntios 3:9-11',
   interpretar:[
    {q:'Como Neemias reagiu às más notícias?',
-    ops:['Chorou, jejuou e orou ao Deus dos céus','Ignorou','Culpou os que voltaram'],
+    ops:['Chorou, jejuou e orou ao Deus dos céus','Ficou irado e marchou logo contra Samaria','Escondeu a notícia de todos para não sofrer'],
     com:'Assentei-me, e chorei, e lamentei por alguns dias; e estive jejuando e orando (Ne 1:4).', refs:'Ne 1:4-11'},
    {q:'O que a oração rápida de Neemias ensina?',
     com:'Que quem ora sempre pode orar em qualquer momento, até numa conversa com o rei (Ne 2:4; 1Ts 5:17).', refs:'Ne 2:4'},
    {q:'A quem Neemias atribuiu o sucesso?',
-    ops:['À boa mão de Deus sobre ele','À sua habilidade','Ao rei'],
+    ops:['À boa mão de Deus sobre ele','À sua amizade com o rei','Ao seu talento de organizar'],
     com:'O rei mo deu, segundo a boa mão do meu Deus sobre mim (Ne 2:8).', refs:'Ne 2:8,18,20'}
   ],
   comparar:{t:'orar e agir', passagens:[
@@ -117,12 +117,12 @@ CAPS.push({...RET, id:'ne-02', title:'Neemias 3: cada um diante da sua casa', re
   leitura:'Neemias 3; 12:31-40; João 5:1-9; Romanos 12:4-8; 1 Coríntios 12:12-27; 1 Pedro 4:10-11',
   interpretar:[
    {q:'Por que o sumo sacerdote começou pela porta do Gado?',
-    ops:['Ficava junto ao templo, por onde entravam os sacrifícios','Era a mais fácil','Era a porta do palácio'],
+    ops:['Ficava junto ao templo, por onde entravam os sacrifícios','Era a porta mais alta da cidade, de onde se via todo o vale','Era a porta mais nova, que precisava de menos trabalho'],
     com:'Edificaram a porta do Gado; consagraram-na (Ne 3:1).', refs:'Ne 3:1; Jo 5:2'},
    {q:'O que a lista de nomes ensina?',
     com:'Que a obra de Deus é feita por todos, cada um com os seus dons, e que Deus registra quem trabalha (Ne 3; Hb 6:10).', refs:'Ne 3; Hb 6:10'},
    {q:'Qual foi a falha dos nobres de Tecoa?',
-    ops:['Não meteram o pescoço ao serviço do seu Senhor','Construíram errado','Fugiram para a Pérsia'],
+    ops:['Não meteram o pescoço ao serviço do seu Senhor','Fugiram para a Pérsia com o dinheiro da obra','Construíram a sua parte mais alta que as outras'],
     com:'Os seus nobres não meteram o seu pescoço ao serviço do seu Senhor (Ne 3:5).', refs:'Ne 3:5,27'}
   ],
   comparar:{t:'muitos membros, uma obra', passagens:[
@@ -181,12 +181,12 @@ CAPS.push({...RET, id:'ne-03', title:'Neemias 4: com uma mão trabalhavam, e com
   leitura:'Neemias 4; Salmo 127:1; Mateus 26:41; Gálatas 6:9; Efésios 6:10-18; 1 Pedro 5:8-9',
   interpretar:[
    {q:'O que manteve a obra quando zombaram?',
-    ops:['O povo tinha ânimo para trabalhar, e Neemias orou','Os persas ajudaram','Os inimigos desistiram sozinhos'],
+    ops:['O povo tinha ânimo para trabalhar, e Neemias orou','Os inimigos desistiram, e Neemias contratou mais soldados','O rei mandou um exército que ficou acampado junto ao muro'],
     com:'Edificamos o muro... porque o povo tinha ânimo para trabalhar (Ne 4:6).', refs:'Ne 4:4-6'},
    {q:'Como fé e prudência aparecem juntas no capítulo?',
     com:'Oraram ao nosso Deus e puseram uma guarda de dia e de noite (Ne 4:9); armados, confiavam que Deus pelejaria (Ne 4:20).', refs:'Ne 4:9,13-20'},
    {q:'Por que Neemias lembrou o povo das famílias?',
-    ops:['Para lutarem por irmãos, filhos e casas, lembrando do Senhor','Para fazê-los fugir','Para cobrar impostos'],
+    ops:['Para lutarem por irmãos, filhos e casas, lembrando do Senhor','Para que cada um voltasse para casa e deixasse a obra para os levitas','Para mostrar que as famílias eram mais importantes do que o Senhor'],
     com:'Lembrai-vos do Senhor, grande e terrível, e pelejai pelos vossos irmãos... e vossas casas (Ne 4:14).', refs:'Ne 4:14'}
   ],
   comparar:{t:'vigiai e orai', passagens:[
@@ -245,12 +245,12 @@ CAPS.push({...RET, id:'ne-04', title:'Neemias 5: o clamor dos pobres', ref:'Ne 5
   leitura:'Êxodo 22:25-27; Levítico 25:35-43; Neemias 5; Amós 2:6-7; Marcos 10:42-45; Tiago 2:14-17; 5:1-6',
   interpretar:[
    {q:'Qual era o problema dentro de Jerusalém?',
-    ops:['Irmãos ricos exploravam irmãos pobres com juros e servidão','Faltava pedra','Os persas atacavam'],
+    ops:['Irmãos ricos exploravam irmãos pobres com juros e servidão','Estrangeiros ricos compravam as casas de todos os sacerdotes','Os pobres se recusavam a trabalhar no muro da cidade'],
     com:'Foi grande o clamor do povo... contra os judeus, seus irmãos (Ne 5:1).', refs:'Ne 5:1-8'},
    {q:'Por que a injustiça envergonhava o povo diante dos inimigos?',
     com:'Porque um povo que dizia temer a Deus estava agindo contra a lei de Deus e dava motivo de zombaria aos gentios (Ne 5:9).', refs:'Ne 5:9'},
    {q:'Que exemplo Neemias deu como governador?',
-    ops:['Não cobrou o seu sustento e alimentava muitos à sua custa','Cobrou o dobro','Viveu no palácio persa'],
+    ops:['Não cobrou o seu sustento e alimentava muitos à sua custa','Cobrou menos imposto dos ricos para que eles ajudassem os pobres','Deixou o cargo e foi trabalhar no campo com os lavradores'],
     com:'Não comemos o pão do governador... por causa do temor de Deus (Ne 5:14-15).', refs:'Ne 5:14-18'}
   ],
   comparar:{t:'servir o povo', passagens:[
@@ -310,12 +310,12 @@ CAPS.push({...RET, id:'ne-05', title:'Neemias 6: o muro acabado em cinquenta e d
   leitura:'Números 18:7; Neemias 6; Salmo 127:1; Lucas 9:62; João 17:4; Filipenses 1:6; 1 João 4:1',
   interpretar:[
    {q:'Que estratégia os inimigos usaram em Ono?',
-    ops:['Distrair Neemias e tirá-lo da obra para fazer-lhe mal','Pedir paz de verdade','Oferecer ajuda'],
+    ops:['Distrair Neemias e tirá-lo da obra para fazer-lhe mal','Oferecer ouro a Neemias para que ele dividisse a obra com eles','Atacar os muros de noite enquanto o povo todo dormia'],
     com:'Intentavam fazer-me mal... Estou fazendo uma grande obra, de modo que não poderei descer (Ne 6:2-3).', refs:'Ne 6:1-4'},
    {q:'Como Neemias descobriu que Semaías era falso profeta?',
     com:'A mensagem levava ao pecado (entrar no santuário) e ao medo; contrariava a Palavra, então não vinha de Deus (Ne 6:12-13).', refs:'Ne 6:10-14; Dt 13:1-3'},
    {q:'O que os inimigos reconheceram no fim?',
-    ops:['Que Deus fizera aquela obra','Que Neemias era um rei','Que o muro era fraco'],
+    ops:['Que Deus fizera aquela obra','Que Neemias tinha mais soldados','Que o rei da Pérsia os enganara'],
     com:'Reconheceram que o nosso Deus fizera esta obra (Ne 6:16).', refs:'Ne 6:15-16'}
   ],
   comparar:{t:'acabar a obra', passagens:[

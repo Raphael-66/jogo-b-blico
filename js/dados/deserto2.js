@@ -72,12 +72,12 @@ CAPS.push({...ERA, id:'expiacao', num:32, title:'O Dia da Expiação', ref:'Lv 1
   leitura:'Levítico 10:1-3; 16:1-34; 17:11; Hebreus 9:1 – 10:22; Isaías 53:4-6',
   interpretar:[
    {q:'Segundo Levítico 17:11, por que o sangue fazia expiação?',
-    ops:['Porque a vida está no sangue: uma vida dada no lugar de outra','Porque o sangue tinha poder mágico','Porque Deus gostava de sacrifícios'],
+    ops:['Porque a vida está no sangue: uma vida dada no lugar de outra','Porque o sangue é a parte mais cara de todo o sacrifício','Porque o sangue lembrava ao povo as guerras do Egito'],
     com:'A alma da carne está no sangue... é o sangue que fará expiação pela alma (Lv 17:11). A expiação é substituição: uma vida entregue no lugar da vida do pecador. Isso prepara o evangelho: Cristo deu a sua vida em resgate de muitos (Mc 10:45).', refs:'Lv 17:11; Mc 10:45; Hb 9:22'},
    {q:'O sumo sacerdote precisava oferecer primeiro por si mesmo (Lv 16:6). Por que isso é importante para entender Jesus?',
     com:'Arão era pecador como o povo, e por isso precisava de expiação antes de oferecer pelos outros. Jesus é o sumo sacerdote santo, inocente, imaculado, separado dos pecadores, que não necessita oferecer cada dia sacrifícios primeiramente por seus próprios pecados (Hb 7:26-27). Ele é ao mesmo tempo o sacerdote e o sacrifício.', refs:'Lv 16:6,11; Hb 7:26-28'},
    {q:'O bode emissário levava os pecados "à terra solitária" (Lv 16:22). O que isso ensina sobre o perdão?',
-    ops:['Os pecados perdoados são levados para longe e não voltam','Os pecados ficam escondidos, mas continuam contando','Cada um precisa levar o próprio pecado para o deserto'],
+    ops:['Os pecados perdoados são levados para longe e não voltam','Os pecados perdoados ficam guardados para o dia do juízo','Os pecados perdoados passam para os animais do deserto'],
     com:'O pecado não é só pago: é removido. Quanto está longe o oriente do ocidente, assim afasta de nós as nossas transgressões (Sl 103:12). O Senhor fez cair sobre o seu Servo a iniquidade de nós todos (Is 53:6), e ele a levou para fora do arraial (Hb 13:12).', refs:'Lv 16:21-22; Sl 103:12; Is 53:6; Hb 13:11-12'}
   ],
   comparar:{t:'para dentro do véu', passagens:[
@@ -161,12 +161,12 @@ CAPS.push({...ERA, id:'espias', num:33, title:'Os espias e a serpente de metal',
   leitura:'Números 13–14; 21:4-9; Deuteronômio 8:2-5; Hebreus 3:7 – 4:11; João 3:14-16',
   interpretar:[
    {q:'Os dez espias e Josué e Calebe viram a mesma terra. O que fez a diferença?',
-    ops:['Josué e Calebe confiaram que o Senhor estava com eles','Josué e Calebe eram mais fortes','Os dez espias viram outra terra'],
+    ops:['Josué e Calebe confiaram que o Senhor estava com eles','Os dez espias foram enganados pelos moradores e viram menos do que havia','Josué e Calebe eram mais fortes e tinham armas melhores que os outros'],
     com:'Todos viram o mesmo fruto e os mesmos gigantes. Os dez mediram a terra pelo tamanho dos inimigos; Josué e Calebe, pela promessa de Deus: o Senhor é conosco (Nm 14:9). Hebreus diz que o problema foi a incredulidade (Hb 3:19).', refs:'Nm 13:27-33; 14:6-9; Hb 3:19'},
    {q:'Por que Deus deixou o povo quarenta anos no deserto, se ele é fiel?',
     com:'Foi juízo e também escola. A geração incrédula não entrou (Nm 14:29-30), mas Deus não abandonou o povo: deu maná, água e roupas que não envelheceram (Dt 8:3-4), e preparou os filhos para entrar. No deserto Deus humilha, prova e ensina a viver de toda palavra que sai da sua boca (Dt 8:2-3).', refs:'Nm 14:26-35; Dt 8:2-5'},
    {q:'Segundo João 3:14-15, o que corresponde a "olhar para a serpente" hoje?',
-    ops:['Crer em Cristo levantado na cruz','Fazer uma imagem de Cristo','Esforçar-se para não pecar mais'],
+    ops:['Crer em Cristo levantado na cruz','Imitar o exemplo de Moisés no deserto','Usar uma cruz de metal como proteção'],
     com:'Para que todo aquele que nele crê não pereça, mas tenha a vida eterna (Jo 3:15). O mordido não se curava com remédio próprio nem com esforço: olhava para o que Deus mandou levantar. A fé é esse olhar para Cristo crucificado. Ezequias depois despedaçou a serpente porque o povo a adorava (2Rs 18:4): o sinal aponta para Cristo; não se adora o sinal.', refs:'Nm 21:8-9; Jo 3:14-16; 2Rs 18:4'}
   ],
   comparar:{t:'olhar e viver', passagens:[
@@ -245,12 +245,12 @@ CAPS.push({...ERA, id:'moises-morte', num:34, title:'A aliança renovada e a mor
   leitura:'Deuteronômio 6:1-25; 18:15-22; 30:1-20; 34:1-12; Atos 3:17-26; Romanos 10:5-13; Hebreus 3:1-6',
   interpretar:[
    {q:'Segundo Atos 3:22-23, quem é o profeta prometido em Deuteronômio 18:15?',
-    ops:['Jesus Cristo','Josué','Elias'],
+    ops:['Jesus Cristo','Josué, filho de Num','Elias, o tisbita'],
     com:'Pedro cita Deuteronômio 18 no templo e aplica a Jesus: a ele ouvireis em tudo quanto vos disser (At 3:22). Deuteronômio 34:10 já dizia que ninguém como Moisés tinha vindo; o Novo Testamento mostra que o Profeta maior veio. No monte da transfiguração, o Pai diz o mesmo: a ele ouvi (Mc 9:7).', refs:'Dt 18:15-19; 34:10; At 3:20-26; Mc 9:7'},
    {q:'Deuteronômio 30:6 promete que Deus circuncidaria o coração do povo. Por que isso é necessário, se a lei já tinha sido dada?',
     com:'A lei mostrava o caminho, mas o coração do povo era duro, como o deserto provou. Deus promete fazer por dentro o que a lei não podia fazer: dar um coração que ama. É a nova aliança (Jr 31:33; Ez 36:26-27), cumprida em Cristo, quando o Espírito escreve a lei no coração (2Co 3:3; Rm 2:29).', refs:'Dt 29:4; 30:6; Jr 31:31-34; Ez 36:26-27'},
    {q:'Moisés não entrou na terra (Dt 34:4). Onde o Novo Testamento o mostra depois na terra prometida?',
-    ops:['No monte da transfiguração, falando com Jesus','No templo de Salomão','Em Belém, no nascimento de Jesus'],
+    ops:['No monte da transfiguração, falando com Jesus','Na estrada de Emaús, caminhando ao lado dos dois discípulos','No rio Jordão, ao lado de João, no batismo de Jesus'],
     com:'Em Lucas 9:30-31, Moisés e Elias aparecem em glória com Jesus e falam da sua morte, que havia de cumprir-se em Jerusalém. Moisés, que só viu a terra de longe, aparece nela conversando com Cristo sobre a cruz: tudo o que ele escreveu apontava para isso (Jo 5:46).', refs:'Dt 34:4; Lc 9:28-31; Jo 5:46'}
   ],
   comparar:{t:'Moisés e Cristo', passagens:[
@@ -323,12 +323,12 @@ CAPS.push({...ERA, id:'exodo-revisao', num:35, title:'Revisão: do Egito ao Jord
   leitura:'1 Coríntios 10:1-13; Hebreus 3:1 – 4:11; João 1:14-18',
   interpretar:[
    {q:'Segundo 1 Coríntios 10:1-4, o que todos no deserto receberam?',
-    ops:['Passaram pelo mar, comeram o maná e beberam da pedra, que era Cristo','Só a lei, sem nenhuma graça','Terras e riquezas no deserto'],
+    ops:['Passaram pelo mar, comeram o maná e beberam da pedra, que era Cristo','Entraram em Canaã, comeram do fruto da terra e nunca mais tiveram sede nem fome','Guardaram a lei inteira, e por isso Deus se agradou de todos eles'],
     com:'Todos passaram pelo mar, todos comeram de um mesmo manjar espiritual e beberam da pedra espiritual, que era Cristo (1Co 10:1-4). Mas a maior parte deles não agradou a Deus (1Co 10:5). Os sinais da graça precisam ser recebidos com fé.', refs:'1Co 10:1-6'},
    {q:'Por que Paulo diz que a história do deserto foi escrita "para aviso nosso" (1Co 10:11)?',
     com:'As mesmas tentações continuam: cobiçar, fazer ídolos, murmurar, tentar o Senhor (1Co 10:6-10). Mas Paulo termina com graça: Deus é fiel, e não vos deixará tentar acima do que podeis (1Co 10:13). O deserto ensina a desconfiar de si e a confiar no Deus fiel.', refs:'1Co 10:6-13'},
    {q:'Em Hebreus 3:5-6, qual é a diferença entre Moisés e Cristo?',
-    ops:['Moisés foi fiel como servo; Cristo, como Filho sobre a casa','Moisés foi maior do que Cristo','Não há diferença: os dois são servos'],
+    ops:['Moisés foi fiel como servo; Cristo, como Filho sobre a casa','Moisés foi infiel na casa; Cristo consertou o que ele destruiu','Moisés foi filho da casa; Cristo foi chamado para ser servo'],
     com:'Moisés serviu fielmente na casa de Deus, mas Cristo é o Filho, o dono da casa. E essa casa somos nós, se tão somente conservarmos firme a confiança (Hb 3:6). O povo de Deus hoje é a casa onde ele habita.', refs:'Hb 3:1-6'}
   ],
   comparar:{t:'o caminho do povo de Deus', passagens:[

@@ -53,12 +53,12 @@ CAPS.push({...ERA, id:'sm-07', title:'1 Samuel 9–10: Saul ungido rei', ref:'1S
   leitura:'Deuteronômio 17:14-20; 1 Samuel 9–10; Provérbios 16:9,33; Atos 13:21; 2 Coríntios 3:4-6',
   interpretar:[
    {q:'Como Deus guiou Saul até Samuel?',
-    ops:['Pelas jumentas perdidas e pelo conselho do moço','Por um sonho','Por um anjo'],
+    ops:['Pelas jumentas perdidas e pelo conselho do moço','Por uma estrela que apareceu sobre a cidade de Ramá','Pelo som de uma trombeta que soava ao longe'],
     com:'O coração do homem planeja o seu caminho, mas o Senhor lhe dirige os passos (Pv 16:9). Deus já tinha avisado Samuel no dia anterior (1Sm 9:15-16).', refs:'1Sm 9:3-17; Pv 16:9'},
    {q:'O que significa "Deus lhe mudou o coração em outro"?',
     com:'Deus o capacitou com coragem e o seu Espírito para a tarefa (1Sm 10:6,9). O começo de Saul foi de graça; a queda viria depois pela desobediência.', refs:'1Sm 10:6-10; 11:6'},
    {q:'O que mostra Saul escondido entre a bagagem?',
-    ops:['Que no começo ele era humilde ou inseguro','Que ele não foi escolhido','Que o sorteio falhou'],
+    ops:['Que no começo ele era humilde ou inseguro','Que ele tinha feito algo errado e temia ser achado','Que ele queria voltar logo para procurar as jumentas'],
     com:'O Senhor revelou onde ele estava (1Sm 10:22). O homem mais alto do povo se escondeu.', refs:'1Sm 9:21; 10:21-22; 15:17'}
   ],
   comparar:{t:'pequeno aos próprios olhos', passagens:[
@@ -116,12 +116,12 @@ CAPS.push({...ERA, id:'sm-08', title:'1 Samuel 11–12: Saul vence Amom; Samuel 
   leitura:'Juízes 21:8-14; 1 Samuel 11–12; Atos 20:17-35; Colossenses 1:9-12; 1 Tessalonicenses 5:17',
   interpretar:[
    {q:'O que a vitória em Jabes mostrou sobre Saul?',
-    ops:['Que o Espírito o capacitava e que ele, no começo, dava glória a Deus','Que ele era cruel','Que ele não precisava de Deus'],
+    ops:['Que o Espírito o capacitava e que ele, no começo, dava glória a Deus','Que ele era um bom soldado e já não precisava da ajuda de Deus nem de Samuel','Que o povo preferia Samuel e queria tirar a coroa das mãos de Saul'],
     com:'O Espírito de Deus se apoderou de Saul (1Sm 11:6); hoje o Senhor fez um livramento (1Sm 11:13).', refs:'1Sm 11:6-13'},
    {q:'Por que Samuel pediu que testemunhassem contra ele?',
     com:'Para mostrar que a liderança de Deus por meio dele tinha sido íntegra, e para pôr um modelo diante do novo rei (1Sm 12:3-5).', refs:'1Sm 8:11-17; 12:1-5'},
    {q:'O que Samuel considerava pecado?',
-    ops:['Deixar de orar pelo povo','Pedir trovões','Entregar a liderança'],
+    ops:['Deixar de orar pelo povo','Aceitar presentes do rei','Deixar de cobrar o dízimo'],
     com:'Longe de mim que eu peque contra o Senhor, deixando de orar por vós (1Sm 12:23).', refs:'1Sm 7:8; 12:19-23'}
   ],
   comparar:{t:'líderes íntegros', passagens:[
@@ -179,7 +179,7 @@ CAPS.push({...ERA, id:'sm-09', title:'1 Samuel 13: o sacrifício precipitado de 
   leitura:'1 Samuel 10:8; 13; Salmo 27:14; Isaías 28:16; Atos 13:21-22; Hebreus 5:4; 10:36',
   interpretar:[
    {q:'Qual foi o pecado de Saul em Gilgal?',
-    ops:['Não esperar a palavra de Deus e tomar para si o papel de sacerdote','Fazer guerra','Reunir o povo'],
+    ops:['Não esperar a palavra de Deus e tomar para si o papel de sacerdote','Fugir da batalha e esconder-se dos filisteus nas cavernas com o povo','Oferecer um animal com defeito, guardando para si os melhores do rebanho'],
     com:'Não guardaste o mandamento do Senhor (1Sm 13:13). Ele devia esperar Samuel (1Sm 10:8).', refs:'1Sm 10:8; 13:8-13; Hb 5:4'},
    {q:'Por que a desculpa "forcei-me" não serve?',
     com:'Porque a pressão das circunstâncias não justifica desobedecer. Quem crê não se apressa (Is 28:16).', refs:'1Sm 13:11-12; Is 28:16'},
@@ -243,12 +243,12 @@ CAPS.push({...ERA, id:'sm-10', title:'1 Samuel 14: Jônatas e o seu escudeiro em
   leitura:'Juízes 7:2-7; 1 Samuel 14; 2 Crônicas 14:11; Romanos 8:31-37',
   interpretar:[
    {q:'Qual era a base da coragem de Jônatas?',
-    ops:['O caráter de Deus, que salva com muitos ou com poucos','A sua força física','Uma ordem do pai'],
+    ops:['O caráter de Deus, que salva com muitos ou com poucos','A sua experiência na guerra e a boa espada que tinha na mão','O sinal que recebeu num sonho na noite anterior'],
     com:'Porventura, operará o Senhor por nós (1Sm 14:6). Não presunção, mas confiança humilde.', refs:'1Sm 14:6-12'},
    {q:'O que o juramento de Saul revela?',
     com:'Pressa, orgulho ("para que me vingue") e falta de sabedoria. Cansou o povo, levou ao pecado de comer com sangue e quase custou a vida do filho (1Sm 14:24-44).', refs:'1Sm 14:24-44'},
    {q:'Por que o povo salvou Jônatas?',
-    ops:['Porque ele agiu com Deus e trouxe a salvação','Porque Saul mandou','Porque ele fugiu'],
+    ops:['Porque ele agiu com Deus e trouxe a salvação','Porque Saul mudou de ideia e retirou o juramento','Porque ele era o filho mais novo do rei'],
     com:'Pois com Deus obrou hoje (1Sm 14:45).', refs:'1Sm 14:45'}
   ],
   comparar:{t:'poucos com Deus', passagens:[
@@ -307,12 +307,12 @@ CAPS.push({...ERA, id:'sm-11', title:'1 Samuel 15: obedecer é melhor do que sac
   leitura:'Êxodo 17:8-16; Deuteronômio 25:17-19; 1 Samuel 15; Salmo 51:16-17; Oseias 6:6; Mateus 7:21-23',
   interpretar:[
    {q:'Qual foi o pecado de Saul?',
-    ops:['Obedecer pela metade e guardar o melhor para si','Fazer guerra contra Amaleque','Erguer um altar'],
+    ops:['Obedecer pela metade e guardar o melhor para si','Recusar-se a ir à guerra contra Amaleque','Perder a batalha por falta de coragem'],
     com:'Pouparam o melhor... e não os quiseram destruir (1Sm 15:9). Rejeitaste a palavra do Senhor (1Sm 15:23).', refs:'1Sm 15:9,19,23'},
    {q:'Por que "obedecer é melhor do que sacrificar"?',
     com:'Porque o sacrifício sem obediência é só rito; Deus quer o coração que ouve. Henry diz que Deus é mais glorificado, e o eu mais negado, pela obediência.', refs:'1Sm 15:22; Sl 51:16-17; Os 6:6'},
    {q:'O que a confissão de Saul revela?',
-    ops:['Que ele se preocupava mais com a honra diante do povo do que com Deus','Arrependimento profundo','Que ele culpava Samuel'],
+    ops:['Que ele se preocupava mais com a honra diante do povo do que com Deus','Que ele estava disposto a perder o trono para ter de volta a amizade com Deus','Que ele não sabia que tinha feito algo contra a ordem do Senhor'],
     com:'Pequei; honra-me, porém, agora diante dos anciãos (1Sm 15:30).', refs:'1Sm 15:24-30; 2Co 7:10'}
   ],
   comparar:{t:'obediência e sacrifício', passagens:[
@@ -370,12 +370,12 @@ CAPS.push({...ERA, id:'sm-12', title:'1 Samuel 16: Davi ungido em Belém, o Senh
   leitura:'Rute 4:13-22; 1 Samuel 16; Salmo 78:70-72; Miqueias 5:2; 1 Coríntios 1:26-31',
   interpretar:[
    {q:'Por que Samuel errou com Eliabe?',
-    ops:['Olhou a aparência, como o povo fizera com Saul','Porque Eliabe era mau','Porque Jessé mentiu'],
+    ops:['Olhou a aparência, como o povo fizera com Saul','Perguntou aos irmãos, em vez de perguntar a Jessé','Chegou tarde, e Eliabe já tinha sido ungido por outro'],
     com:'Não atentes para a sua aparência, nem para a grandeza da sua altura (1Sm 16:7). O critério de Saul (1Sm 9:2) não era o de Deus.', refs:'1Sm 9:2; 16:6-7'},
    {q:'O que a escolha de Davi ensina?',
     com:'Que Deus escolhe quem os homens esquecem: o menor, que nem foi chamado, estava cuidando das ovelhas com fidelidade (1Sm 16:11; Sl 78:70-72).', refs:'1Sm 16:11-13; Sl 78:70-72; 1Co 1:27'},
    {q:'Como entender "um espírito mau da parte do Senhor"?',
-    ops:['Deus permitiu, como juízo sobre Saul, um tormento que ele não impediu','Deus criou o mal','Davi trouxe o espírito'],
+    ops:['Deus permitiu, como juízo sobre Saul, um tormento que ele não impediu','Deus é bom e mau ao mesmo tempo, e naquele dia mostrou a Saul o seu lado mau','Saul fingia estar doente para que Davi viesse morar no palácio com ele'],
     com:'Deus é soberano até sobre o que permite como juízo (1Rs 22:19-23), sem ser autor do pecado (Tg 1:13).', refs:'1Sm 16:14; 1Rs 22:19-23; Tg 1:13'}
   ],
   comparar:{t:'o pastor escolhido', passagens:[

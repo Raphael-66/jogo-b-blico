@@ -57,12 +57,12 @@ CAPS.push({...ERA, id:'nm-01', title:'Números 1: o censo, o Senhor conta o seu 
   leitura:'Gênesis 15:5; Números 1; Salmo 147:4; Lucas 10:17-20; 2 Timóteo 2:19',
   interpretar:[
    {q:'O que o número 603.550 mostrava?',
-    ops:['Que Deus estava cumprindo a promessa feita a Abraão','Que Israel era o maior império do mundo','Que Moisés era um bom contador'],
+    ops:['Que Deus estava cumprindo a promessa feita a Abraão','Que Moisés tinha soldados demais para alimentar no deserto','Que Israel já era maior do que o Egito inteiro'],
     com:'De setenta pessoas no Egito a um povo enorme (Êx 1:5; Nm 1:46). Deus prometeu uma descendência como as estrelas (Gn 15:5) e cumpriu.', refs:'Gn 15:5; Êx 1:5-7; Nm 1:46'},
    {q:'Por que o censo era "pelos nomes"?',
     com:'Porque Deus não conta multidões anônimas: conhece cada um (Nm 1:2). O Bom Pastor chama as suas ovelhas pelo nome (Jo 10:3).', refs:'Nm 1:2,18; Jo 10:3; 2Tm 2:19'},
    {q:'Qual era o lugar dos levitas no acampamento?',
-    ops:['Ao redor do tabernáculo, servindo e guardando','Na frente do exército','Fora do arraial'],
+    ops:['Ao redor do tabernáculo, servindo e guardando','Na entrada do arraial, guardando o gado do povo','Fora do arraial, cuidando dos leprosos e feridos'],
     com:'Assentarão as suas tendas ao redor do tabernáculo (Nm 1:53). Eles serviam e protegiam o povo de se aproximar do santo de qualquer jeito.', refs:'Nm 1:50-53; 3:38'}
   ],
   comparar:{t:'contados por Deus', passagens:[
@@ -123,12 +123,12 @@ CAPS.push({...ERA, id:'nm-02', title:'Números 2: cada um junto à sua bandeira'
   leitura:'Gênesis 49:8-10; Números 2; Salmo 46; Mateus 18:19-20; Apocalipse 5:5',
   interpretar:[
    {q:'O que mostrava a tenda no centro do acampamento?',
-    ops:['Que Deus estava no meio do povo, e tudo girava em torno dele','Que Moisés queria ficar protegido','Que era o lugar mais fresco'],
+    ops:['Que Deus estava no meio do povo, e tudo girava em torno dele','Que Moisés era o dono do arraial, e tudo dependia da ordem dele','Que o centro era o lugar mais seguro para guardar o ouro do povo'],
     com:'Ao redor, defronte da tenda da congregação (Nm 2:2). A presença de Deus era o centro da vida de Israel, no acampamento e na marcha.', refs:'Nm 2:2,17; Sl 46:5'},
    {q:'Por que Judá marchava na frente?',
     com:'Porque Deus deu a Judá a liderança, como Jacó tinha dito (Gn 49:10). Dessa tribo viria o rei Davi e, depois, Jesus, o Leão de Judá (Ap 5:5).', refs:'Gn 49:8-10; Nm 2:3,9; Ap 5:5'},
    {q:'O que Números 2:34 ensina?',
-    ops:['Que o povo obedeceu em tudo, e assim havia ordem','Que o povo discutiu as ordens','Que ninguém obedeceu'],
+    ops:['Que o povo obedeceu em tudo, e assim havia ordem','Que o povo discutiu muito, e assim cada um escolheu o lugar','Que só os levitas obedeceram, e os outros reclamaram'],
     com:'Fizeram conforme tudo o que o Senhor ordenara (Nm 2:34). A ordem do acampamento vinha da obediência.', refs:'Nm 2:34; 1Co 14:40'}
   ],
   comparar:{t:'Deus no meio', passagens:[
@@ -190,12 +190,12 @@ CAPS.push({...ERA, id:'nm-03', title:'Números 3–4: os levitas no lugar dos pr
   leitura:'Êxodo 13:1-2; Números 3–4; 1 Crônicas 15:2,13-15; 1 Coríntios 12:12-27; 1 Pedro 1:18-19',
   interpretar:[
    {q:'Por que os levitas foram tomados no lugar dos primogênitos?',
-    ops:['Para servir a Deus em nome dos primogênitos que ele poupou','Para morrerem no lugar deles','Porque eram mais ricos'],
+    ops:['Para servir a Deus em nome dos primogênitos que ele poupou','Para castigar a tribo de Levi pela violência cometida em Siquém','Para que as outras famílias não precisassem mais adorar a Deus'],
     com:'Todo primogênito é meu, desde o Egito (Nm 3:13). Em vez de cada família entregar o seu primeiro filho ao serviço do santuário, Deus separou uma tribo inteira.', refs:'Êx 13:2; Nm 3:12-13; 8:16-18'},
    {q:'Por que os coatitas não podiam tocar nas coisas santas?',
     com:'Porque a santidade de Deus é perigosa para o homem pecador (Nm 4:15,20). Só os sacerdotes as cobriam. Quando Uzá tocou a arca, morreu (2Sm 6:6-7), e Davi aprendeu que os levitas deviam levá-la aos ombros (1Cr 15:13-15).', refs:'Nm 4:15-20; 2Sm 6:6-7; 1Cr 15:13-15'},
    {q:'O que a divisão de tarefas entre as famílias levíticas ensina?',
-    ops:['Que cada um tem o seu serviço, e todos juntos levam a obra de Deus','Que só uma família era importante','Que o trabalho pesado era castigo'],
+    ops:['Que cada um tem o seu serviço, e todos juntos levam a obra de Deus','Que algumas famílias eram mais santas, e só elas tocavam na obra de Deus','Que Moisés distribuía as tarefas por sorteio, para evitar as brigas'],
     com:'Coate, Gérson e Merari tinham tarefas diferentes, e todas eram necessárias (Nm 4). Assim é o corpo de Cristo (1Co 12:12-27).', refs:'Nm 4; 1Co 12:12-27'}
   ],
   comparar:{t:'em lugar de', passagens:[
@@ -258,12 +258,12 @@ CAPS.push({...ERA, id:'nm-04', title:'Números 5–6: a pureza do arraial e o vo
   leitura:'Números 5:1-10; 6:1-21; Juízes 13:2-5; Lucas 1:13-17; 2 Coríntios 6:16 – 7:1',
   interpretar:[
    {q:'Qual o motivo da pureza do arraial?',
-    ops:['Deus habitava no meio do povo','Evitar doenças, só isso','Agradar aos estrangeiros'],
+    ops:['Deus habitava no meio do povo','Os inimigos temiam o povo limpo','A água era pouca para tanta gente'],
     com:'Para que não contaminem os seus arraiais, no meio dos quais eu habito (Nm 5:3). A santidade nasce da presença de Deus.', refs:'Nm 5:3; 2Co 6:16 – 7:1'},
    {q:'Como a lei dos ciúmes protegia a mulher?',
     com:'Ela tirava o caso das mãos do marido e o levava a Deus (Nm 5:15-16). Uma acusação sem provas não podia virar castigo por conta própria. Se ela fosse inocente, ficava livre (Nm 5:28).', refs:'Nm 5:12-31'},
    {q:'Quem podia fazer o voto de nazireu?',
-    ops:['Qualquer israelita, homem ou mulher','Só os sacerdotes','Só os reis'],
+    ops:['Qualquer israelita, homem ou mulher','Somente os homens da tribo de Levi','Somente os primogênitos solteiros'],
     com:'Quando um homem ou mulher se tiver separado (Nm 6:2). A consagração especial a Deus não era só para sacerdotes; estava aberta a todos.', refs:'Nm 6:2; Jl 2:28-29'}
   ],
   comparar:{t:'separados para Deus', passagens:[
@@ -328,7 +328,7 @@ CAPS.push({...ERA, id:'nm-05', title:'Números 6: a bênção sacerdotal', ref:'
   leitura:'Números 6:22-27; Salmo 67; Lucas 24:50-53; João 14:27; 2 Coríntios 13:13',
   interpretar:[
    {q:'Quem de fato abençoava o povo?',
-    ops:['O Senhor, por meio das palavras do sacerdote','O sacerdote, por poder próprio','O povo a si mesmo'],
+    ops:['O Senhor, por meio das palavras do sacerdote','Arão, pelo poder que tinha nas suas próprias mãos','Moisés, quando subia sozinho ao monte'],
     com:'Porão o meu nome sobre os filhos de Israel, e eu os abençoarei (Nm 6:27). O sacerdote falava; Deus abençoava.', refs:'Nm 6:23,27; Lv 9:22-23'},
    {q:'O que significa Deus "fazer resplandecer o seu rosto"?',
     com:'É Deus olhando para o seu povo com favor e alegria, como um pai que sorri para o filho. O contrário seria esconder o rosto (Dt 31:17). Em Cristo, vemos a luz do rosto de Deus (2Co 4:6).', refs:'Nm 6:25; Sl 67:1; 2Co 4:6'},
@@ -395,12 +395,12 @@ CAPS.push({...ERA, id:'nm-06', title:'Números 7: as ofertas dos príncipes', re
   leitura:'Êxodo 25:22; Números 7; 1 Crônicas 15:11-15; Hebreus 1:1-2; Hebreus 4:14-16',
   interpretar:[
    {q:'Por que os carros foram divididos de forma diferente?',
-    ops:['Conforme o peso do serviço de cada família','Por sorteio','Conforme a riqueza da família'],
+    ops:['Conforme o peso do serviço de cada família','Conforme a riqueza de cada uma das tribos','Conforme a idade do chefe de cada família'],
     com:'Gérson, com as cortinas, dois carros; Merari, com as tábuas, quatro; Coate, com as coisas santas, nenhum (Nm 7:7-9). Deus dá a cada um os recursos para o seu serviço.', refs:'Nm 7:6-9; 1Co 12:4-7'},
    {q:'Por que o texto repete doze vezes a mesma oferta?',
     com:'Para honrar cada tribo igualmente. Deus registrou com o mesmo cuidado a oferta de Judá e a de Naftali (Nm 7:12-83). Nenhuma oferta feita a ele passa despercebida.', refs:'Nm 7:10-88; Ml 3:16'},
    {q:'O que a voz "de cima do propiciatório" ensina?',
-    ops:['Que Deus fala ao seu povo a partir do lugar da expiação','Que a arca falava','Que Moisés sonhava'],
+    ops:['Que Deus fala ao seu povo a partir do lugar da expiação','Que Deus só falava quando o sacerdote levava ouro para dentro da tenda','Que Moisés ouvia ali os seus próprios pensamentos sobre a lei'],
     com:'Deus prometeu falar de cima do propiciatório (Êx 25:22) e cumpriu (Nm 7:89). A comunhão com Deus vem pelo caminho da expiação. Em Cristo, nos aproximamos do trono da graça (Hb 4:16).', refs:'Êx 25:22; Nm 7:89; Hb 4:16'}
   ],
   comparar:{t:'Deus fala', passagens:[

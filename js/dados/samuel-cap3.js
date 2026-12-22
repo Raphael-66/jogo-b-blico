@@ -54,12 +54,12 @@ CAPS.push({...ERA, id:'sm-13', title:'1 Samuel 17: Davi e Golias, do Senhor é a
   leitura:'1 Samuel 17; Salmo 20:7; 144:1-2; 1 Coríntios 15:54-57; Colossenses 2:13-15; Hebreus 2:14-15',
   interpretar:[
    {q:'O que Davi viu que os outros não viram?',
-    ops:['Que Golias afrontava o Deus vivo, e Deus é maior','Que Golias era pequeno','Que Saul lutaria'],
+    ops:['Que Golias afrontava o Deus vivo, e Deus é maior','Que Golias estava doente e quase não enxergava','Que o prêmio prometido pelo rei valia o risco'],
     com:'Para afrontar os exércitos do Deus vivo (1Sm 17:26,36). O problema era espiritual antes de ser militar.', refs:'1Sm 17:26,36,45-47'},
    {q:'De onde vinha a confiança de Davi?',
     com:'Da fidelidade de Deus no passado: do leão e do urso (1Sm 17:34-37). Deus prepara no pasto quem vai usar no vale.', refs:'1Sm 17:34-37'},
    {q:'Por que Davi lutou "no lugar" de Israel?',
-    ops:['Era o duelo de campeões: a vitória de um valia para todo o povo','Porque Saul mandou','Porque ninguém mais tinha armas'],
+    ops:['Era o duelo de campeões: a vitória de um valia para todo o povo','Era o soldado mais velho: a lei mandava que ele lutasse em primeiro lugar','Era um castigo de Saul: quem perdesse as ovelhas teria de lutar sozinho'],
     com:'Se ele me ferir, seremos vossos servos (1Sm 17:9). Davi venceu, e Israel inteiro venceu com ele (1Sm 17:51-52).', refs:'1Sm 17:8-9,51-52'}
   ],
   comparar:{t:'em nome do Senhor', passagens:[
@@ -118,12 +118,12 @@ CAPS.push({...ERA, id:'sm-14', title:'1 Samuel 18–20: Davi e Jônatas, uma ali
   leitura:'1 Samuel 18–20; Provérbios 17:17; 18:24; João 3:27-30; 15:12-15; Tiago 3:14-18',
   interpretar:[
    {q:'Por que a amizade de Jônatas é tão admirável?',
-    ops:['Ele amou e protegeu quem tomaria o seu trono','Ele queria ser rei','Ele temia Davi'],
+    ops:['Ele amou e protegeu quem tomaria o seu trono','Ele deu a Davi metade das terras do seu pai','Ele fugiu com Davi e deixou o pai sozinho'],
     com:'Jônatas o amou como à sua própria alma (1Sm 18:1) e disse: tu reinarás, e eu serei o segundo (1Sm 23:17).', refs:'1Sm 18:1-4; 20:13-17; 23:17'},
    {q:'O que a inveja fez com Saul?',
     com:'Transformou gratidão em suspeita e o levou a tentar matar Davi, e até o próprio filho (1Sm 18:8-11; 20:33).', refs:'1Sm 18:8-11; 20:30-33; Tg 3:16'},
    {q:'O que a aliança incluía?',
-    ops:['Os descendentes dos dois, para sempre','Só a vida de Davi','Um pagamento em prata'],
+    ops:['Os descendentes dos dois, para sempre','Só o tempo em que Saul fosse o rei','As tribos do sul, até a próxima guerra'],
     com:'Entre a minha semente e a tua semente, perpetuamente (1Sm 20:42). Davi cumpriu com Mefibosete (2Sm 9).', refs:'1Sm 20:14-17,42; 2Sm 9:1-7'}
   ],
   comparar:{t:'amizade e entrega', passagens:[
@@ -181,12 +181,12 @@ CAPS.push({...ERA, id:'sm-15', title:'1 Samuel 21–22: Davi fugitivo, Nobe, Gat
   leitura:'Levítico 24:5-9; 1 Samuel 21–22; Salmos 34; 52; 142; Mateus 11:28-30; 12:1-8',
   interpretar:[
    {q:'Por que Jesus citou os pães de Nobe?',
-    ops:['Para mostrar que a misericórdia está acima do rito','Para aprovar a mentira de Davi','Para falar de dieta'],
+    ops:['Para mostrar que a misericórdia está acima do rito','Para mostrar que o sábado já não tinha valor','Para mostrar que Davi era maior que a lei'],
     com:'Não lestes o que fez Davi? (Mt 12:3). Misericórdia quero e não sacrifício (Mt 12:7).', refs:'1Sm 21:6; Mt 12:1-8'},
    {q:'O que a caverna de Adulão revela sobre o futuro rei?',
     com:'Que ele recebeu e liderou os aflitos e desprezados, e Deus fez deles os seus valentes (1Sm 22:2; 2Sm 23:8-39).', refs:'1Sm 22:2; 2Sm 23:8-39'},
    {q:'Davi agiu sempre certo neste trecho?',
-    ops:['Não: mentiu em Nobe e reconheceu a culpa pela morte dos sacerdotes','Sim, em tudo','Não fez nada'],
+    ops:['Não: mentiu em Nobe e reconheceu a culpa pela morte dos sacerdotes','Sim: tudo o que fez foi aprovado por Deus, e os sacerdotes morreram por outra causa','Não: matou os sacerdotes de Nobe e escondeu isso do povo durante muitos anos'],
     com:'Eu dei ocasião contra todas as almas da casa de teu pai (1Sm 22:22).', refs:'1Sm 21:2; 22:22'}
   ],
   comparar:{t:'os aflitos acolhidos', passagens:[
@@ -244,12 +244,12 @@ CAPS.push({...ERA, id:'sm-16', title:'1 Samuel 23–24: Davi poupa Saul na caver
   leitura:'1 Samuel 23–24; Salmos 54; 57; 142; Romanos 12:17-21; 1 Pedro 2:21-23',
   interpretar:[
    {q:'Por que Davi não matou Saul?',
-    ops:['Porque Saul era o ungido do Senhor e a justiça era de Deus','Porque teve medo','Porque não viu Saul'],
+    ops:['Porque Saul era o ungido do Senhor e a justiça era de Deus','Porque os seus homens tinham medo dos soldados que esperavam fora da caverna','Porque Saul acordou a tempo e pediu a Davi que tivesse pena dele'],
     com:'O Senhor me guarde... pois é o ungido do Senhor (1Sm 24:6). Julgue o Senhor (1Sm 24:12).', refs:'1Sm 24:6,12,15'},
    {q:'O que significa "confortou a sua mão em Deus"?',
     com:'Jônatas não confortou Davi com planos humanos, mas lembrando-lhe a promessa de Deus (1Sm 23:16-17).', refs:'1Sm 23:16-17; 30:6'},
    {q:'O arrependimento de Saul foi verdadeiro?',
-    ops:['Foi uma emoção sincera, mas passageira','Foi profundo e duradouro','Não houve nenhum'],
+    ops:['Foi uma emoção sincera, mas passageira','Sim, e ele nunca mais perseguiu Davi','Não, foi só um plano para prendê-lo ali'],
     com:'Ele chorou e reconheceu (1Sm 24:16-20), mas logo voltou a persegui-lo (1Sm 26:2).', refs:'1Sm 24:16-22; 26:2'}
   ],
   comparar:{t:'não se vingar', passagens:[
@@ -308,12 +308,12 @@ CAPS.push({...ERA, id:'sm-17', title:'1 Samuel 25: Abigail, a mulher que estorvo
   leitura:'1 Samuel 25; Provérbios 15:1; 25:15; Mateus 5:9; Tiago 1:19-20; Colossenses 3:3',
   interpretar:[
    {q:'Por que este capítulo vem logo depois de Davi poupar Saul?',
-    ops:['Para mostrar que até Davi podia cair na vingança','Por acaso','Porque Nabal era rei'],
+    ops:['Para mostrar que até Davi podia cair na vingança','Para explicar como Davi ficou rico com os rebanhos de Nabal','Para mostrar que Davi já era rei em todo o Israel'],
     com:'Poupou o rei (1Sm 24), mas quase matou um homem grosseiro por orgulho ferido (1Sm 25:13,22).', refs:'1Sm 24:6; 25:13,21-22'},
    {q:'O que tornou Abigail sábia?',
     com:'Agiu depressa, com humildade, assumiu a culpa, levou presentes e apontou para as promessas e o futuro de Davi diante de Deus (1Sm 25:18-31).', refs:'1Sm 25:18-31; Pv 15:1'},
    {q:'O que Davi aprendeu?',
-    ops:['Que o Senhor pleiteia a causa de quem espera nele','Que a força resolve tudo','Que Nabal tinha razão'],
+    ops:['Que o Senhor pleiteia a causa de quem espera nele','Que a vingança é justa quando a ofensa é muito grande','Que é melhor não pedir ajuda a homens ricos'],
     com:'Bendito o Senhor, que pleiteou a causa da minha afronta e deteve o seu servo do mal (1Sm 25:39).', refs:'1Sm 25:32-39'}
   ],
   comparar:{t:'pacificadores', passagens:[
@@ -372,12 +372,12 @@ CAPS.push({...ERA, id:'sm-18', title:'1 Samuel 26–27: Davi poupa Saul de novo;
   leitura:'1 Samuel 26–27; Salmo 37:1-9; 42; Romanos 12:17-21; 1 Coríntios 10:12-13',
   interpretar:[
    {q:'Por que Davi poupou Saul pela segunda vez?',
-    ops:['Porque confiava que o Senhor julgaria Saul no tempo dele','Porque Abisai era fraco','Porque Saul acordou'],
+    ops:['Porque confiava que o Senhor julgaria Saul no tempo dele','Porque Abisai o convenceu a esperar por uma hora melhor','Porque a lança de Saul estava presa e ele não pôde tirá-la'],
     com:'O Senhor o ferirá, ou o seu dia chegará (1Sm 26:10).', refs:'1Sm 26:9-11,23'},
    {q:'O que estava errado em 1Sm 27:1?',
     com:'Davi raciocinou com o medo, "no seu coração", sem consultar o Senhor, e foi parar no meio dos inimigos, vivendo de engano (1Sm 27:1,8-12).', refs:'1Sm 23:2,4; 27:1,8-12'},
    {q:'Como Deus tratou Davi em Ziclague?',
-    ops:['Continuou guardando-o e preparando-o, apesar da fraqueza','Abandonou-o','Fez dele filisteu'],
+    ops:['Continuou guardando-o e preparando-o, apesar da fraqueza','Deixou-o sozinho, e Davi nunca mais voltou a orar ao Senhor','Mandou que ele ficasse morando para sempre com os filisteus'],
     com:'Homens valentes se juntaram a ele (1Cr 12:1-2), e Deus o livraria de lutar contra Israel (1Sm 29).', refs:'1Sm 29; 1Cr 12:1-2'}
   ],
   comparar:{t:'esperar o tempo de Deus', passagens:[
@@ -436,12 +436,12 @@ CAPS.push({...ERA, id:'sm-19', title:'1 Samuel 28: Saul e a necromante de En-Dor
   leitura:'Levítico 19:31; Deuteronômio 18:9-14; 1 Samuel 28; 1 Crônicas 10:13-14; Isaías 8:19-20; Lucas 16:27-31',
   interpretar:[
    {q:'Por que Deus não respondia a Saul?',
-    ops:['Saul rejeitara a palavra de Deus muitas vezes e não se arrependia','Deus estava ocupado','Saul não sabia orar'],
+    ops:['Saul rejeitara a palavra de Deus muitas vezes e não se arrependia','Deus só falava por meio de Samuel, e Samuel já tinha morrido havia tempo','Saul não sabia as palavras certas para consultar o Urim e os profetas'],
     com:'Porquanto não deste ouvidos à voz do Senhor (1Sm 28:18; 15:23).', refs:'1Sm 15:23; 28:6,15-18; Pv 1:24-28'},
    {q:'O que a Bíblia diz sobre consultar os mortos?',
     com:'Que é abominação ao Senhor e proibido ao seu povo (Dt 18:10-12). Quem quer ouvir a Deus deve buscar a lei e o testemunho (Is 8:19-20).', refs:'Dt 18:10-12; Is 8:19-20; 1Cr 10:13-14'},
    {q:'O que a mensagem final mostra?',
-    ops:['Que a palavra de Deus se cumpre, mesmo a de juízo','Que a médium tinha poder','Que Saul seria perdoado sem arrependimento'],
+    ops:['Que a palavra de Deus se cumpre, mesmo a de juízo','Que os mortos sabem mais do que os profetas vivos','Que Saul ainda podia escapar se fugisse à noite'],
     com:'O Senhor fez como pela minha boca te disse (1Sm 28:17).', refs:'1Sm 15:28; 28:17-19; 31:6'}
   ],
   comparar:{t:'quando Deus se cala', passagens:[
@@ -500,12 +500,12 @@ CAPS.push({...ERA, id:'sm-20', title:'1 Samuel 29–30: Ziclague, Davi se esfor�
   leitura:'1 Samuel 29–30; Salmo 42; Habacuque 3:17-19; 1 Coríntios 12:21-26; Efésios 6:10',
   interpretar:[
    {q:'O que mudou em Davi em 1Sm 30?',
-    ops:['Voltou a buscar o Senhor e a consultá-lo','Ficou mais rico','Fez aliança com Amaleque'],
+    ops:['Voltou a buscar o Senhor e a consultá-lo','Decidiu ficar para sempre com os filisteus','Entregou o comando dos homens a Abiatar'],
     com:'Davi se esforçou no Senhor (1Sm 30:6) e consultou ao Senhor (1Sm 30:8). Diferente de 1Sm 27:1.', refs:'1Sm 27:1; 30:6-8'},
    {q:'Por que o egípcio é importante?',
     com:'A bondade com um estranho abandonado abriu o caminho para a vitória. Deus usa os pequenos (1Sm 30:11-16).', refs:'1Sm 30:11-16; Pv 25:21'},
    {q:'Por que dividir igual com quem ficou?',
-    ops:['Porque a vitória foi do Senhor, não da força deles','Porque eram parentes','Porque Davi tinha medo deles'],
+    ops:['Porque a vitória foi do Senhor, não da força deles','Porque os que ficaram ameaçaram ir embora com tudo','Porque o despojo era pouco e ninguém o queria'],
     com:'Não fareis assim do que nos deu o Senhor (1Sm 30:23).', refs:'1Sm 30:23-25'}
   ],
   comparar:{t:'força no Senhor', passagens:[
@@ -561,12 +561,12 @@ CAPS.push({...ERA, id:'sm-21', title:'1 Samuel 31: a morte de Saul no Gilboa', r
   leitura:'1 Samuel 11; 15; 28; 31; 1 Crônicas 10:13-14; Atos 13:21-23; 1 Coríntios 10:12',
   interpretar:[
    {q:'Por que Saul caiu, segundo a Bíblia?',
-    ops:['Pela transgressão contra o Senhor e por consultar uma necromante','Por azar na batalha','Por culpa de Davi'],
+    ops:['Pela transgressão contra o Senhor e por consultar uma necromante','Pela falta de soldados e por não ter ouvido o conselho dos filisteus','Por uma traição de Davi, que lutou naquele dia ao lado dos filisteus'],
     com:'Morreu pela transgressão que cometeu contra o Senhor... e porque buscou a adivinhadora (1Cr 10:13).', refs:'1Sm 15:23; 28:7; 1Cr 10:13-14'},
    {q:'Como o começo e o fim de Saul se ligam?',
     com:'Ele começou humilde e salvando Jabes (1Sm 9:21; 11), e terminou desobediente, mas sepultado pela gratidão de Jabes (1Sm 31:11-13).', refs:'1Sm 9:21; 11; 15:17; 31:11-13'},
    {q:'O que a morte de Jônatas ensina?',
-    ops:['Que os fiéis às vezes sofrem pelas escolhas de outros, mas Deus os honra','Que Jônatas era mau','Que Davi falhou'],
+    ops:['Que os fiéis às vezes sofrem pelas escolhas de outros, mas Deus os honra','Que quem é fiel a Deus nunca sofre por causa do erro de outras pessoas','Que Jônatas foi castigado por ter sido amigo de Davi contra a vontade de Deus'],
     com:'Jônatas morreu ao lado do pai; Davi o lamentaria e cuidaria do seu filho (2Sm 1:25-26; 9).', refs:'1Sm 31:2; 2Sm 1:25-26; 9:1-7'}
   ],
   comparar:{t:'o rei pedido e o rei escolhido', passagens:[
@@ -633,12 +633,12 @@ CAPS.push({era:'reino', eraName:'O reino: Samuel, Saul e Davi', id:'sm-revisao',
   leitura:'1 Samuel 2:1-10; 8:4-9; 15:22-23; 16:1-13; 17:45-47; 30:6; Lucas 1:46-55; Atos 13:21-23',
   interpretar:[
    {q:'Qual é a grande diferença entre Saul e Davi?',
-    ops:['Saul não se submetia à palavra de Deus; Davi, mesmo falhando, voltava ao Senhor','Davi era mais alto','Saul nunca venceu batalhas'],
+    ops:['Saul não se submetia à palavra de Deus; Davi, mesmo falhando, voltava ao Senhor','Saul era fraco e sem coragem na guerra; Davi nunca perdeu uma batalha nem cometeu pecado','Saul foi escolhido pelo povo sem que Deus soubesse; Davi foi escolhido por Samuel sozinho'],
     com:'Rejeitaste a palavra do Senhor (1Sm 15:23); Davi se esforçou no Senhor (1Sm 30:6).', refs:'1Sm 15:23; 24:6; 30:6'},
    {q:'Como o cântico de Ana resume o livro?',
     com:'O Senhor abaixa e exalta (1Sm 2:7-8): Eli e Saul caíram; Samuel e Davi, que eram pequenos, foram levantados. E Ana já falava do "ungido" do Senhor (1Sm 2:10).', refs:'1Sm 2:1-10'},
    {q:'Para onde 1 Samuel aponta?',
-    ops:['Para o Rei ungido da casa de Davi, Jesus','Para a volta ao Egito','Para o fim de Israel'],
+    ops:['Para o Rei ungido da casa de Davi, Jesus','Para a volta da casa de Saul ao trono de Israel','Para a vitória final dos filisteus em Gilboa'],
     com:'Da descendência deste... levantou Deus a Israel o Salvador, que é Jesus (At 13:23).', refs:'1Sm 2:10; 16:13; At 13:22-23'}
   ],
   comparar:{t:'o Senhor abaixa e exalta', passagens:[

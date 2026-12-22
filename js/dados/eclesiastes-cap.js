@@ -50,12 +50,12 @@ CAPS.push({...SALOMAO, id:'ec-01', title:'Eclesiastes 1–2: vaidade de vaidades
   leitura:'1 Reis 10:14-29; Eclesiastes 1–2; Salmo 39:4-7; Marcos 8:34-37; Romanos 8:18-25; 1 Timóteo 6:6-17',
   interpretar:[
    {q:'O que significa "vaidade" em Eclesiastes?',
-    ops:['Um sopro, algo passageiro que não se segura','Orgulho de si','Beleza física'],
+    ops:['Um sopro, algo passageiro que não se segura','Uma mentira contada para enganar os mais simples','O orgulho de quem se acha mais belo que os outros'],
     com:'Vaidade de vaidades! Tudo é vaidade (Ec 1:2): hével, vapor, sopro.', refs:'Ec 1:2; Sl 39:5'},
    {q:'Por que o grande experimento do Pregador falhou?',
     com:'Porque buscou satisfação em sabedoria, prazer e obras "debaixo do sol", e nada disso enche o coração feito para Deus (Ec 2:11).', refs:'Ec 2:1-11'},
    {q:'Qual é a primeira luz do livro em Ec 2:24?',
-    ops:['Receber as coisas simples como presente da mão de Deus','Fugir do trabalho','Juntar mais riquezas'],
+    ops:['Receber as coisas simples como presente da mão de Deus','Descobrir que o trabalho traz sozinho a felicidade completa','Desistir de comer e beber para agradar mais a Deus'],
     com:'Também vi que isto vem da mão de Deus (Ec 2:24).', refs:'Ec 2:24-26'}
   ],
   comparar:{t:'o vazio sem Deus', passagens:[
@@ -112,12 +112,12 @@ CAPS.push({...SALOMAO, id:'ec-02', title:'Eclesiastes 3: tudo tem o seu tempo', 
   leitura:'Salmo 31:14-15; 90; Eclesiastes 3; Romanos 12:15; 2 Coríntios 4:16-18; Gálatas 4:4-5',
   interpretar:[
    {q:'O que o poema dos tempos (Ec 3:1-8) ensina?',
-    ops:['Que os tempos da vida estão nas mãos de Deus','Que tudo é sorte','Que só há tempos bons'],
+    ops:['Que os tempos da vida estão nas mãos de Deus','Que cada um escolhe sozinho o dia da sua morte','Que todo tempo é ruim e nada tem propósito'],
     com:'Tudo tem o seu tempo determinado (Ec 3:1).', refs:'Ec 3:1-8; Sl 31:15'},
    {q:'O que significa Deus ter posto a eternidade no coração?',
     com:'Que fomos feitos com um anseio pelo eterno, e por isso nada temporário nos satisfaz por completo (Ec 3:11).', refs:'Ec 3:11'},
    {q:'Qual é a resposta do Pregador à injustiça?',
-    ops:['Deus julgará o justo e o ímpio no tempo certo','A injustiça vence sempre','Fazer justiça com as próprias mãos'],
+    ops:['Deus julgará o justo e o ímpio no tempo certo','Os homens devem fazer justiça com as próprias mãos','Deus não vê o que acontece nos tribunais da terra'],
     com:'Deus julgará o justo e o ímpio; porque há um tempo para todo propósito (Ec 3:17).', refs:'Ec 3:16-17; 12:14'}
   ],
   comparar:{t:'o tempo de Deus', passagens:[
@@ -174,12 +174,12 @@ CAPS.push({...SALOMAO, id:'ec-03', title:'Eclesiastes 4–6: melhor é serem doi
   leitura:'Gênesis 2:18; Eclesiastes 4–6; Lucas 12:13-21; 1 Timóteo 6:6-10; Hebreus 10:24-25; Tiago 1:19',
   interpretar:[
    {q:'O que o "cordão de três dobras" representa?',
-    ops:['A força da união, que não se rompe com facilidade','Uma corda de pesca','Um enfeite'],
+    ops:['A força da união, que não se rompe com facilidade','A corda usada para amarrar os barcos no porto de Jope','O castigo que prende para sempre quem faz o mal'],
     com:'O cordão de três dobras não se quebra tão depressa (Ec 4:12).', refs:'Ec 4:9-12'},
    {q:'Por que o Pregador manda guardar o pé na Casa de Deus?',
     com:'Porque Deus está nos céus; devemos chegar com reverência, mais para ouvir do que para falar (Ec 5:1-2).', refs:'Ec 5:1-7'},
    {q:'O que acontece com quem ama o dinheiro?',
-    ops:['Nunca se farta','Fica contente','Dorme melhor'],
+    ops:['Nunca se farta','Sempre fica rico','Dorme melhor à noite'],
     com:'O que amar o dinheiro nunca se fartará de dinheiro (Ec 5:10).', refs:'Ec 5:10-15'}
   ],
   comparar:{t:'contentamento', passagens:[
@@ -236,12 +236,12 @@ CAPS.push({...SALOMAO, id:'ec-04', title:'Eclesiastes 7–8: o fim das coisas e 
   leitura:'Gênesis 1:31; 3:1-7; Salmo 90:12; Eclesiastes 7–8; Romanos 3:9-26; 2 Pedro 3:8-9',
   interpretar:[
    {q:'O que a casa do luto ensina?',
-    ops:['A pensar no fim da vida e viver com sabedoria','A ter medo de tudo','A não se alegrar nunca'],
+    ops:['A pensar no fim da vida e viver com sabedoria','A evitar os tristes para não sofrer com eles','A chorar todos os dias pelos que morreram'],
     com:'Ali se vê o fim de todos os homens, e os vivos o aplicam ao seu coração (Ec 7:2).', refs:'Ec 7:1-4; Sl 90:12'},
    {q:'O que Ec 7:20,29 diz sobre o pecado?',
     com:'Que todos pecam, e que o pecado não veio de Deus, que fez o homem reto, mas do homem que buscou os próprios caminhos (Ec 7:20,29).', refs:'Ec 7:20,29; Rm 3:10,23'},
    {q:'O que fazer quando o mal parece não ser castigado?',
-    ops:['Confiar que o bem será dos que temem a Deus','Desistir da justiça','Fazer o mal também'],
+    ops:['Confiar que o bem será dos que temem a Deus','Fazer o mal também, já que não há diferença','Castigar os maus sem esperar por ninguém'],
     com:'Eu sei com certeza que bem sucede aos que temem a Deus (Ec 8:12).', refs:'Ec 8:11-13'}
   ],
   comparar:{t:'ninguém é justo', passagens:[
@@ -298,12 +298,12 @@ CAPS.push({...SALOMAO, id:'ec-05', title:'Eclesiastes 9–10: goza a vida; tudo 
   leitura:'Eclesiastes 9–10; Isaías 53:1-3; 1 Coríntios 10:31; Gálatas 5:7-9; Colossenses 3:17,23-24',
   interpretar:[
    {q:'Qual é a resposta do Pregador à certeza da morte?',
-    ops:['Viver com alegria e trabalhar com todas as forças','Desistir de tudo','Viver com medo'],
+    ops:['Viver com alegria e trabalhar com todas as forças','Viver com medo e deixar de fazer planos para o futuro','Juntar bens para levar consigo quando a morte chegar'],
     com:'Come com alegria o teu pão... tudo quanto te vier à mão para fazer, faze-o conforme as tuas forças (Ec 9:7,10).', refs:'Ec 9:7-10'},
    {q:'O que a parábola do sábio pobre ensina?',
     com:'Que a sabedoria vale mais que a força, mesmo quando não é reconhecida pelos homens (Ec 9:15-18).', refs:'Ec 9:13-18'},
    {q:'O que significa a imagem das moscas mortas?',
-    ops:['Que uma pequena tolice estraga muita sabedoria','Que moscas são perigosas','Que perfume é caro'],
+    ops:['Que uma pequena tolice estraga muita sabedoria','Que os perfumes caros devem ficar sempre fechados','Que os insetos eram impuros segundo a lei'],
     com:'Assim é, para o famoso em sabedoria e em honra, um pouco de estultícia (Ec 10:1).', refs:'Ec 10:1'}
   ],
   comparar:{t:'trabalhar de todo coração', passagens:[
@@ -361,12 +361,12 @@ CAPS.push({...SALOMAO, id:'ec-06', title:'Eclesiastes 11–12: lembra-te do teu 
   leitura:'Gênesis 2:7; 3:19; Eclesiastes 11–12; João 10:11-16; 2 Coríntios 4:16-18; 5:10; Gálatas 6:7-10',
   interpretar:[
    {q:'O que significa "lança o teu pão sobre as águas"?',
-    ops:['Ser generoso e diligente, confiando o fruto a Deus','Desperdiçar comida','Pescar'],
+    ops:['Ser generoso e diligente, confiando o fruto a Deus','Jogar fora o que sobra, para que os peixes não passem fome','Guardar tudo para si, porque o futuro é incerto e perigoso'],
     com:'Lança o teu pão sobre as águas, porque, depois de muitos dias, o acharás (Ec 11:1).', refs:'Ec 11:1-6'},
    {q:'Por que lembrar do Criador na mocidade?',
     com:'Porque os anos difíceis da velhice chegam, e o corpo volta ao pó; a vida com Deus deve começar cedo (Ec 12:1-7).', refs:'Ec 12:1-7'},
    {q:'Qual é a conclusão de todo o livro?',
-    ops:['Temer a Deus e guardar os seus mandamentos','Aproveitar sem pensar em Deus','Tudo é sem sentido, sem saída'],
+    ops:['Temer a Deus e guardar os seus mandamentos','Aproveitar tudo hoje, porque amanhã morreremos','Estudar muitos livros até entender a vida'],
     com:'Teme a Deus e guarda os seus mandamentos; porque este é o dever de todo homem (Ec 12:13).', refs:'Ec 12:13-14'}
   ],
   comparar:{t:'o Pastor', passagens:[

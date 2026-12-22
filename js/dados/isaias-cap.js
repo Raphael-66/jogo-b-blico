@@ -50,12 +50,12 @@ CAPS.push({...REIS, id:'is-01', title:'Isaías 1: vinde, e arrazoemos', ref:'Is 
   leitura:'2 Crônicas 26:1-5; Salmo 51:1-10; Isaías 1; Miqueias 6:6-8; Tiago 1:27; 1 João 1:5-9',
   interpretar:[
    {q:'Quando Isaías profetizou?',
-    ops:['Nos dias de Uzias, Jotão, Acaz e Ezequias','No tempo de Moisés','Depois do exílio'],
+    ops:['Nos dias de Uzias, Jotão, Acaz e Ezequias','Nos dias de Davi, Salomão, Roboão e Abias','Nos dias de Josias, Jeoaquim, Joaquim e Zedequias'],
     com:'Nos dias de Uzias, Jotão, Acaz e Ezequias, reis de Judá (Is 1:1).', refs:'Is 1:1'},
    {q:'O que estava errado no culto de Judá?',
     com:'Muitos sacrifícios e festas, mas mãos cheias de injustiça; Deus quer culto unido a uma vida justa (Is 1:11-17).', refs:'Is 1:10-17'},
    {q:'O que Deus oferece em Is 1:18?',
-    ops:['Purificação completa dos pecados','Mais leis','Um castigo sem saída'],
+    ops:['Purificação completa dos pecados','Riqueza e uma colheita maior','Vitória sobre o rei da Assíria'],
     com:'Ainda que os vossos pecados sejam como a escarlata, eles se tornarão brancos como a neve (Is 1:18).', refs:'Is 1:18-20'}
   ],
   comparar:{t:'branco como a neve', passagens:[
@@ -112,12 +112,12 @@ CAPS.push({...REIS, id:'is-02', title:'Isaías 2–4: o monte da casa do Senhor'
   leitura:'Êxodo 13:21-22; Isaías 2–4; Miqueias 4:1-5; João 8:12; Atos 2:14-21; Efésios 2:11-22',
   interpretar:[
    {q:'O que acontecerá "nos últimos dias" segundo Is 2:2?',
-    ops:['Todas as nações subirão ao monte do Senhor','Só Israel conhecerá a Deus','O templo será esquecido'],
+    ops:['Todas as nações subirão ao monte do Senhor','Só os israelitas poderão entrar no monte do Senhor','O monte do Senhor será coberto pelas águas'],
     com:'Se firmará o monte da Casa do Senhor... e concorrerão a ele todas as nações (Is 2:2).', refs:'Is 2:2-4'},
    {q:'Por que vem o dia do Senhor contra os altivos?',
     com:'Porque o povo se encheu de ídolos, riqueza e orgulho; no fim, só o Senhor será exaltado (Is 2:6-11).', refs:'Is 2:6-22'},
    {q:'O que a nuvem e o fogo sobre Sião lembram?',
-    ops:['A presença de Deus guiando Israel no êxodo','Uma tempestade comum','Um incêndio'],
+    ops:['A presença de Deus guiando Israel no êxodo','O fogo que destruiu as cidades de Sodoma e Gomorra','A fumaça das guerras contra os filisteus'],
     com:'Uma nuvem de dia, e um resplendor de fogo de noite (Is 4:5; Êx 13:21).', refs:'Is 4:5-6; Êx 13:21'}
   ],
   comparar:{t:'os últimos dias', passagens:[
@@ -174,12 +174,12 @@ CAPS.push({...REIS, id:'is-03', title:'Isaías 5: o cântico da vinha', ref:'Is 
   leitura:'Salmo 80:8-19; Isaías 5; Mateus 21:33-43; João 15:1-8; Gálatas 5:19-23',
   interpretar:[
    {q:'O que o dono fez pela vinha?',
-    ops:['Tudo: preparou, plantou, protegeu e esperou','Nada','Só a regou uma vez'],
+    ops:['Tudo: preparou, plantou, protegeu e esperou','Pouco: plantou e foi embora sem olhar para trás','Nada: a vinha cresceu sozinha no monte'],
     com:'Que mais se podia fazer à minha vinha, que eu lhe não tenha feito? (Is 5:4).', refs:'Is 5:1-4'},
    {q:'Quais eram as "uvas bravas" de Israel?',
     com:'Opressão no lugar de juízo e clamor no lugar de justiça; ganância, bebedeira, orgulho e suborno (Is 5:7-23).', refs:'Is 5:7-23'},
    {q:'O que significa chamar o mal de bem?',
-    ops:['Inverter os valores de Deus','Ser educado','Perdoar alguém'],
+    ops:['Inverter os valores de Deus','Perdoar quem errou','Falar com calma do inimigo'],
     com:'Ai dos que ao mal chamam bem e ao bem, mal (Is 5:20).', refs:'Is 5:20'}
   ],
   comparar:{t:'a vinha', passagens:[
@@ -237,12 +237,12 @@ CAPS.push({...REIS, id:'is-04', title:'Isaías 6: eis-me aqui, envia-me a mim', 
   leitura:'2 Crônicas 26:16-23; Isaías 6; Lucas 5:1-11; João 12:37-41; Apocalipse 4',
   interpretar:[
    {q:'Por que é importante que a visão foi "no ano em que morreu o rei Uzias"?',
-    ops:['Porque o rei humano morreu, mas o verdadeiro Rei continuava no trono','Porque foi um ano de festa','Porque Isaías ficou rei'],
+    ops:['Porque o rei humano morreu, mas o verdadeiro Rei continuava no trono','Porque foi nesse ano que Isaías começou a reinar em Judá no lugar de Uzias','Porque Uzias tinha sido o melhor rei e Deus decidiu não falar mais com o povo'],
     com:'No ano em que morreu o rei Uzias, eu vi ao Senhor assentado sobre um alto e sublime trono (Is 6:1).', refs:'Is 6:1; 2Cr 26:21'},
    {q:'Por que Isaías disse "ai de mim"?',
     com:'Porque, diante da santidade de Deus, ele viu o seu próprio pecado e o do seu povo (Is 6:5).', refs:'Is 6:5'},
    {q:'Em que ordem acontecem as coisas em Isaías 6?',
-    ops:['Visão de Deus, confissão, purificação e envio','Envio e depois visão','Só castigo'],
+    ops:['Visão de Deus, confissão, purificação e envio','Envio, purificação, confissão e visão de Deus','Confissão, envio, visão de Deus e purificação'],
     com:'A tua iniquidade foi tirada... Eis-me aqui, envia-me a mim (Is 6:7-8).', refs:'Is 6:1-8'}
   ],
   comparar:{t:'diante do Santo', passagens:[
@@ -299,12 +299,12 @@ CAPS.push({...REIS, id:'is-05', title:'Isaías 7: o sinal: a virgem conceberá',
   leitura:'2 Reis 16:1-9; Isaías 7; Mateus 1:18-25; Lucas 1:26-38; Mateus 28:18-20',
   interpretar:[
    {q:'Qual era o perigo que Acaz enfrentava?',
-    ops:['O ataque conjunto da Síria e de Israel','Uma seca','Uma revolta no templo'],
+    ops:['O ataque conjunto da Síria e de Israel','A invasão dos babilônios e dos persas','A revolta dos sacerdotes de Judá'],
     com:'Rezim, rei da Síria, e Peca... subiram a Jerusalém para pelejar contra ela (Is 7:1).', refs:'Is 7:1-2; 2Rs 16:5'},
    {q:'O que estava por trás da recusa de Acaz em pedir um sinal?',
     com:'Incredulidade: ele já tinha decidido confiar na Assíria, não em Deus (Is 7:12; 2Rs 16:7).', refs:'Is 7:10-13; 2Rs 16:7-8'},
    {q:'Como Mateus entende Is 7:14?',
-    ops:['Como cumprido no nascimento de Jesus da virgem Maria','Como algo sem importância','Como profecia ainda sem cumprimento'],
+    ops:['Como cumprido no nascimento de Jesus da virgem Maria','Como cumprido no nascimento de João Batista em Judá','Como cumprido no nascimento de Ezequias, filho de Acaz'],
     com:'Tudo isso aconteceu para que se cumprisse o que foi dito... Eis que a virgem conceberá (Mt 1:22-23).', refs:'Mt 1:22-23'}
   ],
   comparar:{t:'Deus conosco', passagens:[
@@ -361,12 +361,12 @@ CAPS.push({...REIS, id:'is-06', title:'Isaías 8: Emanuel; à lei e ao testemunh
   leitura:'Deuteronômio 18:9-15; Isaías 8; Romanos 9:30-33; 2 Timóteo 3:14-17; Hebreus 2:10-15; 1 Pedro 2:6-8; 3:13-15',
   interpretar:[
    {q:'O que significava o nome Maer-Salal-Has-Baz?',
-    ops:['Que Damasco e Samaria seriam saqueadas logo','Que Judá venceria o Egito','Que Isaías seria rei'],
+    ops:['Que Damasco e Samaria seriam saqueadas logo','Que Jerusalém ficaria rica com os presentes dos reis','Que o menino seria rei de Damasco e de Samaria'],
     com:'Antes que o menino saiba dizer meu pai ou minha mãe, se levarão as riquezas de Damasco e os despojos de Samaria (Is 8:4).', refs:'Is 8:1-4'},
    {q:'Como o Senhor pode ser santuário e pedra de tropeço?',
     com:'Para quem confia, ele é refúgio; para quem o rejeita, é a pedra em que tropeça; Pedro aplica isso a Cristo (Is 8:14; 1Pe 2:7-8).', refs:'Is 8:13-15; 1Pe 2:6-8'},
    {q:'Qual é a régua para julgar quem fala de coisas espirituais?',
-    ops:['A lei e o testemunho, a Palavra de Deus','A opinião da maioria','Os médiuns'],
+    ops:['A lei e o testemunho, a Palavra de Deus','A opinião da maioria do povo e dos anciãos','Os sinais que ele faz e a sua fama na cidade'],
     com:'À lei e ao testemunho! Se eles não falarem segundo esta palavra, nunca verão a alva (Is 8:20).', refs:'Is 8:19-20'}
   ],
   comparar:{t:'a pedra', passagens:[

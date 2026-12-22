@@ -49,12 +49,12 @@ CAPS.push({...SALOMAO, id:'c2-01', title:'2 Crônicas 1: Salomão pede sabedoria
   leitura:'Êxodo 31:1-11; Deuteronômio 17:14-20; 1 Reis 3:4-15; 2 Crônicas 1; Tiago 1:5; Colossenses 2:3',
   interpretar:[
    {q:'Que detalhe novo Crônicas traz sobre Gibeom?',
-    ops:['Ali estavam a tenda de Moisés e o altar de Bezalel','Ali estava a arca','Ali Salomão nasceu'],
+    ops:['Ali estavam a tenda de Moisés e o altar de Bezalel','Ali estavam a arca da aliança e o trono de Davi','Ali Salomão nasceu e foi ungido pelo profeta'],
     com:'Ali estava a tenda da congregação de Deus, que Moisés... tinha feito no deserto (2Cr 1:3).', refs:'2Cr 1:3-6'},
    {q:'O que "sair e entrar perante este povo" quer dizer?',
     com:'Liderar o povo no dia a dia, como Moisés pediu um líder que saísse e entrasse diante de Israel (Nm 27:17; 2Cr 1:10).', refs:'Nm 27:17; 2Cr 1:10'},
    {q:'Que sinal de alerta aparece no fim do capítulo?',
-    ops:['Os cavalos do Egito, contra a lei do rei','A falta de sabedoria','A guerra com Tiro'],
+    ops:['Os cavalos do Egito, contra a lei do rei','A fome em Judá, por falta de chuva','O sonho em que Deus o repreendeu'],
     com:'Tiravam cavalos do Egito para Salomão (2Cr 1:16; Dt 17:16).', refs:'Dt 17:16; 2Cr 1:16-17'}
   ],
   comparar:{t:'pedir sabedoria', passagens:[
@@ -112,12 +112,12 @@ CAPS.push({...SALOMAO, id:'c2-02', title:'2 Crônicas 2–5: o templo e a glóri
   leitura:'Gênesis 22:1-14; 1 Reis 5–8; 2 Crônicas 2–5; Salmo 136; João 1:14; Atos 2:1-4; 7:47-50',
   interpretar:[
    {q:'O que Salomão reconheceu ao escrever a Hirão?',
-    ops:['Que nem os céus dos céus podem conter a Deus','Que Deus morava só no templo','Que Hirão era sacerdote'],
+    ops:['Que nem os céus dos céus podem conter a Deus','Que o templo prenderia Deus dentro de Jerusalém','Que o deus de Tiro também ajudaria na obra'],
     com:'Os céus e até os céus dos céus o não podem conter (2Cr 2:6).', refs:'2Cr 2:5-6'},
    {q:'Por que o monte Moriá é tão significativo?',
     com:'Foi onde Abraão ofereceu Isaque e onde Deus respondeu a Davi com fogo; o templo ficava sobre a memória do sacrifício e da provisão (2Cr 3:1).', refs:'Gn 22:2,14; 1Cr 21:26; 2Cr 3:1'},
    {q:'O que aconteceu enquanto os levitas louvavam?',
-    ops:['A nuvem da glória encheu a casa','O templo caiu','Os inimigos atacaram'],
+    ops:['A nuvem da glória encheu a casa','A arca caiu e foi levantada de novo','O povo saiu correndo com medo do fogo'],
     com:'Então, a casa se encheu de uma nuvem... porque a glória do Senhor encheu a Casa de Deus (2Cr 5:13-14).', refs:'2Cr 5:11-14'}
   ],
   comparar:{t:'a glória que desce', passagens:[
@@ -181,12 +181,12 @@ CAPS.push({...SALOMAO, id:'c2-03', title:'2 Crônicas 6–7: se o meu povo se hu
   leitura:'Levítico 9:23-24; 1 Reis 8–9; 2 Crônicas 6–7; Salmo 132; Tiago 4:6-10; 1 João 1:8-9',
   interpretar:[
    {q:'O que mostra a humildade de Salomão na oração?',
-    ops:['Ajoelhou-se diante do povo, de mãos estendidas ao céu','Orou só para si','Mandou outro orar'],
+    ops:['Ajoelhou-se diante do povo, de mãos estendidas ao céu','Mandou outro homem orar no seu lugar, por não se achar digno','Entrou sozinho no Santo dos Santos, sem que o povo o visse'],
     com:'Pôs-se de joelhos... e estendeu as mãos para os céus (2Cr 6:13).', refs:'2Cr 6:12-14'},
    {q:'O que o fogo do céu significou?',
     com:'Que Deus aceitou a casa, o sacrifício e a oração, como no tabernáculo e na eira de Davi (2Cr 7:1; Lv 9:24; 1Cr 21:26).', refs:'2Cr 7:1-3'},
    {q:'O que Deus pede ao seu povo em 2 Crônicas 7:14?',
-    ops:['Humilhar-se, orar, buscar a sua face e se converter','Construir mais templos','Oferecer mais ouro'],
+    ops:['Humilhar-se, orar, buscar a sua face e se converter','Construir novos altares, jejuar três dias e dar mais ofertas','Vencer os inimigos, plantar a terra e esperar a chuva'],
     com:'Se o meu povo... se humilhar, e orar, e buscar a minha face, e se converter dos seus maus caminhos (2Cr 7:14).', refs:'2Cr 7:14'}
   ],
   comparar:{t:'humilhar-se diante de Deus', passagens:[
@@ -243,12 +243,12 @@ CAPS.push({...SALOMAO, id:'c2-04', title:'2 Crônicas 8–9: as obras e a riquez
   leitura:'1 Reis 9–11; 1 Crônicas 29:23; 2 Crônicas 8–9; Salmo 72; Isaías 60:3-6; Mateus 12:42',
   interpretar:[
    {q:'O que Crônicas destaca nas obras de Salomão?',
-    ops:['O culto diário em ordem, como Moisés e Davi mandaram','Só as cidades fortificadas','As guerras'],
+    ops:['O culto diário em ordem, como Moisés e Davi mandaram','O tamanho do palácio, maior que o templo que ele construiu','As viagens do rei às terras distantes de Ofir e Sabá'],
     com:'Conforme o mandado de Moisés... e conforme a ordem de Davi (2Cr 8:13-14).', refs:'2Cr 8:12-16'},
    {q:'Que diferença há entre a fala da rainha em Reis e em Crônicas?',
     com:'Em Crônicas, Salomão está "sobre o seu trono", o trono do Senhor: o reino de Davi é o reino de Deus (2Cr 9:8; 1Cr 29:23).', refs:'1Rs 10:9; 2Cr 9:8'},
    {q:'Por que Crônicas não conta a queda de Salomão?',
-    ops:['Para destacar Salomão como construtor do templo e sinal do reino de paz','Porque não aconteceu','Porque o autor não sabia'],
+    ops:['Para destacar Salomão como construtor do templo e sinal do reino de paz','Porque Salomão nunca chegou a cair, e o livro dos Reis se enganou sobre isso','Porque o autor não conhecia a história das mulheres estrangeiras do rei'],
     com:'Os leitores conheciam Reis; Crônicas apresenta o ideal que aponta para o Messias.', refs:'1Rs 11; 2Cr 9'}
   ],
   comparar:{t:'as nações vêm ao rei', passagens:[
@@ -305,12 +305,12 @@ CAPS.push({...REIS, id:'c2-05', title:'2 Crônicas 10–12: Roboão, segundo Cr�
   leitura:'1 Reis 12; 14:21-31; 2 Crônicas 10–12; Mateus 11:28-30; 19:27-29; 1 Pedro 5:5-6',
   interpretar:[
    {q:'Que história só Crônicas conta nestes capítulos?',
-    ops:['A migração dos levitas e fiéis do norte para Jerusalém','A morte de Salomão','A coroação de Jeroboão'],
+    ops:['A migração dos levitas e fiéis do norte para Jerusalém','A viagem de Roboão à terra de Sabá em busca de ouro novo','A morte de Jeroboão na batalha contra os filhos de Judá'],
     com:'Os que deram o seu coração a buscarem o Senhor... vieram a Jerusalém (2Cr 11:16).', refs:'2Cr 11:13-17'},
    {q:'Por que Sisaque pôde atacar Jerusalém?',
     com:'Porque Roboão e o povo deixaram a lei do Senhor quando se fortaleceram (2Cr 12:1-2,5).', refs:'2Cr 12:1-5'},
    {q:'Que lição Deus quis ensinar com a servidão ao Egito?',
-    ops:['A diferença entre servir a Deus e servir aos reinos da terra','Que o Egito era bom','Que não valia a pena se humilhar'],
+    ops:['A diferença entre servir a Deus e servir aos reinos da terra','Que o Egito era um senhor melhor do que os reis da casa de Davi','A importância de ter um exército mais forte do que o dos vizinhos'],
     com:'Para que conheçam a diferença entre a minha servidão e a servidão dos reinos da terra (2Cr 12:8).', refs:'2Cr 12:6-8'}
   ],
   comparar:{t:'os dois serviços', passagens:[
@@ -369,12 +369,12 @@ CAPS.push({...REIS, id:'c2-06', title:'2 Crônicas 13–16: Abias e Asa', ref:'2
   leitura:'1 Reis 15:1-24; 2 Crônicas 13–16; Salmo 20:7; Jeremias 17:5-8; 29:13; Tiago 4:8; Hebreus 3:14',
   interpretar:[
    {q:'Em que Abias confiou?',
-    ops:['No Senhor e no culto verdadeiro mantido em Judá','No número de soldados','Na aliança com a Síria'],
+    ops:['No Senhor e no culto verdadeiro mantido em Judá','No tamanho do seu exército, que era o dobro do inimigo','Na aliança que tinha feito com o rei da Síria'],
     com:'Prevaleceram os filhos de Judá, porque confiaram no Senhor (2Cr 13:18).', refs:'2Cr 13:10-18'},
    {q:'O que a oração de Asa ensina?',
     com:'Que a vitória não depende da nossa força, porque para Deus tanto faz ajudar o forte ou o fraco (2Cr 14:11).', refs:'2Cr 14:9-15'},
    {q:'Qual foi o erro de Asa no fim da vida?',
-    ops:['Confiar nos homens em vez de buscar ao Senhor','Fazer reforma demais','Ouvir os profetas'],
+    ops:['Confiar nos homens em vez de buscar ao Senhor','Deixar de pagar os médicos que cuidavam dele','Buscar ao Senhor sem consultar os seus generais'],
     com:'Confiaste no rei da Síria... nem na sua enfermidade buscou ao Senhor (2Cr 16:7,12).', refs:'2Cr 16:7-12'}
   ],
   comparar:{t:'buscar e achar', passagens:[
@@ -433,12 +433,12 @@ CAPS.push({...REIS, id:'c2-07', title:'2 Crônicas 17–20: Josafá, os nossos o
   leitura:'Êxodo 14:13-14; 2 Crônicas 17–20; Salmo 123; Atos 16:22-26; 1 Coríntios 15:57; Hebreus 12:1-2',
   interpretar:[
    {q:'Como Josafá começou a reforma de Judá?',
-    ops:['Ensinando o livro da Lei em todas as cidades','Fazendo guerra','Construindo palácios'],
+    ops:['Ensinando o livro da Lei em todas as cidades','Dobrando os impostos de todas as cidades do reino','Expulsando os levitas que moravam em Jerusalém'],
     com:'Tendo consigo o livro da Lei do Senhor; e rodearam todas as cidades de Judá (2Cr 17:9).', refs:'2Cr 17:7-10'},
    {q:'O que a oração de Josafá ensina?',
     com:'Lembrar quem Deus é e o que prometeu, confessar a fraqueza e pôr os olhos nele (2Cr 20:6-12).', refs:'2Cr 20:5-13'},
    {q:'Por que os cantores foram à frente do exército?',
-    ops:['Para mostrar que confiavam que a batalha era de Deus','Porque eram os mais fortes','Para distrair os soldados'],
+    ops:['Para mostrar que confiavam que a batalha era de Deus','Para distrair o inimigo enquanto os soldados davam a volta','Porque os soldados tinham medo e se recusaram a lutar'],
     com:'Crede no Senhor... e pôs cantores... que iam adiante dos armados (2Cr 20:20-21).', refs:'2Cr 20:18-22'}
   ],
   comparar:{t:'a batalha é do Senhor', passagens:[

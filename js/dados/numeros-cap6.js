@@ -55,12 +55,12 @@ CAPS.push({...ERA, id:'nm-27', title:'Números 28–29: as ofertas de cada dia e
   leitura:'Êxodo 29:38-42; Números 28–29; Salmo 141:2; Colossenses 2:16-17; Hebreus 10:11-14',
   interpretar:[
    {q:'Por que Deus repete as leis das festas antes de entrar na terra?',
-    ops:['Para ensinar a nova geração a adorar na terra','Porque Moisés esqueceu','Para mudar as festas'],
+    ops:['Para ensinar a nova geração a adorar na terra','Para corrigir os erros das leis dadas no Sinai','Para diminuir o número de festas da nova geração'],
     com:'A geração que ouviu Levítico tinha morrido. Os filhos precisavam saber como adorar quando entrassem (Nm 28:2).', refs:'Nm 26:64-65; 28:2'},
    {q:'O que o holocausto contínuo ensinava?',
     com:'Que a comunhão com Deus era de todos os dias, não só das festas (Nm 28:3-6). Davi orou: suba a minha oração como incenso, e as minhas mãos como o sacrifício da tarde (Sl 141:2).', refs:'Nm 28:3-8; Sl 141:2; 1Ts 5:17'},
    {q:'Como Hebreus vê esses sacrifícios repetidos?',
-    ops:['Sombras que Cristo cumpriu com uma só oferta','Leis que ainda devemos cumprir','Algo sem sentido'],
+    ops:['Sombras que Cristo cumpriu com uma só oferta','Regras que o cristão ainda deve cumprir todo ano','Costumes que Israel aprendeu dos povos vizinhos'],
     com:'O sacerdote oferecia todos os dias os mesmos sacrifícios; Cristo ofereceu um só e se assentou (Hb 10:11-14).', refs:'Cl 2:17; Hb 10:11-14'}
   ],
   comparar:{t:'cada dia', passagens:[
@@ -120,12 +120,12 @@ CAPS.push({...ERA, id:'nm-28', title:'Números 30: os votos', ref:'Nm 30',
   leitura:'Números 30; Deuteronômio 23:21-23; Eclesiastes 5:4-5; Mateus 5:33-37; 2 Coríntios 1:18-20',
   interpretar:[
    {q:'Era obrigatório fazer votos?',
-    ops:['Não, mas quem fazia devia cumprir','Sim, todos os meses','Só os sacerdotes podiam'],
+    ops:['Não, mas quem fazia devia cumprir','Sim, e quem não fazia era castigado','Não, e quem fazia podia desistir dele'],
     com:'Se deixares de votar, não haverá pecado em ti (Dt 23:22). O pecado era prometer e não cumprir (Nm 30:2; Ec 5:5).', refs:'Nm 30:2; Dt 23:21-23; Ec 5:4-5'},
    {q:'Por que o pai ou o marido podia anular o voto?',
     com:'Porque eles respondiam pela casa (Nm 30:3-8). A lei protegia a família de uma promessa apressada, e Deus perdoava quem teve o voto anulado (Nm 30:5,8).', refs:'Nm 30:3-16'},
    {q:'O que Jesus ensinou sobre juramentos?',
-    ops:['Que a nossa palavra simples deve ser fiel: sim, sim; não, não','Que podemos jurar por qualquer coisa','Que palavras não importam'],
+    ops:['Que a nossa palavra simples deve ser fiel: sim, sim; não, não','Que devemos jurar pelo céu, e nunca pelo templo, para dar força à palavra','Que o juramento vale mais do que a verdade, quando a causa é boa'],
     com:'Seja o vosso falar: sim, sim; não, não (Mt 5:37). Quem pertence a Deus não precisa de juramentos para ser confiável.', refs:'Mt 5:33-37; Tg 5:12'}
   ],
   comparar:{t:'a palavra', passagens:[
@@ -182,12 +182,12 @@ CAPS.push({...ERA, id:'nm-29', title:'Números 31: a guerra contra Midiã', ref:
   leitura:'Números 25:16-18; 31; João 17:6-12; Romanos 12:17-21; 2 Pedro 2:15-16',
   interpretar:[
    {q:'Por que Midiã foi julgado?',
-    ops:['Porque levou Israel à idolatria em Peor, pelo conselho de Balaão','Porque era rico','Porque era vizinho'],
+    ops:['Porque levou Israel à idolatria em Peor, pelo conselho de Balaão','Porque negou água e pão a Israel na saída do Egito','Porque roubou o gado das tribos de Rúben e de Gade'],
     com:'Moisés disse que as midianitas, por conselho de Balaão, levaram Israel a pecar (Nm 31:16; 25:17-18). Era um juízo específico de Deus, não uma licença para guerras pessoais.', refs:'Nm 25:16-18; 31:16'},
    {q:'Por que os soldados precisavam se purificar depois da guerra?',
     com:'Porque tocaram em mortos (Nm 31:19). Mesmo um juízo ordenado por Deus deixava a marca da morte, e a santidade do acampamento exigia purificação (Nm 19).', refs:'Nm 19:11-19; 31:19-24'},
    {q:'O que os capitães fizeram ao ver que ninguém faltava?',
-    ops:['Trouxeram ouro como oferta de gratidão','Fizeram uma festa para si','Pediram mais terras'],
+    ops:['Trouxeram ouro como oferta de gratidão','Voltaram a Midiã para buscar mais despojos','Ergueram uma estátua para lembrar a vitória'],
     com:'Trazemos uma oferta ao Senhor (Nm 31:50). Eles reconheceram que a vida de cada soldado foi guardada por Deus.', refs:'Nm 31:48-54; Sl 116:12-14'}
   ],
   comparar:{t:'nenhum perdido', passagens:[
@@ -243,12 +243,12 @@ CAPS.push({...ERA, id:'nm-30', title:'Números 32: Rúben e Gade, o vosso pecado
   leitura:'Números 32; Josué 22:1-9; 1 Crônicas 5:25-26; Gálatas 6:1-10; Filipenses 2:1-4',
   interpretar:[
    {q:'Por que o pedido de Rúben e Gade preocupou Moisés?',
-    ops:['Parecia deixar os irmãos lutarem sozinhos e desanimar o povo','Porque a terra era ruim','Porque eles queriam voltar ao Egito'],
+    ops:['Parecia deixar os irmãos lutarem sozinhos e desanimar o povo','Parecia uma tentativa de tomar para si a melhor parte de toda a terra','Parecia que eles queriam voltar com o gado para a terra do Egito'],
     com:'Iriam vossos irmãos à peleja, e ficaríeis vós aqui? (Nm 32:6). Moisés temia repetir o desânimo de Cades (Nm 32:8-9).', refs:'Nm 32:6-15'},
    {q:'O que significa "o vosso pecado vos há de achar"?',
     com:'O pecado escondido não fica escondido: as consequências o alcançam (Nm 32:23). Ninguém engana a Deus (Gl 6:7).', refs:'Nm 32:23; Lc 12:2; Gl 6:7'},
    {q:'Rúben e Gade cumpriram a promessa?',
-    ops:['Sim: lutaram com os irmãos até Josué os despedir','Não, ficaram em casa','Fugiram para Moabe'],
+    ops:['Sim: lutaram com os irmãos até Josué os despedir','Não: ficaram com o gado e mandaram só os seus servos','Sim, mas voltaram para casa logo depois de Jericó'],
     com:'Atravessaram armados (Js 4:12) e só voltaram quando Josué os despediu com bênção (Js 22:1-6).', refs:'Js 4:12-13; 22:1-6'}
   ],
   comparar:{t:'pelos irmãos', passagens:[
@@ -307,12 +307,12 @@ CAPS.push({...ERA, id:'nm-31', title:'Números 33: as jornadas no deserto', ref:
   leitura:'Números 33; Deuteronômio 8:2-4; Salmo 136:10-22; Juízes 2:1-3; 1 Coríntios 10:1-11',
   interpretar:[
    {q:'Por que Deus mandou registrar cada parada?',
-    ops:['Para que Israel lembrasse como Deus o guiou','Para cobrar impostos','Para fazer um mapa turístico'],
+    ops:['Para que Israel lembrasse como Deus o guiou','Para que Moisés cobrasse o gasto de cada viagem','Para que ninguém voltasse aos mesmos lugares'],
     com:'Lembrarás de todo o caminho pelo qual o Senhor te guiou (Dt 8:2). A lista é um memorial da fidelidade de Deus.', refs:'Nm 33:2; Dt 8:2-4'},
    {q:'O que a lista mostra sobre os quarenta anos?',
     com:'Que muitos anos se passaram em lugares sem história, apenas nomes (Nm 33:19-36). A incredulidade em Cades transformou a viagem em espera (Dt 2:14).', refs:'Nm 33:19-36; Dt 1:46; 2:14'},
    {q:'Por que era perigoso deixar os moradores na terra?',
-    ops:['Eles levariam Israel à idolatria e seriam espinhos nos olhos','Porque eram muitos','Porque eram ricos'],
+    ops:['Eles levariam Israel à idolatria e seriam espinhos nos olhos','Eles tomariam de Israel as melhores casas, vinhas e poços da terra','Eles contariam ao Egito onde estavam as cidades e os rebanhos'],
     com:'Os que deixardes ficar vos serão por espinhos (Nm 33:55). Foi o que aconteceu em Juízes (Jz 2:1-3).', refs:'Nm 33:55-56; Jz 2:1-3'}
   ],
   comparar:{t:'o caminho', passagens:[
@@ -373,12 +373,12 @@ CAPS.push({...ERA, id:'nm-32', title:'Números 34–35: as fronteiras e as cidad
   leitura:'Números 34–35; Josué 20; Salmo 46:1; Hebreus 6:17-20; Romanos 8:1',
   interpretar:[
    {q:'Por que os levitas foram espalhados pelas tribos?',
-    ops:['Para ensinar a lei no meio de todo o povo','Como castigo sem propósito','Para cobrar impostos'],
+    ops:['Para ensinar a lei no meio de todo o povo','Para que ficassem longe do poder dos sacerdotes','Para que cada tribo pagasse menos dízimo a eles'],
     com:'Ensinarão os teus juízos a Jacó e a tua lei a Israel (Dt 33:10). As 48 cidades levavam a palavra a todo Israel.', refs:'Nm 35:1-8; Dt 33:10'},
    {q:'Para quem era a cidade de refúgio?',
     com:'Para quem matou alguém sem querer, sem ódio (Nm 35:11,22-24). O assassino de propósito não tinha refúgio (Nm 35:16-21,31). A lei distinguia intenção e acidente, protegendo o inocente da vingança.', refs:'Nm 35:9-34; Dt 19:4-13'},
    {q:'Por que o homicida ficava livre com a morte do sumo sacerdote?',
-    ops:['Porque a morte do sumo sacerdote encerrava a questão','Porque esqueciam do caso','Porque o vingador morria junto'],
+    ops:['Porque a morte do sumo sacerdote encerrava a questão','Porque o novo sumo sacerdote não conhecia o caso','Porque ninguém trabalhava nos dias de luto do povo'],
     com:'Depois da morte do sumo sacerdote, voltará à terra da sua possessão (Nm 35:28). A morte do sacerdote trazia liberdade, figura da morte de Cristo.', refs:'Nm 35:25-28; Hb 9:15'}
   ],
   comparar:{t:'refúgio', passagens:[
@@ -434,12 +434,12 @@ CAPS.push({...ERA, id:'nm-33', title:'Números 36: a herança das filhas', ref:'
   leitura:'Números 27:1-11; 36; Josué 17:3-6; Efésios 1:11-14; 1 Pedro 1:3-5',
   interpretar:[
    {q:'Por que os chefes de Gileade levantaram a questão?',
-    ops:['Para que a terra da tribo não passasse a outra tribo','Para impedir as filhas de herdar','Por inveja das filhas'],
+    ops:['Para que a terra da tribo não passasse a outra tribo','Para que as mulheres ficassem sem direito a herdar terra','Para que a sua tribo recebesse uma parte maior de Canaã'],
     com:'Será tirada a herança delas da herança de nossos pais (Nm 36:3). Era um cuidado legítimo com a promessa feita a cada tribo.', refs:'Nm 36:1-4'},
    {q:'Como a resposta de Deus equilibrou os interesses?',
     com:'As filhas mantiveram a herança e a liberdade de escolher o marido, e a tribo manteve a sua terra (Nm 36:6-9). Deus cuidou dos dois lados.', refs:'Nm 36:5-9'},
    {q:'Como termina o livro de Números?',
-    ops:['Com Israel nas campinas de Moabe, defronte de Jericó','Com Israel de volta ao Egito','Com a conquista de Jericó'],
+    ops:['Com Israel nas campinas de Moabe, defronte de Jericó','Com Israel já dentro de Canaã, cercando a cidade de Ai','Com Israel de volta ao Sinai, renovando a aliança'],
     com:'Nas campinas de Moabe, junto ao Jordão, na altura de Jericó (Nm 36:13). A nova geração estava pronta, a um rio da promessa.', refs:'Nm 36:13; Dt 1:1-5'}
   ],
   comparar:{t:'a herança', passagens:[

@@ -56,12 +56,12 @@ CAPS.push({...ERA, id:'nm-22', title:'Números 22: Balaque, Balaão e a jumenta'
   leitura:'Gênesis 12:1-3; Números 22; Deuteronômio 23:4-5; 2 Pedro 2:15-16; Judas 11',
   interpretar:[
    {q:'Por que Balaão foi, se Deus disse "não irás"?',
-    ops:['Porque amava a recompensa de Balaque','Porque Deus mudou de ideia','Porque a jumenta quis ir'],
+    ops:['Porque amava a recompensa de Balaque','Porque queria ensinar a lei em Moabe','Porque Israel o tinha tratado muito mal'],
     com:'Balaque ofereceu mais honra e dinheiro (Nm 22:15-17), e Balaão insistiu. Pedro diz que ele amou o prêmio da injustiça (2Pe 2:15).', refs:'Nm 22:15-20; 2Pe 2:15'},
    {q:'O que a jumenta tem a ensinar?',
     com:'O "vidente" famoso não via o Anjo; a jumenta via (Nm 22:23-27). Quando o coração está preso ao dinheiro, até um animal enxerga mais que nós.', refs:'Nm 22:22-33; 2Pe 2:16'},
    {q:'Por que Balaão só podia falar a palavra de Deus?',
-    ops:['Porque a palavra de Deus não pode ser comprada','Porque esqueceu as maldições','Porque Balaque pediu'],
+    ops:['Porque a palavra de Deus não pode ser comprada','Porque tinha medo dos soldados de Balaque','Porque não sabia falar a língua de Moabe'],
     com:'Somente a palavra que eu falar a ti, esta falarás (Nm 22:35). Balaque pagou, mas quem decidia o que sairia da boca de Balaão era Deus.', refs:'Nm 22:35,38; 23:12'}
   ],
   comparar:{t:'abençoados', passagens:[
@@ -122,12 +122,12 @@ CAPS.push({...ERA, id:'nm-23', title:'Números 23–24: as quatro profecias de B
   leitura:'Gênesis 49:10; Números 23–24; Mateus 2:1-12; Hebreus 6:17-20; Apocalipse 22:16',
   interpretar:[
    {q:'Por que Balaque mudava Balaão de monte?',
-    ops:['Achava que a bênção dependia do lugar','Queria ver a paisagem','Fugia de Israel'],
+    ops:['Achava que a bênção dependia do lugar','Queria cansar Balaão para que ele desistisse','Queria mostrar a Balaão a beleza de Moabe'],
     com:'Vem a outro lugar... e amaldiçoa-mo dali (Nm 23:13,27). Mas a bênção vinha de Deus, que não muda (Nm 23:19-20).', refs:'Nm 23:13,19-20,27'},
    {q:'O que significa "Deus não é homem, para que minta"?',
     com:'O que Deus diz, ele faz (Nm 23:19). Ele não muda de ideia por pressão, dinheiro ou altares. Hebreus diz que é impossível Deus mentir, e por isso temos firme esperança (Hb 6:18).', refs:'Nm 23:19; 1Sm 15:29; Hb 6:17-18'},
    {q:'Quem é a estrela que procede de Jacó?',
-    ops:['Cristo, o Rei descendente de Davi','Balaque','Moisés'],
+    ops:['Cristo, o Rei descendente de Davi','Balaão, o vidente que veio de longe','Moisés, o líder que tirou o povo do Egito'],
     com:'Um cetro subirá de Israel (Nm 24:17), como em Gênesis 49:10. Cumpriu-se em Davi e plenamente em Jesus, a Estrela da manhã (Ap 22:16).', refs:'Gn 49:10; Nm 24:17; Ap 22:16'}
   ],
   comparar:{t:'a estrela', passagens:[
@@ -184,12 +184,12 @@ CAPS.push({...ERA, id:'nm-24', title:'Números 25: Baal-Peor e o zelo de Fineias
   leitura:'Números 25; 31:16; Salmo 106:28-31; 1 Coríntios 10:6-13; Apocalipse 2:14',
   interpretar:[
    {q:'Como Balaão fez mal a Israel se não pôde amaldiçoá-lo?',
-    ops:['Aconselhou Moabe a seduzir Israel ao pecado','Mandou um exército','Envenenou os poços'],
+    ops:['Aconselhou Moabe a seduzir Israel ao pecado','Convenceu os filisteus a atacar Israel pelo sul','Roubou a arca enquanto o povo de Israel dormia'],
     com:'Eis que estas foram as que... por conselho de Balaão, deram ocasião aos filhos de Israel de prevaricar contra o Senhor (Nm 31:16; Ap 2:14). A tentação fez o que a maldição não fez.', refs:'Nm 25:1-3; 31:16; Ap 2:14'},
    {q:'Por que o ato de Fineias não é modelo de violência pessoal?',
     com:'Fineias era sacerdote, agiu num juízo que Deus já tinha ordenado (Nm 25:4-5) e pela vida do povo. O Novo Testamento chama a igreja a vencer o mal com o bem e deixar a vingança a Deus (Rm 12:19-21).', refs:'Nm 25:4-8; Rm 12:17-21'},
    {q:'O que foi imputado a Fineias por justiça?',
-    ops:['O seu zelo pela santidade de Deus','A sua força física','A sua riqueza'],
+    ops:['O seu zelo pela santidade de Deus','A sua coragem de subir ao monte Sinai','A sua descendência direta de Arão'],
     com:'Fineias se levantou e executou juízo, e isso lhe foi imputado por justiça de geração em geração (Sl 106:30-31).', refs:'Nm 25:11-13; Sl 106:30-31'}
   ],
   comparar:{t:'tropeço', passagens:[
@@ -250,7 +250,7 @@ CAPS.push({...ERA, id:'nm-25', title:'Números 26–27: o segundo censo e as fil
   leitura:'Números 26:1-4,51-65; 27:1-11; Josué 17:3-6; Gálatas 3:26-29; 1 Pedro 1:3-5',
   interpretar:[
    {q:'O que o segundo censo mostra sobre a palavra de Deus?',
-    ops:['Que Deus cumpriu tanto o juízo quanto a promessa','Que Deus esqueceu o que disse','Que o povo diminuiu pela metade'],
+    ops:['Que Deus cumpriu tanto o juízo quanto a promessa','Que Deus se arrependeu do que tinha dito aos espias','Que Israel cresceu mesmo sem a ajuda do Senhor'],
     com:'Só Calebe e Josué restaram da geração antiga (Nm 26:64-65), exatamente como Deus dissera (Nm 14:29-30). E os filhos estavam lá para herdar (Nm 14:31).', refs:'Nm 14:29-31; 26:63-65'},
    {q:'Por que o pedido das filhas de Zelofeade era um ato de fé?',
     com:'Elas pediram herança numa terra ainda não conquistada, ainda do outro lado do Jordão (Nm 27:4). Agiram como se a promessa já fosse certa, e Deus confirmou (Nm 27:7; Js 17:3-6).', refs:'Nm 27:1-7; Js 17:3-6; Hb 11:1'},
@@ -316,7 +316,7 @@ CAPS.push({...ERA, id:'nm-26', title:'Números 27: Josué no lugar de Moisés', 
    {q:'Por que Josué foi escolhido?',
     com:'Porque nele havia o Espírito (Nm 27:18), e porque tinha sido fiel por anos: servo de Moisés, guerreiro, espia fiel (Êx 17:9-13; Nm 14:6-9). Deus escolhe e prepara os seus líderes no caminho.', refs:'Nm 27:18; Êx 17:9; 33:11; Nm 14:6-9'},
    {q:'O que a imposição de mãos mostrava ao povo?',
-    ops:['Que a autoridade passava de Moisés a Josué, diante de todos','Que Josué estava doente','Que Moisés queria abençoar a si mesmo'],
+    ops:['Que a autoridade passava de Moisés a Josué, diante de todos','Que Josué tinha adoecido e precisava ser curado em público por Moisés','Que Moisés queria continuar governando por meio de Josué em segredo'],
     com:'Moisés pôs as mãos sobre Josué diante de Eleazar e da congregação (Nm 27:22-23), para que todos o reconhecessem e obedecessem (Nm 27:20).', refs:'Nm 27:18-23; Dt 34:9; At 6:6'}
   ],
   comparar:{t:'o pastor', passagens:[

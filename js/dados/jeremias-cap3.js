@@ -49,12 +49,12 @@ CAPS.push({...JUDA, id:'jr-13', title:'Jeremias 21–22: contra os reis de Judá
   leitura:'Deuteronômio 30:15-20; 2 Reis 23:25-37; Jeremias 21–22; Salmo 72:1-14; Tiago 2:14-17; 1 João 2:3-6',
   interpretar:[
    {q:'Qual foi a resposta de Deus a Zedequias?',
-    ops:['Que Deus lutaria contra a cidade, mas havia um caminho de vida','Que faria um milagre','Que ficasse tranquilo'],
+    ops:['Que Deus lutaria contra a cidade, mas havia um caminho de vida','Que Deus defenderia a cidade como fizera nos dias de Ezequias','Que Deus não tinha nada a dizer enquanto ele fosse o rei'],
     com:'Eis que ponho diante de vós o caminho da vida e o caminho da morte (Jr 21:8).', refs:'Jr 21:3-10'},
    {q:'Qual é a diferença entre Josias e Jeoaquim?',
     com:'Josias fazia justiça ao pobre; Jeoaquim construiu um palácio com injustiça, sem pagar os trabalhadores (Jr 22:13-17).', refs:'Jr 22:13-17'},
    {q:'O que Jr 22:16 ensina sobre conhecer a Deus?',
-    ops:['Que inclui defender o aflito e o necessitado','Que é só saber doutrinas','Que é ter riquezas'],
+    ops:['Que inclui defender o aflito e o necessitado','Que basta saber de cor a lei e os profetas','Que só os reis podem conhecê-lo de verdade'],
     com:'Julgou a causa do aflito e do necessitado... Porventura, não é isso conhecer-me? (Jr 22:16).', refs:'Jr 22:15-16'}
   ],
   comparar:{t:'o rei justo', passagens:[
@@ -116,7 +116,7 @@ CAPS.push({...JUDA, id:'jr-14', title:'Jeremias 23: o Renovo justo: o Senhor, Ju
    {q:'O que significa o nome "O Senhor, Justiça Nossa"?',
     com:'Que o Rei prometido seria a própria justiça de Deus dada ao seu povo; um nome divino que contrasta com o injusto Zedequias (Jr 23:6).', refs:'Jr 23:5-6; 33:16'},
    {q:'Como os falsos profetas se distinguiam do verdadeiro?',
-    ops:['Corriam sem ser enviados e falavam os próprios sonhos','Falavam sempre a verdade','Eram enviados por Deus'],
+    ops:['Corriam sem ser enviados e falavam os próprios sonhos','Falavam só de juízo e nunca falavam de paz para o povo','Eram mais jovens e usavam roupas diferentes das dele'],
     com:'Não mandei os profetas; todavia, eles foram correndo (Jr 23:21).', refs:'Jr 23:16-32'}
   ],
   comparar:{t:'o Renovo', passagens:[
@@ -173,12 +173,12 @@ CAPS.push({...JUDA, id:'jr-15', title:'Jeremias 24–25: os figos e os setenta a
   leitura:'2 Reis 24:10-17; Jeremias 24–25; 2 Crônicas 36:20-23; Daniel 9:1-3; Mateus 26:36-39; Hebreus 12:7-11',
   interpretar:[
    {q:'Por que os exilados eram os figos bons?',
-    ops:['Porque Deus os guardaria e lhes daria um coração novo na disciplina','Porque eram mais ricos','Porque não tinham pecado'],
+    ops:['Porque Deus os guardaria e lhes daria um coração novo na disciplina','Porque eram mais obedientes e nunca tinham pecado contra Deus como os outros','Porque foram levados por engano e voltariam no ano seguinte com honra'],
     com:'Assim conhecerei os que foram levados... para o seu bem (Jr 24:5).', refs:'Jr 24:4-7'},
    {q:'Como a profecia dos setenta anos se cumpriu?',
     com:'Daniel a leu e orou, e Ciro decretou a volta, cumprindo a palavra dada por Jeremias (Dn 9:2; Ed 1:1).', refs:'Jr 25:11-12; Dn 9:2; Ed 1:1'},
    {q:'O que é o cálice do vinho do furor?',
-    ops:['O juízo de Deus sobre as nações','Uma festa','Um presente do rei'],
+    ops:['O juízo de Deus sobre as nações','O vinho usado nas festas da Babilônia','A aliança de Deus com os outros povos'],
     com:'Toma da minha mão este copo do vinho do furor (Jr 25:15).', refs:'Jr 25:15-29'}
   ],
   comparar:{t:'o cálice', passagens:[
@@ -235,12 +235,12 @@ CAPS.push({...JUDA, id:'jr-16', title:'Jeremias 26: Jeremias julgado de morte', 
   leitura:'Jeremias 7:1-15; 26; Miqueias 3:9-12; Mateus 26:59-66; Atos 5:27-32; 20:26-27',
   interpretar:[
    {q:'Por que Jeremias não podia tirar nenhuma palavra da mensagem?',
-    ops:['Porque a mensagem era de Deus e o povo precisava ouvi-la toda','Porque gostava de falar muito','Porque o rei pediu'],
+    ops:['Porque a mensagem era de Deus e o povo precisava ouvi-la toda','Porque a lei proibia que os profetas falassem de improviso diante do templo','Porque os sacerdotes tinham uma cópia e iam conferir cada palavra dela'],
     com:'Dize todas as palavras que te mando; não esqueças nem uma palavra (Jr 26:2).', refs:'Jr 26:2-3'},
    {q:'Qual foi a atitude de Jeremias no julgamento?',
     com:'Manteve a mensagem, chamou ao arrependimento e se entregou nas mãos deles, avisando que era inocente (Jr 26:12-15).', refs:'Jr 26:12-15'},
    {q:'Que exemplo os anciãos lembraram?',
-    ops:['Miqueias, que profetizou no tempo de Ezequias e não foi morto','Elias no Carmelo','Moisés no Egito'],
+    ops:['Miqueias, que profetizou no tempo de Ezequias e não foi morto','Elias, que foi morto por Acabe por ter profetizado contra a casa dele','Isaías, que se calou no tempo de Acaz para não ser preso pelo rei'],
     com:'Miqueias, o morastita, profetizou nos dias de Ezequias... Mataram-no, porventura, Ezequias? (Jr 26:18-19).', refs:'Jr 26:17-19; Mq 3:12'}
   ],
   comparar:{t:'acusados por causa do templo', passagens:[
@@ -297,12 +297,12 @@ CAPS.push({...JUDA, id:'jr-17', title:'Jeremias 27–28: o jugo de madeira e o f
   leitura:'Deuteronômio 18:18-22; Jeremias 27–28; Mateus 7:15-20; 11:28-30; 2 Pedro 2:1-3',
   interpretar:[
    {q:'Por que Jeremias mandou submeter-se à Babilônia?',
-    ops:['Porque era o caminho de Deus naquele momento para que vivessem','Porque gostava de Nabucodonosor','Porque tinha medo'],
+    ops:['Porque era o caminho de Deus naquele momento para que vivessem','Porque tinha recebido dinheiro dos babilônios para falar assim ao povo','Porque os deuses da Babilônia eram mais fortes naquele tempo'],
     com:'Metei o vosso pescoço no jugo do rei de Babilônia... e vivereis (Jr 27:12).', refs:'Jr 27:6-13'},
    {q:'Como saber se Hananias era verdadeiro?',
     com:'Pelo cumprimento: o profeta que anuncia paz é provado quando a sua palavra acontece (Jr 28:9; Dt 18:22).', refs:'Jr 28:6-9'},
    {q:'O que significa trocar jugos de madeira por jugos de ferro?',
-    ops:['Que a rebelião baseada na mentira tornaria a escravidão mais pesada','Que o ferro é mais bonito','Que Jeremias faria outro jugo'],
+    ops:['Que a rebelião baseada na mentira tornaria a escravidão mais pesada','Que o ferro era mais barato e durava mais que a madeira nos trabalhos do campo','Que Deus daria ao povo ferramentas melhores para plantar a terra de novo'],
     com:'Jugos de madeira quebraste, mas, em vez deles, farás jugos de ferro (Jr 28:13).', refs:'Jr 28:12-14'}
   ],
   comparar:{t:'os jugos', passagens:[
@@ -359,7 +359,7 @@ CAPS.push({...JUDA, id:'jr-18', title:'Jeremias 29: a carta aos exilados: pensam
   leitura:'Deuteronômio 4:27-31; Jeremias 29; Daniel 9:1-3; Mateus 7:7-11; 1 Timóteo 2:1-4; 1 Pedro 2:11-12',
   interpretar:[
    {q:'Por que os exilados deviam construir e plantar na Babilônia?',
-    ops:['Porque o exílio seria longo, setenta anos','Porque nunca voltariam','Porque a Babilônia era melhor'],
+    ops:['Porque o exílio seria longo, setenta anos','Porque nunca mais voltariam para a sua terra','Porque o rei prometeu terras a quem ficasse'],
     com:'Edificai casas e habitai-as... passados setenta anos... vos visitarei (Jr 29:5,10).', refs:'Jr 29:4-10'},
    {q:'Em que contexto foi dito Jr 29:11?',
     com:'A um povo no exílio, no meio da disciplina, garantindo que o plano de Deus era de paz e esperança, ainda que demorasse (Jr 29:10-11).', refs:'Jr 29:10-11'},

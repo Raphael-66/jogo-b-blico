@@ -50,12 +50,12 @@ CAPS.push({...EXILIO, id:'is-20', title:'Isaías 40: consolai, consolai o meu po
   leitura:'Isaías 39:5-8; 40; Salmo 23; Marcos 1:1-8; João 10:11-16; 1 Pedro 1:22-25',
   interpretar:[
    {q:'A quem Isaías 40 fala primeiro?',
-    ops:['Ao povo de Deus que sofreria o exílio','Aos assírios','Aos egípcios'],
+    ops:['Ao povo de Deus que sofreria o exílio','Aos reis da Pérsia que dominariam o mundo','Aos anjos que cuidavam de Jerusalém'],
     com:'Consolai, consolai o meu povo... falai benignamente a Jerusalém (Is 40:1-2).', refs:'Is 39:6-7; 40:1-2'},
    {q:'Quem foi a "voz do que clama no deserto"?',
     com:'João Batista, que preparou o caminho para Jesus (Is 40:3; Mt 3:3).', refs:'Is 40:3; Mt 3:1-3'},
    {q:'O que significa "esperar no Senhor"?',
-    ops:['Confiar nele com paciência, recebendo forças dele','Ficar parado sem fazer nada','Esperar a sorte mudar'],
+    ops:['Confiar nele com paciência, recebendo forças dele','Ficar parado até que todos os problemas desapareçam','Contar os dias que faltam para o fim do mundo'],
     com:'Os que esperam no Senhor renovarão as suas forças (Is 40:31).', refs:'Is 40:27-31'}
   ],
   comparar:{t:'a palavra que permanece', passagens:[
@@ -112,12 +112,12 @@ CAPS.push({...EXILIO, id:'is-21', title:'Isaías 41: não temas, porque eu sou c
   leitura:'2 Crônicas 20:5-12; Isaías 41; Hebreus 13:5-6; Tiago 2:21-23; Apocalipse 1:17-18',
   interpretar:[
    {q:'Quem é o vencedor vindo do oriente?',
-    ops:['Ciro, rei da Pérsia, levantado por Deus','Nabucodonosor','Davi'],
+    ops:['Ciro, rei da Pérsia, levantado por Deus','Nabucodonosor, rei da Babilônia, que venceu Judá','Alexandre, rei da Grécia, que venceu os persas'],
     com:'Quem suscitou do oriente aquele... ? Eu, o Senhor (Is 41:2-4; compare Is 45:1).', refs:'Is 41:2-4; 45:1'},
    {q:'Por que Israel não precisava temer?',
     com:'Porque era o servo escolhido de Deus, e Deus prometeu estar com ele, fortalecer, ajudar e sustentar (Is 41:8-10).', refs:'Is 41:8-14'},
    {q:'Qual é a diferença entre o Senhor e os ídolos em Is 41?',
-    ops:['O Senhor anuncia e faz; os ídolos não sabem nem fazem nada','Os ídolos são mais fortes','Não há diferença'],
+    ops:['O Senhor anuncia e faz; os ídolos não sabem nem fazem nada','O Senhor fala só com Israel; os ídolos falam com as outras nações','O Senhor é mais antigo; os ídolos são deuses mais novos e fracos'],
     com:'Eis que todos são vaidade; as suas obras não são coisa alguma (Is 41:29).', refs:'Is 41:21-29'}
   ],
   comparar:{t:'não temas', passagens:[
@@ -179,7 +179,7 @@ CAPS.push({...EXILIO, id:'is-22', title:'Isaías 42: eis aqui o meu servo', ref:
    {q:'O que significa não quebrar a cana trilhada?',
     com:'Que o Servo é manso e cuidadoso com os fracos e feridos, sem esmagá-los (Is 42:3).', refs:'Is 42:2-4'},
    {q:'Por que o povo precisava de outro Servo?',
-    ops:['Porque Israel, o servo, estava cego e surdo','Porque Israel era perfeito','Porque Deus mudou de ideia'],
+    ops:['Porque Israel, o servo, estava cego e surdo','Porque Israel, o servo, já tinha terminado a obra','Porque Israel tinha fugido para o Egito'],
     com:'Quem é cego, como o meu servo? (Is 42:19).', refs:'Is 42:18-25'}
   ],
   comparar:{t:'o Servo amado', passagens:[
@@ -236,7 +236,7 @@ CAPS.push({...EXILIO, id:'is-23', title:'Isaías 43: quando passares pelas água
   leitura:'Êxodo 14:21-31; Isaías 43; Daniel 3:19-27; Atos 1:8; 4:12; 1 Pedro 1:17-21; 2 Coríntios 5:17',
   interpretar:[
    {q:'O que Deus promete em Is 43:2?',
-    ops:['Estar com o povo nas águas e no fogo','Que nunca haverá águas nem fogo','Que o povo fugirá sozinho'],
+    ops:['Estar com o povo nas águas e no fogo','Tirar do povo todos os rios e todos os perigos','Fazer o povo passar longe do sofrimento'],
     com:'Quando passares pelas águas, estarei contigo (Is 43:2).', refs:'Is 43:1-3'},
    {q:'Por que Deus chama o povo de suas testemunhas?',
     com:'Porque eles viram que só o Senhor anuncia e salva; fora dele não há outro deus nem salvador (Is 43:10-12).', refs:'Is 43:8-13'},
@@ -298,12 +298,12 @@ CAPS.push({...EXILIO, id:'is-24', title:'Isaías 44–45: Ciro, o ungido do Senh
   leitura:'Esdras 1:1-4; Isaías 44–45; João 3:14-16; Romanos 14:10-12; Filipenses 2:5-11',
   interpretar:[
    {q:'Qual é a ironia na fabricação do ídolo?',
-    ops:['A mesma madeira serve para fogueira e para "deus"','O ídolo é de ouro','O ídolo fala'],
+    ops:['A mesma madeira serve para fogueira e para "deus"','O ídolo custa caro, mas o povo o joga no fogo','A madeira era do templo, mas virou lenha'],
     com:'Metade dele queima no fogo... e do resto faz um deus (Is 44:16-17).', refs:'Is 44:9-20'},
    {q:'Por que a profecia sobre Ciro é tão impressionante?',
     com:'Porque Deus o chamou pelo nome e anunciou que ele mandaria reconstruir Jerusalém mais de um século antes, e isso se cumpriu (Is 44:28; Ed 1:1-4).', refs:'Is 44:28 – 45:1; Ed 1:1-4'},
    {q:'Como Paulo usa Is 45:23?',
-    ops:['Diz que todo joelho se dobrará diante de Jesus','Diz que ninguém se dobrará','Não usa'],
+    ops:['Diz que todo joelho se dobrará diante de Jesus','Diz que só os judeus se dobrarão diante do Senhor','Diz que não devemos nos ajoelhar para orar'],
     com:'Ao nome de Jesus se dobre todo joelho (Fp 2:10).', refs:'Is 45:23; Fp 2:10-11'}
   ],
   comparar:{t:'olhar e viver', passagens:[
@@ -360,12 +360,12 @@ CAPS.push({...EXILIO, id:'is-25', title:'Isaías 46–48: os ídolos da Babilôn
   leitura:'Deuteronômio 1:29-31; Isaías 46–48; Daniel 5; Hebreus 13:8; 1 Pedro 5:6-7; Apocalipse 18:1-8',
   interpretar:[
    {q:'Por que os ídolos são carregados em Is 46?',
-    ops:['Porque não podem se mover nem salvar; precisam ser levados na fuga','Porque são leves','Porque são adorados em festa apenas'],
+    ops:['Porque não podem se mover nem salvar; precisam ser levados na fuga','Porque eram de ouro e o povo queria vendê-los para comprar comida','Porque fazia parte da festa levar os deuses para passear pela cidade'],
     com:'Os seus ídolos são postos sobre os animais... não puderam livrar a carga (Is 46:1-2).', refs:'Is 46:1-2'},
    {q:'Qual foi o pecado da Babilônia em Is 47?',
     com:'Crueldade com o povo de Deus e o orgulho de dizer "eu sou, e não há outra", como se fosse Deus (Is 47:6-8).', refs:'Is 47:6-10'},
    {q:'O que Deus lamenta em Is 48:18?',
-    ops:['Que o povo não obedeceu, e por isso perdeu a paz como um rio','Que Babilônia caiu','Que Ciro venceu'],
+    ops:['Que o povo não obedeceu, e por isso perdeu a paz como um rio','Que o povo não plantou nada, e por isso o rio secou durante aquele verão','Que o povo pediu paz aos inimigos em vez de lutar com coragem'],
     com:'Ah! Se tivesses dado ouvidos aos meus mandamentos! Então, seria a tua paz como um rio (Is 48:18).', refs:'Is 48:17-19'}
   ],
   comparar:{t:'sair da Babilônia', passagens:[

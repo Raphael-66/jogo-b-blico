@@ -52,12 +52,12 @@ CAPS.push({...REIS, id:'c2-08', title:'2 Crônicas 21–24: Joás, Joiada e o pr
   leitura:'2 Reis 11–12; 2 Crônicas 21–24; Mateus 23:34-36; 2 Timóteo 1:5; 3:14-15; Hebreus 12:24',
   interpretar:[
    {q:'Por que Deus não destruiu a casa de Davi apesar do pecado de Jeorão?',
-    ops:['Por causa da aliança: prometera a Davi uma lâmpada para sempre','Porque Jeorão se arrependeu','Porque Judá era forte'],
+    ops:['Por causa da aliança: prometera a Davi uma lâmpada para sempre','Por causa do templo: prometera a Salomão que ele nunca seria tocado','Por causa do povo: Judá tinha se arrependido com jejum e com choro'],
     com:'Não quis o Senhor destruir a casa de Davi, em atenção ao concerto (2Cr 21:7).', refs:'2Cr 21:7'},
    {q:'O que a vida de Joás ensina sobre a fé?',
     com:'Que a fé apoiada só em outra pessoa não se sustenta; quando Joiada morreu, Joás caiu (2Cr 24:2,17-18).', refs:'2Cr 24:2,15-18'},
    {q:'Por que Jesus citou Zacarias?',
-    ops:['Ele foi o último justo morto citado na Bíblia hebraica, que termina em Crônicas','Porque era o pai de João Batista','Porque escreveu um livro'],
+    ops:['Ele foi o último justo morto citado na Bíblia hebraica, que termina em Crônicas','Ele foi o primeiro profeta de Israel e escreveu o livro que tem o seu nome no Antigo Testamento','Ele foi o pai de João Batista e morreu no templo quando Jesus ainda era criança'],
     com:'Desde o sangue de Abel... até ao sangue de Zacarias (Mt 23:35; 2Cr 24:21).', refs:'2Cr 24:20-22; Mt 23:35'}
   ],
   comparar:{t:'o sangue que clama', passagens:[
@@ -117,12 +117,12 @@ CAPS.push({...REIS, id:'c2-09', title:'2 Crônicas 25–28: Amazias, Uzias e Aca
   leitura:'2 Reis 14–16; 2 Crônicas 25–28; Isaías 6:1-5; 7:1-14; Provérbios 16:18; Lucas 10:25-37',
   interpretar:[
    {q:'O que significa "não, porém, com coração inteiro"?',
-    ops:['Amazias obedecia em parte, mas o coração estava dividido','Ele era doente do coração','Ele não fazia nada certo'],
+    ops:['Amazias obedecia em parte, mas o coração estava dividido','Amazias obedecia em tudo, mas o povo não o acompanhava no culto','Amazias era bom guerreiro, mas tinha um coração doente'],
     com:'E fez o que era reto aos olhos do Senhor; não, porém, com coração inteiro (2Cr 25:2).', refs:'2Cr 25:2,14-16'},
    {q:'Como o sucesso derrubou Uzias?',
     com:'Quando se fortificou, o coração se exaltou e ele quis tomar o lugar dos sacerdotes (2Cr 26:15-16).', refs:'2Cr 26:15-21'},
    {q:'Que atitude dos homens de Samaria lembra uma parábola de Jesus?',
-    ops:['Cuidaram dos cativos feridos e os levaram até Jericó','Venceram a guerra','Construíram um templo'],
+    ops:['Cuidaram dos cativos feridos e os levaram até Jericó','Convidaram os pobres para a festa quando os amigos recusaram','Procuraram a ovelha perdida até achá-la no deserto'],
     com:'Vestiram... deram-lhes de comer... e os trouxeram a Jericó (2Cr 28:15).', refs:'2Cr 28:15; Lc 10:33-35'}
   ],
   comparar:{t:'a estrada de Jericó', passagens:[
@@ -183,12 +183,12 @@ CAPS.push({...JUDA, id:'c2-10', title:'2 Crônicas 29–31: Ezequias purifica o 
   leitura:'Números 9:9-14; 2 Reis 18:1-7; 2 Crônicas 29–31; Lucas 14:16-24; Apocalipse 3:20',
   interpretar:[
    {q:'Por que Ezequias começou pelo templo?',
-    ops:['Porque o culto a Deus era o centro da vida do povo e estava abandonado','Porque queria ficar rico','Porque os levitas pediram'],
+    ops:['Porque o culto a Deus era o centro da vida do povo e estava abandonado','Porque o templo era o lugar mais seguro da cidade em caso de guerra contra a Assíria','Porque os sacerdotes ameaçaram deixar Judá se não recebessem os seus salários'],
     com:'Abriu as portas da Casa do Senhor e as reparou (2Cr 29:3).', refs:'2Cr 29:3-11'},
    {q:'O que as cartas de Ezequias mostram sobre Deus?',
     com:'Que ele é piedoso e misericordioso e não desvia o rosto de quem se converte (2Cr 30:9).', refs:'2Cr 30:6-9'},
    {q:'O que a oração pelos impuros ensina?',
-    ops:['Deus olha o coração que o busca e perdoa','As regras não importam','Só os perfeitos podem adorar'],
+    ops:['Deus olha o coração que o busca e perdoa','Deus nunca aceita quem erra no rito','Deus não se importa com a pureza'],
     com:'O Senhor, que é bom, perdoe a todo aquele que tem preparado o coração para buscar ao Senhor (2Cr 30:18-20).', refs:'2Cr 30:17-20'}
   ],
   comparar:{t:'o convite', passagens:[
@@ -247,12 +247,12 @@ CAPS.push({...JUDA, id:'c2-11', title:'2 Crônicas 32: Ezequias e Senaqueribe, s
   leitura:'2 Reis 18–20; 2 Crônicas 32; Isaías 36–39; Jeremias 17:5-8; Romanos 8:31-39; 1 João 4:4',
   interpretar:[
    {q:'Preparar a defesa foi falta de fé?',
-    ops:['Não: Ezequias trabalhou e confiou em Deus ao mesmo tempo','Sim: devia só orar','Sim: devia fugir'],
+    ops:['Não: Ezequias trabalhou e confiou em Deus ao mesmo tempo','Sim: quem confia em Deus não deve tapar fontes nem construir muros','Sim: Deus castigou Ezequias por ter reforçado as defesas da cidade'],
     com:'Ele tapou as fontes e reparou o muro, e ainda disse: conosco está o Senhor (2Cr 32:3-8).', refs:'2Cr 32:2-8'},
    {q:'Qual era o erro dos assírios ao falar de Deus?',
     com:'Comparavam o Deus de Jerusalém com os deuses dos povos, obras de mãos humanas (2Cr 32:19).', refs:'2Cr 32:13-19'},
    {q:'O que a prova dos embaixadores revelou?',
-    ops:['O orgulho escondido no coração de Ezequias','Que ele era pobre','Que Babilônia era amiga'],
+    ops:['O orgulho escondido no coração de Ezequias','A sabedoria de Ezequias em lidar com reis estrangeiros','A pobreza do reino depois da guerra com a Assíria'],
     com:'Deus o desamparou, para tentá-lo, para saber tudo o que havia no seu coração (2Cr 32:31).', refs:'2Cr 32:25-26,31'}
   ],
   comparar:{t:'braço de carne', passagens:[
@@ -310,12 +310,12 @@ CAPS.push({...JUDA, id:'c2-12', title:'2 Crônicas 33: Manassés se humilha', re
   leitura:'2 Reis 21; 2 Crônicas 7:14; 33; Ezequiel 18:21-23; Lucas 15:11-24; 1 Timóteo 1:12-16',
   interpretar:[
    {q:'O que mostra que Deus foi paciente com Manassés?',
-    ops:['Falou com ele e com o povo antes de trazer o juízo','Nunca falou com ele','Castigou-o no primeiro dia'],
+    ops:['Falou com ele e com o povo antes de trazer o juízo','Deu a ele uma vitória contra a Assíria antes de o castigar','Deixou que ele reinasse em paz até o fim, sem dizer nada'],
     com:'E falou o Senhor a Manassés e ao seu povo, porém não deram ouvidos (2Cr 33:10).', refs:'2Cr 33:10-11'},
    {q:'Por que a conversão de Manassés era importante para quem voltou do exílio?',
     com:'Porque mostrava que Deus perdoa e traz de volta de Babilônia quem se humilha (2Cr 33:11-13; 7:14).', refs:'2Cr 7:14; 33:11-13'},
    {q:'Qual foi a diferença entre Manassés e Amom?',
-    ops:['Amom pecou como o pai, mas não se humilhou como ele','Amom foi melhor','Amom reinou mais tempo'],
+    ops:['Amom pecou como o pai, mas não se humilhou como ele','Amom foi melhor que o pai e tirou os ídolos da cidade','Amom reinou por mais tempo e viu a chegada dos babilônios'],
     com:'Não se humilhou perante o Senhor, como Manassés, seu pai, se humilhara (2Cr 33:23).', refs:'2Cr 33:22-23'}
   ],
   comparar:{t:'o filho que volta', passagens:[
@@ -373,12 +373,12 @@ CAPS.push({...JUDA, id:'c2-13', title:'2 Crônicas 34–35: Josias e a grande P�
   leitura:'Deuteronômio 30:1-10; 2 Reis 22–23; 2 Crônicas 34–35; Eclesiastes 12:1; 1 Timóteo 4:12; 2 Timóteo 3:14-17',
   interpretar:[
    {q:'O que mostra que Josias buscou a Deus antes de achar o livro?',
-    ops:['Começou a buscá-lo aos 16 anos e purificou Judá aos 20','Não buscou antes','Só buscou depois da Páscoa'],
+    ops:['Começou a buscá-lo aos 16 anos e purificou Judá aos 20','Mandou o povo procurar o livro perdido assim que se tornou rei','Pediu a Hulda que lhe ensinasse a lei quando tinha 8 anos'],
     com:'No oitavo ano do seu reinado, sendo ainda moço, começou a buscar o Deus de Davi (2Cr 34:3).', refs:'2Cr 34:3-8'},
    {q:'Por que Josias rasgou as vestes?',
     com:'Porque a Palavra mostrou quanto o povo se afastara e o juízo que viria; o seu coração se enterneceu e se humilhou (2Cr 34:19-21,27).', refs:'2Cr 34:19-28'},
    {q:'O que levou Josias à morte?',
-    ops:['Não ouviu a palavra de Deus dita por Neco','Uma doença','Uma conspiração no palácio'],
+    ops:['Não ouviu a palavra de Deus dita por Neco','Fugiu da batalha contra o rei da Assíria','Confiou demais na palavra de Hulda'],
     com:'Não deu ouvidos às palavras de Neco, que saíram da boca de Deus (2Cr 35:22).', refs:'2Cr 35:20-24'}
   ],
   comparar:{t:'a Palavra ouvida', passagens:[
@@ -437,12 +437,12 @@ CAPS.push({...JUDA, id:'c2-14', title:'2 Crônicas 36: a queda e o decreto de Ci
   leitura:'Levítico 26:33-45; 2 Reis 24–25; 2 Crônicas 36; Jeremias 25:1-14; 29:10-14; Esdras 1:1-4; Mateus 23:37-39; Hebreus 1:1-2',
   interpretar:[
    {q:'Por que o juízo veio sobre Jerusalém?',
-    ops:['Zombaram dos mensageiros de Deus até não haver remédio','Deus se cansou sem avisar','Babilônia era mais forte que Deus'],
+    ops:['Zombaram dos mensageiros de Deus até não haver remédio','Recusaram-se a pagar ao templo o dízimo de cada família','Pediram ajuda a Deus tarde da noite, em vez de pedir de dia'],
     com:'Zombaram dos mensageiros de Deus, e desprezaram as suas palavras (2Cr 36:16).', refs:'2Cr 36:14-16'},
    {q:'Qual é a ligação entre os 70 anos e os sábados?',
     com:'A terra descansou no exílio os sábados que o povo não guardou, como a lei e Jeremias tinham dito (2Cr 36:21; Lv 26:34-35).', refs:'Lv 26:34-35; 2Cr 36:21; Jr 25:11'},
    {q:'Por que é significativo que Crônicas termine com "e suba"?',
-    ops:['O livro acaba com esperança e um convite para recomeçar com Deus','Porque faltou papel','Porque Ciro era o herói principal'],
+    ops:['O livro acaba com esperança e um convite para recomeçar com Deus','O livro acaba no meio porque o autor morreu antes de contar a volta do exílio','O livro acaba com uma ameaça de Ciro contra quem não quisesse sair dali'],
     com:'Quem há entre vós de todo o seu povo, o Senhor, seu Deus, seja com ele, e suba (2Cr 36:23).', refs:'2Cr 36:22-23; Ed 1:1-3'}
   ],
   comparar:{t:'Deus que fala sem parar', passagens:[

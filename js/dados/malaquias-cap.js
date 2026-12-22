@@ -49,12 +49,12 @@ CAPS.push({...RET, id:'ml-01', title:'Malaquias 1: eu vos amei, diz o Senhor', r
   leitura:'Levítico 22:17-25; Neemias 13:4-14; Malaquias 1; Romanos 9:10-16; 12:1-2; João 4:19-24',
   interpretar:[
    {q:'Como Deus prova o seu amor em Ml 1:2-5?',
-    ops:['Lembrando que escolheu Jacó pela graça','Mostrando a riqueza de Israel','Dando um rei'],
+    ops:['Lembrando que escolheu Jacó pela graça','Prometendo riqueza a quem voltasse a crer','Mostrando que Jacó era melhor que Esaú'],
     com:'Não foi Esaú irmão de Jacó? Todavia, amei a Jacó (Ml 1:2).', refs:'Ml 1:2-5'},
    {q:'O que os sacrifícios defeituosos revelavam?',
     com:'Desprezo por Deus: davam a ele o que não dariam nem ao governador (Ml 1:6-8).', refs:'Ml 1:6-10'},
    {q:'O que Ml 1:11 anuncia?',
-    ops:['Que o nome de Deus seria adorado entre todas as nações','Que só Jerusalém adoraria','Que o templo cairia'],
+    ops:['Que o nome de Deus seria adorado entre todas as nações','Que só em Jerusalém o nome de Deus seria lembrado e adorado','Que as nações nunca ouviriam falar do Deus de Israel'],
     com:'Desde o nascente do sol até ao poente, será grande entre as nações o meu nome (Ml 1:11).', refs:'Ml 1:11'}
   ],
   comparar:{t:'o melhor para Deus', passagens:[
@@ -111,12 +111,12 @@ CAPS.push({...RET, id:'ml-02', title:'Malaquias 2: a aliança de Levi e a fideli
   leitura:'Números 25:10-13; Neemias 13:23-31; Malaquias 2; Mateus 19:3-9; Efésios 5:22-33',
   interpretar:[
    {q:'Como era o sacerdote fiel segundo Ml 2:6-7?',
-    ops:['Tinha a verdade na boca, andava com Deus e ensinava a lei','Era rico','Tinha muitos animais'],
+    ops:['Tinha a verdade na boca, andava com Deus e ensinava a lei','Tinha muitas terras, vivia longe do povo e guardava os segredos da lei','Falava pouco, jejuava todos os dias e recebia só as melhores ofertas'],
     com:'A lei da verdade esteve na sua boca... andou comigo em paz e em retidão (Ml 2:6).', refs:'Ml 2:5-7'},
    {q:'Por que Deus se importa com o casamento?',
     com:'Porque é uma aliança da qual ele é testemunha, e ele busca uma descendência fiel (Ml 2:14-15).', refs:'Ml 2:13-16'},
    {q:'Qual era o cinismo do povo em Ml 2:17?',
-    ops:['Dizer que Deus não fazia justiça e aprovava o mal','Dizer que Deus era bom demais','Não falar de Deus'],
+    ops:['Dizer que Deus não fazia justiça e aprovava o mal','Dizer que Deus amava só os sacerdotes do templo','Dizer que o templo era pequeno demais para tanta gente'],
     com:'Onde está o Deus do juízo? (Ml 2:17).', refs:'Ml 2:17'}
   ],
   comparar:{t:'a aliança do casamento', passagens:[
@@ -179,7 +179,7 @@ CAPS.push({...RET, id:'ml-03', title:'Malaquias 3: eis que eu envio o meu anjo',
    {q:'Por que o povo não tinha sido destruído?',
     com:'Porque o Senhor não muda: a sua fidelidade à aliança é a razão de o povo existir (Ml 3:6).', refs:'Ml 3:6-7'},
    {q:'O que o "memorial" de Ml 3:16 mostra?',
-    ops:['Que Deus ouve e lembra dos que o temem, mesmo quando parecem esquecidos','Que Deus esquece','Que só os ricos são lembrados'],
+    ops:['Que Deus ouve e lembra dos que o temem, mesmo quando parecem esquecidos','Que Deus anota os pecados de todos para lembrá-los no juízo, mesmo os já perdoados','Que os sacerdotes guardavam no templo o nome de quem pagava o dízimo em dia'],
     com:'Há um memorial escrito diante dele, para os que temem ao Senhor (Ml 3:16).', refs:'Ml 3:13-18'}
   ],
   comparar:{t:'o mensageiro que prepara o caminho', passagens:[
@@ -235,12 +235,12 @@ CAPS.push({...RET, id:'ml-04', title:'Malaquias 4: o Sol da Justiça e o profeta
   leitura:'1 Reis 18:30-39; Malaquias 4; Lucas 1:11-17,67-79; Mateus 11:7-15; 17:1-13; João 8:12',
   interpretar:[
    {q:'O que o mesmo "dia" significa para soberbos e para os que temem a Deus?',
-    ops:['Fogo de juízo para uns, nascer do sol e cura para outros','A mesma coisa para todos','Nada para ninguém'],
+    ops:['Fogo de juízo para uns, nascer do sol e cura para outros','Descanso para uns, trabalho dobrado para outros na colheita','Uma festa para todos, sem diferença entre o justo e o soberbo'],
     com:'Aquele dia vem ardendo como forno... Mas para vós que temeis o meu nome nascerá o Sol da Justiça (Ml 4:1-2).', refs:'Ml 4:1-3'},
    {q:'Por que Malaquias manda lembrar a lei de Moisés?',
     com:'Porque, no silêncio que viria, o povo devia se firmar na palavra já dada por Deus até a chegada do precursor (Ml 4:4).', refs:'Ml 4:4'},
    {q:'Quem cumpriu o papel de Elias, segundo o Novo Testamento?',
-    ops:['João Batista','Pedro','Paulo'],
+    ops:['João Batista','Simão Pedro','O próprio Moisés'],
     com:'E irá adiante dele no espírito e virtude de Elias (Lc 1:17); é este o Elias que havia de vir (Mt 11:14).', refs:'Lc 1:17; Mt 11:14; 17:10-13'}
   ],
   comparar:{t:'do fim do AT ao começo do NT', passagens:[

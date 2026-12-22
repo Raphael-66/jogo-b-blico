@@ -49,12 +49,12 @@ CAPS.push({...EXILIO, id:'ez-01', title:'Ezequiel 1: a visão da glória junto a
   leitura:'Gênesis 9:12-16; Êxodo 24:9-11; Isaías 6:1-5; Ezequiel 1; João 1:14; Apocalipse 4',
   interpretar:[
    {q:'Por que é importante que Ezequiel viu a glória na Babilônia?',
-    ops:['Porque mostra que Deus não estava preso ao templo; estava com os exilados','Porque o templo já tinha caído','Porque ele queria morar lá'],
+    ops:['Porque mostra que Deus não estava preso ao templo; estava com os exilados','Porque mostra que Deus tinha mudado de povo e agora habitava entre os babilônios','Porque mostra que o templo tinha sido reconstruído ali, junto ao rio Quebar'],
     com:'Estando eu no meio dos cativos, junto ao rio Quebar... eu vi visões de Deus (Ez 1:1).', refs:'Ez 1:1-3'},
    {q:'Por que Ezequiel usa tanto "semelhança" e "aspecto"?',
     com:'Porque a glória de Deus é maior que qualquer descrição; ele só consegue dizer como "se parecia" (Ez 1:26-28).', refs:'Ez 1:26-28'},
    {q:'O que Ezequiel fez ao ver a glória?',
-    ops:['Caiu com o rosto em terra','Correu','Começou a pintar a visão'],
+    ops:['Caiu com o rosto em terra','Fugiu para longe do rio','Escreveu tudo num rolo'],
     com:'E, vendo isso, caí sobre o meu rosto (Ez 1:28).', refs:'Ez 1:28'}
   ],
   comparar:{t:'o arco ao redor do trono', passagens:[
@@ -111,12 +111,12 @@ CAPS.push({...EXILIO, id:'ez-02', title:'Ezequiel 2–3: o rolo e o atalaia', re
   leitura:'Salmo 119:103; Ezequiel 2–3; 33:1-9; Daniel 7:13-14; Atos 20:25-31; Apocalipse 10:8-11',
   interpretar:[
    {q:'Como seria medido o sucesso de Ezequiel?',
-    ops:['Pela fidelidade em falar, quer ouvissem quer não','Pelo número de convertidos','Pela fama que teria'],
+    ops:['Pela fidelidade em falar, quer ouvissem quer não','Pelo número de pessoas que mudassem de vida com ele','Pela rapidez com que o povo voltasse para Jerusalém'],
     com:'Quer ouçam quer deixem de ouvir, hão de saber que esteve no meio deles um profeta (Ez 2:5).', refs:'Ez 2:5-7'},
    {q:'Por que Ezequiel precisou comer o rolo?',
     com:'Porque a palavra de Deus precisava entrar nele e ser assimilada antes de ser anunciada (Ez 3:1-4).', refs:'Ez 2:8 – 3:4'},
    {q:'Qual era a responsabilidade do atalaia?',
-    ops:['Avisar o povo do perigo em nome de Deus','Lutar sozinho contra os inimigos','Abrir as portas da cidade'],
+    ops:['Avisar o povo do perigo em nome de Deus','Lutar na frente de todos os outros soldados','Abrir e fechar as portas da cidade todo dia'],
     com:'Da minha boca ouvirás a palavra e os avisarás da minha parte (Ez 3:17).', refs:'Ez 3:17-21'}
   ],
   comparar:{t:'comer a palavra', passagens:[
@@ -173,12 +173,12 @@ CAPS.push({...EXILIO, id:'ez-03', title:'Ezequiel 4–7: os sinais do cerco', re
   leitura:'Jeremias 19:1-11; Ezequiel 4–7; Oseias 11:8-9; Lucas 19:41-44; Romanos 11:1-5',
   interpretar:[
    {q:'Por que Ezequiel pregava com sinais encenados?',
-    ops:['Para que o povo rebelde visse a mensagem com os olhos','Porque estava proibido de falar sempre','Para divertir o povo'],
+    ops:['Para que o povo rebelde visse a mensagem com os olhos','Porque não sabia falar bem a língua dos exilados na Babilônia','Porque os babilônios tinham proibido os profetas de escrever'],
     com:'Isto servirá de sinal à casa de Israel (Ez 4:3).', refs:'Ez 3:26-27; 4:1-3'},
    {q:'O que os fios amarrados na veste significavam?',
     com:'Que, mesmo no juízo, Deus guardaria um pequeno remanescente (Ez 5:3).', refs:'Ez 5:3-4'},
    {q:'O que o refrão "sabereis que eu sou o Senhor" mostra?',
-    ops:['Que o objetivo de Deus é ser conhecido','Que Deus quer ser temido sem amor','Que o povo já o conhecia bem'],
+    ops:['Que o objetivo de Deus é ser conhecido','Que Deus é um segredo só dos profetas','Que o povo já conhecia bem ao Senhor'],
     com:'E saberão que eu sou o Senhor (Ez 6:10).', refs:'Ez 6:7-14'}
   ],
   comparar:{t:'Deus sofre com o pecado', passagens:[
@@ -234,12 +234,12 @@ CAPS.push({...EXILIO, id:'ez-04', title:'Ezequiel 8–11: a glória deixa o temp
   leitura:'Êxodo 12:12-13; 40:34-35; Ezequiel 8–11; Atos 1:9-12; 2 Coríntios 5:17; Apocalipse 7:1-3',
   interpretar:[
    {q:'Por que a glória de Deus deixou o templo?',
-    ops:['Por causa da idolatria praticada dentro dele','Porque o templo era pequeno','Porque Deus se cansou do povo sem motivo'],
+    ops:['Por causa da idolatria praticada dentro dele','Por causa dos exércitos que cercavam a cidade','Por causa da idade e do estado do prédio'],
     com:'As grandes abominações... para que me afaste do meu santuário (Ez 8:6).', refs:'Ez 8:6; 10:18'},
    {q:'O que o sinal na testa mostra?',
     com:'Que Deus conhece e guarda os que sofrem pelo pecado ao seu redor, mesmo no meio do juízo (Ez 9:4-6).', refs:'Ez 9:3-6'},
    {q:'Que promessa os exilados receberam?',
-    ops:['Um coração novo e um espírito novo','Voltar no dia seguinte','Ficar ricos na Babilônia'],
+    ops:['Um coração novo e um espírito novo','Um templo novo e um rei novo','Terras e casas na Babilônia'],
     com:'Um espírito novo porei dentro deles... e lhes darei um coração de carne (Ez 11:19).', refs:'Ez 11:16-20'}
   ],
   comparar:{t:'a glória que vai e volta', passagens:[
@@ -295,12 +295,12 @@ CAPS.push({...EXILIO, id:'ez-05', title:'Ezequiel 12–14: os falsos profetas e 
   leitura:'2 Reis 25:4-7; Ezequiel 12–14; Mateus 23:25-28; Colossenses 3:5; 1 João 5:21',
   interpretar:[
    {q:'Para quem era o sinal da bagagem?',
-    ops:['Para o rei Zedequias e o povo de Jerusalém','Para os babilônios','Para os egípcios'],
+    ops:['Para o rei Zedequias e o povo de Jerusalém','Para os mercadores que iam da Babilônia para o Egito','Para os exilados que queriam fugir da Babilônia'],
     com:'Esta sentença se refere ao príncipe em Jerusalém (Ez 12:10).', refs:'Ez 12:10-13'},
    {q:'Por que os falsos profetas eram perigosos?',
     com:'Porque davam falsa segurança, dizendo paz, como quem pinta de cal um muro prestes a cair (Ez 13:10-14).', refs:'Ez 13:1-16'},
    {q:'O que significa ter "ídolos no coração"?',
-    ops:['Pôr outra coisa no lugar de Deus por dentro','Ter estátuas em casa só','Gostar de arte'],
+    ops:['Pôr outra coisa no lugar de Deus por dentro','Guardar pequenas imagens escondidas na roupa','Sonhar com os deuses de outros povos à noite'],
     com:'Estes homens levantaram os seus ídolos no seu coração (Ez 14:3).', refs:'Ez 14:1-8'}
   ],
   comparar:{t:'ídolos', passagens:[
@@ -356,12 +356,12 @@ CAPS.push({...EXILIO, id:'ez-06', title:'Ezequiel 15–17: a videira, a esposa i
   leitura:'Isaías 5:1-7; Ezequiel 15–17; Oseias 2:14-20; João 15:1-8; Efésios 2:1-10; Mateus 13:31-32',
   interpretar:[
    {q:'O que a videira sem fruto ensina?',
-    ops:['Que o povo de Deus sem fruto perde a utilidade','Que a videira é uma árvore ruim','Que Deus não gosta de uvas'],
+    ops:['Que o povo de Deus sem fruto perde a utilidade','Que as videiras não crescem na terra de Judá','Que Deus prefere o fruto à própria árvore'],
     com:'Toma-se dele madeira para fazer alguma obra? Eis que é lançado no fogo (Ez 15:3-4).', refs:'Ez 15:1-8'},
    {q:'O que a história da menina abandonada mostra sobre Deus?',
     com:'Que ele salvou Jerusalém por pura graça, quando ela estava perdida, e fez com ela uma aliança de amor (Ez 16:4-14).', refs:'Ez 16:4-14'},
    {q:'O que o ramo tenro plantado no monte alto anuncia?',
-    ops:['O Messias da casa de Davi, que se tornaria refúgio para todos','Uma nova floresta','Um novo rei da Babilônia'],
+    ops:['O Messias da casa de Davi, que se tornaria refúgio para todos','O rei da Babilônia, que plantaria jardins nos montes altos da terra de Israel','O novo templo, que seria feito de cedro, no monte mais alto do Líbano'],
     com:'E se fará um cedro excelente; e habitarão debaixo dele todas as aves (Ez 17:23).', refs:'Ez 17:22-24'}
   ],
   comparar:{t:'vive!', passagens:[
@@ -417,12 +417,12 @@ CAPS.push({...EXILIO, id:'ez-07', title:'Ezequiel 18: a alma que pecar, essa mor
   leitura:'Deuteronômio 24:16; Jeremias 31:29-30; Ezequiel 18; 33:10-20; Romanos 14:10-12; 2 Pedro 3:9',
   interpretar:[
    {q:'Por que Deus proibiu o ditado das uvas verdes?',
-    ops:['Porque servia de desculpa para não se arrepender','Porque falava mal das uvas','Porque era muito antigo'],
+    ops:['Porque servia de desculpa para não se arrepender','Porque era um ditado dos babilônios, inimigos do povo','Porque Deus castiga mesmo os filhos no lugar dos pais'],
     com:'Não tereis mais ocasião de usar este provérbio em Israel... a alma que pecar, essa morrerá (Ez 18:3-4).', refs:'Ez 18:1-4'},
    {q:'O que as três gerações de Ez 18 ensinam?',
     com:'Que cada pessoa responde por si: um pai justo pode ter um filho mau, e o neto pode escolher o bem (Ez 18:5-20).', refs:'Ez 18:5-20'},
    {q:'Qual é o desejo de Deus em relação ao ímpio?',
-    ops:['Que se converta e viva','Que morra no pecado','Que seja esquecido'],
+    ops:['Que se converta e viva','Que sofra e pague tudo','Que fuja para longe do povo'],
     com:'Não desejo, antes, que se converta dos seus caminhos e viva? (Ez 18:23).', refs:'Ez 18:21-32'}
   ],
   comparar:{t:'Deus não quer a morte', passagens:[

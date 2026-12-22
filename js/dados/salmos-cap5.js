@@ -48,7 +48,7 @@ CAPS.push({...RET, id:'sl-29', title:'Salmo 85: restaura-nos, ó Deus da nossa s
   leitura:'Esdras 1–4; Ageu 1; Salmos 85; 126; Habacuque 3:2; João 1:14-17; Romanos 3:21-26; Efésios 2:13-18',
   interpretar:[
    {q:'Por que o povo pedia restauração, se já tinha voltado?',
-    ops:['Porque precisava de vida nova com Deus, não só de voltar à terra','Porque queria voltar à Babilônia','Porque estava rico'],
+    ops:['Porque precisava de vida nova com Deus, não só de voltar à terra','Porque ainda queria voltar para a Babilônia, onde a vida era melhor','Porque a terra tinha sido dada a outros povos durante os setenta anos'],
     com:'Torna-te para nós, ó Deus da nossa salvação... não tornarás a vivificar-nos? (Sl 85:4,6).', refs:'Sl 85:4-7'},
    {q:'O que o salmista decide fazer em Sl 85:8?',
     com:'Escutar o que Deus diz, confiando que ele fala de paz ao seu povo (Sl 85:8).', refs:'Sl 85:8-9'},
@@ -111,12 +111,12 @@ CAPS.push({...REINO, id:'sl-30', title:'Salmo 86: ensina-me, Senhor, o teu camin
   leitura:'Êxodo 34:5-7; Salmo 86; Mateus 6:19-24; João 14:6; Tiago 1:5-8; 4:8; Apocalipse 15:3-4',
   interpretar:[
    {q:'Em que Davi se apoia para orar?',
-    ops:['No caráter de Deus: bom e pronto a perdoar','Nos próprios méritos','Na força do exército'],
+    ops:['No caráter de Deus: bom e pronto a perdoar','Na sua coroa: é o rei escolhido de Israel','Nas suas vitórias e na sua coragem'],
     com:'Pois tu, Senhor, és bom, e pronto a perdoar (Sl 86:5).', refs:'Sl 86:5-7,15'},
    {q:'O que é um coração "unido" ao temor de Deus?',
     com:'Um coração inteiro, não dividido entre Deus e outros senhores (Sl 86:11; Mt 6:24).', refs:'Sl 86:11; Mt 6:24; Tg 1:8'},
    {q:'Que esperança Davi tem para as nações?',
-    ops:['Que todas virão adorar a Deus','Que serão destruídas','Que ficarão longe'],
+    ops:['Que todas virão adorar a Deus','Que todas servirão ao trono de Davi','Que serão esquecidas por Deus'],
     com:'Todas as nações que fizeste virão e se prostrarão perante a tua face (Sl 86:9).', refs:'Sl 86:9; Ap 15:4'}
   ],
   comparar:{t:'o nome de Deus', passagens:[
@@ -174,12 +174,12 @@ CAPS.push({...SALOMAO, id:'sl-31', title:'Salmos 87–88: os filhos de Corá, Si
   leitura:'Isaías 19:23-25; Salmos 87–88; Mateus 26:36-39; Gálatas 4:26; Efésios 2:11-22; Hebreus 12:22-24',
   interpretar:[
    {q:'O que é surpreendente no Salmo 87?',
-    ops:['Antigos inimigos de Israel são registrados como nascidos em Sião','Que Sião é pequena','Que Deus esquece Sião'],
+    ops:['Antigos inimigos de Israel são registrados como nascidos em Sião','Os filhos de Corá são expulsos de Sião por terem se rebelado','As cidades de Judá são deixadas de lado e trocadas por Sião'],
     com:'Da Filístia, e de Tiro, e da Etiópia se dirá: este nasceu ali (Sl 87:4).', refs:'Sl 87:4-6'},
    {q:'Por que um salmo tão escuro como o 88 está na Bíblia?',
     com:'Para mostrar que a fé pode continuar orando mesmo sem alívio imediato; Deus aceita essa oração (Sl 88:1,13).', refs:'Sl 88:1-2,13'},
    {q:'Onde aparece fé no Salmo 88?',
-    ops:['Em chamar Deus de "Deus da minha salvação" e continuar orando','Em nenhum lugar','Só no final'],
+    ops:['Em chamar Deus de "Deus da minha salvação" e continuar orando','Na certeza, dita no último verso, de que toda a dor já tinha passado','Na lembrança das festas e dos amigos que voltaram para o consolar'],
     com:'Senhor, Deus da minha salvação... de madrugada a minha oração te sai ao encontro (Sl 88:1,13).', refs:'Sl 88:1,9,13'}
   ],
   comparar:{t:'cidadãos de Sião', passagens:[
@@ -237,12 +237,12 @@ CAPS.push({...EXILIO, id:'sl-32', title:'Salmo 89: a aliança com Davi parece qu
   leitura:'2 Samuel 7:12-16; 2 Reis 25:1-7; Salmo 89; Lucas 1:30-33,68-73; Atos 13:32-37; 2 Coríntios 1:20',
   interpretar:[
    {q:'Qual era a promessa de Deus a Davi?',
-    ops:['Descendência e trono para sempre','Uma vida sem problemas','Muitas riquezas'],
+    ops:['Descendência e trono para sempre','Riqueza e vida sem fim','Paz com os vizinhos por mil anos'],
     com:'A tua semente estabelecerei para sempre e edificarei o teu trono de geração em geração (Sl 89:4).', refs:'Sl 89:3-4,28-37'},
    {q:'Qual era o problema do salmista?',
     com:'A promessa era eterna, mas a coroa de Davi estava no chão, provavelmente pelo exílio (Sl 89:38-45,49).', refs:'Sl 89:38-51'},
    {q:'Como a promessa foi cumprida?',
-    ops:['Em Jesus, Filho de Davi, cujo reino não tem fim','Em Zorobabel, que reinou para sempre','Não foi cumprida'],
+    ops:['Em Jesus, Filho de Davi, cujo reino não tem fim','Em Salomão, que reinou até a velhice sobre todas as nações','Em Zorobabel, que voltou do exílio e foi coroado rei'],
     com:'Dar-lhe-á o trono de Davi, seu pai... e o seu Reino não terá fim (Lc 1:32-33).', refs:'Lc 1:32-33; At 13:34'}
   ],
   comparar:{t:'o trono de Davi', passagens:[
@@ -300,12 +300,12 @@ CAPS.push({...DESERTO, id:'sl-33', title:'Salmos 90–91: Moisés ora, ensina-no
   leitura:'Números 14:26-35; Salmos 90–91; Mateus 4:1-11; Efésios 5:15-17; Tiago 4:13-15; 2 Pedro 3:8-9',
   interpretar:[
    {q:'Que contraste aparece no Salmo 90?',
-    ops:['A eternidade de Deus e a brevidade da vida humana','Riqueza e pobreza','Guerra e paz'],
+    ops:['A eternidade de Deus e a brevidade da vida humana','A força dos jovens e a fraqueza dos mais velhos','A riqueza dos reis e a pobreza do povo'],
     com:'De eternidade a eternidade, tu és Deus... são como a erva que cresce de madrugada (Sl 90:2,5).', refs:'Sl 90:1-6'},
    {q:'O que significa pedir "ensina-nos a contar os nossos dias"?',
     com:'Pedir sabedoria para viver bem o tempo curto que temos, diante de Deus (Sl 90:12; Ef 5:15-16).', refs:'Sl 90:12'},
    {q:'Como Jesus respondeu quando Satanás usou o Salmo 91?',
-    ops:['Disse que não se deve tentar a Deus','Pulou do templo','Ficou calado'],
+    ops:['Disse que não se deve tentar a Deus','Disse que aquele salmo não era de Deus','Pulou do templo e os anjos o seguraram'],
     com:'Também está escrito: Não tentarás o Senhor, teu Deus (Mt 4:7).', refs:'Sl 91:11-12; Mt 4:5-7'}
   ],
   comparar:{t:'o refúgio', passagens:[
@@ -368,7 +368,7 @@ CAPS.push({...RET, id:'sl-34', title:'Salmos 92–100: o Senhor reina', ref:'Sl 
    {q:'Que aviso o Salmo 95 dá e como Hebreus o usa?',
     com:'Não endurecer o coração ao ouvir a voz de Deus, como Israel no deserto; Hebreus aplica isso aos cristãos "hoje" (Sl 95:7-11; Hb 3:7-15).', refs:'Sl 95:7-11; Hb 3:7-15'},
    {q:'Por que servir ao Senhor com alegria, segundo o Salmo 100?',
-    ops:['Porque ele nos fez, somos suas ovelhas, e ele é bom','Porque somos obrigados','Para ganhar dinheiro'],
+    ops:['Porque ele nos fez, somos suas ovelhas, e ele é bom','Porque os levitas eram bons cantores, e as festas duravam muitos dias','Porque quem canta mais alto recebe mais bênçãos na colheita'],
     com:'Foi ele quem nos fez... somos povo seu e ovelhas do seu pasto... o Senhor é bom (Sl 100:3,5).', refs:'Sl 100'}
   ],
   comparar:{t:'o Senhor reina', passagens:[
@@ -426,12 +426,12 @@ CAPS.push({...REINO, id:'sl-35', title:'Salmos 101–103: bendize, ó minha alma
   leitura:'Salmos 101–103; Miqueias 7:18-19; Lucas 15:11-24; Romanos 8:14-17; Hebreus 1:10-12; 13:8',
   interpretar:[
    {q:'O que o Salmo 101 ensina sobre a vida em casa?',
-    ops:['Que a integridade começa onde ninguém vê','Que em casa tudo é permitido','Que o rei não tinha casa'],
+    ops:['Que a integridade começa onde ninguém vê','Que o rei não precisa cuidar da sua casa','Que em casa podemos fazer o que quisermos'],
     com:'Andarei em minha casa com um coração sincero (Sl 101:2).', refs:'Sl 101:2-7'},
    {q:'Por que Davi fala com a própria alma no Salmo 103?',
     com:'Para não esquecer os benefícios de Deus e despertar o louvor (Sl 103:1-5).', refs:'Sl 103:1-5'},
    {q:'Como Deus trata os nossos pecados, segundo o Salmo 103?',
-    ops:['Afasta-os como o Oriente do Ocidente','Lembra deles sempre','Ignora sem perdoar'],
+    ops:['Afasta-os como o Oriente do Ocidente','Guarda-os num livro até o dia do juízo','Cobra-os aos poucos durante a vida'],
     com:'Quanto está longe o Oriente do Ocidente, assim afasta de nós as nossas transgressões (Sl 103:12).', refs:'Sl 103:8-14'}
   ],
   comparar:{t:'o Pai que perdoa', passagens:[

@@ -48,12 +48,12 @@ CAPS.push({...JUDA, id:'jr-07', title:'Jeremias 11–12: a aliança quebrada e a
   leitura:'Êxodo 19:3-8; Salmo 73; Jeremias 11–12; Lucas 4:16-30; Hebreus 12:1-3',
   interpretar:[
    {q:'Que aliança Jeremias lembrou ao povo?',
-    ops:['A aliança feita quando Deus os tirou do Egito','A aliança com Noé','Um tratado com a Babilônia'],
+    ops:['A aliança feita quando Deus os tirou do Egito','A aliança feita com Noé depois das águas do dilúvio','A aliança feita por Josias com o rei do Egito'],
     com:'O concerto que ordenei a vossos pais no dia em que os tirei da terra do Egito (Jr 11:4).', refs:'Jr 11:1-10'},
    {q:'Como Jeremias reagiu à traição de Anatote e à prosperidade dos maus?',
     com:'Levou a sua queixa a Deus com honestidade, reconhecendo que Deus é justo (Jr 11:20; 12:1).', refs:'Jr 11:18 – 12:4'},
    {q:'O que significa "competir com os cavalos"?',
-    ops:['Que provas maiores viriam, e Jeremias precisava de resistência','Que ele devia comprar cavalos','Que devia fugir'],
+    ops:['Que provas maiores viriam, e Jeremias precisava de resistência','Que Jeremias devia treinar para a guerra e fugir a cavalo da cidade','Que os inimigos seriam mais lentos do que os cavalos de Judá'],
     com:'Se te fatigaste correndo com homens que vão a pé, como poderás competir com os cavalos? (Jr 12:5).', refs:'Jr 12:5-6'}
   ],
   comparar:{t:'por que o ímpio prospera?', passagens:[
@@ -109,12 +109,12 @@ CAPS.push({...JUDA, id:'jr-08', title:'Jeremias 13: o cinto de linho', ref:'Jr 1
   leitura:'Deuteronômio 26:16-19; Jeremias 13; Ezequiel 36:25-27; João 3:1-8; 15:1-8; 1 Pedro 2:9-10',
   interpretar:[
    {q:'O que o cinto apodrecido representava?',
-    ops:['O povo orgulhoso, que longe de Deus perdeu o valor','A pobreza de Jeremias','O exército babilônio'],
+    ops:['O povo orgulhoso, que longe de Deus perdeu o valor','O rei da Babilônia, que perderia a sua força junto ao rio','A roupa dos sacerdotes, que precisava ser trocada por outra'],
     com:'Assim farei apodrecer a soberba de Judá e a muita soberba de Jerusalém (Jr 13:9).', refs:'Jr 13:1-10'},
    {q:'Qual era o propósito de Deus ao unir Israel a si?',
     com:'Que fossem o seu povo, o seu nome, o seu louvor e a sua glória (Jr 13:11).', refs:'Jr 13:11; Dt 26:18-19'},
    {q:'O que Jr 13:23 ensina sobre o pecado?',
-    ops:['Que o homem não consegue mudar o próprio coração sozinho','Que o pecado é fácil de largar','Que o pecado não existe'],
+    ops:['Que o homem não consegue mudar o próprio coração sozinho','Que algumas pessoas nascem más e outras nascem boas para sempre','Que o pecado é só um costume e sai com um pouco de esforço'],
     com:'Pode o etíope mudar a sua pele ou o leopardo, as suas manchas? (Jr 13:23).', refs:'Jr 13:23; 17:9'}
   ],
   comparar:{t:'o coração mudado por Deus', passagens:[
@@ -172,12 +172,12 @@ CAPS.push({...JUDA, id:'jr-09', title:'Jeremias 14–15: a seca e as lágrimas d
   leitura:'Deuteronômio 28:23-24; Jeremias 14–15; Ezequiel 3:1-3; Salmo 119:97-104; Mateus 4:1-4; Hebreus 7:24-25',
   interpretar:[
    {q:'Por que veio a grande seca?',
-    ops:['Como disciplina pela infidelidade do povo à aliança','Por acaso','Por causa dos babilônios'],
+    ops:['Como disciplina pela infidelidade do povo à aliança','Como prova de que Deus não governava as chuvas naquela terra','Como efeito da guerra, que tinha secado os poços da cidade'],
     com:'Ainda que as nossas maldades testificam contra nós... as nossas rebeldias se multiplicaram (Jr 14:7).', refs:'Jr 14:1-7; Dt 28:23-24'},
    {q:'O que Jr 15:1 mostra sobre aquele momento?',
     com:'Que o pecado tinha chegado a tal ponto que nem os maiores intercessores mudariam o juízo (Jr 15:1-4).', refs:'Jr 15:1-4'},
    {q:'O que sustentou Jeremias no desânimo?',
-    ops:['A Palavra de Deus, que ele "comia" com alegria','A riqueza','A aprovação do povo'],
+    ops:['A Palavra de Deus, que ele "comia" com alegria','O apoio do rei, que o recebia em casa toda semana','O carinho do povo, que gostava das suas mensagens'],
     com:'Achando-se as tuas palavras, logo as comi, e a tua palavra foi para mim o gozo e alegria do meu coração (Jr 15:16).', refs:'Jr 15:15-21'}
   ],
   comparar:{t:'comer a palavra', passagens:[
@@ -235,12 +235,12 @@ CAPS.push({...JUDA, id:'jr-10', title:'Jeremias 16–17: enganoso é o coração
   leitura:'Salmo 1; Salmo 139:23-24; Jeremias 16–17; Mateus 15:17-20; João 15:1-8; Colossenses 2:6-7',
   interpretar:[
    {q:'Por que Jeremias não devia se casar?',
-    ops:['Como sinal dos dias terríveis que viriam','Porque era proibido aos profetas','Porque era pobre'],
+    ops:['Como sinal dos dias terríveis que viriam','Porque era sacerdote e a lei proibia o casamento','Porque a noiva tinha sido levada para a Babilônia'],
     com:'Não tomarás para ti mulher... porque... tirei a minha paz deste povo (Jr 16:2,5).', refs:'Jr 16:1-9'},
    {q:'Qual é a diferença entre o arbusto e a árvore em Jr 17?',
     com:'O arbusto é quem confia no homem e seca; a árvore é quem confia em Deus e dá fruto mesmo na seca (Jr 17:5-8).', refs:'Jr 17:5-8'},
    {q:'Por que Jeremias pede "cura-me, Senhor"?',
-    ops:['Porque o coração é enganoso e só Deus pode curá-lo','Porque estava com febre','Porque queria um milagre para mostrar'],
+    ops:['Porque o coração é enganoso e só Deus pode curá-lo','Porque tinha sido ferido na prisão e nenhum médico o atendia','Porque uma doença grave o impedia de falar em público'],
     com:'Enganoso é o coração... Cura-me, Senhor, e sararei (Jr 17:9,14).', refs:'Jr 17:9-14'}
   ],
   comparar:{t:'a árvore junto às águas', passagens:[
@@ -297,12 +297,12 @@ CAPS.push({...JUDA, id:'jr-11', title:'Jeremias 18: o oleiro e o barro', ref:'Jr
   leitura:'Isaías 64:8; Jeremias 18; Jonas 3:4-10; Romanos 9:19-24; 2 Coríntios 4:6-7; 2 Timóteo 2:20-21',
   interpretar:[
    {q:'O que a cena do oleiro ensina sobre Deus?',
-    ops:['Que ele é soberano e pode refazer o vaso estragado','Que ele desiste fácil','Que o barro manda no oleiro'],
+    ops:['Que ele é soberano e pode refazer o vaso estragado','Que ele joga fora o barro que não serve logo na primeira vez','Que ele não pode mudar o barro depois de começar a moldar'],
     com:'Como o barro na mão do oleiro, assim sois vós na minha mão (Jr 18:6).', refs:'Jr 18:1-6'},
    {q:'Como a resposta da nação afeta a palavra de Deus em Jr 18:7-10?',
     com:'Se a nação se arrepende, Deus desiste do juízo; se se corrompe, ele desiste da bênção prometida (Jr 18:7-10).', refs:'Jr 18:7-10; Jn 3:10'},
    {q:'Como o povo respondeu ao chamado?',
-    ops:['Disse que seguiria os próprios planos','Arrependeu-se','Foi ao oleiro'],
+    ops:['Disse que seguiria os próprios planos','Pediu perdão com jejum e pano de saco','Pediu um tempo para pensar melhor'],
     com:'Andaremos segundo as nossas imaginações (Jr 18:12).', refs:'Jr 18:11-12'}
   ],
   comparar:{t:'o oleiro', passagens:[
@@ -359,12 +359,12 @@ CAPS.push({...JUDA, id:'jr-12', title:'Jeremias 19–20: a botija quebrada; um f
   leitura:'Jeremias 18:1-6; 19–20; Jó 3:1-11; Lucas 24:13-32; Atos 4:13-20; 1 Coríntios 9:16',
   interpretar:[
    {q:'Qual é a diferença entre a lição de Jr 18 e a de Jr 19?',
-    ops:['Barro mole pode ser refeito; vaso cozido quebrado não tem conserto','Nenhuma','Em Jr 19 o vaso é refeito'],
+    ops:['Barro mole pode ser refeito; vaso cozido quebrado não tem conserto','O oleiro de Jr 18 era israelita; o de Jr 19 era um estrangeiro da Babilônia','Em Jr 18 o vaso era grande e caro; em Jr 19 era pequeno e barato'],
     com:'Como se quebra o vaso do oleiro, que não pode mais refazer-se (Jr 19:11).', refs:'Jr 18:4; 19:10-11'},
    {q:'Por que Jeremias não conseguiu parar de profetizar?',
     com:'Porque a palavra de Deus ardia como fogo encerrado nos seus ossos (Jr 20:9).', refs:'Jr 20:7-9'},
    {q:'Como Jeremias passa da dor ao louvor?',
-    ops:['Lembrando que o Senhor está com ele como valente guerreiro','Fugindo da cidade','Esquecendo de tudo'],
+    ops:['Lembrando que o Senhor está com ele como valente guerreiro','Esquecendo o que sofreu e mudando a mensagem para agradar o povo','Recebendo do rei um presente e um pedido público de desculpas'],
     com:'Mas o Senhor está comigo como um valente terrível... Cantai ao Senhor (Jr 20:11,13).', refs:'Jr 20:11-13'}
   ],
   comparar:{t:'não posso calar', passagens:[

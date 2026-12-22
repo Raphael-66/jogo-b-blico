@@ -7,12 +7,12 @@ const E = {
   leitura: 'Gênesis 13:5-18; Hebreus 11:8-10',
   interpretar: [
    {q:'Gênesis 13:10 compara a campina do Jordão a dois lugares. Quais?',
-    ops:['O jardim do Senhor e a terra do Egito','O Éden e Ur dos caldeus','Canaã e Harã'],
+    ops:['O jardim do Senhor e a terra do Egito','A cidade de Ur e as montanhas do Líbano','O vale de Hebrom e a planície de Harã'],
     com:'A campina parecia o jardim do Senhor, como a terra do Egito. O narrador acrescenta logo: isso era antes de o Senhor destruir Sodoma e Gomorra. E lembra que os homens de Sodoma eram maus e grandes pecadores contra o Senhor (Gn 13:13). Ló escolheu pelo que via.', refs:'Gn 13:10-13'},
    {q:'A terra tinha sido prometida a Abrão (Gn 12:7), mas ele deixa Ló escolher primeiro. O que essa atitude mostra sobre a fé dele?',
     com:'Quem confia que Deus dará a terra não precisa agarrar o melhor pedaço. Abrão prefere a paz com o parente (Gn 13:8) e deixa o resultado nas mãos de Deus. Hebreus diz que ele esperava a cidade que tem fundamentos, da qual o artífice e construtor é Deus (Hb 11:10).', refs:'Gn 13:8-9; Hb 11:10'},
    {q:'Quando o Senhor falou de novo com Abrão sobre a terra?',
-    ops:['Depois que Ló se apartou dele','Antes de Abrão sair do Egito','Quando Abrão chegou a Hebrom'],
+    ops:['Depois que Ló se apartou dele','Enquanto Ló ainda morava com ele','Assim que voltou rico do Egito'],
     com:'Gênesis 13:14: depois que Ló se apartou dele. Abrão perdeu a melhor campina aos olhos humanos e, nesse momento, recebeu de novo a promessa de toda a terra que via, para ele e a sua semente, para sempre.', refs:'Gn 13:14-17'}
   ],
   comparar: {t:'dois homens que levantam os olhos', passagens:[
@@ -27,7 +27,7 @@ const E = {
   leitura: 'Gênesis 14; Salmo 110:4; Hebreus 7:1-10',
   interpretar: [
    {q:'Como Melquisedeque é apresentado em Gênesis 14:18?',
-    ops:['Rei de Salém e sacerdote do Deus Altíssimo','Rei de Sodoma e aliado de Abrão','Profeta de Canaã e juiz dos reis'],
+    ops:['Rei de Salém e sacerdote do Deus Altíssimo','Rei de Sodoma e aliado dos quatro reis','Profeta de Harã e parente próximo de Abrão'],
     com:'Ele é rei e sacerdote ao mesmo tempo. Na lei de Moisés essas funções ficaram separadas: os reis viriam de Judá e os sacerdotes de Levi. O Salmo 110 promete um Senhor de Davi que seria sacerdote para sempre, segundo a ordem de Melquisedeque.', refs:'Gn 14:18; Sl 110:1,4'},
    {q:'O que Abrão deu a Melquisedeque?',
     ops:['O dízimo de tudo','Todos os bens de Sodoma','Os reis que capturou'],
@@ -53,7 +53,7 @@ const E = {
    {q:'Em Gênesis 15:17, só um forno de fumaça e uma tocha de fogo passaram entre as metades dos animais, enquanto Abrão dormia. O que isso significa?',
     com:'Em alianças desse tipo, quem passava entre as metades se comprometia sob pena de ser partido como os animais (Jr 34:18-20). Aqui só Deus passa. O cumprimento da aliança depende inteiramente dele, que jurou por si mesmo (Hb 6:13,17-18).', refs:'Gn 15:12,17; Jr 34:18; Hb 6:13'},
    {q:'O que Deus revelou a Abrão sobre a descendência antes de ela receber a terra?',
-    ops:['Seria peregrina em terra alheia e afligida quatrocentos anos','Conquistaria Canaã logo depois da morte de Abrão','Voltaria para Ur dos caldeus'],
+    ops:['Seria peregrina em terra alheia e afligida quatrocentos anos','Seria dona do Egito e governaria ali durante quatrocentos anos','Ficaria em Canaã sem sair dali por quatrocentos anos'],
     com:'Gênesis 15:13-14 anuncia o Egito e o êxodo: a descendência seria peregrina, serviria e sairia com grande fazenda. A demora tinha razão: a medida da injustiça dos amorreus ainda não estava cheia (Gn 15:16). Deus é paciente até com os povos de Canaã.', refs:'Gn 15:13-16'}
   ],
   comparar: {t:'o mesmo versículo em Paulo e Tiago', passagens:[
@@ -72,7 +72,7 @@ const E = {
     ops:['De Sarai','Do Senhor','De Agar'],
     com:'Sarai propôs, e Abrão atendeu à voz dela (Gn 16:2), como Adão atendeu à voz da mulher (Gn 3:17). Era um costume aceito na época, mas foi um atalho humano para a promessa e trouxe desprezo, dureza e fuga.', refs:'Gn 16:1-6'},
    {q:'Onde o Anjo do Senhor encontrou Agar?',
-    ops:['Junto a uma fonte de água no deserto, no caminho de Sur','Na tenda de Sarai','Em Harã, na casa de Naor'],
+    ops:['Junto a uma fonte de água no deserto, no caminho de Sur','Às portas do Egito, já na casa da sua família de origem','Debaixo do carvalho de Manre, perto da tenda de Abrão'],
     com:'Gênesis 16:7: junto a uma fonte no deserto, no caminho de Sur, rumo ao Egito, a terra de Agar. O Anjo do Senhor aparece aqui pela primeira vez na Bíblia, e é a uma serva estrangeira e fugida. Ele a chama pelo nome.', refs:'Gn 16:7-8'},
    {q:'Agar chama o Senhor de "Deus da vista", o Deus que vê (Gn 16:13). O que é significativo nesse nome vindo dela?',
     com:'Agar era serva, estrangeira, maltratada e sem voz na casa. Ainda assim é ela quem dá um nome ao Senhor que lhe falou, algo raro na Bíblia. O Deus de Abrão também vê os que estão à margem da família da promessa, e o poço passou a se chamar Beer-Laai-Roi, o poço daquele que vive e me vê (Gn 16:14).', refs:'Gn 16:13-14'}
@@ -92,7 +92,7 @@ const E = {
     ops:['Noventa e nove','Setenta e cinco','Cem'],
     com:'Gênesis 17:1: noventa e nove anos, vinte e quatro depois do chamado (Gn 12:4). Deus se apresenta como o Deus Todo-Poderoso justamente quando, humanamente, já não havia esperança de filho.', refs:'Gn 17:1; 12:4'},
    {q:'O que significa o novo nome Abraão?',
-    ops:['Pai de uma multidão de nações','Amigo de Deus','Peregrino da terra'],
+    ops:['Pai de uma multidão de nações','Servo fiel do Deus Altíssimo','Peregrino em terra estranha'],
     com:'Gênesis 17:5: por pai da multidão de nações te tenho posto. Paulo diz que essa paternidade inclui todos os que creem, judeus e gentios (Rm 4:16-17).', refs:'Gn 17:5; Rm 4:16-17'},
    {q:'Abraão creu em Gênesis 15 e recebeu a circuncisão em Gênesis 17. Por que Paulo dá importância a essa ordem?',
     com:'Em Romanos 4:10-11, Paulo pergunta: a justiça foi imputada a Abraão antes ou depois da circuncisão? Antes. A circuncisão foi sinal e selo da justiça da fé que ele já tinha. Por isso Abraão é pai de todos os que creem.', refs:'Rm 4:9-12'}
@@ -110,10 +110,10 @@ const E = {
   leitura: 'Gênesis 18–19; Lucas 17:28-33; 2 Pedro 2:6-9',
   interpretar: [
    {q:'Por que o Senhor revelou a Abraão o que ia fazer com Sodoma?',
-    ops:['Porque Abraão ensinaria os filhos a guardar o caminho do Senhor, praticando justiça','Porque Abraão tinha pedido um sinal','Porque Abraão era rei daquela terra'],
+    ops:['Porque Abraão ensinaria os filhos a guardar o caminho do Senhor, praticando justiça','Porque Abraão tinha autoridade para impedir o castigo que ia cair sobre a cidade','Porque Abraão tinha perguntado a Deus sobre a sorte dos reis da campina'],
     com:'Gênesis 18:17-19: Abraão será uma grande nação, nele serão benditas todas as nações, e ele ordenará aos filhos que guardem o caminho do Senhor, para agir com justiça e juízo. Deus trata Abraão como amigo, a quem conta os seus planos.', refs:'Gn 18:17-19'},
    {q:'Em que Abraão baseou a sua intercessão por Sodoma?',
-    ops:['No caráter de Deus: o Juiz de toda a terra faz o que é justo','Nos méritos de Ló','No tamanho da cidade'],
+    ops:['No caráter de Deus: o Juiz de toda a terra faz o que é justo','Na sua própria justiça: ele tinha vencido os reis da campina','No valor da cidade: Sodoma era rica e útil aos vizinhos'],
     com:'Gênesis 18:25: Não faria justiça o Juiz de toda a terra? Abraão não pede que Deus ignore o pecado; apela para a justiça e a misericórdia de Deus. Ele ora com ousadia e com humildade: eu sou pó e cinza (Gn 18:27).', refs:'Gn 18:23-27'},
    {q:'Gênesis 19:29 diz que Deus se lembrou de Abraão e tirou Ló do meio da destruição. Por que o texto liga o livramento de Ló a Abraão?',
     com:'Ló demorava, e os anjos o pegaram pela mão porque o Senhor teve misericórdia dele (Gn 19:16). O narrador liga esse livramento à intercessão de Abraão. Pedro chama Ló de justo, afligido pelo que via, e conclui: o Senhor sabe livrar da tentação os piedosos (2Pe 2:7-9).', refs:'Gn 19:16,29; 2Pe 2:7-9'}
@@ -130,10 +130,10 @@ const E = {
   leitura: 'Gênesis 20–21; Gálatas 4:28-31; Hebreus 11:11',
   interpretar: [
    {q:'Como Gênesis 21:1-2 descreve o nascimento de Isaque?',
-    ops:['O Senhor visitou Sara, como tinha dito, e fez como tinha falado','Abraão orou e Sara foi curada','Abimeleque devolveu Sara com um filho'],
+    ops:['O Senhor visitou Sara, como tinha dito, e fez como tinha falado','Sara achou o segredo da fertilidade nas ervas da terra dos filisteus','Abraão insistiu tanto que o Senhor mudou o plano que tinha feito'],
     com:'O texto repete a ideia três vezes: como tinha dito, como tinha falado, ao tempo determinado que Deus lhe tinha dito. O nascimento de Isaque é cumprimento de palavra. Hebreus diz que Sara teve por fiel aquele que lho tinha prometido (Hb 11:11).', refs:'Gn 21:1-2; Hb 11:11'},
    {q:'Por que Deus disse a Abraão que ouvisse Sara e despedisse Agar e Ismael?',
-    ops:['Porque em Isaque seria chamada a descendência','Porque Ismael era mais forte que Isaque','Porque Agar queria voltar ao Egito'],
+    ops:['Porque em Isaque seria chamada a descendência','Porque Ismael tinha roubado o rebanho do seu pai','Porque Agar queria voltar para a casa de Faraó'],
     com:'Gênesis 21:12: em Isaque será chamada a tua semente. Mas Deus também promete fazer de Ismael uma nação, porque é descendente de Abraão (Gn 21:13), e cuida dele no deserto. A escolha de Isaque não é desprezo por Ismael; é a linha da promessa.', refs:'Gn 21:12-13,17-20'},
    {q:'Em Gênesis 20, Abraão repete a mentira sobre Sara pouco antes do nascimento de Isaque. Por que o texto coloca essa falha logo aqui?',
     com:'A mãe da promessa é de novo posta em risco, às vésperas do nascimento. Deus intervém em sonho e guarda Sara (Gn 20:3,6). Assim fica claro: Isaque é filho de Abraão e Sara por obra de Deus, que guardou a promessa apesar da fraqueza de Abraão.', refs:'Gn 20:2-7'}
@@ -150,10 +150,10 @@ const E = {
   leitura: 'Gênesis 22:1-19; Hebreus 11:17-19; Romanos 8:32',
   interpretar: [
    {q:'Gênesis 22:1 diz que Deus "tentou" Abraão. O que isso quer dizer?',
-    ops:['Deus provou a fé de Abraão, não o induziu a pecar','Deus quis levar Abraão a pecar','Abraão tentou Deus pedindo um sinal'],
+    ops:['Deus provou a fé de Abraão, não o induziu a pecar','Deus não sabia se Abraão cria e quis descobrir','Deus permitiu que Satanás enganasse Abraão'],
     com:'Deus não tenta ninguém para o mal (Tg 1:13). Aqui tentar é provar: pôr a fé à prova para que ela se mostre verdadeira. O leitor sabe desde o primeiro versículo que é uma prova; Abraão não sabia.', refs:'Gn 22:1; Tg 1:13'},
    {q:'Segundo Hebreus 11:19, o que Abraão pensava ao oferecer Isaque?',
-    ops:['Que Deus era poderoso para ressuscitar Isaque dos mortos','Que Isaque fugiria antes do sacrifício','Que Deus mudaria de ideia por causa da sua oração'],
+    ops:['Que Deus era poderoso para ressuscitar Isaque dos mortos','Que Deus lhe daria outro filho no lugar de Isaque, por Agar','Que Deus tinha desistido da promessa feita em Ur'],
     com:'Abraão considerou que Deus era poderoso para até dos mortos o ressuscitar. Por isso disse aos moços: voltaremos a vós (Gn 22:5). A promessa estava em Isaque, e Deus não poderia falhar.', refs:'Hb 11:17-19; Gn 22:5'},
    {q:'Deus diz: toma agora o teu filho, o teu único filho, Isaque, a quem amas (Gn 22:2). Onde mais a Bíblia fala de um pai que entrega o filho amado?',
     com:'Deus amou o mundo de tal maneira que deu o seu Filho unigênito (Jo 3:16). Paulo escreve com palavras que lembram Gênesis 22: aquele que nem mesmo a seu próprio Filho poupou, antes o entregou por todos nós (Rm 8:32). No Moriá, Isaque foi poupado; no Calvário, o Filho não foi.', refs:'Jo 3:16; Rm 8:32'}

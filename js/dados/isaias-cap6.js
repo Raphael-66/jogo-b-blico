@@ -49,12 +49,12 @@ CAPS.push({...RET, id:'is-32', title:'Isaías 56–57: a casa de oração para t
   leitura:'Deuteronômio 23:1-8; Isaías 56–57; Marcos 11:15-17; Atos 8:26-39; Efésios 2:11-22',
   interpretar:[
    {q:'Que novidade Isaías anuncia para estrangeiros e eunucos?',
-    ops:['Que teriam lugar e nome na casa de Deus','Que seriam expulsos','Que deveriam voltar para casa'],
+    ops:['Que teriam lugar e nome na casa de Deus','Que não poderiam mais entrar na cidade santa','Que formariam uma nação separada de Israel'],
     com:'Darei na minha casa... um lugar e um nome, melhor do que filhos e filhas (Is 56:5).', refs:'Is 56:3-7'},
    {q:'Por que os líderes são chamados de cães mudos?',
     com:'Porque não avisavam o povo do perigo; dormiam e buscavam o próprio ganho (Is 56:10-11).', refs:'Is 56:9-12'},
    {q:'Onde Deus habita, segundo Is 57:15?',
-    ops:['No alto e santo lugar e com o contrito de espírito','Só nos céus, longe de todos','Nos ídolos'],
+    ops:['No alto e santo lugar e com o contrito de espírito','Só no céu, longe de todos os homens que vivem na terra','Só no templo de Jerusalém, atrás do véu do santuário'],
     com:'Num alto e santo lugar habito e também com o contrito e abatido de espírito (Is 57:15).', refs:'Is 57:15'}
   ],
   comparar:{t:'os de longe', passagens:[
@@ -110,12 +110,12 @@ CAPS.push({...RET, id:'is-33', title:'Isaías 58: o jejum que escolhi', ref:'Is 
   leitura:'Zacarias 7:1-10; Isaías 58; Mateus 6:16-18; 25:31-46; Tiago 2:14-17; 1 João 3:16-18',
   interpretar:[
    {q:'O que estava errado no jejum do povo?',
-    ops:['Jejuavam buscando o próprio interesse, oprimindo e brigando','Jejuavam no dia errado','Não oravam'],
+    ops:['Jejuavam buscando o próprio interesse, oprimindo e brigando','Jejuavam em dias errados, fora do calendário que Moisés ensinou','Jejuavam por tempo demais e ficavam fracos para o trabalho'],
     com:'No dia em que jejuais, achais o vosso próprio contentamento e exigis todo o vosso trabalho (Is 58:3).', refs:'Is 58:3-5'},
    {q:'Como é o jejum que Deus escolheu?',
     com:'Libertar os oprimidos, repartir o pão, acolher o pobre e vestir o nu (Is 58:6-7).', refs:'Is 58:6-7'},
    {q:'O que Deus promete a quem vive assim?',
-    ops:['Luz, cura, resposta de oração e direção','Riqueza imediata','Nada'],
+    ops:['Luz, cura, resposta de oração e direção','Riqueza, fama, vida longa e muitos servos','Um trono, uma coroa e a derrota dos vizinhos'],
     com:'Romperá a tua luz como a alva... clamarás, e o Senhor dirá: Eis-me aqui (Is 58:8-9).', refs:'Is 58:8-11'}
   ],
   comparar:{t:'fé que age', passagens:[
@@ -171,12 +171,12 @@ CAPS.push({...RET, id:'is-34', title:'Isaías 59: o braço do Senhor não está 
   leitura:'Isaías 59; Romanos 3:9-26; 11:25-27; Efésios 6:10-18',
   interpretar:[
    {q:'Por que Deus parecia não salvar?',
-    ops:['Porque os pecados faziam separação','Porque a sua mão era curta','Porque não ouvia'],
+    ops:['Porque os pecados faziam separação','Porque estava longe e não ouvia ninguém','Porque o templo tinha sido fechado'],
     com:'As vossas iniquidades fazem divisão entre vós e o vosso Deus (Is 59:2).', refs:'Is 59:1-2'},
    {q:'O que acontece em Is 59:9-15?',
     com:'O povo confessa que anda em trevas, como cego, e que a verdade e a justiça sumiram (Is 59:9-15).', refs:'Is 59:9-15'},
    {q:'Como a salvação vem, já que ninguém podia interceder?',
-    ops:['O próprio braço de Deus a traz, e ele envia o Redentor','O povo se salva sozinho','Os reis vizinhos ajudam'],
+    ops:['O próprio braço de Deus a traz, e ele envia o Redentor','Um rei estrangeiro a traz, com um exército que ele mesmo escolheu','O povo a conquista sozinho, depois de muitos anos de jejum'],
     com:'O seu próprio braço lhe trouxe a salvação... e virá um Redentor a Sião (Is 59:16,20).', refs:'Is 59:16-20'}
   ],
   comparar:{t:'ninguém havia', passagens:[
@@ -232,12 +232,12 @@ CAPS.push({...RET, id:'is-35', title:'Isaías 60: levanta-te, resplandece', ref:
   leitura:'Salmo 72:8-11; Isaías 60; Mateus 2:1-11; 5:14-16; João 8:12; Apocalipse 21:22 – 22:5',
   interpretar:[
    {q:'De onde vem a luz de Sião?',
-    ops:['Da glória do Senhor que nasce sobre ela','Dela mesma','Do sol'],
+    ops:['Da glória do Senhor que nasce sobre ela','Do sol que se levanta no oriente','Das lâmpadas de ouro do templo'],
     com:'Já vem a tua luz, e a glória do Senhor vai nascendo sobre ti (Is 60:1).', refs:'Is 60:1-2'},
    {q:'Como os magos se ligam a Is 60?',
     com:'Vieram do oriente trazendo ouro e incenso ao menino Jesus, como os povos de Is 60:6 (Mt 2:11).', refs:'Is 60:6; Mt 2:1-11'},
    {q:'Como Apocalipse descreve a cidade de Is 60:19?',
-    ops:['Iluminada pela glória de Deus e pelo Cordeiro, sem sol nem lua','Escura','Cheia de templos'],
+    ops:['Iluminada pela glória de Deus e pelo Cordeiro, sem sol nem lua','Iluminada por milhares de lâmpadas de ouro acesas pelos anjos','Iluminada por um sol sete vezes mais forte do que o nosso sol'],
     com:'A cidade não necessita de sol nem de lua... o Cordeiro é a sua lâmpada (Ap 21:23).', refs:'Is 60:19-20; Ap 21:23'}
   ],
   comparar:{t:'a luz', passagens:[
@@ -294,12 +294,12 @@ CAPS.push({...RET, id:'is-36', title:'Isaías 61–62: o Espírito do Senhor Jeo
   leitura:'Levítico 25:8-13; Isaías 61–62; Lucas 4:16-21; Atos 10:38; Filipenses 3:7-9; Apocalipse 19:6-9',
   interpretar:[
    {q:'O que o Ungido faria, segundo Is 61:1-2?',
-    ops:['Pregaria boas-novas, curaria, libertaria e anunciaria o ano da graça','Faria guerra','Cobraria impostos'],
+    ops:['Pregaria boas-novas, curaria, libertaria e anunciaria o ano da graça','Julgaria os reis, venceria os romanos e reconstruiria o templo de Salomão','Ensinaria só aos sacerdotes, curaria os ricos e anunciaria o fim do mundo'],
     com:'O Senhor me ungiu para pregar boas-novas aos mansos (Is 61:1).', refs:'Is 61:1-3'},
    {q:'Como Jesus usou Is 61?',
     com:'Leu o texto na sinagoga de Nazaré e disse que se cumpria nele naquele dia (Lc 4:16-21).', refs:'Lc 4:16-21'},
    {q:'O que significa o nome Hefzibá?',
-    ops:['O meu prazer está nela','Abandonada','Cidade forte'],
+    ops:['O meu prazer está nela','A cidade está abandonada','O filho da minha dor'],
     com:'Chamar-te-ão Hefzibá... porque o Senhor se agrada de ti (Is 62:4).', refs:'Is 62:4-5'}
   ],
   comparar:{t:'vestidos de justiça', passagens:[
@@ -356,12 +356,12 @@ CAPS.push({...RET, id:'is-37', title:'Isaías 63–64: quem é este que vem de E
   leitura:'Êxodo 3:7-10; Isaías 63–64; Jeremias 18:1-6; Marcos 1:9-11; 1 Coríntios 2:9; Apocalipse 19:11-16',
   interpretar:[
    {q:'Quem é a figura que vem de Edom com roupas vermelhas?',
-    ops:['O Senhor, vitorioso sobre os inimigos','Um rei de Edom','Um vinhateiro comum'],
+    ops:['O Senhor, vitorioso sobre os inimigos','O rei de Edom, fugindo depois da batalha','Esaú, voltando para a casa do seu pai'],
     com:'Sou eu, que falo em justiça, poderoso para salvar (Is 63:1).', refs:'Is 63:1-6'},
    {q:'O que Is 63:9 revela sobre Deus?',
     com:'Que ele se angustia com o sofrimento do seu povo e o salva por amor e compaixão (Is 63:9).', refs:'Is 63:7-9'},
    {q:'O que significa "nós, o barro; tu, o oleiro"?',
-    ops:['Que dependemos de Deus para sermos moldados e salvos','Que Deus é artesão de vasos','Que somos fracos e sem valor para Deus'],
+    ops:['Que dependemos de Deus para sermos moldados e salvos','Que Deus nos fez fracos e por isso não temos culpa do pecado','Que o trabalho com barro era o mais importante em Israel'],
     com:'Tu és nosso Pai; nós, o barro, e tu, o nosso oleiro (Is 64:8).', refs:'Is 64:6-8'}
   ],
   comparar:{t:'os céus abertos', passagens:[
@@ -418,12 +418,12 @@ CAPS.push({...RET, id:'is-38', title:'Isaías 65–66: novos céus e nova terra'
   leitura:'Isaías 11:6-9; 65–66; Atos 7:44-50; Romanos 10:18-21; 2 Pedro 3:10-13; Apocalipse 21:1-5',
   interpretar:[
    {q:'Como Paulo usa Is 65:1-2?',
-    ops:['Para falar dos gentios que creram e de Israel que resistiu','Para falar de Moisés','Não usa'],
+    ops:['Para falar dos gentios que creram e de Israel que resistiu','Para falar dos anjos que caíram e dos que ficaram fiéis a Deus','Para dizer que Deus desistiu de todos, tanto judeus como gentios'],
     com:'Fui achado pelos que me não buscavam... todo o dia estendi as minhas mãos a um povo rebelde (Rm 10:20-21).', refs:'Is 65:1-2; Rm 10:20-21'},
    {q:'Como serão os novos céus e a nova terra?',
     com:'Sem choro nem clamor, com vida longa, trabalho com fruto, oração respondida e paz até entre os animais (Is 65:17-25).', refs:'Is 65:17-25'},
    {q:'Para quem Deus olha, segundo Is 66:2?',
-    ops:['Para o humilde e abatido que treme da sua palavra','Para quem constrói templos grandes','Para os poderosos'],
+    ops:['Para o humilde e abatido que treme da sua palavra','Para o sábio e forte que explica bem a sua lei ao povo','Para o rico que oferece muitos sacrifícios no templo'],
     com:'Eis para quem olharei: para o pobre e abatido de espírito e que treme da minha palavra (Is 66:2).', refs:'Is 66:1-2'}
   ],
   comparar:{t:'a nova criação', passagens:[

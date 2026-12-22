@@ -65,12 +65,12 @@ CAPS.push({...ERA, id:'ex-21', title:'Êxodo 16: maná e codornizes, o pão do c
   leitura:'Êxodo 16; Deuteronômio 8:2-3; Salmo 78:17-25; João 6:30-51; 2 Coríntios 8:13-15',
   interpretar:[
    {q:'Por que Deus mandou colher o maná só para um dia de cada vez?',
-    ops:['Para ensinar o povo a depender dele todos os dias','Porque não havia vasos','Porque o maná era pouco'],
+    ops:['Para ensinar o povo a depender dele todos os dias','Para que o povo andasse mais leve pelo deserto','Para que Moisés pudesse contar quantos eram'],
     com:'Para que eu o prove se anda em minha lei ou não (Êx 16:4). O maná de amanhã apodrecia, menos no sábado. Deuteronômio explica: para te dar a entender que o homem não viverá só de pão, mas de tudo o que sai da boca do Senhor (Dt 8:3).', refs:'Êx 16:4,19-20; Dt 8:2-3; Mt 6:11,34'},
    {q:'O que o sábado do maná mostra sobre o descanso?',
     com:'Que o descanso é presente de Deus: ele mesmo deu pão em dobro na sexta para que o povo descansasse (Êx 16:29). Descansar é confiar que Deus provê, mesmo quando não estamos trabalhando.', refs:'Gn 2:2-3; Êx 16:22-30; Mc 2:27'},
    {q:'Como Jesus usou a história do maná?',
-    ops:['Disse que ele é o verdadeiro pão do céu, que dá vida eterna','Mandou os discípulos procurarem maná','Disse que o maná era lenda'],
+    ops:['Disse que ele é o verdadeiro pão do céu, que dá vida eterna','Disse que o maná era melhor do que o pão que ele mesmo dava','Disse que os pais comeram o maná e por isso vivem para sempre'],
     com:'Vossos pais comeram o maná no deserto e morreram. Eu sou o pão vivo que desceu do céu; se alguém comer deste pão, viverá para sempre (Jo 6:49-51). O maná sustentava o corpo por um dia; Cristo dá vida eterna.', refs:'Jo 6:30-51'}
   ],
   comparar:{t:'o pão do céu', passagens:[
@@ -130,12 +130,12 @@ CAPS.push({...ERA, id:'ex-22', title:'Êxodo 17: a rocha ferida em Refidim', ref
   leitura:'Êxodo 17:1-7; Salmo 95; Isaías 53:4-5; João 7:37-39; 1 Coríntios 10:1-4',
   interpretar:[
    {q:'O que significa "tentar ao Senhor" (Êx 17:2,7)?',
-    ops:['Exigir que Deus prove que está presente, duvidando dele','Pedir ajuda a Deus com fé','Oferecer um sacrifício'],
+    ops:['Exigir que Deus prove que está presente, duvidando dele','Pedir a Deus água e pão com fé e humildade','Fazer a Deus perguntas sobre o futuro do povo'],
     com:'Tentaram ao Senhor, dizendo: Está o Senhor no meio de nós, ou não? (Êx 17:7). Pedir com fé é bom; exigir provas depois de tantas provas é desconfiança. Jesus recusou tentar a Deus (Mt 4:7).', refs:'Êx 17:2,7; Dt 6:16; Mt 4:7'},
    {q:'Por que Deus estava "diante" de Moisés sobre a rocha que seria ferida?',
     com:'Para mostrar que a água viria da sua própria presença. O golpe que deveria cair sobre o povo rebelde caiu sobre a rocha onde Deus estava. Paulo diz: a pedra era Cristo (1Co 10:4). Ele foi ferido em nosso lugar, e dele vem a vida.', refs:'Êx 17:6; Is 53:5; 1Co 10:4'},
    {q:'Como Jesus se apresenta como a água que sai da rocha?',
-    ops:['Disse: se alguém tem sede, venha a mim e beba','Disse para procurar outra rocha','Proibiu beber água'],
+    ops:['Disse: se alguém tem sede, venha a mim e beba','Disse: tirai água da rocha, como fez Moisés','Disse: quem tiver sede jejue até o fim do dia'],
     com:'No último dia da festa, Jesus clamou: se alguém tem sede, venha a mim e beba; rios de água viva correrão do seu ventre (Jo 7:37-38). E na cruz, ferido, do seu lado saiu sangue e água (Jo 19:34).', refs:'Jo 4:14; 7:37-39; 19:34'}
   ],
   comparar:{t:'a rocha', passagens:[
@@ -199,12 +199,12 @@ CAPS.push({...ERA, id:'ex-23', title:'Êxodo 17: Amaleque e as mãos de Moisés'
   leitura:'Êxodo 17:8-16; Deuteronômio 25:17-19; Gálatas 6:2; Efésios 6:10-18; Hebreus 7:24-25',
   interpretar:[
    {q:'Por que a batalha mudava quando Moisés levantava ou abaixava a mão?',
-    ops:['Para mostrar que a vitória vinha de Deus, buscado em oração','Porque o braço de Moisés era mágico','Porque os soldados olhavam para ele e se animavam'],
+    ops:['Para mostrar que a vitória vinha de Deus, buscado em oração','Para mostrar que Moisés comandava os soldados com sinais','Para mostrar que a vara tinha um poder mágico próprio'],
     com:'Quando Moisés levantava a sua mão, Israel prevalecia (Êx 17:11). A vara de Deus erguida mostrava dependência de Deus. A espada de Josué era necessária, mas a vitória vinha do alto.', refs:'Êx 17:9-11; Sl 121:1-2; Ef 6:10-18'},
    {q:'O que Arão e Hur ensinam sobre a vida em comunidade?',
     com:'Moisés cansou. Arão e Hur não substituíram Moisés; sustentaram as mãos dele (Êx 17:12). Ninguém aguenta sozinho. Levai as cargas uns dos outros (Gl 6:2). Orar uns pelos outros e sustentar quem ora também é lutar.', refs:'Êx 17:12; Gl 6:2; Tg 5:16'},
    {q:'Por que Moisés chamou o altar de "o Senhor é minha bandeira"?',
-    ops:['Para dar a glória da vitória a Deus','Para lembrar o nome de Josué','Porque Arão fez uma bandeira'],
+    ops:['Para dar a glória da vitória a Deus','Para marcar o lugar onde Josué foi ferido','Para que Amaleque soubesse o nome do rei'],
     com:'Não foi a espada de Josué nem as mãos de Moisés: o Senhor venceu. A bandeira é o sinal em volta do qual o povo se reúne. Quem vence com Deus dá a glória a Deus (Sl 115:1).', refs:'Êx 17:15; Sl 20:5; 115:1'}
   ],
   comparar:{t:'mãos levantadas', passagens:[
@@ -273,12 +273,12 @@ CAPS.push({...ERA, id:'ex-24', title:'Êxodo 18: Jetro e os juízes do povo', re
   leitura:'Êxodo 18; Números 11:14-17; Atos 6:1-7; 1 Coríntios 12:12-27; 1 Pedro 4:10-11',
   interpretar:[
    {q:'O que levou Jetro a confessar que o Senhor é maior que todos os deuses?',
-    ops:['O testemunho de Moisés sobre o que Deus fez','Uma visão no céu','Um sacrifício que Moisés ofereceu'],
+    ops:['O testemunho de Moisés sobre o que Deus fez','O medo de que Israel atacasse a terra de Midiã','A promessa de receber uma parte de Canaã'],
     com:'Moisés contou a seu sogro todas as coisas que o Senhor tinha feito (Êx 18:8). O testemunho simples das obras de Deus levou um estrangeiro a adorar. Contar o que Deus fez é uma forma de evangelizar.', refs:'Êx 18:8-12; Sl 96:3; Mc 5:19'},
    {q:'Por que era ruim Moisés fazer tudo sozinho?',
     com:'Porque ele e o povo iam se esgotar (Êx 18:18). Zelo sem sabedoria cansa o líder e deixa o povo esperando. Deus não deu a ninguém todos os dons; deu dons diferentes a muitos (1Co 12:4-7).', refs:'Êx 18:17-18; Nm 11:14; 1Co 12:12-27'},
    {q:'Qual a principal qualidade dos juízes escolhidos?',
-    ops:['Temer a Deus, ser de verdade e odiar a avareza','Ser rico e famoso','Ser parente de Moisés'],
+    ops:['Temer a Deus, ser de verdade e odiar a avareza','Ser ricos, conhecidos e filhos de chefes','Ser velhos, fortes e bons na guerra'],
     com:'Varões capazes, tementes a Deus, varões de verdade, que aborreçam a avareza (Êx 18:21). O caráter vem antes do cargo. Os apóstolos também procuraram homens de boa reputação, cheios do Espírito e de sabedoria (At 6:3).', refs:'Êx 18:21; At 6:3; 1Tm 3:1-7'}
   ],
   comparar:{t:'repartir o trabalho', passagens:[
@@ -340,12 +340,12 @@ CAPS.push({...ERA, id:'ex-25', title:'Êxodo 19: o Sinai, um reino de sacerdotes
   leitura:'Êxodo 19; Deuteronômio 32:10-12; 1 Pedro 2:4-10; Hebreus 12:18-29; Apocalipse 1:5-6',
   interpretar:[
    {q:'Por que Deus lembrou o que fez no Egito antes de dar a lei?',
-    ops:['Para mostrar que a lei é a resposta a uma salvação que já aconteceu','Para ameaçar o povo','Porque Moisés pediu'],
+    ops:['Para mostrar que a lei é a resposta a uma salvação que já aconteceu','Para mostrar que o povo tinha uma dívida e devia pagá-la com boas obras','Para provar que Israel era melhor do que os egípcios desde o começo'],
     com:'Vós tendes visto o que fiz... e vos trouxe a mim (Êx 19:4). Primeiro a graça, depois a lei. Israel não guardaria a lei para ser salvo, mas porque já tinha sido salvo. Os Dez Mandamentos começam do mesmo jeito: eu sou o Senhor, que te tirei do Egito (Êx 20:2).', refs:'Êx 19:4-6; 20:2; Ef 2:8-10'},
    {q:'O que significa ser "reino sacerdotal"?',
     com:'Um sacerdote fica entre Deus e as pessoas. Israel devia mostrar às nações quem é Deus e aproximá-las dele. Pedro diz que a igreja recebeu esse chamado: anunciar as virtudes daquele que nos chamou das trevas para a sua luz (1Pe 2:9).', refs:'Êx 19:5-6; Is 49:6; 1Pe 2:9'},
    {q:'Por que havia limites em volta do monte?',
-    ops:['Porque Deus é santo e o povo pecador não podia se aproximar de qualquer jeito','Porque o monte era perigoso para escalar','Porque Moisés queria ficar sozinho'],
+    ops:['Porque Deus é santo e o povo pecador não podia se aproximar de qualquer jeito','Porque o monte tinha pedras soltas e Deus queria evitar acidentes com as crianças','Porque Moisés não queria que o povo ouvisse os segredos que ia receber'],
     com:'Quem tocasse o monte morreria (Êx 19:12). A santidade de Deus é perigosa para pecadores. Por isso era preciso um mediador. Em Cristo, o caminho foi aberto: chegamos a Jesus, o Mediador da nova aliança (Hb 12:24).', refs:'Êx 19:12-13,21-24; Hb 10:19-22; 12:18-24'}
   ],
   comparar:{t:'dois montes', passagens:[

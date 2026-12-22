@@ -355,3 +355,24 @@ details.era>.capcard,details.era>.emprod{width:auto;box-sizing:border-box}
 .vozes summary::-webkit-details-marker{display:none}
 .vozes summary::before{content:'+ '}
 .vozes[open] summary::before{content:'− '}
+
+/* ---------- busca ---------- */
+.busca{position:relative;display:flex;align-items:center;color:var(--terra)}
+.busca svg{position:absolute;left:14px;width:20px;height:20px;pointer-events:none}
+.busca input{width:100%;min-height:50px;box-sizing:border-box;padding:0 48px 0 44px;border:1.5px solid var(--filete);border-radius:25px;background:var(--folha);color:var(--tinta);font:400 17px var(--f-ui)}
+.busca input::placeholder{color:var(--tinta-3);opacity:1}
+.busca input:focus{outline:3px solid var(--lapis);outline-offset:1px}
+.busca button{position:absolute;right:3px;width:44px;height:44px;border:0;background:none;color:var(--tinta-2);font:400 26px/1 var(--f-ui);cursor:pointer}
+#buscaRes{display:flex;flex-direction:column;gap:4px}
+#buscaRes:empty{display:none}
+.sugs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sugs .chip{min-height:40px;background:var(--folha);border:1.5px solid var(--filete);color:var(--tinta)}
+#menu.buscando #bAtlas,#menu.buscando #eras{display:none}
+.capcard.achado{align-items:flex-start;padding:10px 6px;border-top:1px solid #cdb88e66}
+.capcard.achado::before{display:none}
+.trecho{display:block;margin-top:4px;font:400 16px/1.4 var(--f-livro);color:var(--tinta-2)}
+.trecho mark{background:#F2C56688;color:var(--tinta);border-radius:3px;padding:0 1px}
+/* ---------- exercícios de memória ---------- */
+.memoria{margin:26px 0 8px;padding-top:14px;border-top:1.5px dashed var(--filete)}
+.memoria h4{margin:0;font:400 24px var(--f-livro);color:var(--tinta)}
+.memoria .hint{margin:4px 0 6px}

@@ -50,12 +50,12 @@ CAPS.push({...REIS, id:'mq-01', title:'Miqueias 1–2: o juízo sobre Samaria e 
   leitura:'1 Reis 21:1-19; Jeremias 26:17-19; Miqueias 1–2; João 10:1-11; Lucas 12:13-21',
   interpretar:[
    {q:'Por que o juízo começou por Samaria e Jerusalém?',
-    ops:['Porque eram as capitais e o centro do pecado de Israel e Judá','Porque eram pequenas','Porque eram inocentes'],
+    ops:['Porque eram as capitais e o centro do pecado de Israel e Judá','Porque eram as cidades mais próximas da casa em que Miqueias morava','Porque eram as cidades mais pobres e já não tinham como se defender'],
     com:'Qual é a transgressão de Jacó? Não é Samaria? E quais os altos de Judá? Não é Jerusalém? (Mq 1:5).', refs:'Mq 1:5-9'},
    {q:'Qual era o pecado dos poderosos em Mq 2?',
     com:'Cobiçar e tomar campos e casas dos outros, planejando o mal até na cama (Mq 2:1-2).', refs:'Mq 2:1-2'},
    {q:'Que esperança aparece em Mq 2:12-13?',
-    ops:['Deus reunirá o seu povo como ovelhas, e o Rei irá à frente','Samaria será reconstruída logo','O povo ficará espalhado para sempre'],
+    ops:['Deus reunirá o seu povo como ovelhas, e o Rei irá à frente','Deus espalhará o seu povo entre as nações, e cada um irá sozinho','Deus dará ao povo um rei assírio, que cuidará bem das ovelhas'],
     com:'Te ajuntarei todo, ó Jacó... e o seu Rei irá adiante deles (Mq 2:12-13).', refs:'Mq 2:12-13'}
   ],
   comparar:{t:'o Pastor que vai à frente', passagens:[
@@ -112,12 +112,12 @@ CAPS.push({...REIS, id:'mq-02', title:'Miqueias 3: os chefes que aborrecem o bem
   leitura:'Jeremias 26:16-19; Ezequiel 34:1-10; Miqueias 3; Atos 1:8; 1 Pedro 5:1-4',
   interpretar:[
    {q:'Por que Miqueias compara os líderes a quem corta carne para a panela?',
-    ops:['Porque exploravam e "devoravam" o povo que deviam proteger','Porque eram cozinheiros','Porque davam comida ao povo'],
+    ops:['Porque exploravam e "devoravam" o povo que deviam proteger','Porque comiam carne em dias de jejum, contra a ordem dos sacerdotes do templo','Porque trabalhavam como cozinheiros no palácio antes de governar o povo'],
     com:'Comeis a carne do meu povo, e lhes arrancais a pele (Mq 3:3).', refs:'Mq 3:1-4'},
    {q:'Qual a diferença entre os falsos profetas e Miqueias?',
     com:'Os falsos pregavam conforme o pagamento; Miqueias, cheio do Espírito, pregava o pecado do povo mesmo sem vantagem (Mq 3:5-8).', refs:'Mq 3:5-8'},
    {q:'Qual era a falsa segurança dos líderes?',
-    ops:['Achar que a presença do templo garantia que nenhum mal viria','Confiar no exército','Confiar no Egito'],
+    ops:['Achar que a presença do templo garantia que nenhum mal viria','Achar que o tributo pago à Assíria manteria a cidade em paz','Achar que os seus soldados eram os melhores de toda a região'],
     com:'Não está o Senhor no meio de nós? Nenhum mal nos sobrevirá (Mq 3:11).', refs:'Mq 3:11; Jr 7:4'}
   ],
   comparar:{t:'cheios do Espírito para falar', passagens:[
@@ -173,12 +173,12 @@ CAPS.push({...REIS, id:'mq-03', title:'Miqueias 4: espadas em enxadas', ref:'Mq 
   leitura:'1 Reis 4:25; Isaías 2:2-4; Miqueias 4; Lucas 24:46-48; Efésios 2:13-18',
   interpretar:[
    {q:'O que é novo na vinda das nações a Sião?',
-    ops:['Elas vêm para aprender os caminhos de Deus, não para atacar','Vêm para guerrear','Vêm para levar tesouros'],
+    ops:['Elas vêm para aprender os caminhos de Deus, não para atacar','Elas vêm para trazer tributo e ouro ao rei, não para guardar a lei','Elas vêm para ver o templo por curiosidade, não para adorar'],
     com:'Para que nos ensine os seus caminhos, e andemos pelas suas veredas (Mq 4:2).', refs:'Mq 4:1-2'},
    {q:'O que significa cada um debaixo da sua videira?',
     com:'Paz, segurança e descanso, sem medo de inimigos (Mq 4:4; 1Rs 4:25).', refs:'Mq 4:4'},
    {q:'Que previsão surpreendente aparece em Mq 4:10?',
-    ops:['Que Judá iria para a Babilônia e seria resgatada de lá','Que a Assíria venceria para sempre','Que Jerusalém nunca cairia'],
+    ops:['Que Judá iria para a Babilônia e seria resgatada de lá','Que Judá venceria a Babilônia e tomaria a sua terra','Que a Babilônia se converteria antes de Nínive'],
     com:'Virás até Babilônia; ali, porém, serás livrada (Mq 4:10).', refs:'Mq 4:9-10'}
   ],
   comparar:{t:'a paz do reino', passagens:[
@@ -234,12 +234,12 @@ CAPS.push({...REIS, id:'mq-04', title:'Miqueias 5: e tu, Belém Efrata', ref:'Mq
   leitura:'Rute 4:11-22; 1 Samuel 16:1-13; Miqueias 5; Mateus 2:1-12; Lucas 2:1-20; João 7:40-43',
   interpretar:[
    {q:'Por que é significativo o Rei vir de Belém?',
-    ops:['Belém era pequena e era a cidade de Davi','Belém era a capital','Belém era rica'],
+    ops:['Belém era pequena e era a cidade de Davi','Belém era grande e era a capital de Judá','Belém ficava longe de todos os inimigos'],
     com:'Posto que pequena entre milhares de Judá, de ti me sairá o que será Senhor em Israel (Mq 5:2).', refs:'Mq 5:2; 1Sm 16:1'},
    {q:'O que significa que as suas origens são "desde a eternidade"?',
     com:'Que esse governante não começa em Belém: ele existe desde sempre. Aponta para o Filho eterno que se fez homem (Mq 5:2; Jo 1:1,14).', refs:'Mq 5:2; Jo 1:1-14'},
    {q:'Como Mt 2 usa Mq 5:2?',
-    ops:['Os escribas citam para dizer a Herodes onde o Cristo nasceria','Para falar de Davi','Não usa'],
+    ops:['Os escribas citam para dizer a Herodes onde o Cristo nasceria','Os magos citam para explicar a Herodes a estrela que viram','José cita para convencer Maria a viajar até a cidade de Davi'],
     com:'E tu, Belém, terra de Judá... de ti sairá o Guia (Mt 2:6).', refs:'Mt 2:4-6'}
   ],
   comparar:{t:'o Rei de Belém', passagens:[
@@ -295,12 +295,12 @@ CAPS.push({...REIS, id:'mq-05', title:'Miqueias 6: que é o que o Senhor pede de
   leitura:'1 Samuel 15:22; Oseias 6:6; Miqueias 6; Mateus 22:34-40; 23:23; Romanos 12:1-2',
   interpretar:[
    {q:'Por que Deus começa o processo lembrando o Egito?',
-    ops:['Porque a obediência é resposta à graça que ele já deu','Para se gabar','Para assustar o povo'],
+    ops:['Porque a obediência é resposta à graça que ele já deu','Porque Israel ainda devia pagar a Deus o preço da sua saída','Porque queria que o povo voltasse a morar ali por um tempo'],
     com:'Certamente, te fiz subir da terra do Egito e da casa da servidão te remi (Mq 6:4).', refs:'Mq 6:3-5'},
    {q:'Qual era o erro das perguntas de Mq 6:6-7?',
     com:'Achar que Deus se agrada de ofertas cada vez maiores, como se pudesse ser comprado, em vez de um coração transformado (Mq 6:6-7).', refs:'Mq 6:6-7'},
    {q:'O que significa "andar humildemente com o teu Deus"?',
-    ops:['Viver cada dia em comunhão e dependência de Deus','Andar devagar','Não falar com ninguém'],
+    ops:['Viver cada dia em comunhão e dependência de Deus','Viver escondido, sem falar com ninguém sobre a própria fé','Andar devagar e de cabeça baixa quando se vai ao templo'],
     com:'E andes humildemente com o teu Deus (Mq 6:8).', refs:'Mq 6:8'}
   ],
   comparar:{t:'o que agrada a Deus', passagens:[
@@ -357,12 +357,12 @@ CAPS.push({...REIS, id:'mq-06', title:'Miqueias 7: quem é Deus semelhante a ti?
   leitura:'Êxodo 15:4-11; Salmo 103:8-12; Miqueias 7; Mateus 10:34-36; Lucas 1:68-75; 1 João 1:9',
   interpretar:[
    {q:'Como Miqueias reage à corrupção total ao seu redor?',
-    ops:['Decide esperar e olhar para o Senhor','Desiste de tudo','Faz como os outros'],
+    ops:['Decide esperar e olhar para o Senhor','Decide fugir para as montanhas de Judá','Decide lutar sozinho contra os reis'],
     com:'Eu, porém, esperarei no Senhor; esperarei no Deus da minha salvação (Mq 7:7).', refs:'Mq 7:1-7'},
    {q:'O que Mq 7:8 ensina sobre a queda?',
     com:'Que quem pertence a Deus pode cair, mas se levanta, e o Senhor é a sua luz mesmo nas trevas (Mq 7:8).', refs:'Mq 7:8-10'},
    {q:'Que imagem Deus usa para o perdão em Mq 7:19?',
-    ops:['Lançar os pecados no fundo do mar','Escrever os pecados num livro','Guardar os pecados para depois'],
+    ops:['Lançar os pecados no fundo do mar','Escrever os pecados na areia da praia','Queimar os pecados no altar do templo'],
     com:'E lançará todos os nossos pecados nas profundezas do mar (Mq 7:19).', refs:'Mq 7:18-20'}
   ],
   comparar:{t:'o perdão completo de Deus', passagens:[

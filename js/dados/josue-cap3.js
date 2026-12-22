@@ -50,12 +50,12 @@ CAPS.push({...ERA, id:'js-13', title:'Josué 11–12: as vitórias no norte e Ha
   leitura:'Deuteronômio 17:16; Josué 11–12; Salmo 20:7; Hebreus 4:1-11',
   interpretar:[
    {q:'Por que destruir cavalos e carros em vez de usá-los?',
-    ops:['Para Israel não confiar em força militar, mas em Deus','Porque eram velhos','Porque não sabiam usá-los'],
+    ops:['Para Israel não confiar em força militar, mas em Deus','Para que os cananeus não os tomassem de volta depois da batalha','Para mostrar que os animais eram impuros segundo a lei'],
     com:'Os seus cavalos jarretarás e os seus carros queimarás (Js 11:6). Uns confiam em carros, nós no nome do Senhor (Sl 20:7).', refs:'Js 11:6,9; Dt 17:16; Sl 20:7'},
    {q:'O que se destaca sobre a obediência de Josué?',
     com:'Nem uma só palavra tirou do que o Senhor ordenara (Js 11:15). A conquista foi obra de Deus feita por um servo obediente.', refs:'Js 1:7-8; 11:15'},
    {q:'O repouso de Josué foi o final?',
-    ops:['Não: Hebreus fala de um repouso maior em Cristo','Sim, para sempre','Não houve repouso'],
+    ops:['Não: Hebreus fala de um repouso maior em Cristo','Sim: depois dele Israel nunca mais teve inimigos','Não: o repouso final veio com o rei Saul'],
     com:'Se Josué lhes houvesse dado repouso, não se falaria depois de outro dia (Hb 4:8). Resta um descanso para o povo de Deus (Hb 4:9).', refs:'Js 11:23; Hb 4:8-10'}
   ],
   comparar:{t:'repouso', passagens:[
@@ -116,12 +116,12 @@ CAPS.push({...ERA, id:'js-14', title:'Josué 13: a terra que ainda resta', ref:'
   leitura:'Números 32; Josué 13; Salmo 16:5-6; Filipenses 3:12-14; 1 Pedro 1:3-5',
   interpretar:[
    {q:'Por que repartir uma terra ainda não conquistada?',
-    ops:['Porque a promessa de Deus garantia a herança','Por pressa','Porque estava vazia'],
+    ops:['Porque a promessa de Deus garantia a herança','Porque Josué já estava velho e tinha pressa','Porque as tribos ameaçavam começar uma guerra'],
     com:'Eu os lançarei... tão somente reparte-a (Js 13:6). A posse futura era certa pela palavra de Deus.', refs:'Js 13:6-7; Hb 11:1'},
    {q:'O que significa Js 13:13?',
     com:'É o primeiro aviso de que Israel não expulsou todos os povos. Esses restos seriam espinhos depois (Nm 33:55; Jz 1–2).', refs:'Nm 33:55; Js 13:13; Jz 2:1-3'},
    {q:'Por que Levi não recebeu território?',
-    ops:['Porque o Senhor e as ofertas eram a sua herança','Porque era castigado','Porque era pequeno'],
+    ops:['Porque o Senhor e as ofertas eram a sua herança','Porque Levi era a menor tribo e não sabia plantar','Porque os levitas recusaram a parte que lhes caiu'],
     com:'O Senhor, Deus de Israel, é a sua herança (Js 13:33).', refs:'Js 13:14,33; Nm 18:20'}
   ],
   comparar:{t:'ainda resta', passagens:[
@@ -181,12 +181,12 @@ CAPS.push({...ERA, id:'js-15', title:'Josué 14: Calebe, dá-me este monte', ref
   leitura:'Números 13:30 – 14:24; Josué 14; 15:13-14; 2 Coríntios 4:16-18; Filipenses 4:13',
   interpretar:[
    {q:'O que significa "perseverei em seguir o Senhor"?',
-    ops:['Seguir a Deus por inteiro, sem voltar atrás, por toda a vida','Ganhar todas as batalhas','Nunca ter medo'],
+    ops:['Seguir a Deus por inteiro, sem voltar atrás, por toda a vida','Seguir a Deus nos dias de festa e cuidar da própria vida nos outros dias','Seguir a Moisés enquanto ele viveu, e depois escolher outro caminho'],
     com:'Calebe repete isso três vezes (Js 14:8,9,14). Por quarenta e cinco anos, no deserto e na conquista, ele não mudou.', refs:'Nm 14:24; Js 14:8-14'},
    {q:'Por que Calebe pediu o lugar dos gigantes?',
     com:'Porque era o monte que Deus prometera (Js 14:12) e porque confiava que Deus estaria com ele. Os gigantes que assustaram a geração antiga não o assustavam.', refs:'Nm 13:33; Js 14:12'},
    {q:'O que aconteceu com Hebrom depois?',
-    ops:['Calebe expulsou os anaquins, e a cidade foi importante na história de Israel','Ficou com os gigantes','Foi esquecida'],
+    ops:['Calebe expulsou os anaquins, e a cidade foi importante na história de Israel','Calebe a vendeu aos filisteus, e a cidade desapareceu da história de Israel','Josué a tomou de volta de Calebe e a entregou à tribo de Benjamim'],
     com:'Calebe expeliu os três filhos de Enaque (Js 15:14). Hebrom seria cidade de refúgio (Js 20:7) e capital de Davi (2Sm 5:5).', refs:'Js 15:13-14; 20:7; 2Sm 5:5'}
   ],
   comparar:{t:'de todo o coração', passagens:[
@@ -243,12 +243,12 @@ CAPS.push({...ERA, id:'js-16', title:'Josué 15: a herança de Judá, Acsa e as 
   leitura:'Josué 15; Juízes 1:11-15; 3:9-11; Lucas 11:9-13; João 7:37-39',
   interpretar:[
    {q:'Por que Judá recebeu a maior e primeira herança?',
-    ops:['Pela bênção de Jacó, que deu a Judá a liderança','Por sorte apenas','Porque era a tribo mais velha'],
+    ops:['Pela bênção de Jacó, que deu a Judá a liderança','Pela força, porque tomou a parte das outras tribos','Pela idade, porque Judá era o filho mais velho de Jacó'],
     com:'O cetro não se arredará de Judá (Gn 49:10). Dessa tribo viriam Davi e Jesus.', refs:'Gn 49:8-10; Js 15:1'},
    {q:'O que a atitude de Acsa ensina?',
     com:'Ela reconheceu a falta (terra seca) e pediu com ousadia a quem podia dar (Js 15:19). O pai respondeu com mais do que o mínimo: as fontes de cima e de baixo.', refs:'Js 15:18-19; Lc 11:9-13'},
    {q:'O que Js 15:63 revela?',
-    ops:['A conquista ficou incompleta, e Jerusalém só seria tomada por Davi','Que Jerusalém era de Benjamim','Que os jebuseus se converteram'],
+    ops:['A conquista ficou incompleta, e Jerusalém só seria tomada por Davi','A conquista terminou ali, e Jerusalém passou a ser a capital de Josué','A cidade foi dada aos jebuseus por uma ordem do Senhor'],
     com:'Não puderam expelir os jebuseus (Js 15:63) até Davi (2Sm 5:6-7).', refs:'Js 15:63; 2Sm 5:6-9'}
   ],
   comparar:{t:'pedir', passagens:[
@@ -305,12 +305,12 @@ CAPS.push({...ERA, id:'js-17', title:'Josué 16–17: José, Efraim, Manassés e
   leitura:'Gênesis 48:5-22; Números 27:1-11; Josué 16–17; 2 Tessalonicenses 3:10-13',
   interpretar:[
    {q:'Por que Efraim deixou os cananeus em Gezer?',
-    ops:['Preferiu o lucro do tributo à obediência','Porque não podia vencê-los','Porque Deus mandou'],
+    ops:['Preferiu o lucro do tributo à obediência','Tinha feito com eles uma aliança de sangue','Teve medo dos carros de ferro deles'],
     com:'Serviram a eles, pagando tributo (Js 16:10). Deus mandara expulsar (Dt 7:2), mas o lucro falou mais alto.', refs:'Dt 7:2; Js 16:10; 17:13'},
    {q:'O que as filhas de Zelofeade mostram sobre a palavra de Deus?',
     com:'Uma promessa dada a Moisés foi cumprida anos depois, na terra (Js 17:4). A palavra de Deus não caduca.', refs:'Nm 27:7; Js 17:3-6; 21:45'},
    {q:'Qual a resposta de Josué à reclamação?',
-    ops:['Trabalhem e lutem pelo que Deus já deu','Vou dar mais terra','Voltem para o deserto'],
+    ops:['Trabalhem e lutem pelo que Deus já deu','Peçam terra às outras tribos do sul','Esperem até a morte dos cananeus'],
     com:'Subi ao bosque e cortai... expelirás os cananeus (Js 17:15,18). A bênção pede esforço.', refs:'Js 17:14-18'}
   ],
   comparar:{t:'esforço e promessa', passagens:[
@@ -371,12 +371,12 @@ CAPS.push({...ERA, id:'js-18', title:'Josué 18–19: Siló, até quando sereis 
   leitura:'Josué 18–19; 1 Samuel 1:1-3; Jeremias 7:12; Hebreus 6:11-12; Marcos 10:42-45',
   interpretar:[
    {q:'Por que Siló era um bom lugar para a tenda?',
-    ops:['Ficava no centro da terra, perto de todas as tribos','Era a maior cidade','Tinha muralhas fortes'],
+    ops:['Ficava no centro da terra, perto de todas as tribos','Ficava perto do mar, com porto para os navios de Israel','Ficava no alto do Sinai, onde Moisés recebeu a lei'],
     com:'Ali armaram a tenda da congregação (Js 18:1). No coração da terra, a presença de Deus no centro do povo.', refs:'Js 18:1; Jr 7:12'},
    {q:'Qual era o pecado das sete tribos?',
     com:'Negligência: Deus já tinha dado a terra, mas elas não iam possuí-la (Js 18:3). A acomodação depois da vitória.', refs:'Js 18:2-3; Pv 6:9-11'},
    {q:'O que a herança de Josué por último ensina?',
-    ops:['Que o líder serve primeiro ao povo','Que Josué foi esquecido','Que sobrou a pior terra'],
+    ops:['Que o líder serve primeiro ao povo','Que o líder deve ficar com a parte que sobra','Que Josué foi esquecido por todo o povo'],
     com:'Acabando de repartir, deram a Josué herança no meio deles (Js 19:49). Primeiro o povo, depois ele.', refs:'Js 19:49-50; Mc 10:43-45'}
   ],
   comparar:{t:'negligência', passagens:[

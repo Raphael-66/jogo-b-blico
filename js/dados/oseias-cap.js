@@ -50,12 +50,12 @@ CAPS.push({...REIS, id:'os-01', title:'Oseias 1–3: Oseias e Gômer, o amor que
   leitura:'Josué 7:24-26; Oseias 1–3; Romanos 5:6-8; 9:22-26; 1 Coríntios 6:19-20; 1 Pedro 2:9-10',
   interpretar:[
    {q:'Por que Deus mandou Oseias se casar com Gômer?',
-    ops:['Para mostrar, na vida dele, a infidelidade de Israel e o amor de Deus','Para castigar Oseias','Porque Gômer era rica'],
+    ops:['Para mostrar, na vida dele, a infidelidade de Israel e o amor de Deus','Para castigar o profeta, que tinha se recusado a pregar ao povo de Israel','Para provar que o casamento com estrangeiras era permitido pela lei'],
     com:'Porque a terra se prostituiu, desviando-se do Senhor (Os 1:2).', refs:'Os 1:2-3'},
    {q:'O que significa o vale de Acor virar "porta de esperança"?',
     com:'Que o lugar ligado ao pecado e ao juízo se tornaria começo de uma nova esperança pela graça de Deus (Os 2:15).', refs:'Os 2:14-15; Js 7:26'},
    {q:'O que a compra de Gômer representa?',
-    ops:['O amor de Deus que resgata o povo infiel pagando um preço','Um negócio comum','O castigo de Gômer'],
+    ops:['O amor de Deus que resgata o povo infiel pagando um preço','O preço que Israel devia pagar à Assíria para não ser atacado','A dívida de Oseias, que ele pagou com o seu próprio trabalho'],
     com:'Ama uma mulher... como o Senhor ama os filhos de Israel. E a comprei para mim (Os 3:1-2).', refs:'Os 3:1-5'}
   ],
   comparar:{t:'comprados de volta', passagens:[
@@ -111,12 +111,12 @@ CAPS.push({...REIS, id:'os-02', title:'Oseias 4–5: o meu povo foi destruído p
   leitura:'Deuteronômio 6:4-9; Oseias 4–5; Malaquias 2:5-7; João 17:1-3; 2 Pedro 3:17-18',
   interpretar:[
    {q:'O que significa "conhecimento de Deus" em Oseias?',
-    ops:['Um relacionamento de fidelidade com Deus pela sua palavra','Apenas saber fatos sobre religião','Saber ler'],
+    ops:['Um relacionamento de fidelidade com Deus pela sua palavra','Saber de cor toda a lei de Moisés e a história dos reis de Israel','Entender os mistérios do futuro por meio dos sonhos e das visões'],
     com:'Não há verdade, nem benignidade, nem conhecimento de Deus na terra (Os 4:1).', refs:'Os 4:1-6; 6:6'},
    {q:'Por que os sacerdotes eram tão culpados?',
     com:'Porque rejeitaram o conhecimento e não ensinaram a lei, e o povo se perdeu com eles (Os 4:6-9).', refs:'Os 4:6-9'},
    {q:'O que Deus esperava ao se afastar do povo?',
-    ops:['Que reconhecessem a culpa e buscassem a sua face','Que o esquecessem','Que fossem à Assíria'],
+    ops:['Que reconhecessem a culpa e buscassem a sua face','Que fizessem uma aliança com o rei da Assíria','Que ficassem calados até o fim do castigo'],
     com:'Até que se reconheçam culpados e busquem a minha face (Os 5:15).', refs:'Os 5:13-15'}
   ],
   comparar:{t:'conhecer a Deus', passagens:[
@@ -173,12 +173,12 @@ CAPS.push({...REIS, id:'os-03', title:'Oseias 6: vinde, e tornemos para o Senhor
   leitura:'1 Samuel 15:22; Oseias 6; Miqueias 6:6-8; Mateus 9:10-13; 12:1-8; 1 Coríntios 15:3-4',
   interpretar:[
    {q:'O que o povo prometia em Os 6:1-3?',
-    ops:['Voltar ao Senhor e prosseguir em conhecê-lo','Ir ao Egito','Construir ídolos'],
+    ops:['Voltar ao Senhor e prosseguir em conhecê-lo','Pagar os dízimos atrasados e reformar o templo','Fugir para o Egito e ali recomeçar a vida'],
     com:'Vinde, e tornemos para o Senhor... Conheçamos e prossigamos em conhecer ao Senhor (Os 6:1,3).', refs:'Os 6:1-3'},
    {q:'Qual era o problema do amor do povo?',
     com:'Era passageiro como neblina e orvalho: bonito na hora, mas sem firmeza (Os 6:4).', refs:'Os 6:4-5'},
    {q:'Em que ocasiões Jesus citou Os 6:6?',
-    ops:['Ao comer com pecadores e na discussão sobre o sábado','No Sermão do Monte apenas','Nunca citou'],
+    ops:['Ao comer com pecadores e na discussão sobre o sábado','Ao purificar o templo e ao entrar em Jerusalém no jumento','Ao multiplicar os pães e ao andar sobre as águas do mar'],
     com:'Ide, porém, e aprendei o que significa: Misericórdia quero e não sacrifício (Mt 9:13; 12:7).', refs:'Mt 9:13; 12:7'}
   ],
   comparar:{t:'misericórdia e não sacrifício', passagens:[
@@ -234,12 +234,12 @@ CAPS.push({...REIS, id:'os-04', title:'Oseias 7–8: semearam vento e segarão t
   leitura:'1 Reis 12:26-33; 2 Reis 15:8-30; Oseias 7–8; Mateus 6:24; Gálatas 6:7-10',
   interpretar:[
    {q:'O que significa Efraim ser "um bolo não virado"?',
-    ops:['Uma vida dividida, meio para Deus, meio para o mundo','Uma comida gostosa','Um povo trabalhador'],
+    ops:['Uma vida dividida, meio para Deus, meio para o mundo','Um povo pobre, sem lenha nem farinha para fazer o pão','Uma tribo escolhida, guardada por Deus para o final'],
     com:'Efraim é um bolo que não foi virado (Os 7:8).', refs:'Os 7:8-11'},
    {q:'O que "semear vento e colher tempestade" ensina?',
     com:'Que o pecado traz consequências muito maiores do que parecia na hora de semear (Os 8:7; Gl 6:7).', refs:'Os 8:7; Gl 6:7-8'},
    {q:'Como Israel tratava a lei de Deus?',
-    ops:['Como coisa estranha, que não era com eles','Com muito amor','Como a coisa mais importante'],
+    ops:['Como coisa estranha, que não era com eles','Como um tesouro, que liam e copiavam','Como regra só para os sacerdotes'],
     com:'Escrevi-lhe as grandezas da minha lei, mas isso é para eles como coisa estranha (Os 8:12).', refs:'Os 8:12-14'}
   ],
   comparar:{t:'semear e colher', passagens:[
@@ -295,12 +295,12 @@ CAPS.push({...REIS, id:'os-05', title:'Oseias 9–10: Israel, vide frondosa', re
   leitura:'Números 25:1-9; Oseias 9–10; Jeremias 4:3-4; Lucas 23:26-31; Tiago 3:17-18',
   interpretar:[
    {q:'O que a imagem das "uvas no deserto" mostra?',
-    ops:['A alegria de Deus ao encontrar Israel no começo','Que o deserto era fértil','Que Israel era forte'],
+    ops:['A alegria de Deus ao encontrar Israel no começo','A tristeza de Deus por ver Israel passar sede no deserto','A pobreza da terra que Deus tinha dado a Israel'],
     com:'Achei a Israel como uvas no deserto (Os 9:10).', refs:'Os 9:10'},
    {q:'Qual era o problema da "vide frondosa"?',
     com:'Prosperava e dava fruto para si mesma, usando a riqueza para multiplicar ídolos, com o coração dividido (Os 10:1-2).', refs:'Os 10:1-2'},
    {q:'O que Deus pede em Os 10:12?',
-    ops:['Semear justiça, arar o coração e buscar ao Senhor','Construir mais altares','Buscar o Egito'],
+    ops:['Semear justiça, arar o coração e buscar ao Senhor','Plantar trigo, guardar a colheita e vender ao Egito','Trazer mais bezerros e construir novos altares'],
     com:'Lavrai o campo de lavoura; porque é tempo de buscar ao Senhor (Os 10:12).', refs:'Os 10:12'}
   ],
   comparar:{t:'buscar ao Senhor', passagens:[
@@ -356,12 +356,12 @@ CAPS.push({...REIS, id:'os-06', title:'Oseias 11: do Egito chamei o meu filho', 
   leitura:'Êxodo 4:22-23; Deuteronômio 1:29-31; Oseias 11; Mateus 2:13-15; Lucas 15:11-24; 1 João 3:1',
   interpretar:[
    {q:'Que imagem Deus usa para a sua relação com Israel em Os 11?',
-    ops:['Um pai que ama, ensina a andar e alimenta o filho','Um dono e um escravo','Um rei e um inimigo'],
+    ops:['Um pai que ama, ensina a andar e alimenta o filho','Um rei que castiga, manda e cobra tributo dos seus servos','Um oleiro que molda o barro e quebra o vaso que não serviu'],
     com:'Eu ensinei a andar a Efraim; tomei-os pelos seus braços (Os 11:3).', refs:'Os 11:1-4'},
    {q:'O que Os 11:8-9 revela sobre Deus?',
     com:'Que o seu coração se comove de compaixão e que, sendo Deus e não homem, ele não destrói o filho rebelde por completo (Os 11:8-9).', refs:'Os 11:8-9'},
    {q:'Como Mateus usa Os 11:1?',
-    ops:['Aplica a Jesus, que voltou do Egito','Aplica a Moisés','Não usa'],
+    ops:['Aplica a Jesus, que voltou do Egito','Aplica a João Batista, que veio do deserto','Aplica à fuga dos discípulos da Galileia'],
     com:'Do Egito chamei o meu Filho (Mt 2:15).', refs:'Mt 2:13-15'}
   ],
   comparar:{t:'o coração do Pai', passagens:[
@@ -418,12 +418,12 @@ CAPS.push({...REIS, id:'os-07', title:'Oseias 12–13: ó morte, onde estão as 
   leitura:'Gênesis 32:22-32; Deuteronômio 8:10-20; Oseias 12–13; 1 Coríntios 15:50-58; Hebreus 2:14-15',
   interpretar:[
    {q:'Por que Oseias lembra Jacó?',
-    ops:['Para chamar Israel a voltar a Deus como Jacó fez, chorando e pedindo graça','Para elogiar Israel','Para falar de guerras'],
+    ops:['Para chamar Israel a voltar a Deus como Jacó fez, chorando e pedindo graça','Para mostrar que Jacó foi pior que Israel e nunca se arrependeu do que fez ao irmão','Para lembrar que as doze tribos receberam terras diferentes depois da sua morte'],
     com:'Chorou e lhe pediu graça... Converte-te, pois, a teu Deus (Os 12:4,6).', refs:'Os 12:2-6'},
    {q:'Qual é o perigo descrito em Os 13:6?',
     com:'Ficar satisfeito e orgulhoso na abundância e esquecer Deus (Os 13:6; Dt 8:10-14).', refs:'Os 13:4-6'},
    {q:'Como Paulo usa Os 13:14?',
-    ops:['Para celebrar a vitória de Cristo sobre a morte na ressurreição','Para falar de doenças','Para falar do exílio'],
+    ops:['Para celebrar a vitória de Cristo sobre a morte na ressurreição','Para dizer que a morte ainda vence, mesmo depois da ressurreição de Cristo','Para ensinar que só Israel, e não a igreja, vai ressuscitar no último dia'],
     com:'Onde está, ó morte, o teu aguilhão? (1Co 15:55).', refs:'Os 13:14; 1Co 15:54-57'}
   ],
   comparar:{t:'a morte vencida', passagens:[
@@ -479,12 +479,12 @@ CAPS.push({...REIS, id:'os-08', title:'Oseias 14: converte-te, ó Israel', ref:'
   leitura:'Oseias 6:4; 14; Lucas 15:17-24; João 15:1-8; Hebreus 13:15; 1 João 1:8-9',
   interpretar:[
    {q:'Por que Deus ensina ao povo o que dizer?',
-    ops:['Porque quer facilitar a volta, dando até as palavras do arrependimento','Porque o povo não sabia falar','Para fazer um teste'],
+    ops:['Porque quer facilitar a volta, dando até as palavras do arrependimento','Porque só ouve orações que sigam exatamente as palavras que estão na lei','Porque o povo não sabia falar bem depois de tantos anos no exílio'],
     com:'Tomai convosco palavras e convertei-vos ao Senhor; dizei-lhe: Tira toda a iniquidade (Os 14:2).', refs:'Os 14:1-3'},
    {q:'Como Deus responde ao povo que volta?',
     com:'Promete curar, amar de livre vontade, afastar a ira e fazer o povo florescer como lírio (Os 14:4-7).', refs:'Os 14:4-7'},
    {q:'O que significa "de mim é achado o teu fruto"?',
-    ops:['Que todo fruto bom vem de Deus, não dos ídolos','Que Deus vende frutas','Que Israel não precisa trabalhar'],
+    ops:['Que todo fruto bom vem de Deus, não dos ídolos','Que o povo devia trazer mais frutos ao altar','Que as árvores de Israel eram as melhores da terra'],
     com:'Eu sou como a faia verde; de mim é achado o teu fruto (Os 14:8).', refs:'Os 14:8'}
   ],
   comparar:{t:'voltar ao Pai', passagens:[

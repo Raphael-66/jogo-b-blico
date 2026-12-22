@@ -51,12 +51,12 @@ CAPS.push({...RET, id:'ed-01', title:'Esdras 1–2: Ciro e os que voltam', ref:'
   leitura:'2 Crônicas 36:22-23; Esdras 1–2; Isaías 44:24 – 45:7; Jeremias 29:10-14; Mateus 1:12-16; Filipenses 2:12-13',
   interpretar:[
    {q:'Como Deus usou um rei pagão?',
-    ops:['Despertou o seu espírito para cumprir a palavra de Jeremias','Ciro se converteu a Israel','Ciro foi obrigado pelo exército judeu'],
+    ops:['Despertou o seu espírito para cumprir a palavra de Jeremias','Obrigou-o a se tornar judeu e a morar na cidade de Jerusalém','Mandou um profeta curá-lo de uma grave doença de pele'],
     com:'Para que se cumprisse a palavra do Senhor pela boca de Jeremias, despertou o Senhor o espírito de Ciro (Ed 1:1).', refs:'Ed 1:1; Is 45:1-4; Pv 21:1'},
    {q:'O que Deus fez além de mover Ciro?',
     com:'Despertou o espírito do povo para subir e edificar; a volta foi obra de Deus nos dois lados (Ed 1:5).', refs:'Ed 1:5'},
    {q:'Por que Zorobabel à frente era importante?',
-    ops:['Era da linhagem de Davi, a linha do Messias','Era o mais rico','Era sacerdote'],
+    ops:['Era da linhagem de Davi, a linha do Messias','Era o sumo sacerdote, da linha de Arão','Era o mais rico dos que voltavam'],
     com:'Zorobabel era neto de Joaquim e aparece na genealogia de Jesus (1Cr 3:17-19; Mt 1:12).', refs:'Ed 2:2; 1Cr 3:17-19; Mt 1:12'}
   ],
   comparar:{t:'a palavra cumprida', passagens:[
@@ -114,12 +114,12 @@ CAPS.push({...RET, id:'ed-02', title:'Esdras 3: o alicerce do templo, choro e j�
   leitura:'Levítico 23:33-43; Esdras 3; Ageu 2:1-9; Zacarias 4:6-10; Mateus 6:33; João 2:18-22',
   interpretar:[
    {q:'Por que levantar o altar antes do templo?',
-    ops:['A adoração e o perdão vinham antes de qualquer obra','Era mais barato','Os persas mandaram'],
+    ops:['A adoração e o perdão vinham antes de qualquer obra','O povo não tinha dinheiro para construir mais do que isso','O altar protegia a cidade dos ataques dos povos vizinhos'],
     com:'Firmaram o altar sobre as suas bases... e ofereceram holocaustos ao Senhor (Ed 3:3).', refs:'Ed 3:2-6'},
    {q:'Por que uns choravam e outros se alegravam?',
     com:'Os velhos lembravam o templo de Salomão e viam a pequenez do novo; os outros celebravam o recomeço que Deus dava (Ed 3:12-13).', refs:'Ed 3:12-13; Ag 2:3'},
    {q:'Que promessa Ageu deu sobre esse templo?',
-    ops:['A glória da última casa seria maior que a da primeira','Seria destruído logo','Seria igual ao de Salomão em ouro'],
+    ops:['A glória da última casa seria maior que a da primeira','O novo templo seria igual ao de Salomão em cada detalhe','O templo nunca mais seria destruído por exército nenhum'],
     com:'A glória desta última casa será maior do que a da primeira, diz o Senhor dos Exércitos (Ag 2:9).', refs:'Ag 2:6-9'}
   ],
   comparar:{t:'o dia dos pequenos começos', passagens:[
@@ -179,12 +179,12 @@ CAPS.push({...RET, id:'ed-03', title:'Esdras 4–6: oposição e templo terminad
   leitura:'2 Reis 17:24-41; Esdras 4–6; Ageu 1–2; Zacarias 4:6-10; 1 Coríntios 15:58; 1 Timóteo 2:1-2',
   interpretar:[
    {q:'Por que Zorobabel recusou a ajuda dos vizinhos?',
-    ops:['Eles misturavam o culto ao Senhor com outros deuses','Porque eram poucos','Porque não sabiam construir'],
+    ops:['Eles misturavam o culto ao Senhor com outros deuses','Eles queriam receber um salário alto demais pela sua ajuda','Eles eram mais numerosos e tomariam o lugar dos levitas'],
     com:'Nós, sós, a edificaremos ao Senhor (Ed 4:3); eles temiam ao Senhor e serviam aos seus deuses (2Rs 17:33).', refs:'Ed 4:1-3; 2Rs 17:33'},
    {q:'O que fez a obra parada voltar?',
     com:'A palavra de Deus pelos profetas Ageu e Zacarias, que também ajudavam os construtores (Ed 5:1-2).', refs:'Ed 5:1-2; Ag 1:12-14'},
    {q:'Como Deus usou Dario?',
-    ops:['Fez o rei achar o decreto de Ciro e pagar a obra','Dario destruiu o templo','Dario não soube de nada'],
+    ops:['Fez o rei achar o decreto de Ciro e pagar a obra','Fez o rei se mudar para Jerusalém e servir no templo','Fez o rei esquecer a carta e deixar a obra parada'],
     com:'Das rendas do rei... se pague prontamente a despesa a estes homens (Ed 6:8).', refs:'Ed 6:1-12'}
   ],
   comparar:{t:'a obra de Deus continua', passagens:[
@@ -243,12 +243,12 @@ CAPS.push({...RET, id:'ed-04', title:'Esdras 7–8: Esdras preparou o seu coraç
   leitura:'Esdras 7–8; Neemias 2:7-9; 8:1-8; Salmo 119:9-16; Tiago 1:22-25; 2 Timóteo 2:15; 3:16-17',
   interpretar:[
    {q:'O que significa "preparou o seu coração"?',
-    ops:['Decidiu de dentro para fora buscar, viver e ensinar a Palavra','Treinou para a guerra','Juntou dinheiro'],
+    ops:['Decidiu de dentro para fora buscar, viver e ensinar a Palavra','Tratou-se de uma doença antiga para poder viajar até Jerusalém','Decorou todos os livros da lei para ensinar sem precisar ler'],
     com:'Para buscar a Lei do Senhor, e para a cumprir, e para ensinar em Israel (Ed 7:10).', refs:'Ed 7:10'},
    {q:'Por que Esdras jejuou em vez de pedir escolta?',
     com:'Porque tinha testemunhado ao rei que a mão de Deus protege os que o buscam; quis viver de acordo (Ed 8:21-23).', refs:'Ed 8:21-23'},
    {q:'Por que Esdras pesou tudo na partida e na chegada?',
-    ops:['Para ser honesto e transparente com o que era de Deus','Porque desconfiava de Deus','Para vender o ouro'],
+    ops:['Para ser honesto e transparente com o que era de Deus','Para saber se os animais aguentariam o peso naquela longa viagem','Para mostrar ao rei da Pérsia quanto ouro Israel ainda tinha'],
     com:'Tudo foi contado e pesado, e todo o peso foi escrito na mesma ocasião (Ed 8:34).', refs:'Ed 8:24-34; 2Co 8:21'}
   ],
   comparar:{t:'a boa mão de Deus', passagens:[
@@ -307,12 +307,12 @@ CAPS.push({...RET, id:'ed-05', title:'Esdras 9–10: a confissão de Esdras', re
   leitura:'Deuteronômio 7:1-6; Esdras 9–10; Neemias 1:4-11; Daniel 9:3-19; 2 Coríntios 6:14 – 7:1; 7:10; 1 João 1:8-9',
   interpretar:[
    {q:'Por que os casamentos mistos eram um problema?',
-    ops:['Porque desviavam o povo para outros deuses, como a lei avisava','Por causa da origem das pessoas','Porque eram caros'],
+    ops:['Porque desviavam o povo para outros deuses, como a lei avisava','Porque os pais das noivas pediam terras e dinheiro em troca do casamento','Porque as famílias ficavam grandes demais para morar em Jerusalém'],
     com:'Porque fariam desviar teus filhos de mim, para que servissem a outros deuses (Dt 7:4). Rute e Raabe, que creram, foram acolhidas.', refs:'Dt 7:3-4; Ed 9:1-2; Rt 1:16'},
    {q:'O que a oração de Esdras ensina sobre confessar?',
     com:'Ele se inclui no pecado do povo, reconhece a justiça de Deus e a sua graça, e não dá desculpas (Ed 9:6-15).', refs:'Ed 9:6-15'},
    {q:'O que Secanias trouxe naquela hora?',
-    ops:['Esperança junto com a confissão','Uma desculpa','Uma ameaça'],
+    ops:['Esperança junto com a confissão','Dinheiro para pagar a viagem','Uma carta do rei da Pérsia'],
     com:'Nós temos transgredido... porém, no tocante a isto, ainda há esperança para Israel (Ed 10:2).', refs:'Ed 10:2-4'}
   ],
   comparar:{t:'orar dizendo "nós"', passagens:[

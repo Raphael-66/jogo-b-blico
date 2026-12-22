@@ -55,12 +55,12 @@ CAPS.push({...ERA, id:'ex-16', title:'Êxodo 13: os primogênitos consagrados', 
   leitura:'Êxodo 13:1-16; Números 3:11-13; Lucas 2:22-24; 1 Coríntios 6:19-20; Hebreus 12:22-24',
   interpretar:[
    {q:'Por que o primogênito dos filhos devia ser resgatado e não sacrificado?',
-    ops:['Porque Deus nunca quis sacrifício de crianças, e um preço era pago no lugar delas','Porque os filhos eram mais caros','Porque Faraó proibiu'],
+    ops:['Porque Deus nunca quis sacrifício de crianças, e um preço era pago no lugar delas','Porque os filhos homens eram necessários para o trabalho no campo e para a guerra','Porque Moisés teve pena do povo e pediu a Deus uma lei mais branda do que a primeira'],
     com:'Todo primogênito do homem entre teus filhos resgatarás (Êx 13:13). A vida do filho era do Senhor, mas um preço era pago no lugar dele. Deus abomina o sacrifício de filhos (Jr 7:31). O resgate apontava para o preço que o próprio Deus pagaria.', refs:'Êx 13:13-15; Nm 18:15-16; Jr 7:31'},
    {q:'Qual era o propósito da festa dos pães asmos?',
     com:'Lembrar para sempre o dia da saída e ensiná-lo aos filhos: isto é pelo que o Senhor me fez (Êx 13:8). A fé de Israel era memória de uma salvação real, contada em primeira pessoa por cada pai.', refs:'Êx 13:3-10; Dt 16:3; 1Co 5:7-8'},
    {q:'O que a apresentação de Jesus no templo tem a ver com Êxodo 13?',
-    ops:['Maria e José cumpriram a lei do primogênito consagrado ao Senhor','Jesus foi o primeiro a ler Êxodo','Nada, foi só uma visita'],
+    ops:['Maria e José cumpriram a lei do primogênito consagrado ao Senhor','Maria e José pagaram uma multa por terem se atrasado na viagem','Maria e José entregaram Jesus para ser criado pelos sacerdotes'],
     com:'Levaram-no a Jerusalém, para o apresentarem ao Senhor, segundo o que está escrito: todo macho primogênito será consagrado ao Senhor (Lc 2:22-23). Jesus, o Primogênito, foi totalmente consagrado a Deus, e deu a sua vida em resgate por nós.', refs:'Êx 13:2,12; Lc 2:22-24; Mc 10:45'}
   ],
   comparar:{t:'o resgate', passagens:[
@@ -125,12 +125,12 @@ CAPS.push({...ERA, id:'ex-17', title:'Êxodo 13: a coluna de nuvem e de fogo', r
   leitura:'Gênesis 50:22-26; Êxodo 13:17-22; Salmo 105:37-39; 1 Coríntios 10:1-4; Hebreus 11:22',
   interpretar:[
    {q:'O que o caminho mais longo ensina sobre a direção de Deus?',
-    ops:['Que Deus escolhe o caminho pensando na nossa fraqueza e no nosso bem','Que Deus não sabia o caminho curto','Que o povo escolheu errado'],
+    ops:['Que Deus escolhe o caminho pensando na nossa fraqueza e no nosso bem','Que Deus muda de caminho quando encontra um inimigo mais forte do que esperava','Que o caminho mais curto é sempre pecado, mesmo quando não há perigo nele'],
     com:'Para que porventura o povo não se arrependa, vendo a guerra (Êx 13:17). Deus conhecia a fraqueza deles e não lhes deu uma prova maior do que podiam suportar (1Co 10:13). O caminho longo foi um cuidado.', refs:'Êx 13:17-18; Sl 103:14; 1Co 10:13'},
    {q:'O que os ossos de José mostram sobre a fé?',
     com:'José morreu crendo que Deus visitaria o povo, e pediu que levassem os seus ossos (Gn 50:25). Quatrocentos anos depois, a promessa se cumpriu. A fé de José olhou além da própria morte; Hebreus a cita entre os heróis da fé (Hb 11:22).', refs:'Gn 50:24-25; Êx 13:19; Hb 11:22'},
    {q:'O que a coluna de nuvem e de fogo significava?',
-    ops:['A presença do Senhor guiando e protegendo o povo o tempo todo','Uma tempestade comum','Um sinal de que deviam voltar'],
+    ops:['A presença do Senhor guiando e protegendo o povo o tempo todo','A fumaça dos sacrifícios que Moisés oferecia durante a viagem','Um sinal para que os egípcios soubessem onde o povo estava'],
     com:'O Senhor ia adiante deles (Êx 13:21). A coluna guiava de dia e iluminava de noite, e nunca saiu de diante do povo (Êx 13:22). Depois, ela se pôs entre Israel e os egípcios (Êx 14:19-20) e desceu sobre o tabernáculo (Êx 40:34-38).', refs:'Êx 13:21-22; 14:19-20; 40:34-38'}
   ],
   comparar:{t:'Deus adiante', passagens:[
@@ -201,12 +201,12 @@ CAPS.push({...ERA, id:'ex-18', title:'Êxodo 14: o Senhor pelejará por vós', r
   leitura:'Êxodo 14; Salmo 46; Salmo 106:7-12; 1 Coríntios 10:1-4; Hebreus 11:29',
   interpretar:[
    {q:'Por que Deus levou o povo a um lugar sem saída?',
-    ops:['Para ser glorificado em Faraó e mostrar que ele é o Senhor','Porque se enganou no caminho','Para castigar Israel'],
+    ops:['Para ser glorificado em Faraó e mostrar que ele é o Senhor','Para castigar o povo por ter reclamado em Ramessés','Para obrigar o povo a aprender a lutar com espadas'],
     com:'Serei glorificado em Faraó e em todo o seu exército; e saberão os egípcios que eu sou o Senhor (Êx 14:4). Deus pôs o povo numa situação onde só ele poderia salvar, para que a glória fosse só dele.', refs:'Êx 14:1-4,17-18; 2Co 1:8-10'},
    {q:'Moisés disse "estai quietos" e Deus disse "marchem". Isso é contradição?',
     com:'Não. "Estai quietos" quer dizer parar de tentar se salvar com as próprias forças e confiar no livramento de Deus. "Marchem" é obedecer quando Deus abre o caminho. A fé descansa em Deus e anda na direção que ele manda.', refs:'Êx 14:13-15; Sl 46:10; Tg 2:17'},
    {q:'O que Paulo quer dizer com "batizados em Moisés, na nuvem e no mar"?',
-    ops:['Que a passagem pelo mar foi uma figura do batismo: passar da escravidão para a vida nova','Que Moisés batizou o povo com água','Que todos se molharam'],
+    ops:['Que a passagem pelo mar foi uma figura do batismo: passar da escravidão para a vida nova','Que Moisés batizou o povo um por um nas águas do mar antes de seguir para o monte Sinai','Que só quem atravessou o mar com Moisés pode ser chamado de povo de Deus até hoje'],
     com:'Israel passou pelas águas e saiu do outro lado livre, unido a Moisés, o seu libertador (1Co 10:1-2). O batismo cristão mostra a mesma coisa: unidos a Cristo, passamos da morte para a vida nova (Rm 6:3-4).', refs:'1Co 10:1-2; Rm 6:3-4'}
   ],
   comparar:{t:'Deus peleja', passagens:[
@@ -281,7 +281,7 @@ CAPS.push({...ERA, id:'ex-19', title:'Êxodo 15: o cântico de Moisés e de Miri
    {q:'Por que o cântico fala do futuro (Canaã, o santuário, o reino)?',
     com:'Porque o livramento do mar era garantia do resto. O Deus que abriu o mar também levaria o povo à terra e moraria com ele, e reinaria para sempre (Êx 15:13-18). O que Deus fez é penhor do que fará.', refs:'Êx 15:13-18; Fp 1:6'},
    {q:'O que o Apocalipse quer dizer com "o cântico de Moisés e o cântico do Cordeiro"?',
-    ops:['Que a vitória final de Cristo é o grande êxodo, celebrado como o do mar','Que Moisés escreveu o Apocalipse','Que há dois deuses'],
+    ops:['Que a vitória final de Cristo é o grande êxodo, celebrado como o do mar','Que no céu se cantará apenas a lei, sem lembrar da obra do Cordeiro na cruz','Que Moisés e o Cordeiro vão disputar qual das duas vitórias foi maior'],
     com:'Os vencedores, junto a um mar de vidro, cantam o cântico de Moisés e do Cordeiro (Ap 15:2-3). O livramento do Egito era uma figura da vitória final de Cristo sobre todos os inimigos.', refs:'Êx 15:1,11; Ap 15:2-4'}
   ],
   comparar:{t:'quem é como tu', passagens:[
@@ -341,12 +341,12 @@ CAPS.push({...ERA, id:'ex-20', title:'Êxodo 15: Mara, o Senhor que te sara', re
   leitura:'Êxodo 15:22-27; Salmo 103:1-5; Isaías 53:4-5; João 7:37-39; 1 Pedro 2:24',
   interpretar:[
    {q:'Por que o povo murmurou tão pouco tempo depois de cantar?',
-    ops:['Porque esqueceu depressa o que Deus fez e olhou só para o problema','Porque o cântico era ruim','Porque Moisés os enganou'],
+    ops:['Porque esqueceu depressa o que Deus fez e olhou só para o problema','Porque Moisés tinha escondido deles onde ficava a água boa','Porque o cântico tinha sido feito por obrigação, sem alegria nenhuma'],
     com:'Três dias depois do mar, o povo disse: que havemos de beber? (Êx 15:24). O Salmo diz que cedo se esqueceram das suas obras (Sl 106:13). O coração humano esquece rápido o que Deus fez.', refs:'Êx 15:22-24; Sl 106:12-13'},
    {q:'O que Deus quis dizer com "ali os provou" (Êx 15:25)?',
     com:'Mara foi uma prova: o povo confiaria em Deus diante da necessidade? Deus permite a dificuldade para mostrar o que há no coração e ensinar a depender dele (Dt 8:2-3). E deu estatutos: a cura vinha com o chamado a ouvir a sua voz.', refs:'Êx 15:25-26; Dt 8:2-3; Tg 1:2-4'},
    {q:'Por que Deus se apresentou como "o Senhor que te sara"?',
-    ops:['Para mostrar que ele é o médico do seu povo, no corpo e na alma','Porque Moisés era médico','Porque as águas eram remédio'],
+    ops:['Para mostrar que ele é o médico do seu povo, no corpo e na alma','Para prometer que ninguém do povo voltaria a adoecer na vida','Para mandar o povo deixar de usar remédios na viagem'],
     com:'Deus tinha curado as águas amargas e prometeu guardar o povo das enfermidades do Egito (Êx 15:26). Ele cura o corpo e, mais profundamente, o coração. Pelas feridas de Cristo fomos sarados (Is 53:5; 1Pe 2:24).', refs:'Êx 15:26; Sl 103:3; Is 53:5'}
   ],
   comparar:{t:'o madeiro', passagens:[

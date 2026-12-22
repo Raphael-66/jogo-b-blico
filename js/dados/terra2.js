@@ -62,12 +62,12 @@ CAPS.push({...ERA, id:'aca', title:'Acã e o vale de Acor', ref:'Js 7–8',
   leitura:'Josué 7–8; Deuteronômio 27; Oséias 2:14-15; Tiago 1:13-15; 1 João 1:7-9',
   interpretar:[
    {q:'Os passos de Acã foram: vi, cobicei, tomei e escondi (Js 7:21). Que outra história da Bíblia segue o mesmo caminho?',
-    ops:['Eva diante da árvore no Éden','Abraão no monte Moriá','José no Egito'],
+    ops:['Eva diante da árvore no Éden','Davi diante do gigante Golias','Jonas diante da cidade de Nínive'],
     com:'Vendo a mulher que aquela árvore era boa... e desejável... tomou do seu fruto (Gn 3:6). Matthew Henry nota que o pecado de Acã começou no olho, como o de Eva. Tiago descreve o mesmo caminho: a concupiscência, havendo concebido, dá à luz o pecado (Tg 1:14-15).', refs:'Gn 3:6; Js 7:21; Tg 1:14-15'},
    {q:'Por que o pecado de um só homem trouxe derrota para todo o Israel?',
     com:'Porque Israel era um só povo diante de Deus, em aliança. Deus disse: Israel pecou (Js 7:11). No corpo de Cristo também, o pecado escondido de um afeta todos (1Co 5:6; 12:26). Mas o mesmo princípio vale para o bem: pela obediência de um, muitos serão feitos justos (Rm 5:19).', refs:'Js 7:1,11; 1Co 5:6; 12:26; Rm 5:12-19'},
    {q:'O que Josué pediu a Acã antes do juízo?',
-    ops:['Que desse glória ao Senhor e confessasse','Que fugisse para uma cidade de refúgio','Que pagasse uma multa'],
+    ops:['Que desse glória ao Senhor e confessasse','Que fugisse da cidade antes do amanhecer','Que pagasse em dobro o que tinha roubado'],
     com:'Filho meu, dá glória ao Senhor... e faze confissão perante ele (Js 7:19). Confessar é dar razão a Deus. Acã confessou, mas só depois de ser descoberto. Para nós, a promessa é: se confessarmos os nossos pecados, ele é fiel e justo para nos perdoar (1Jo 1:9).', refs:'Js 7:19-21; Sl 32:3-5; 1Jo 1:9'}
   ],
   comparar:{t:'o vale de Acor', passagens:[
@@ -132,12 +132,12 @@ CAPS.push({...ERA, id:'gibeom', title:'Gibeom e o dia em que o sol parou', ref:'
   leitura:'Josué 9–11; Provérbios 3:5-6; 2 Samuel 21:1-2; Tiago 1:5; Romanos 8:31-39',
   interpretar:[
    {q:'O que Josué 9:14 ensina sobre tomar decisões?',
-    ops:['Que é preciso consultar o Senhor, não só os próprios olhos','Que nunca se deve fazer acordo com ninguém','Que o pão seco é sempre sinal de mentira'],
+    ops:['Que é preciso consultar o Senhor, não só os próprios olhos','Que nunca se deve fazer aliança com quem vem de longe','Que é preciso decidir depressa, antes que os outros mudem'],
     com:'Tomaram da sua provisão e não pediram conselho à boca do Senhor (Js 9:14). As provas pareciam boas. Provérbios diz: confia no Senhor de todo o teu coração e não te estribes no teu próprio entendimento (Pv 3:5). Tiago: se algum de vós tem falta de sabedoria, peça-a a Deus (Tg 1:5).', refs:'Js 9:14; Pv 3:5-6; Tg 1:5'},
    {q:'Josué foi enganado. Por que mesmo assim ele defendeu Gibeom?',
     com:'Porque o juramento tinha sido feito em nome do Senhor (Js 9:19). Quebrar a palavra seria desonrar esse nome. Deus honrou a fidelidade de Josué com uma das maiores vitórias da conquista. Séculos depois, quando Saul quebrou esse concerto, houve juízo (2Sm 21:1). O Salmo 15:4 louva quem jura com dano seu e não muda.', refs:'Js 9:19-20; 10:6-14; 2Sm 21:1-2; Sl 15:4'},
    {q:'Segundo Josué 10:14, o que tornou aquele dia único?',
-    ops:['O Senhor ouviu assim a voz de um homem e pelejou por Israel','Israel lutou sem nenhuma ajuda','Foi o primeiro dia de chuva em Canaã'],
+    ops:['O Senhor ouviu assim a voz de um homem e pelejou por Israel','O Senhor fez o dia ficar mais curto para dar descanso aos soldados','O Senhor mandou o povo parar de lutar e voltar para o Egito'],
     com:'Não houve dia semelhante a este... ouvindo o Senhor assim a voz de um homem; porque o Senhor pelejava por Israel (Js 10:14). O milagre não glorifica Josué, mas o Deus que ouve oração e luta pelo seu povo.', refs:'Js 10:12-14; Êx 14:14; Rm 8:31'}
   ],
   comparar:{t:'o Senhor peleja', passagens:[
@@ -202,12 +202,12 @@ CAPS.push({...ERA, id:'debora', title:'Débora, Baraque e Jael', ref:'Jz 4–5',
   leitura:'Juízes 4–5; Salmo 20; Hebreus 11:32-34; 1 Coríntios 1:26-31',
   interpretar:[
    {q:'Débora era profetisa e juíza. De onde vinha a autoridade dela?',
-    ops:['Da palavra do Senhor que ela transmitia','Da força do seu exército','Da riqueza da sua família'],
+    ops:['Da palavra do Senhor que ela transmitia','Do seu casamento com um juiz famoso','Da vitória que teve numa guerra anterior'],
     com:'Débora não disse "eu ordeno", mas: porventura o Senhor, Deus de Israel, não deu ordem? (Jz 4:6). O povo subia a ela para juízo (Jz 4:5) porque ela trazia a palavra de Deus. Matthew Henry a descreve como instruída pelo Espírito de Deus, e diz que ela julgava como a boca de Deus para o povo.', refs:'Jz 4:4-6,14; 2Tm 3:16-17'},
    {q:'Baraque disse: se não fores comigo, não irei (Jz 4:8). Mesmo assim, Hebreus 11:32 o coloca entre os heróis da fé. Por quê?',
     com:'Porque, apesar da hesitação, ele creu na palavra e desceu do monte contra novecentos carros com gente a pé (Jz 4:14). A fé verdadeira pode começar fraca. Deus não escolheu o mais forte, mas o que obedeceu. Pela fé... da fraqueza tiraram forças (Hb 11:34).', refs:'Jz 4:8-16; Hb 11:32-34'},
    {q:'Segundo o cântico de Débora (Jz 5:20-21), quem venceu os carros de Sísera?',
-    ops:['O Senhor, que fez o céu e o ribeiro pelejarem','Só os soldados de Baraque','Os próprios cananeus, por engano'],
+    ops:['O Senhor, que fez o céu e o ribeiro pelejarem','Os soldados de Baraque, que tinham carros melhores','A tribo de Rúben, que chegou no fim da batalha'],
     com:'Desde os céus pelejaram... o ribeiro de Quisom os arrastou (Jz 5:20-21). A chuva fez a planície virar lama, e a força de Sísera, os carros, virou a sua fraqueza. Deus escolheu as coisas fracas deste mundo para confundir as fortes (1Co 1:27).', refs:'Jz 4:15; 5:4,20-21; 1Co 1:26-29'}
   ],
   comparar:{t:'em que confiar', passagens:[
@@ -273,12 +273,12 @@ CAPS.push({...ERA, id:'sem-rei', title:'Não havia rei: cada um fazia o que pare
   leitura:'Deuteronômio 12:8; 17:14-20; Juízes 17–21; Provérbios 14:12; Romanos 3:10-24; 5:20',
   interpretar:[
    {q:'Mica disse: agora sei que o Senhor me fará bem (Jz 17:13). Por que ele estava enganado?',
-    ops:['Porque achava que Deus aprovaria um culto inventado por ele','Porque o levita não era de Israel','Porque não tinha prata suficiente'],
+    ops:['Porque achava que Deus aprovaria um culto inventado por ele','Porque o levita tinha mentido sobre a sua família e era de outra tribo','Porque a sua mãe tinha pegado de volta a prata que lhe dera'],
     com:'Mica usava o nome do Senhor, mas fez imagem, éfode e terafins e contratou um sacerdote, tudo contra a lei (Êx 20:4; Dt 12:8). Achou que a presença de um levita garantia a bênção. Matthew Henry nota que quem se agrada das próprias ilusões, quando algo favorece o seu caminho, logo pensa que Deus está contente com ele.', refs:'Êx 20:4; Dt 12:8; Jz 17:3-13; Jo 4:23-24'},
    {q:'Por que o crime de Gibeá é tão chocante no livro?',
     com:'Porque o povo de Deus repetiu o pecado de Sodoma (Gn 19; Jz 19:22). Daniel Block mostra que esse é o ponto mais baixo da "cananização" de Israel: o povo ficou igual às nações que devia expulsar. Sem Deus como rei do coração, até o povo da aliança cai no fundo do poço.', refs:'Gn 19:4-11; Jz 19:22-30; Rm 3:10-18'},
    {q:'O que Juízes 21:25 mostra que o povo precisava?',
-    ops:['Um rei que os levasse a fazer o que é reto aos olhos do Senhor','Mais terras ao norte','Mais imagens nas casas'],
+    ops:['Um rei que os levasse a fazer o que é reto aos olhos do Senhor','Um juiz mais forte que Sansão, para vencer os filisteus em todas as guerras','Uma lei nova, já que a de Moisés não servia mais para aquele tempo'],
     com:'Não havia rei em Israel; cada um fazia o que parecia reto aos seus olhos (Jz 21:25). Deuteronômio 17 já previa um rei que lesse a lei todos os dias. Davi seria um rei segundo o coração de Deus (1Sm 13:14), e de Davi viria Cristo, que muda o coração.', refs:'Dt 17:14-20; Jz 21:25; 1Sm 13:14; Lc 1:32-33'}
   ],
   comparar:{t:'aos olhos de quem', passagens:[
@@ -349,12 +349,12 @@ CAPS.push({...ERA, id:'jefte', title:'Jefté e o voto', ref:'Jz 10:6 – 12:7',
   leitura:'Juízes 10:6 – 12:7; Deuteronômio 12:31; Eclesiastes 5:1-5; Hebreus 11:32-34',
   interpretar:[
    {q:'O que Juízes 10:16 revela sobre o coração de Deus?',
-    ops:['Que ele se angustia com o sofrimento do seu povo','Que ele não se importa com Israel','Que ele só age quando recebe ofertas'],
+    ops:['Que ele se angustia com o sofrimento do seu povo','Que ele tinha rejeitado Israel de uma vez por todas','Que ele só ouvia o povo depois de receber sacrifícios'],
     com:'Então, se angustiou a sua alma por causa da desgraça de Israel (Jz 10:16). O mesmo Deus que tinha dito "clamai aos deuses que escolhestes" se comoveu quando o povo deixou os ídolos. Em toda a angústia deles ele foi angustiado (Is 63:9).', refs:'Jz 10:14-16; Is 63:9; Os 11:8'},
    {q:'O Espírito já estava sobre Jefté (Jz 11:29). Por que, então, o voto foi um erro?',
     com:'Porque Deus já tinha dado o que era preciso para a vitória, e Jefté tentou garantir o resultado com uma promessa feita sem pensar. Deus não precisa ser comprado. A lei proibia tratar o Senhor como as nações tratavam os seus deuses (Dt 12:31). Block vê aqui um homem de Deus pensando como pagão. Henry vê os restos de desconfiança que ficam até em grandes crentes.', refs:'Jz 11:29-31; Dt 12:31; Ec 5:2-5'},
    {q:'Jefté foi rejeitado pelos irmãos e depois buscado por eles para salvá-los. Que outros personagens da Bíblia passaram por algo parecido?',
-    ops:['José e, acima de todos, Jesus','Faraó e Balaque','Acã e Mica'],
+    ops:['José e, acima de todos, Jesus','Saul e, antes dele, o seu parente Abner','Caim e, depois dele, os filhos de Coré'],
     com:'José foi vendido pelos irmãos e depois os salvou da fome (Gn 45:5). Matthew Henry nota que Jefté, como José e Davi, foi rejeitado pelos homens antes de ser chamado por Deus. Jesus é a pedra que os edificadores rejeitaram e que foi posta por cabeça de esquina (Mt 21:42).', refs:'Gn 37; 45:5; Jz 11:1-11; Mt 21:42; Jo 1:11'}
   ],
   comparar:{t:'votos e palavras', passagens:[

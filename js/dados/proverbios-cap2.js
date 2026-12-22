@@ -48,12 +48,12 @@ CAPS.push({...SALOMAO, id:'pv-09', title:'Provérbios 16–18: o coração do ho
   leitura:'Provérbios 16–18; Salmo 37:5; João 15:12-15; Gálatas 5:22-23; Tiago 4:13-16; 1 Pedro 5:5-7',
   interpretar:[
    {q:'Qual é a relação entre os nossos planos e Deus em Pv 16?',
-    ops:['Nós planejamos, mas Deus dirige os passos','Deus não se importa com planos','Não devemos planejar nada'],
+    ops:['Nós planejamos, mas Deus dirige os passos','Nós não devemos planejar, porque Deus não gosta','Nós decidimos tudo, e Deus só observa de longe'],
     com:'O coração do homem considera o seu caminho, mas o Senhor lhe dirige os passos (Pv 16:9).', refs:'Pv 16:1-3,9'},
    {q:'Por que governar o próprio espírito é tão valioso?',
     com:'Porque o domínio próprio vence o orgulho e a ira, e é mais difícil que conquistar uma cidade (Pv 16:32).', refs:'Pv 16:18,32; Gl 5:23'},
    {q:'O que significa "torre forte é o nome do Senhor"?',
-    ops:['Que o justo encontra segurança correndo para Deus','Que havia uma torre com esse nome','Que Deus mora numa torre'],
+    ops:['Que o justo encontra segurança correndo para Deus','Que o nome de Deus deve ser gravado nas torres da cidade','Que só dentro do templo o justo estava seguro'],
     com:'Torre forte é o nome do Senhor; para ela correrá o justo (Pv 18:10).', refs:'Pv 18:10-11'}
   ],
   comparar:{t:'o amigo verdadeiro', passagens:[
@@ -110,12 +110,12 @@ CAPS.push({...SALOMAO, id:'pv-10', title:'Provérbios 19–21: o conselho do Sen
   leitura:'Deuteronômio 25:13-16; Provérbios 19–21; Miqueias 6:6-8; Mateus 25:31-46; Efésios 5:15-18; 1 Coríntios 15:57',
   interpretar:[
    {q:'Por que ajudar o pobre é "emprestar ao Senhor"?',
-    ops:['Porque Deus considera feito a ele e retribui','Porque o pobre devolve','Porque é obrigatório por lei'],
+    ops:['Porque Deus considera feito a ele e retribui','Porque o pobre fica obrigado a devolver tudo com juros','Porque o dinheiro dos pobres era guardado no templo'],
     com:'Ao Senhor empresta o que se compadece do pobre, e ele lhe pagará (Pv 19:17).', refs:'Pv 19:17; Mt 25:40'},
    {q:'O que significam "dois pesos e duas medidas"?',
     com:'Desonestidade, usar uma medida para comprar e outra para vender; Deus abomina isso (Pv 20:10; Dt 25:13-16).', refs:'Pv 20:10,23'},
    {q:'O que Pv 21:1 ensina sobre o poder de Deus?',
-    ops:['Que até o coração dos reis está nas mãos dele','Que os reis são mais fortes','Que Deus não governa'],
+    ops:['Que até o coração dos reis está nas mãos dele','Que o rei pode mudar a vontade de Deus','Que Deus só fala com reis e sacerdotes'],
     com:'Como ribeiros de águas, assim é o coração do rei na mão do Senhor (Pv 21:1).', refs:'Pv 21:1,30-31'}
   ],
   comparar:{t:'o propósito de Deus', passagens:[
@@ -172,12 +172,12 @@ CAPS.push({...SALOMAO, id:'pv-11', title:'Provérbios 22–24: as palavras dos s
   leitura:'Deuteronômio 6:6-9; Provérbios 22–24; Miqueias 7:7-8; 2 Coríntios 4:7-10; Efésios 6:1-4; 2 Timóteo 3:14-17',
   interpretar:[
    {q:'O que Pv 22:6 ensina aos pais?',
-    ops:['A ensinar o caminho de Deus desde cedo','A deixar a criança escolher sozinha','A só castigar'],
+    ops:['A ensinar o caminho de Deus desde cedo','A deixar o filho escolher sozinho','A mandar os filhos cedo para longe de casa'],
     com:'Instrui o menino no caminho em que deve andar (Pv 22:6).', refs:'Pv 22:6; Dt 6:6-7'},
    {q:'Por que o pai pede o coração do filho?',
     com:'Porque a sabedoria não é só obediência por fora; nasce de um coração entregue (Pv 23:26; 4:23).', refs:'Pv 23:15-26'},
    {q:'O que diferencia o justo em Pv 24:16?',
-    ops:['Ele se levanta depois de cair','Ele nunca cai','Ele não tenta'],
+    ops:['Ele se levanta depois de cair','Ele nunca cai em pecado','Ele não sofre como os outros'],
     com:'Sete vezes cairá o justo e se levantará (Pv 24:16).', refs:'Pv 24:16; Mq 7:8'}
   ],
   comparar:{t:'ensinar os filhos', passagens:[
@@ -235,12 +235,12 @@ CAPS.push({...JUDA, id:'pv-12', title:'Provérbios 25–27: os provérbios copia
   leitura:'2 Crônicas 29:1-11; Provérbios 25–27; Mateus 5:43-48; Romanos 12:17-21; Hebreus 10:24-25; Tiago 4:13-15',
   interpretar:[
    {q:'Por que estes provérbios estão ligados a Ezequias?',
-    ops:['Os homens dele os copiaram e organizaram durante a sua reforma','Ezequias os escreveu','Foram achados no templo'],
+    ops:['Os homens dele os copiaram e organizaram durante a sua reforma','Ezequias os escreveu sozinho enquanto estava doente em Jerusalém','Os homens dele os traduziram do egípcio a pedido de Isaías'],
     com:'Também estes são provérbios de Salomão, os quais transcreveram os homens de Ezequias (Pv 25:1).', refs:'Pv 25:1'},
    {q:'O que significa amontoar brasas sobre a cabeça do inimigo?',
     com:'Que a bondade inesperada envergonha e pode levar o inimigo a mudar; é vencer o mal com o bem (Pv 25:21-22; Rm 12:20-21).', refs:'Pv 25:21-22; Rm 12:20-21'},
    {q:'O que Pv 27:17 ensina sobre amizade?',
-    ops:['Que amigos verdadeiros ajudam um ao outro a crescer','Que amigos sempre concordam','Que é melhor não ter amigos'],
+    ops:['Que amigos verdadeiros ajudam um ao outro a crescer','Que amigos verdadeiros nunca discordam um do outro','Que é melhor ter poucos amigos para não brigar'],
     com:'Como o ferro com o ferro se aguça, assim o homem afia o rosto do seu amigo (Pv 27:17).', refs:'Pv 27:6,17'}
   ],
   comparar:{t:'amar o inimigo', passagens:[
@@ -296,12 +296,12 @@ CAPS.push({...JUDA, id:'pv-13', title:'Provérbios 28–29: o justo é ousado co
   leitura:'Salmo 32; Provérbios 28–29; Mateus 10:26-33; Atos 4:13,29-31; 5:29; 1 João 1:5-10',
   interpretar:[
    {q:'Por que o justo é ousado como o leão?',
-    ops:['Porque tem a consciência limpa e confia em Deus','Porque é forte fisicamente','Porque não tem inimigos'],
+    ops:['Porque tem a consciência limpa e confia em Deus','Porque é mais forte que os seus inimigos na batalha','Porque não sente medo de nada nem de ninguém'],
     com:'Qualquer justo está confiado como o filho do leão (Pv 28:1).', refs:'Pv 28:1'},
    {q:'Quais são os dois passos de Pv 28:13?',
     com:'Confessar o pecado e deixá-lo; esconder nunca traz prosperidade (Pv 28:13; Sl 32:5).', refs:'Pv 28:13; Sl 32:3-5'},
    {q:'O que é o "laço" de Pv 29:25?',
-    ops:['O medo das pessoas que prende e faz desobedecer a Deus','Uma corda para animais','Um nó de roupa'],
+    ops:['O medo das pessoas que prende e faz desobedecer a Deus','A corda que os caçadores usavam para pegar os pássaros da montanha','O amor às riquezas que faz a pessoa trabalhar sem descanso'],
     com:'O receio do homem armará laços, mas o que confia no Senhor será posto em alto retiro (Pv 29:25).', refs:'Pv 29:25; At 5:29'}
   ],
   comparar:{t:'confessar', passagens:[
@@ -358,12 +358,12 @@ CAPS.push({...SALOMAO, id:'pv-14', title:'Provérbios 30: as palavras de Agur', 
   leitura:'Deuteronômio 8:11-18; Provérbios 30; Mateus 6:9-13; João 3:13-16; Filipenses 4:11-13; 1 Timóteo 6:6-10',
   interpretar:[
    {q:'Como Agur começa as suas palavras?',
-    ops:['Confessando que não aprendeu a sabedoria','Dizendo que é o mais sábio','Pedindo riquezas'],
+    ops:['Confessando que não aprendeu a sabedoria','Dizendo que é o mais sábio de todos','Contando a história da sua família'],
     com:'Não aprendi a sabedoria, nem tenho o conhecimento do santo (Pv 30:3).', refs:'Pv 30:2-3'},
    {q:'Que perguntas Agur faz em Pv 30:4?',
     com:'Quem subiu ao céu e desceu, quem governa o vento e a água, e qual é o nome de Deus e do seu Filho: perguntas que apontam para o Criador e para o Filho (Pv 30:4; Jo 3:13).', refs:'Pv 30:4; Jo 3:13'},
    {q:'Por que Agur pede o "pão da minha porção acostumada"?',
-    ops:['Para não esquecer Deus na riqueza nem roubar na pobreza','Para economizar','Porque não gosta de comida'],
+    ops:['Para não esquecer Deus na riqueza nem roubar na pobreza','Para não ter de trabalhar no campo nem depender dos seus filhos','Para poder jejuar com mais facilidade durante as festas do ano'],
     com:'Para que... de farto te não negue... ou que, empobrecendo, venha a furtar (Pv 30:9).', refs:'Pv 30:7-9'}
   ],
   comparar:{t:'quem subiu e desceu', passagens:[
@@ -421,12 +421,12 @@ CAPS.push({...SALOMAO, id:'pv-15', title:'Provérbios 31: a mulher virtuosa', re
   leitura:'Rute 3:11; Provérbios 1:7; 31; Efésios 5:25-27; Tiago 1:27; 1 Pedro 3:1-6',
   interpretar:[
    {q:'Qual foi o principal conselho da mãe de Lemuel?',
-    ops:['Defender os que não têm voz e fazer justiça aos pobres','Ficar rico','Ter muitas esposas'],
+    ops:['Defender os que não têm voz e fazer justiça aos pobres','Juntar riquezas para o reino e fazer alianças com os vizinhos','Casar cedo e ter muitos filhos para herdar o trono'],
     com:'Abre a tua boca a favor do mudo... faze justiça aos pobres e aos necessitados (Pv 31:8-9).', refs:'Pv 31:1-9'},
    {q:'O que é especial no poema da mulher virtuosa?',
     com:'É um acróstico que mostra a sabedoria vivida no trabalho, na família, nos negócios e na generosidade (Pv 31:10-31).', refs:'Pv 31:10-31'},
    {q:'Como o livro de Provérbios começa e termina?',
-    ops:['Com o temor do Senhor','Com riquezas','Com guerras'],
+    ops:['Com o temor do Senhor','Com a coroação de Salomão','Com elogios à riqueza e à fama'],
     com:'O temor do Senhor é o princípio da ciência (Pv 1:7)... a mulher que teme ao Senhor, essa será louvada (Pv 31:30).', refs:'Pv 1:7; 31:30'}
   ],
   comparar:{t:'a beleza que não passa', passagens:[

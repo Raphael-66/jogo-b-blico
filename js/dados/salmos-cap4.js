@@ -50,12 +50,12 @@ CAPS.push({...REINO, id:'sl-22', title:'Salmos 69–71: não me desampares na ve
   leitura:'Salmos 69–71; João 2:13-17; 15:25; 19:28-30; Romanos 15:3; 2 Timóteo 1:3-5',
   interpretar:[
    {q:'Por que o Salmo 69 é ligado a Jesus?',
-    ops:['Porque o zelo pela casa de Deus e o vinagre na sede se cumpriram nele','Porque fala de um rei rico','Porque foi escrito por Pedro'],
+    ops:['Porque o zelo pela casa de Deus e o vinagre na sede se cumpriram nele','Porque Davi escreveu este salmo na própria noite em que Jesus nasceu','Porque os discípulos o cantaram na entrada de Jerusalém'],
     com:'O zelo da tua casa me devorou... na minha sede me deram a beber vinagre (Sl 69:9,21; Jo 2:17; 19:28-29).', refs:'Sl 69:9,21'},
    {q:'O que o Salmo 71 mostra sobre a fé na velhice?',
     com:'Que Deus é fiel desde o nascimento até os cabelos brancos e que os idosos têm a missão de anunciar a sua força aos mais novos (Sl 71:5-6,17-18).', refs:'Sl 71:5-9,17-18'},
    {q:'Qual é o pedido do Salmo 70?',
-    ops:['Que Deus se apresse em livrar','Que Deus espere','Que Deus castigue o salmista'],
+    ops:['Que Deus se apresse em livrar','Que Deus espere um pouco mais','Que Deus lhe dê uma vida mais longa'],
     com:'Apressa-te, ó Deus, em me livrar (Sl 70:1).', refs:'Sl 70:1,5'}
   ],
   comparar:{t:'fel e vinagre', passagens:[
@@ -113,12 +113,12 @@ CAPS.push({...SALOMAO, id:'sl-23', title:'Salmo 72: o reino do Filho do rei', re
   leitura:'Gênesis 12:3; 1 Reis 3:5-14; 10:1-10; Salmo 72; Isaías 11:1-5; 60:1-6; Mateus 2:1-11; Lucas 4:16-21',
   interpretar:[
    {q:'Qual é a principal marca do rei no Salmo 72?',
-    ops:['Justiça e cuidado com os pobres','Riqueza e luxo','Muitas guerras'],
+    ops:['Justiça e cuidado com os pobres','Riqueza e um exército sem igual','Idade e experiência na guerra'],
     com:'Julgará os aflitos do povo, salvará os filhos do necessitado (Sl 72:4).', refs:'Sl 72:1-4,12-14'},
    {q:'Por que o salmo vai além de Salomão?',
     com:'Porque fala de um reino eterno, enquanto durar o sol, sobre todas as nações; Salomão morreu e o reino se dividiu (Sl 72:5,8,17).', refs:'Sl 72:5,8,17'},
    {q:'Como o Salmo 72:17 se liga a Abraão?',
-    ops:['Repete a promessa de bênção a todas as nações','Fala da guerra de Abraão','Não se liga'],
+    ops:['Repete a promessa de bênção a todas as nações','Conta de novo a viagem de Abraão até a terra de Canaã','Mostra que Abraão foi rei antes de Davi e Salomão'],
     com:'Os homens serão abençoados nele; todas as nações lhe chamarão bem-aventurado (Sl 72:17; Gn 12:3).', refs:'Sl 72:17; Gn 12:3'}
   ],
   comparar:{t:'os reis trazem presentes', passagens:[
@@ -176,12 +176,12 @@ CAPS.push({...SALOMAO, id:'sl-24', title:'Salmo 73: Asafe, quando entrei no sant
   leitura:'Jó 21:7-15; Salmos 37; 73; Filipenses 3:7-14; 4:10-13; Tiago 4:1-8; Hebreus 10:19-25',
   interpretar:[
    {q:'Qual foi a crise de Asafe?',
-    ops:['Inveja dos ímpios prósperos e dúvida se valia a pena ser fiel','Doença','Guerra'],
+    ops:['Inveja dos ímpios prósperos e dúvida se valia a pena ser fiel','Medo dos babilônios que cercavam a cidade e queriam queimar o templo','Tristeza pela morte de Davi e dúvida sobre quem seria o novo rei'],
     com:'Eu tinha inveja dos soberbos... em vão tenho purificado o meu coração (Sl 73:3,13).', refs:'Sl 73:2-14'},
    {q:'O que mudou quando Asafe entrou no santuário?',
     com:'Viu o fim dos ímpios e lembrou que Deus estava com ele, o guiava e o receberia em glória (Sl 73:17-24).', refs:'Sl 73:16-24'},
    {q:'Qual foi a conclusão de Asafe?',
-    ops:['Deus é a sua porção, e estar perto dele é o bem maior','Que devia ficar rico','Que Deus era injusto'],
+    ops:['Deus é a sua porção, e estar perto dele é o bem maior','Os ímpios são mais felizes, e não vale a pena ser fiel a Deus','A riqueza é a melhor prova de que alguém agrada a Deus'],
     com:'Deus é a fortaleza do meu coração e a minha porção para sempre... bom é aproximar-me de Deus (Sl 73:26,28).', refs:'Sl 73:25-28'}
   ],
   comparar:{t:'a porção', passagens:[
@@ -239,12 +239,12 @@ CAPS.push({...EXILIO, id:'sl-25', title:'Salmos 74 e 79: os inimigos queimaram o
   leitura:'2 Reis 25:8-17; Salmos 74; 79; Lamentações 2; Daniel 9:16-19; Lucas 19:41-44; João 2:18-22',
   interpretar:[
    {q:'Que fato histórico estes salmos lamentam?',
-    ops:['A destruição de Jerusalém e do templo pelos babilônios','A saída do Egito','A morte de Saul'],
+    ops:['A destruição de Jerusalém e do templo pelos babilônios','A derrota de Saul e dos seus filhos no monte Gilboa para os filisteus','A saída de Davi da cidade por causa da revolta do seu filho Absalão'],
     com:'Lançaram fogo ao teu santuário (Sl 74:7); reduziram Jerusalém a montões de pedras (Sl 79:1).', refs:'Sl 74:3-8; 79:1; 2Rs 25:9'},
    {q:'Por que lembrar a criação e o mar Vermelho no meio da tragédia?',
     com:'Porque o Deus que fez tudo e abriu o mar continua sendo Rei e pode restaurar o seu povo (Sl 74:12-17).', refs:'Sl 74:12-17'},
    {q:'Em que se baseia o pedido de perdão do Salmo 79?',
-    ops:['Na glória do nome de Deus','Nos méritos do povo','Na força de Jerusalém'],
+    ops:['Na glória do nome de Deus','Nas boas obras do povo','No tamanho do castigo'],
     com:'Pela glória do teu nome... perdoa os nossos pecados por amor do teu nome (Sl 79:9).', refs:'Sl 79:8-9; Dn 9:19'}
   ],
   comparar:{t:'por amor do teu nome', passagens:[
@@ -302,12 +302,12 @@ CAPS.push({...SALOMAO, id:'sl-26', title:'Salmos 75–78: Asafe, a história de 
   leitura:'Deuteronômio 6:4-9; Salmos 75–78; Lamentações 3:19-26; Mateus 13:34-35; Lucas 22:19; 2 Timóteo 3:14-17',
   interpretar:[
    {q:'Como Asafe saiu da angústia no Salmo 77?',
-    ops:['Lembrando as obras antigas de Deus','Ignorando os sentimentos','Desistindo de orar'],
+    ops:['Lembrando as obras antigas de Deus','Esquecendo o passado e dormindo a noite','Contando a sua dor aos sacerdotes'],
     com:'Lembrar-me-ei, pois, das obras do Senhor (Sl 77:11).', refs:'Sl 77:7-15'},
    {q:'Qual é o objetivo do Salmo 78?',
     com:'Passar a história de Deus de geração em geração, para que os filhos confiem nele e não repitam os erros dos pais (Sl 78:4-8).', refs:'Sl 78:1-8'},
    {q:'Como termina a história do Salmo 78?',
-    ops:['Com Deus escolhendo Davi para pastorear o seu povo','Com o povo destruído','Com o Egito'],
+    ops:['Com Deus escolhendo Davi para pastorear o seu povo','Com Deus deixando Israel para morar entre os filisteus','Com Efraim recebendo o templo e o trono para sempre'],
     com:'Também escolheu a Davi... e o tirou dos apriscos das ovelhas (Sl 78:70).', refs:'Sl 78:67-72'}
   ],
   comparar:{t:'contar aos filhos', passagens:[
@@ -364,12 +364,12 @@ CAPS.push({...REIS, id:'sl-27', title:'Salmo 80: ó Pastor de Israel, faze respl
   leitura:'Números 6:24-26; 2 Reis 17:5-23; Salmo 80; Isaías 5:1-7; João 15:1-8; 2 Coríntios 4:6',
   interpretar:[
    {q:'O que significa "faze resplandecer o teu rosto"?',
-    ops:['Pedir o favor e a presença de Deus, como na bênção de Arão','Pedir sol para a colheita','Pedir que Deus apareça como pessoa'],
+    ops:['Pedir o favor e a presença de Deus, como na bênção de Arão','Pedir que o sol volte a brilhar depois de muitos dias de chuva','Pedir para ver a Deus com os olhos, como viu Moisés'],
     com:'O Senhor faça resplandecer o seu rosto sobre ti (Nm 6:25; Sl 80:3).', refs:'Nm 6:25; Sl 80:3,7,19'},
    {q:'O que a imagem da vinha ensina?',
     com:'Que Israel foi plantado e cuidado por Deus; sem a proteção dele, a vinha é destruída (Sl 80:8-16).', refs:'Sl 80:8-16; Is 5:1-7'},
    {q:'Quem é o "homem da tua destra"?',
-    ops:['Aponta para Jesus, o Filho do Homem à direita de Deus','Moisés','Um anjo'],
+    ops:['Aponta para Jesus, o Filho do Homem à direita de Deus','Aponta para Arão, o sumo sacerdote que ficava ao lado de Moisés','Aponta para Golias, o homem que se levantou contra Israel'],
     com:'Seja a tua mão sobre o homem da tua destra, sobre o filho do homem (Sl 80:17; Mc 14:62).', refs:'Sl 80:17; Mc 14:62'}
   ],
   comparar:{t:'a vinha', passagens:[
@@ -427,12 +427,12 @@ CAPS.push({...SALOMAO, id:'sl-28', title:'Salmos 81–84: quão amáveis são os
   leitura:'1 Crônicas 26:1-19; Salmos 81–84; Mateus 10:29-31; João 10:34-36; 14:1-3; Apocalipse 21:1-4',
   interpretar:[
    {q:'O que Deus queria fazer pelo povo no Salmo 81?',
-    ops:['Enchê-lo de bem, se o povo o ouvisse','Castigá-lo sem motivo','Deixá-lo sozinho'],
+    ops:['Enchê-lo de bem, se o povo o ouvisse','Fazê-lo voltar ao Egito, se não obedecesse','Deixá-lo viver sem lei nem sacerdotes'],
     com:'Abre bem a tua boca, e ta encherei. Mas o meu povo não quis ouvir a minha voz (Sl 81:10-11).', refs:'Sl 81:10-16'},
    {q:'Por que o salmista inveja o pardal e a andorinha?',
     com:'Porque eles moram perto do altar de Deus, e ele deseja estar sempre na presença do Senhor (Sl 84:2-4).', refs:'Sl 84:1-4'},
    {q:'O que significa preferir "estar à porta" da casa de Deus?',
-    ops:['Que o serviço mais humilde perto de Deus vale mais que tudo longe dele','Que ele queria ser rico','Que não gostava de entrar'],
+    ops:['Que o serviço mais humilde perto de Deus vale mais que tudo longe dele','Que é melhor visitar a casa de Deus depressa e voltar logo para a própria casa','Que os porteiros do templo ganhavam mais que os outros levitas'],
     com:'Preferiria estar à porta da Casa do meu Deus, a habitar nas tendas da impiedade (Sl 84:10).', refs:'Sl 84:10-12'}
   ],
   comparar:{t:'a casa de Deus', passagens:[

@@ -48,12 +48,12 @@ CAPS.push({...REIS, id:'jl-01', title:'Joel 1: a praga de gafanhotos', ref:'Jl 1
   leitura:'Deuteronômio 28:38-42; Joel 1; 2 Crônicas 7:13-14; Tiago 4:8-10',
   interpretar:[
    {q:'Por que Joel manda contar a praga às gerações seguintes?',
-    ops:['Para que aprendessem a lição de Deus por trás do desastre','Para assustar as crianças','Para registrar o clima'],
+    ops:['Para que aprendessem a lição de Deus por trás do desastre','Para que soubessem quais plantas resistem melhor aos gafanhotos','Para que os netos cobrassem dos vizinhos o prejuízo da colheita'],
     com:'Contai-o a vossos filhos, e vossos filhos, a seus filhos (Jl 1:3).', refs:'Jl 1:2-3'},
    {q:'Como a praga afetou a adoração?',
     com:'Sem colheita, não havia ofertas de cereal e vinho no templo, e os sacerdotes ficaram de luto (Jl 1:9,13).', refs:'Jl 1:9-13'},
    {q:'Qual foi a resposta que Joel pediu?',
-    ops:['Jejum, assembleia e clamor ao Senhor','Fugir para o Egito','Plantar de novo e esquecer'],
+    ops:['Jejum, assembleia e clamor ao Senhor','Trabalho dobrado para salvar o resto da colheita','Uma aliança com os povos vizinhos'],
     com:'Santificai um jejum... e clamai ao Senhor (Jl 1:14).', refs:'Jl 1:14'}
   ],
   comparar:{t:'clamar na crise', passagens:[
@@ -109,12 +109,12 @@ CAPS.push({...REIS, id:'jl-02', title:'Joel 2:1-27: rasgai o vosso coração', r
   leitura:'Êxodo 34:6-7; Salmo 51:16-17; Joel 2:1-27; Jonas 4:2; 2 Coríntios 7:9-10',
   interpretar:[
    {q:'O que é o "dia do Senhor" em Joel 2?',
-    ops:['O dia em que Deus intervém com juízo, terrível para quem não se arrepende','Um feriado','O sábado'],
+    ops:['O dia em que Deus intervém com juízo, terrível para quem não se arrepende','O dia de descanso semanal, em que ninguém podia trabalhar nem acender fogo em casa','O dia da colheita, em que todos traziam ao templo os primeiros frutos da terra'],
     com:'Porque o dia do Senhor é grande e mui terrível, e quem o poderá sofrer? (Jl 2:11).', refs:'Jl 2:1-11'},
    {q:'O que significa rasgar o coração e não as vestes?',
     com:'Arrepender-se de verdade, por dentro, e não só com sinais externos (Jl 2:13; Sl 51:17).', refs:'Jl 2:12-13'},
    {q:'Em que se baseia a esperança do povo?',
-    ops:['No caráter de Deus: misericordioso, compassivo, tardio em irar-se','Na força do exército','Na colheita'],
+    ops:['No caráter de Deus: misericordioso, compassivo, tardio em irar-se','No arrependimento do rei: ele rasgou as vestes e jejuou por todos','Nos sacrifícios dos sacerdotes, que ofereceram os últimos animais'],
     com:'Porque ele é misericordioso, e compassivo, e tardio em irar-se (Jl 2:13).', refs:'Jl 2:13-14; Êx 34:6'}
   ],
   comparar:{t:'o caráter de Deus', passagens:[
@@ -170,12 +170,12 @@ CAPS.push({...REIS, id:'jl-03', title:'Joel 2:28-32: derramarei o meu Espírito'
   leitura:'Números 11:24-29; Joel 2:28-32; Atos 2:1-41; Romanos 10:9-13; Gálatas 3:26-29',
   interpretar:[
    {q:'O que havia de novo na promessa do Espírito em Joel?',
-    ops:['O Espírito viria sobre todo o povo, sem distinção, não só sobre alguns líderes','O Espírito viria só sobre os reis','O Espírito iria embora'],
+    ops:['O Espírito viria sobre todo o povo, sem distinção, não só sobre alguns líderes','O Espírito viria só sobre os sacerdotes, e não mais sobre os profetas e os reis de Israel','O Espírito viria pela primeira vez ao mundo, porque antes disso ele nunca tinha agido'],
     com:'Derramarei o meu Espírito sobre toda a carne... e também sobre os servos e sobre as servas (Jl 2:28-29).', refs:'Jl 2:28-29; Nm 11:29'},
    {q:'Quando a promessa se cumpriu, segundo Pedro?',
     com:'No dia de Pentecostes, quando o Espírito desceu sobre os discípulos (At 2:16-18).', refs:'At 2:1-21'},
    {q:'Como Paulo usa Jl 2:32?',
-    ops:['Para mostrar que qualquer pessoa, judeu ou grego, que invocar o Senhor será salva','Para falar de Israel apenas','Não usa'],
+    ops:['Para mostrar que qualquer pessoa, judeu ou grego, que invocar o Senhor será salva','Para mostrar que só os que falam a língua hebraica podem invocar o nome do Senhor','Para mostrar que basta repetir o nome do Senhor, mesmo sem crer nele de coração'],
     com:'Todo aquele que invocar o nome do Senhor será salvo (Rm 10:13).', refs:'Rm 10:12-13'}
   ],
   comparar:{t:'o Espírito derramado', passagens:[
@@ -231,12 +231,12 @@ CAPS.push({...REIS, id:'jl-04', title:'Joel 3: o vale da decisão', ref:'Jl 3',
   leitura:'2 Crônicas 20:20-26; Joel 3; Ezequiel 47:1-12; João 7:37-39; Apocalipse 21:1-4; 22:1-5',
   interpretar:[
    {q:'Por que as nações são julgadas em Joel 3?',
-    ops:['Por espalharem, venderem e maltratarem o povo de Deus','Por plantarem demais','Por adorarem o Senhor'],
+    ops:['Por espalharem, venderem e maltratarem o povo de Deus','Por se recusarem a adorar no templo de Jerusalém nas festas','Por terem plantado vinhas nas terras altas de Judá'],
     com:'Por causa do meu povo e da minha herança, Israel, a quem elas espalharam (Jl 3:2).', refs:'Jl 3:1-8'},
    {q:'O que é o "vale da decisão"?',
     com:'O lugar do veredito de Deus sobre as nações no dia do Senhor (Jl 3:14).', refs:'Jl 3:12-16'},
    {q:'Como termina o livro de Joel?',
-    ops:['Com a terra renovada, uma fonte da casa de Deus e o Senhor habitando em Sião','Com a destruição total','Com uma nova praga'],
+    ops:['Com a terra renovada, uma fonte da casa de Deus e o Senhor habitando em Sião','Com uma nova praga de gafanhotos, a terra seca e o povo pedindo socorro outra vez','Com a construção do segundo templo, as portas da cidade e a festa das colheitas'],
     com:'E sairá uma fonte da Casa do Senhor... E o Senhor habitará em Sião (Jl 3:18,21).', refs:'Jl 3:17-21'}
   ],
   comparar:{t:'o rio que sai da casa de Deus', passagens:[

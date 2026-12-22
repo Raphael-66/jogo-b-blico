@@ -51,12 +51,12 @@ CAPS.push({...RET, id:'ag-01', title:'Ageu 1: considerai os vossos caminhos', re
   leitura:'Esdras 4:24 – 5:2; Ageu 1; Mateus 6:25-34; 1 Pedro 2:4-5',
   interpretar:[
    {q:'Qual era o problema de prioridades do povo?',
-    ops:['Cuidavam das próprias casas e deixavam a casa de Deus em ruínas','Não tinham casas','Trabalhavam demais no templo'],
+    ops:['Cuidavam das próprias casas e deixavam a casa de Deus em ruínas','Trabalhavam tanto no templo que deixavam as próprias famílias passar fome','Queriam construir um palácio para Zorobabel antes de fazer os muros'],
     com:'É para vós tempo de habitardes nas vossas casas estucadas, e esta casa há de ficar deserta? (Ag 1:4).', refs:'Ag 1:2-4'},
    {q:'Por que o trabalho do povo não rendia?',
     com:'Porque Deus retinha a bênção enquanto a sua casa estava abandonada (Ag 1:9-11).', refs:'Ag 1:6-11'},
    {q:'O que aconteceu quando o povo obedeceu?',
-    ops:['Deus prometeu a sua presença e despertou o ânimo de todos','Nada mudou','Deus os castigou'],
+    ops:['Deus prometeu a sua presença e despertou o ânimo de todos','Deus mandou logo muito ouro e terminou a obra num só dia','Deus disse que era tarde e que o templo não seria mais aceito'],
     com:'Eu sou convosco, diz o Senhor. E o Senhor suscitou o espírito de Zorobabel (Ag 1:13-14).', refs:'Ag 1:12-15'}
   ],
   comparar:{t:'primeiro o reino', passagens:[
@@ -113,12 +113,12 @@ CAPS.push({...RET, id:'ag-02', title:'Ageu 2: a glória desta última casa', ref
   leitura:'Esdras 3:10-13; Jeremias 22:24-30; Ageu 2; Lucas 2:22-32; João 2:18-22; Hebreus 12:25-29',
   interpretar:[
    {q:'Como Deus anima o povo desanimado em Ag 2:4-5?',
-    ops:['Mandando ser forte e trabalhar, porque ele está com eles e o seu Espírito habita entre eles','Prometendo muito ouro','Mandando parar a obra'],
+    ops:['Mandando ser forte e trabalhar, porque ele está com eles e o seu Espírito habita entre eles','Mandando descansar um ano, porque a obra era pesada demais e o povo precisava juntar forças','Mandando voltar à Babilônia para buscar mais ouro, porque o templo devia ser como o antigo'],
     com:'Esforçai-vos... e trabalhai; porque eu sou convosco (Ag 2:4).', refs:'Ag 2:4-5'},
    {q:'Por que a glória do segundo templo seria maior?',
     com:'Porque o Desejado das nações viria a ele: Jesus esteve naquele templo (Ag 2:7-9; Lc 2:27-32).', refs:'Ag 2:6-9'},
    {q:'O que o anel de selar significa para Zorobabel?',
-    ops:['Que Deus o escolheu e manteve viva a linhagem de Davi','Que ele seria joalheiro','Que ele seria rejeitado'],
+    ops:['Que Deus o escolheu e manteve viva a linhagem de Davi','Que ele se casaria com a filha do rei da Pérsia em Jerusalém','Que ele deixaria de ser governador para se tornar sacerdote'],
     com:'Te farei como um anel de selar; porque te escolhi (Ag 2:23).', refs:'Ag 2:23; Jr 22:24'}
   ],
   comparar:{t:'a glória na casa', passagens:[
@@ -176,12 +176,12 @@ CAPS.push({...RET, id:'zc-01', title:'Zacarias 1–2: tornai-vos para mim', ref:
   leitura:'Deuteronômio 32:10; Zacarias 1–2; Tiago 4:7-10; João 1:14; Apocalipse 21:1-4',
   interpretar:[
    {q:'O que o chamado de Zc 1:3 mostra sobre Deus?',
-    ops:['Que ele está pronto a voltar para quem volta para ele','Que ele está longe para sempre','Que ele não ouve'],
+    ops:['Que ele está pronto a voltar para quem volta para ele','Que ele nunca mais volta para quem o deixou uma vez na vida','Que ele volta primeiro, mesmo que ninguém queira mudar'],
     com:'Tornai-vos para mim... e eu me tornarei para vós (Zc 1:3).', refs:'Zc 1:2-6'},
    {q:'Quem intercede por Jerusalém na primeira visão?',
     com:'O anjo do Senhor, perguntando até quando Deus deixaria a cidade sem compaixão (Zc 1:12).', refs:'Zc 1:11-13'},
    {q:'Por que Jerusalém não precisaria de muros?',
-    ops:['Porque o próprio Senhor seria um muro de fogo ao redor dela','Porque não teria inimigos','Porque seria pequena'],
+    ops:['Porque o próprio Senhor seria um muro de fogo ao redor dela','Porque a cidade ficaria vazia e não haveria mais nada para proteger','Porque os reis da Pérsia deixariam ali um exército para guardá-la'],
     com:'Serei para ela um muro de fogo em redor (Zc 2:5).', refs:'Zc 2:4-5'}
   ],
   comparar:{t:'Deus no meio do seu povo', passagens:[
@@ -237,12 +237,12 @@ CAPS.push({...RET, id:'zc-02', title:'Zacarias 3: Josué, o sumo sacerdote, e o 
   leitura:'Êxodo 28:36-38; Isaías 61:10; Zacarias 3; Romanos 8:31-34; Hebreus 10:10-14; Apocalipse 12:10-11',
   interpretar:[
    {q:'O que Josué representava na visão?',
-    ops:['O povo culpado diante de Deus, por meio do seu sumo sacerdote','Apenas a si mesmo','O rei da Pérsia'],
+    ops:['O povo culpado diante de Deus, por meio do seu sumo sacerdote','Os anjos que serviam no céu, por meio do seu chefe Miguel','O povo sem pecado, que não precisava de perdão algum'],
     com:'Josué, vestido de vestes sujas, estava diante do anjo (Zc 3:3).', refs:'Zc 3:1-3'},
    {q:'Quem limpa Josué?',
     com:'O próprio Deus: manda tirar as roupas sujas, tira o pecado e o veste de novo (Zc 3:4-5).', refs:'Zc 3:4-5'},
    {q:'Quem é o Renovo prometido?',
-    ops:['O Messias, o broto da linhagem de Davi','Um rei persa','Uma planta'],
+    ops:['O Messias, o broto da linhagem de Davi','Zorobabel, o governador nomeado pelos persas','Um anjo enviado para limpar o templo'],
     com:'Eis que eu farei vir o meu servo, o Renovo (Zc 3:8).', refs:'Zc 3:8; Is 11:1; Jr 23:5'}
   ],
   comparar:{t:'o acusador vencido', passagens:[
@@ -298,12 +298,12 @@ CAPS.push({...RET, id:'zc-03', title:'Zacarias 4: não por força, nem por viol�
   leitura:'Êxodo 27:20-21; Esdras 6:14-16; Zacarias 4; Mateus 13:31-33; Atos 1:8; 1 Coríntios 2:1-5',
   interpretar:[
    {q:'O que as oliveiras que abastecem o candelabro ensinam?',
-    ops:['Que a luz de Deus depende de uma fonte viva, o seu Espírito, e não do esforço humano','Que é preciso plantar oliveiras','Que o templo era rico'],
+    ops:['Que a luz de Deus depende de uma fonte viva, o seu Espírito, e não do esforço humano','Que os sacerdotes deviam plantar oliveiras para que nunca faltasse azeite no templo','Que a luz de Deus se apaga toda vez que o povo se esquece de cuidar das lâmpadas'],
     com:'Não por força, nem por violência, mas pelo meu Espírito (Zc 4:6).', refs:'Zc 4:2-6'},
    {q:'O que era a "grande montanha" diante de Zorobabel?',
     com:'Os obstáculos que pareciam impossíveis: oposição, desânimo e falta de recursos para terminar o templo (Zc 4:7).', refs:'Zc 4:7; Ed 4:4-5'},
    {q:'Por que não desprezar o dia das coisas pequenas?',
-    ops:['Porque Deus se alegra com os começos humildes e os completa','Porque coisas pequenas não importam','Porque tudo pequeno é ruim'],
+    ops:['Porque Deus se alegra com os começos humildes e os completa','Porque as coisas pequenas custam menos e dão menos trabalho ao povo','Porque Deus nunca faz coisas grandes, só obras simples e pequenas'],
     com:'Porque quem despreza o dia das coisas pequenas? (Zc 4:10).', refs:'Zc 4:9-10'}
   ],
   comparar:{t:'não por força', passagens:[
@@ -359,12 +359,12 @@ CAPS.push({...RET, id:'zc-04', title:'Zacarias 5–6: o rolo voante e a coroa', 
   leitura:'Salmo 110; Zacarias 5–6; Gálatas 3:10-14; Hebreus 7:1-3,23-28; 8:1-2',
   interpretar:[
    {q:'O que o rolo voante representa?',
-    ops:['A lei de Deus trazendo maldição sobre quem a quebra','Uma carta do rei','Uma pipa'],
+    ops:['A lei de Deus trazendo maldição sobre quem a quebra','Uma carta do rei da Pérsia com novas ordens para os judeus','A lista das famílias que voltaram do exílio para Judá'],
     com:'Esta é a maldição que sairá pela face de toda a terra (Zc 5:3).', refs:'Zc 5:1-4'},
    {q:'O que significa a impiedade ser levada para Sinar?',
     com:'Que Deus removeria o pecado da terra do seu povo e o mandaria de volta à Babilônia, lugar do orgulho humano (Zc 5:5-11; Gn 11).', refs:'Zc 5:5-11'},
    {q:'Por que coroar um sumo sacerdote era tão marcante?',
-    ops:['Porque em Israel rei e sacerdote eram separados, e o Renovo uniria as duas funções','Porque Josué era rei','Porque era costume'],
+    ops:['Porque em Israel rei e sacerdote eram separados, e o Renovo uniria as duas funções','Porque o sumo sacerdote era muito jovem, e a coroa tinha sido feita para Zorobabel','Porque os persas proibiam qualquer coroa em Judá, e o povo corria risco de guerra'],
     com:'Assentar-se-á, e dominará no seu trono, e será sacerdote no seu trono (Zc 6:13).', refs:'Zc 6:11-13; Sl 110:4'}
   ],
   comparar:{t:'Rei e Sacerdote', passagens:[

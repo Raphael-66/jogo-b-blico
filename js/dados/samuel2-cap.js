@@ -51,12 +51,12 @@ CAPS.push({...ERA, id:'s2-01', title:'2 Samuel 1: o lamento de Davi, o cântico 
   leitura:'1 Samuel 31; 2 Samuel 1; Provérbios 24:17-18; Mateus 5:43-48; Romanos 12:14-21',
   interpretar:[
    {q:'Por que Davi chorou por Saul, que o perseguiu?',
-    ops:['Porque Saul era o ungido do Senhor e a queda dele era a ferida de Israel','Porque fingia','Porque queria a coroa'],
+    ops:['Porque Saul era o ungido do Senhor e a queda dele era a ferida de Israel','Porque tinha medo de ser acusado da morte dele pelos homens de Benjamim e de Gibeá','Porque Saul tinha deixado para ele, em testamento, a coroa e todos os seus bens'],
     com:'Prantearam... por Saul... e pelo povo do Senhor (2Sm 1:12). Davi não guardou rancor.', refs:'2Sm 1:11-12,19-24'},
    {q:'Por que Davi julgou o amalequita?',
     com:'Pela boca dele mesmo: disse ter matado o ungido do Senhor (2Sm 1:14-16). Davi mostrou que não subia ao trono por golpe.', refs:'2Sm 1:14-16; 4:9-12'},
    {q:'O que o cântico do arco mostra?',
-    ops:['Honra ao rei e amor profundo ao amigo','Desprezo por Saul','Alegria pela vitória'],
+    ops:['Honra ao rei e amor profundo ao amigo','Alívio pela morte do rei e do seu filho','Raiva dos que fugiram da batalha'],
     com:'Saul e Jônatas, tão amados... meu irmão Jônatas (2Sm 1:23,26).', refs:'2Sm 1:19-27'}
   ],
   comparar:{t:'chorar pelo inimigo', passagens:[
@@ -114,12 +114,12 @@ CAPS.push({...ERA, id:'s2-02', title:'2 Samuel 2–4: Davi rei em Hebrom; Abner 
   leitura:'2 Samuel 2–4; Salmo 37:7-11; Mateus 12:25; Romanos 12:17-21',
   interpretar:[
    {q:'Por que Davi não tomou o reino inteiro de uma vez?',
-    ops:['Esperou o tempo de Deus, sem usar força contra a casa de Saul','Não tinha soldados','Não queria reinar'],
+    ops:['Esperou o tempo de Deus, sem usar força contra a casa de Saul','Teve medo de Abner e preferiu ficar escondido na terra dos filisteus','Não queria ser rei de tantas tribos e pediu a Isbosete que governasse'],
     com:'Consultou ao Senhor (2Sm 2:1) e foi se fortalecendo (2Sm 3:1). O reino veio pelas mãos de Deus.', refs:'2Sm 2:1; 3:1; 5:1-3'},
    {q:'Por que a morte de Abner entristeceu Davi?',
     com:'Porque foi um assassinato por vingança que podia parecer ordem de Davi e porque Abner trazia a paz (2Sm 3:28-39).', refs:'2Sm 3:27-39'},
    {q:'O que Davi quis dizer com "sou hoje fraco, ainda que ungido"?',
-    ops:['Que não conseguia conter a violência dos seus próprios homens','Que estava doente','Que desistia de reinar'],
+    ops:['Que não conseguia conter a violência dos seus próprios homens','Que estava doente e não poderia ir ao enterro de Abner em Hebrom','Que a sua unção em Belém não tinha valor sem a aprovação das tribos'],
     com:'Estes filhos de Zeruia são mais duros do que eu (2Sm 3:39).', refs:'2Sm 3:39; 19:22'}
   ],
   comparar:{t:'esperar o reino', passagens:[
@@ -176,12 +176,12 @@ CAPS.push({...ERA, id:'s2-03', title:'2 Samuel 5: Davi rei de todo Israel; Jerus
   leitura:'Josué 15:63; 2 Samuel 5; 1 Crônicas 11:1-9; 14:8-17; Salmo 78:70-72; Hebreus 12:22-24',
   interpretar:[
    {q:'Por que Jerusalém foi uma boa escolha de capital?',
-    ops:['Ficava entre o norte e o sul e não pertencia a nenhuma tribo','Era a maior cidade do mundo','Ficava no litoral'],
+    ops:['Ficava entre o norte e o sul e não pertencia a nenhuma tribo','Ficava junto ao mar e tinha o maior porto de toda aquela costa','Era a cidade onde Davi tinha nascido e onde morava a sua família'],
     com:'Uma fortaleza neutra, entre Judá e Benjamim, nunca tomada antes (Js 15:63; 2Sm 5:6-7).', refs:'Js 15:63; 2Sm 5:6-9'},
    {q:'Para que Deus exaltou o reino de Davi?',
     com:'Por amor do seu povo (2Sm 5:12). O rei de Deus serve ao povo de Deus.', refs:'2Sm 5:2,12'},
    {q:'O que Davi fez antes de cada batalha?',
-    ops:['Consultou ao Senhor e esperou a resposta','Contou os soldados','Fez um sacrifício sozinho'],
+    ops:['Consultou ao Senhor e esperou a resposta','Consultou os anciãos e contou os seus soldados','Mandou espias e esperou o inimigo dormir'],
     com:'Davi consultou ao Senhor (2Sm 5:19,23) e fez como o Senhor lhe ordenara (2Sm 5:25).', refs:'2Sm 5:19-25'}
   ],
   comparar:{t:'Sião', passagens:[
@@ -239,12 +239,12 @@ CAPS.push({...ERA, id:'s2-04', title:'2 Samuel 6: a arca sobe a Jerusalém; Uzá
   leitura:'Números 4:15; 7:9; 1 Samuel 6:7; 2 Samuel 6; 1 Crônicas 15:1-28; Salmo 24; Hebreus 12:28-29',
   interpretar:[
    {q:'Qual foi o erro na primeira tentativa?',
-    ops:['Levar a arca num carro, do jeito dos filisteus, contra a lei','Levar a arca para Jerusalém','Cantar durante a viagem'],
+    ops:['Levar a arca num carro, do jeito dos filisteus, contra a lei','Levar a arca de noite, sem avisar os anciãos nem o povo de Jerusalém','Levar a arca pelos levitas, aos ombros, como faziam os povos vizinhos'],
     com:'Porquanto não o buscamos segundo a ordenança (1Cr 15:13). A lei mandava os levitas carregarem (Nm 4:15).', refs:'Nm 4:15; 2Sm 6:3; 1Cr 15:13-15'},
    {q:'Por que Davi dançou com tanta alegria?',
     com:'Porque a presença do Deus que o escolhera vinha morar no meio do povo, agora recebida do jeito certo (2Sm 6:14-15,21).', refs:'2Sm 6:12-21'},
    {q:'O que Mical não entendeu?',
-    ops:['Que diante de Deus a humildade é honra','Que Davi era rei','Que a arca era santa'],
+    ops:['Que diante de Deus a humildade é honra','Que Davi dançava só para agradar às servas','Que um rei nunca pode vestir roupa de linho'],
     com:'Ainda mais do que isto me envilecerei (2Sm 6:22). Quem se humilha será exaltado (Mt 23:12).', refs:'2Sm 6:20-22; Mt 23:12'}
   ],
   comparar:{t:'temor e alegria', passagens:[
@@ -301,12 +301,12 @@ CAPS.push({...ERA, id:'s2-05', title:'2 Samuel 7: a aliança com Davi, uma casa 
   leitura:'2 Samuel 7; 1 Crônicas 17; Salmo 89:19-37; Isaías 9:6-7; Lucas 1:30-33; Atos 2:29-36; Hebreus 1:5',
   interpretar:[
    {q:'Por que Deus não deixou Davi construir o templo?',
-    ops:['Deus queria primeiro dar a Davi uma promessa, e o templo seria do filho','Davi era pobre','Natã proibiu'],
+    ops:['Deus queria primeiro dar a Davi uma promessa, e o templo seria do filho','Davi era pobre demais para pagar a obra, e o ouro só chegaria no reinado seguinte','Deus não queria nenhum templo, nem no tempo de Davi nem no do seu filho'],
     com:'Não me edificarás casa... o Senhor te fará casa (2Sm 7:5,11). Crônicas acrescenta o motivo do sangue derramado (1Cr 22:8).', refs:'2Sm 7:5-13; 1Cr 22:8'},
    {q:'Quais são as partes da aliança com Davi?',
     com:'Um nome grande, um lugar para Israel, uma casa (dinastia), um descendente que construiria o templo, Deus como Pai dele e um trono para sempre (2Sm 7:9-16).', refs:'2Sm 7:9-16'},
    {q:'Quem cumpre por completo "o trono para sempre"?',
-    ops:['Jesus, o Filho de Davi','Salomão','Natã'],
+    ops:['Jesus, o Filho de Davi','Salomão, o construtor do templo','Josias, o rei que achou a lei'],
     com:'Reinará eternamente... e o seu Reino não terá fim (Lc 1:33).', refs:'Lc 1:32-33; At 2:30-36'}
   ],
   comparar:{t:'a casa de Davi', passagens:[
@@ -364,12 +364,12 @@ CAPS.push({...ERA, id:'s2-06', title:'2 Samuel 8–9: as vitórias de Davi e a b
   leitura:'1 Samuel 20:14-17; 2 Samuel 4:4; 8–9; 19:24-30; Lucas 14:12-24; Efésios 2:1-10',
   interpretar:[
    {q:'Por que Davi procurou alguém da casa de Saul?',
-    ops:['Para cumprir a aliança com Jônatas e mostrar a bondade de Deus','Para eliminar rivais','Para ganhar fama'],
+    ops:['Para cumprir a aliança com Jônatas e mostrar a bondade de Deus','Para saber se ainda havia alguém capaz de lhe tomar o trono de Israel','Para devolver a coroa à família de Saul, como tinha jurado ao povo'],
     com:'Para que lhe faça bem por amor de Jônatas (2Sm 9:1); a bondade de Deus (2Sm 9:3).', refs:'1Sm 20:14-17; 2Sm 9:1-3'},
    {q:'O que Mefibosete tinha para oferecer?',
     com:'Nada: era aleijado, escondido e se via como "cão morto" (2Sm 9:8). Recebeu tudo por causa de outro, Jônatas.', refs:'2Sm 9:3-8,13'},
    {q:'Como esta história ilustra o evangelho?',
-    ops:['O pecador fraco é recebido à mesa do Rei por amor de outro','Quem se esforça ganha a mesa','O rei precisava de Mefibosete'],
+    ops:['O pecador fraco é recebido à mesa do Rei por amor de outro','O pecador trabalha na casa do Rei até pagar toda a sua dívida','O pecador forte conquista a mesa do Rei pelos seus bons serviços'],
     com:'Nos vivificou... e nos fez assentar nos lugares celestiais, em Cristo Jesus (Ef 2:5-6).', refs:'2Sm 9:7-13; Ef 2:4-7'}
   ],
   comparar:{t:'à mesa do Rei', passagens:[

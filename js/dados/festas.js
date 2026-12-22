@@ -64,12 +64,12 @@ CAPS.push({...ERA, id:'f-sabado', title:'Festa 1: o sábado, o descanso do Senho
   leitura:'Gênesis 2:1-3; Êxodo 20:8-11; 31:12-17; Deuteronômio 5:12-15; Levítico 23:1-3; Marcos 2:23-28; Hebreus 4:1-11',
   interpretar:[
    {q:'Por que o sábado aparece antes de todas as festas anuais em Levítico 23?',
-    ops:['Porque é o descanso de Deus, o alvo para onde as outras festas apontam','Porque era a festa mais longa','Porque era guardado só pelos sacerdotes'],
+    ops:['Porque é o descanso de Deus, o alvo para onde as outras festas apontam','Porque o sábado foi a última festa a ser criada, já no tempo dos reis','Porque as outras festas eram só para os sacerdotes e o sábado para todos'],
     com:'O sábado é a base do calendário: toda semana o povo parava e lembrava que Deus é o Criador e o Redentor (Lv 23:3). Mackintosh diz que agora trabalhamos e descansaremos daqui a pouco: o sábado é amostra do descanso final.', refs:'Lv 23:3; Gn 2:2-3; Hb 4:9'},
    {q:'Deuteronômio 5:15 dá como motivo: foste servo no Egito. O que isso ensina?',
     com:'Que o descanso é presente de quem foi liberto. Um escravo não tem descanso; um povo resgatado tem. Por isso o sábado incluía o servo, o estrangeiro e os animais (Dt 5:14). O descanso era também justiça para os mais fracos.', refs:'Dt 5:12-15; Êx 23:12'},
    {q:'Segundo Hebreus 4:9-10, que repouso resta para o povo de Deus?',
-    ops:['O descanso de quem confia na obra de Deus e para de tentar se salvar sozinho','Só o descanso do corpo no fim de semana','Nenhum repouso'],
+    ops:['O descanso de quem confia na obra de Deus e para de tentar se salvar sozinho','O descanso de quem guarda todas as festas da lei e assim ganha o favor de Deus','O descanso de quem deixou o trabalho e já não precisa servir a mais ninguém'],
     com:'Aquele que entrou no seu repouso, ele próprio repousou de suas obras (Hb 4:10). O descanso verdadeiro é descansar em Cristo, que concluiu a obra: está consumado (Jo 19:30). E ele aponta para o descanso eterno com Deus.', refs:'Hb 4:1-11; Mt 11:28-30; Jo 19:30'}
   ],
   comparar:{t:'o descanso', passagens:[
@@ -135,12 +135,12 @@ CAPS.push({...ERA, id:'f-pascoa', title:'Festa 2: a Páscoa do Senhor', ref:'Lv 
   leitura:'Êxodo 12; Levítico 23:4-5; Números 9:1-14; Deuteronômio 16:1-7; Lucas 22:7-20; João 19:31-37; 1 Coríntios 5:7; 11:23-26',
   interpretar:[
    {q:'O que livrava uma casa na noite da Páscoa?',
-    ops:['O sangue do cordeiro nos umbrais','A família ser israelita','A casa ser bem construída'],
+    ops:['O sangue do cordeiro nos umbrais','A oração dos pais até a meia-noite','O pão sem fermento na mesa'],
     com:'Vendo eu sangue, passarei por cima de vós (Êx 12:13). Não era a nacionalidade nem as boas obras: era o sangue. Pedro diz que fomos resgatados com o precioso sangue de Cristo, como de um cordeiro imaculado (1Pe 1:18-19).', refs:'Êx 12:13,23; 1Pe 1:18-19'},
    {q:'Números 9 mostra uma "segunda Páscoa". O que isso revela sobre Deus?',
     com:'Que ele leva a sério a santidade, mas também abre caminho para quem quer se achegar e foi impedido. Os homens impuros não fingiram: perguntaram, e Moisés esperou a resposta de Deus (Nm 9:8). A graça abriu uma porta, e o estrangeiro também foi incluído (Nm 9:14).', refs:'Nm 9:6-14; 2Cr 30:18-20'},
    {q:'Segundo 1 Coríntios 11:26, o que fazemos ao participar da Ceia?',
-    ops:['Anunciamos a morte do Senhor, até que ele venha','Repetimos o sacrifício de Cristo','Celebramos a saída do Egito'],
+    ops:['Anunciamos a morte do Senhor, até que ele venha','Repetimos o sacrifício de Cristo pelos nossos pecados','Lembramos a saída do Egito, como faziam os judeus'],
     com:'Todas as vezes que comerdes este pão e beberdes este cálice, anunciais a morte do Senhor, até que venha (1Co 11:26). A Ceia olha para trás, para a cruz, e para frente, para a volta de Cristo, como a Páscoa olhava para trás e esperava.', refs:'Lc 22:19-20; 1Co 11:23-26'}
   ],
   comparar:{t:'o cordeiro', passagens:[
@@ -207,12 +207,12 @@ CAPS.push({...ERA, id:'f-asmos', title:'Festa 3: os pães asmos', ref:'Lv 23:6-8
   leitura:'Êxodo 12:15-20,34-39; 13:3-10; Levítico 23:6-8; Deuteronômio 16:3-8; Mateus 16:6-12; 1 Coríntios 5:6-8',
   interpretar:[
    {q:'A Festa dos Pães Asmos vinha logo depois da Páscoa. O que essa ordem ensina?',
-    ops:['Que a santidade vem depois da redenção, como resposta a ela','Que primeiro é preciso ser santo para depois ser salvo','Que as duas festas não têm ligação'],
+    ops:['Que a santidade vem depois da redenção, como resposta a ela','Que a santidade vem antes da redenção, como preço dela','Que as duas festas não têm nenhuma relação entre si'],
     com:'Primeiro o sangue do cordeiro (dia 14), depois sete dias sem fermento (dias 15 a 21). Deus não disse: tirem o fermento e eu os livro. Ele livrou, e então chamou a uma vida nova. Paulo segue a mesma ordem: estais sem fermento... alimpai-vos (1Co 5:7).', refs:'Lv 23:5-6; 1Co 5:7; Tt 2:11-14'},
    {q:'Por que o fermento é uma boa figura do pecado?',
     com:'Porque começa pequeno, se espalha em silêncio e toma tudo. Um pouco de fermento faz levedar toda a massa (1Co 5:6). Jesus avisou contra o fermento dos fariseus, a hipocrisia (Lc 12:1). O pecado tolerado não fica parado: cresce. Por isso a casa devia ser varrida de todo fermento.', refs:'1Co 5:6; Gl 5:9; Lc 12:1'},
    {q:'O que o pai devia dizer ao filho durante a festa (Êx 13:8)?',
-    ops:['Isto é pelo que o Senhor me fez, quando eu saí do Egito','Isto é uma tradição dos nossos avós','Isto é para ficarmos ricos'],
+    ops:['Isto é pelo que o Senhor me fez, quando eu saí do Egito','Isto é para que não fiques doente durante a viagem pelo deserto','Isto é o que os egípcios comiam quando éramos escravos deles'],
     com:'Isto é pelo que o Senhor me fez (Êx 13:8). A fé era passada como testemunho pessoal: o que Deus fez por mim. As festas eram escola para as crianças. Isso protegia a geração seguinte de "não conhecer o Senhor" (Jz 2:10).', refs:'Êx 13:8-10,14; Dt 6:20-25; Jz 2:10'}
   ],
   comparar:{t:'o fermento', passagens:[
@@ -279,12 +279,12 @@ CAPS.push({...ERA, id:'f-primicias', title:'Festa 4: as primícias', ref:'Lv 23:
   leitura:'Levítico 23:9-14; Josué 5:10-12; Provérbios 3:9-10; Marcos 16:1-8; 1 Coríntios 15:12-26; Tiago 1:18',
   interpretar:[
    {q:'Por que o povo não podia comer da colheita nova antes de oferecer as primícias?',
-    ops:['Porque o primeiro era de Deus, e reconhecia que a colheita vinha dele','Porque o trigo ainda estava verde','Porque era proibido comer cevada'],
+    ops:['Porque o primeiro era de Deus, e reconhecia que a colheita vinha dele','Porque a colheita nova ainda estava verde e podia fazer mal à saúde do povo','Porque os sacerdotes precisavam vender primeiro a parte deles na feira'],
     com:'Não comereis... até àquele mesmo dia em que trouxerdes a oferta (Lv 23:14). O primeiro feixe ia para Deus, como reconhecimento de que toda a colheita era dele. Provérbios aplica: honra ao Senhor com as primícias de toda a tua renda (Pv 3:9).', refs:'Lv 23:14; Êx 23:19; Pv 3:9-10'},
    {q:'Como a festa das primícias se cumpriu em Cristo?',
     com:'Jesus morreu na Páscoa, descansou no sepulcro no sábado e ressuscitou no dia seguinte ao sábado, o dia das primícias (Lv 23:11; Mc 16:2). Ele é o primeiro molho da grande colheita da ressurreição. E assim como as primícias faziam o povo ser aceito, nós somos aceitos nele (Ef 1:6).', refs:'Lv 23:5-11; Mc 16:1-6; 1Co 15:20; Ef 1:6'},
    {q:'Segundo 1 Coríntios 15:23, o que vem depois de Cristo, as primícias?',
-    ops:['A ressurreição dos que são de Cristo, na sua vinda','Nada mais','Uma nova Páscoa no Egito'],
+    ops:['A ressurreição dos que são de Cristo, na sua vinda','A destruição de todos os que já morreram na fé, sem volta','Uma nova festa das colheitas na cidade de Jerusalém'],
     com:'Cristo, as primícias; depois, os que são de Cristo, na sua vinda (1Co 15:23). As primícias são o começo da colheita, não o fim. A ressurreição de Jesus é a garantia de que todos os que são dele também ressuscitarão.', refs:'1Co 15:20-23,51-57; 1Ts 4:14'}
   ],
   comparar:{t:'primícias', passagens:[
@@ -349,12 +349,12 @@ CAPS.push({...ERA, id:'f-pentecostes', title:'Festa 5: Pentecostes, a festa das 
   leitura:'Levítico 23:15-22; Deuteronômio 16:9-12; Rute 2; Joel 2:28-32; Atos 2; 1 Coríntios 12:12-13',
   interpretar:[
    {q:'Os pães de Pentecostes eram levedados (Lv 23:17). O que isso pode ensinar?',
-    ops:['Que Deus aceita um povo ainda imperfeito, por causa do sacrifício oferecido junto','Que o fermento é sempre bom','Que Pentecostes não tinha relação com o pecado'],
+    ops:['Que Deus aceita um povo ainda imperfeito, por causa do sacrifício oferecido junto','Que Deus deixou de se importar com o pecado do povo depois que a colheita terminou','Que o fermento sempre representa uma coisa boa em todas as passagens da Bíblia'],
     com:'Os pães com fermento eram oferecidos junto com um bode pelo pecado e cordeiros (Lv 23:19). Mackintosh diz que o poder do Espírito não apagava o fato de que havia mal no povo de Deus. A igreja nasce cheia do Espírito, mas ainda é feita de pecadores aceitos pelo sacrifício de Cristo.', refs:'Lv 23:17-20; 1Jo 1:8-9'},
    {q:'Por que Deus pôs a lei das espigas para o pobre dentro da festa de Pentecostes?',
     com:'Porque a festa da colheita não era só para quem tinha campo. Deuteronômio manda alegrar-se com o servo, o levita, o estrangeiro, o órfão e a viúva (Dt 16:11). Em Atos, a igreja cheia do Espírito também repartia com quem tinha necessidade (At 2:44-45).', refs:'Lv 23:22; Dt 16:11-12; At 2:44-47'},
    {q:'Como Pentecostes se cumpriu em Atos 2?',
-    ops:['O Espírito desceu sobre os discípulos e três mil foram salvos','Os discípulos colheram trigo em Jerusalém','Pedro ofereceu dois pães no templo'],
+    ops:['O Espírito desceu sobre os discípulos e três mil foram salvos','O povo levou os pães ao templo e recebeu uma nova lei','Os discípulos fugiram de Jerusalém com medo do povo'],
     com:'Cumprindo-se o dia de Pentecostes... todos foram cheios do Espírito Santo (At 2:1,4). Cinquenta dias depois da ressurreição (as primícias), veio a primeira grande colheita: quase três mil almas (At 2:41). Pedro explicou que se cumpria a promessa de Joel (At 2:16-17).', refs:'Jl 2:28-32; At 2:1-41'}
   ],
   comparar:{t:'três mil', passagens:[
@@ -418,12 +418,12 @@ CAPS.push({...ERA, id:'f-trombetas', title:'Festa 6: as trombetas', ref:'Lv 23:2
   leitura:'Levítico 23:23-25; Números 10:1-10; 29:1-6; Isaías 27:12-13; Joel 2:1,15-17; 1 Coríntios 15:50-58; 1 Tessalonicenses 4:13-18',
   interpretar:[
    {q:'Segundo Números 10:9, o que acontecia quando Israel tocava as trombetas na guerra?',
-    ops:['Havia lembrança deles diante do Senhor, e seriam salvos','Os inimigos fugiam por causa do barulho','Os sacerdotes iam embora'],
+    ops:['Havia lembrança deles diante do Senhor, e seriam salvos','Os inimigos fugiam só de ouvir o som, sem haver batalha','Os sacerdotes tomavam o lugar dos soldados na guerra'],
     com:'Tocareis as trombetas, e perante o Senhor, vosso Deus, haverá lembrança de vós, e sereis salvos de vossos inimigos (Nm 10:9). A trombeta era um clamor a Deus. Não era o som que vencia, como em Jericó: era o Senhor que se lembrava.', refs:'Nm 10:9; Js 6:4-20; 2Cr 13:12-15'},
    {q:'Por que a festa das trombetas vinha dez dias antes do Dia da Expiação?',
     com:'As trombetas despertavam o povo para o dia mais solene do ano. Joel diz: tocai a trombeta em Sião... santificai um jejum (Jl 2:15). Matthew Henry vê nisso a pregação do evangelho, que chama ao arrependimento e leva à expiação.', refs:'Lv 23:24-27; Jl 2:1,15-17'},
    {q:'Segundo 1 Coríntios 15:52, o que acontecerá ao som da última trombeta?',
-    ops:['Os mortos ressuscitarão incorruptíveis, e nós seremos transformados','O templo será reconstruído','Começará uma nova Páscoa no Egito'],
+    ops:['Os mortos ressuscitarão incorruptíveis, e nós seremos transformados','Os anjos recolherão as trombetas, e a terra continuará como está','Os vivos morrerão de medo, e os mortos continuarão no pó'],
     com:'Num momento, num abrir e fechar de olhos, ante a última trombeta... os mortos ressuscitarão incorruptíveis, e nós seremos transformados (1Co 15:52). A trombeta que reunia Israel no deserto aponta para o dia em que Cristo reunirá todo o seu povo.', refs:'1Co 15:51-58; 1Ts 4:16-17; Mt 24:31'}
   ],
   comparar:{t:'a trombeta', passagens:[
@@ -488,12 +488,12 @@ CAPS.push({...ERA, id:'f-expiacao', title:'Festa 7: o Dia da Expiação', ref:'L
   leitura:'Levítico 16; 23:26-32; 25:8-12; Zacarias 12:10 – 13:1; Hebreus 9:6-14,24-28; Tito 3:4-7',
   interpretar:[
    {q:'O que significava "afligir a alma" no Dia da Expiação?',
-    ops:['Humilhar-se diante de Deus, com jejum e arrependimento','Castigar o corpo para pagar os pecados','Ficar triste sem motivo'],
+    ops:['Humilhar-se diante de Deus, com jejum e arrependimento','Ferir o próprio corpo até sair sangue diante do altar','Ficar triste o ano inteiro, sem poder festejar'],
     com:'Afligir a alma era humilhar-se, com jejum e arrependimento (Sl 35:13; Is 58:5). Não pagava o pecado: o sangue fazia a expiação. Mas quem desprezava o dia, sem se humilhar, era cortado do povo (Lv 23:29). Arrependimento e fé andam juntos.', refs:'Lv 16:29-31; 23:27-29; Sl 51:17; Is 58:5'},
    {q:'Por que o jubileu começava no Dia da Expiação?',
     com:'Porque a liberdade nasce do perdão. Primeiro o pecado era coberto, depois a trombeta anunciava liberdade e volta à herança (Lv 25:9-10). Em Cristo é igual: se o Filho vos libertar, verdadeiramente sereis livres (Jo 8:36), porque ele pagou a dívida.', refs:'Lv 25:9-10; Lc 4:18-19; Jo 8:36; Cl 2:13-14'},
    {q:'Segundo Hebreus 9:12, em que Cristo é maior que o sumo sacerdote do Dia da Expiação?',
-    ops:['Entrou uma vez, com o seu próprio sangue, e efetuou uma redenção eterna','Entrava duas vezes por ano','Usava sangue de mais animais'],
+    ops:['Entrou uma vez, com o seu próprio sangue, e efetuou uma redenção eterna','Entrou todos os anos, com sangue de bodes, e nunca deixou de repetir a oferta','Entrou no templo de Jerusalém, com ouro e incenso, e abençoou o povo'],
     com:'Arão entrava uma vez por ano, com sangue de animais, e precisava oferecer primeiro pelos próprios pecados (Lv 16:6). Cristo entrou uma vez por todas, com o seu próprio sangue, e efetuou uma eterna redenção (Hb 9:12). Não precisa repetir.', refs:'Lv 16:6,34; Hb 7:27; 9:11-14,24-28'}
   ],
   comparar:{t:'olhar e ser purificado', passagens:[
@@ -559,12 +559,12 @@ CAPS.push({...ERA, id:'f-tabernaculos', title:'Festa 8: os tabernáculos', ref:'
   leitura:'Levítico 23:33-44; Deuteronômio 16:13-15; Neemias 8:13-18; Zacarias 14:16; João 1:14; 7:2,37-39; Apocalipse 21:1-4',
   interpretar:[
    {q:'Por que Deus mandou o povo morar em tendas justamente na época da fartura da colheita?',
-    ops:['Para lembrar que eram peregrinos e que Deus os sustentou no deserto','Porque as casas estavam em reforma','Para economizar lenha'],
+    ops:['Para lembrar que eram peregrinos e que Deus os sustentou no deserto','Para que as casas ficassem livres para guardar os grãos da colheita','Para castigar o povo por ter colhido mais do que precisava'],
     com:'Para que saibam as vossas gerações que eu fiz habitar os filhos de Israel em tendas (Lv 23:43). Na fartura é fácil esquecer de onde se veio (Dt 8:12-14). As tendas lembravam que tudo é graça e que o povo de Deus é peregrino nesta terra (Hb 11:13).', refs:'Lv 23:42-43; Dt 8:11-18; Hb 11:9-16'},
    {q:'O que Jesus quis dizer ao clamar, na festa dos tabernáculos: se alguém tem sede, venha a mim?',
     com:'Na festa se pedia chuva e se lembrava a água da rocha no deserto. Jesus se apresentou como a fonte: quem crê nele terá rios de água viva. João explica que ele falava do Espírito que haviam de receber os que nele cressem (Jo 7:39). A pedra era Cristo (1Co 10:4).', refs:'Êx 17:6; Jo 7:37-39; 1Co 10:4; Ap 22:17'},
    {q:'Segundo Apocalipse 21:3, como termina a história?',
-    ops:['Com o tabernáculo de Deus com os homens: Deus habitando com o seu povo','Com o povo morando em tendas para sempre no deserto','Com a destruição de todos'],
+    ops:['Com o tabernáculo de Deus com os homens: Deus habitando com o seu povo','Com o templo de Jerusalém reconstruído: sacerdotes e sacrifícios de novo','Com o céu vazio e a terra destruída: Deus habitando sozinho'],
     com:'Eis aqui o tabernáculo de Deus com os homens, pois com eles habitará, e eles serão o seu povo (Ap 21:3). O que começou com Deus habitando no meio do arraial (Êx 25:8) e com o Verbo armando a sua tenda entre nós (Jo 1:14) termina com Deus habitando com o seu povo para sempre.', refs:'Êx 25:8; Jo 1:14; Ap 7:15-17; 21:1-4'}
   ],
   comparar:{t:'Deus habita com o seu povo', passagens:[

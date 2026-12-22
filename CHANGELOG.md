@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## 0.135.0
+- Perguntas de "Interpretar": alternativas novas em 1.189 perguntas, plausíveis e de tamanho parecido com a resposta certa. Antes a certa era a mais comprida em 95% delas.
+- "Complete" e "Quem disse" saíram de baixo do verso e foram para "Agora sem olhar", no fim da leitura.
+- Busca nos estudos por tema, pessoa, palavra ou passagem (js/busca.js), sem internet e sem depender de acento.
+- Cenas montadas a partir do texto (js/cena.js): objetos citados na passagem, gestos de quem fala, luz, lado e distância variados.
+- Abertura mais rápida: o app abre da cópia do aparelho, a primeira cena aparece antes do resto e o som é preparado depois.
+- Correções: a resposta de "Compare as passagens" volta ao reabrir o estudo; a onda do toque não se repete mais.
+
 ## 0.134.0
 - Naum, Habacuque, Eclesiastes e Cantares reforçados (js/dados/reforco.js): mais versos nas cenas, um registro novo por estudo, um parágrafo a mais em cada registro, uma pergunta de interpretação e uma aplicação a mais.
 

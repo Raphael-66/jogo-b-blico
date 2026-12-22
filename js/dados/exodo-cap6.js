@@ -57,12 +57,12 @@ CAPS.push({...ERA, id:'ex-26', title:'Êxodo 20: os Dez Mandamentos, a primeira 
   leitura:'Êxodo 20:1-11; Deuteronômio 6:4-9; Mateus 22:34-40; Marcos 2:23-28; 1 João 5:21',
   interpretar:[
    {q:'Por que os mandamentos começam com "que te tirei do Egito"?',
-    ops:['Porque a lei é a resposta de um povo já salvo','Porque Deus queria ameaçar','Porque o Egito era mais importante'],
+    ops:['Porque a lei é a resposta de um povo já salvo','Porque a lei valia só para quem nasceu no Egito','Porque o povo ainda devia pagar pela saída'],
     com:'Eu sou o Senhor, teu Deus, que te tirei da casa da servidão (Êx 20:2). A graça vem primeiro. Ninguém guarda os mandamentos para conquistar a Deus; guarda porque Deus já o resgatou.', refs:'Êx 19:4; 20:2; Ef 2:8-10'},
    {q:'Qual a diferença entre o primeiro e o segundo mandamento?',
     com:'O primeiro diz quem adorar: só o Senhor. O segundo diz como adorar: não por imagens feitas pelo homem. Israel logo quebraria o segundo, adorando um bezerro e chamando-o de "teu Deus" (Êx 32:4).', refs:'Êx 20:3-6; 32:4-5; Jo 4:24'},
    {q:'Por que o sábado está ligado à criação?',
-    ops:['Porque Deus trabalhou seis dias e descansou no sétimo, dando o exemplo','Porque os egípcios descansavam no sábado','Porque não havia trabalho naquele dia'],
+    ops:['Porque Deus trabalhou seis dias e descansou no sétimo, dando o exemplo','Porque a criação só ficou pronta quando o homem guardou o sábado','Porque no sétimo dia Deus criou o homem e o pôs para trabalhar'],
     com:'Em seis dias fez o Senhor os céus e a terra, e ao sétimo dia descansou (Êx 20:11). Guardar o sábado era imitar o Criador e confiar nele. Jesus é o Senhor do sábado (Mc 2:28) e dá descanso aos cansados (Mt 11:28).', refs:'Gn 2:2-3; Êx 20:11; Mc 2:27-28; Mt 11:28'}
   ],
   comparar:{t:'o grande mandamento', passagens:[
@@ -131,12 +131,12 @@ CAPS.push({...ERA, id:'ex-27', title:'Êxodo 20: os Dez Mandamentos, a segunda t
   leitura:'Êxodo 20:12-21; Mateus 5:17-28; Romanos 7:7-12; Romanos 13:8-10; Hebreus 12:18-24',
   interpretar:[
    {q:'Por que o décimo mandamento é diferente dos outros?',
-    ops:['Porque proíbe um desejo do coração, não só uma ação','Porque é o mais fácil','Porque só vale para os ricos'],
+    ops:['Porque proíbe um desejo do coração, não só uma ação','Porque só valia para os homens casados de Israel','Porque foi acrescentado mais tarde pelos sacerdotes'],
     com:'Não cobiçarás (Êx 20:17) alcança o interior. Paulo diz que foi esse mandamento que lhe mostrou o pecado (Rm 7:7). A lei de Deus olha para o coração.', refs:'Êx 20:17; Rm 7:7; Mt 5:28'},
    {q:'Como Jesus aprofundou "não matarás" e "não adulterarás"?',
     com:'Disse que a ira contra o irmão e o olhar cobiçoso já quebram esses mandamentos (Mt 5:21-28). A lei não é só "não fazer"; é amar o próximo de coração.', refs:'Mt 5:21-28; Rm 13:9-10'},
    {q:'O que o pedido do povo "fala tu conosco" mostra?',
-    ops:['Que pecadores precisam de um mediador para se aproximar de Deus','Que o povo não gostava de Moisés','Que Deus falava baixo'],
+    ops:['Que pecadores precisam de um mediador para se aproximar de Deus','Que o povo achava Moisés mais importante do que o próprio Deus','Que Deus falava numa língua que só Moisés podia entender'],
     com:'O povo tremeu diante da santidade de Deus e pediu um mediador. Deus prometeu um profeta como Moisés (Dt 18:15-18). Jesus é o único Mediador entre Deus e os homens (1Tm 2:5).', refs:'Êx 20:18-21; Dt 18:15-18; 1Tm 2:5'}
   ],
   comparar:{t:'a lei e o amor', passagens:[
@@ -202,12 +202,12 @@ CAPS.push({...ERA, id:'ex-28', title:'Êxodo 21–23: o livro da aliança', ref:
   leitura:'Êxodo 21–23; Salmo 40:6-8; Mateus 5:38-48; Romanos 12:17-21; Tiago 1:27',
   interpretar:[
    {q:'O que a regra "olho por olho" queria garantir?',
-    ops:['Que a pena fosse proporcional ao dano, sem vingança exagerada','Que todos se vingassem por conta própria','Que os juízes fossem duros com os pobres'],
+    ops:['Que a pena fosse proporcional ao dano, sem vingança exagerada','Que a vítima pudesse se vingar com as suas próprias mãos','Que o culpado sofresse sempre mais do que a sua vítima'],
     com:'Vida por vida, olho por olho (Êx 21:23-24) era um limite para os tribunais: justiça igual, nem mais nem menos. Jesus ensinou os discípulos a não buscar vingança pessoal (Mt 5:38-39).', refs:'Êx 21:23-25; Dt 19:21; Mt 5:38-39'},
    {q:'Por que Deus lembrou Israel de que foram estrangeiros no Egito?',
     com:'Para que tratassem o estrangeiro como gostariam de ter sido tratados. Vós conheceis o coração do estrangeiro (Êx 23:9). Quem foi resgatado da opressão não pode oprimir. A memória da graça gera misericórdia.', refs:'Êx 22:21; 23:9; Dt 10:19; Mt 18:32-33'},
    {q:'O que a lei sobre o boi do inimigo ensina?',
-    ops:['Que devemos fazer o bem até a quem nos odeia','Que inimigos não têm direitos','Que bois são mais importantes que pessoas'],
+    ops:['Que devemos fazer o bem até a quem nos odeia','Que o boi perdido passa a ser de quem o encontrar','Que só devemos ajudar quem já nos ajudou antes'],
     com:'Se encontrares o boi do teu inimigo... sem falta lho reconduzirás (Êx 23:4). Antes de Jesus dizer "amai a vossos inimigos", a lei já mandava ajudá-los na prática.', refs:'Êx 23:4-5; Pv 25:21; Mt 5:44'}
   ],
   comparar:{t:'o servo que ama', passagens:[
@@ -273,12 +273,12 @@ CAPS.push({...ERA, id:'ex-29', title:'Êxodo 24: o sangue da aliança e a refei�
   leitura:'Êxodo 24; Isaías 25:6-8; Mateus 26:26-29; Hebreus 9:15-22; Hebreus 12:22-29',
   interpretar:[
    {q:'Por que a aliança foi selada com sangue?',
-    ops:['Porque a comunhão com o Deus santo exige morte pelo pecado','Porque era costume egípcio','Porque Moisés gostava de sacrifícios'],
+    ops:['Porque a comunhão com o Deus santo exige morte pelo pecado','Porque os povos vizinhos faziam assim os seus contratos','Porque Moisés não tinha onde escrever as palavras'],
     com:'Sem derramamento de sangue não há remissão (Hb 9:22). O sangue sobre o altar e sobre o povo mostrava que a relação com Deus só existe por meio de um sacrifício.', refs:'Êx 24:6-8; Lv 17:11; Hb 9:18-22'},
    {q:'O que significa que os anciãos "viram a Deus, e comeram, e beberam"?',
     com:'Depois do sangue veio a comunhão. Deus não os destruiu; recebeu-os à mesa. É um retrato do que Cristo faz: pelo seu sangue, somos convidados à mesa de Deus, e um dia à grande ceia do Cordeiro (Ap 19:9).', refs:'Êx 24:9-11; Is 25:6; Ap 19:9'},
    {q:'O povo prometeu "tudo faremos". Eles cumpriram?',
-    ops:['Não: logo depois fizeram o bezerro de ouro','Sim, para sempre','Não se sabe'],
+    ops:['Não: logo depois fizeram o bezerro de ouro','Sim: guardaram toda a lei até a morte de Josué','Não: voltaram para o Egito na mesma semana'],
     com:'Quarenta dias depois, enquanto Moisés estava no monte, o povo fez o bezerro de ouro (Êx 32). A antiga aliança dependia da obediência do povo, e eles falharam. Por isso Deus prometeu uma nova aliança, com a lei escrita no coração (Jr 31:31-33).', refs:'Êx 24:7; 32:1-8; Jr 31:31-33; Hb 8:7-13'}
   ],
   comparar:{t:'o sangue da aliança', passagens:[
@@ -343,12 +343,12 @@ CAPS.push({...ERA, id:'ex-30', title:'Êxodo 25: a arca e o propiciatório', ref
   leitura:'Êxodo 25:1-22; Levítico 16:11-16; João 1:14; Romanos 3:21-26; Hebreus 9:1-12',
   interpretar:[
    {q:'Qual era o grande propósito do santuário?',
-    ops:['Que Deus habitasse no meio do seu povo','Que Israel tivesse um prédio bonito','Que Moisés ficasse famoso'],
+    ops:['Que Deus habitasse no meio do seu povo','Que o povo mostrasse a sua riqueza às nações','Que Moisés tivesse onde guardar as leis'],
     com:'Me farão um santuário, e habitarei no meio deles (Êx 25:8). Desde o Éden, Deus quer morar com o seu povo. João diz que o Verbo "habitou" (literalmente, armou tenda) entre nós (Jo 1:14).', refs:'Êx 25:8; 29:45; Jo 1:14; Ap 21:3'},
    {q:'Por que o propiciatório ficava por cima da lei?',
     com:'Dentro da arca estava a lei que Israel quebraria. Por cima, o propiciatório, onde o sangue seria aspergido no Dia da Expiação. A misericórdia, pelo sangue, cobria a lei quebrada. Deus podia habitar com o povo porque o pecado era coberto.', refs:'Êx 25:16-22; Lv 16:14-15; Rm 3:25'},
    {q:'O que as varas sempre presas à arca mostravam?',
-    ops:['Que Deus iria com o povo por todo o caminho','Que a arca era leve','Que podia ser vendida'],
+    ops:['Que Deus iria com o povo por todo o caminho','Que só os homens mais fortes serviam a Deus','Que a arca era um troféu para levar à guerra'],
     com:'As varas estarão nas argolas da arca; não se tirarão dela (Êx 25:15). A presença de Deus não ficava presa num lugar: acompanhava o povo pelo deserto. Henry diz que, aonde formos, devemos levar a nossa religião conosco.', refs:'Êx 25:13-15; Nm 10:33-36; Mt 28:20'}
   ],
   comparar:{t:'habitar', passagens:[

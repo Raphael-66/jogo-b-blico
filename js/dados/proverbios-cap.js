@@ -50,12 +50,12 @@ CAPS.push({...SALOMAO, id:'pv-01', title:'Provérbios 1: o temor do Senhor é o 
   leitura:'1 Reis 4:29-34; Provérbios 1; Salmo 1; 1 Coríntios 1:18-31; 15:33; Tiago 1:5',
   interpretar:[
    {q:'O que é "o temor do Senhor"?',
-    ops:['Reverência e confiança que põem Deus em primeiro lugar','Medo de castigo','Medo das pessoas'],
+    ops:['Reverência e confiança que põem Deus em primeiro lugar','Medo de um Deus que castiga sem motivo algum','Conhecimento de todas as leis e de todos os ritos'],
     com:'O temor do Senhor é o princípio da ciência (Pv 1:7).', refs:'Pv 1:7; 9:10'},
    {q:'Por que o primeiro conselho do pai é sobre companhias?',
     com:'Porque a turma errada promete ganho fácil e leva o jovem para a violência e a ruína (Pv 1:10-19).', refs:'Pv 1:10-19'},
    {q:'O que acontece com quem ouve a Sabedoria?',
-    ops:['Habita em segurança, sem temor do mal','Fica rico logo','Perde os amigos'],
+    ops:['Habita em segurança, sem temor do mal','Fica rico e nunca mais adoece na vida','Passa a governar os que não a ouviram'],
     com:'Mas o que me der ouvidos habitará seguramente (Pv 1:33).', refs:'Pv 1:20-33'}
   ],
   comparar:{t:'o princípio da sabedoria', passagens:[
@@ -118,7 +118,7 @@ CAPS.push({...SALOMAO, id:'pv-02', title:'Provérbios 2–3: confia no Senhor de
    {q:'O que significa confiar "de todo o coração"?',
     com:'Não dividir a confiança entre Deus e o próprio entendimento, e incluí-lo em todas as decisões (Pv 3:5-6).', refs:'Pv 3:5-6'},
    {q:'Como o filho deve ver a correção de Deus?',
-    ops:['Como prova de amor de um pai','Como castigo sem motivo','Como sinal de abandono'],
+    ops:['Como prova de amor de um pai','Como sinal de rejeição','Como castigo sem motivo'],
     com:'Porque o Senhor repreende aquele a quem ama, assim como o pai, ao filho (Pv 3:12).', refs:'Pv 3:11-12; Hb 12:5-11'}
   ],
   comparar:{t:'confiar em Deus', passagens:[
@@ -176,12 +176,12 @@ CAPS.push({...SALOMAO, id:'pv-03', title:'Provérbios 4–5: sobre tudo o que se
   leitura:'Provérbios 4–5; Mateus 5:27-30; 15:18-20; Filipenses 4:6-8; Hebreus 13:4',
   interpretar:[
    {q:'De quem o pai aprendeu a sabedoria?',
-    ops:['Do seu próprio pai','Dos vizinhos','Dos egípcios'],
+    ops:['Do seu próprio pai','De um rei sábio do Egito','Dos sacerdotes do templo'],
     com:'Eu era filho de meu pai... e ele me ensinava (Pv 4:3-4).', refs:'Pv 4:1-4'},
    {q:'Por que o coração deve ser guardado acima de tudo?',
     com:'Porque dele brotam as saídas da vida: palavras, ações e caminhos (Pv 4:23; Mt 15:19).', refs:'Pv 4:23-27'},
    {q:'Qual é o remédio contra o adultério em Provérbios 5?',
-    ops:['Alegrar-se e ser fiel no próprio casamento','Ficar sozinho','Não se casar'],
+    ops:['Alegrar-se e ser fiel no próprio casamento','Mudar de cidade e viver sozinho para sempre','Esconder da esposa os maus pensamentos'],
     com:'Bebe a água da tua cisterna... e alegra-te com a mulher da tua mocidade (Pv 5:15,18).', refs:'Pv 5:15-21'}
   ],
   comparar:{t:'o coração', passagens:[
@@ -243,12 +243,12 @@ CAPS.push({...SALOMAO, id:'pv-04', title:'Provérbios 6–7: vai ter com a formi
   leitura:'Provérbios 6–7; 24:30-34; 1 Coríntios 6:18-20; Efésios 4:1-3,25-32; 2 Tessalonicenses 3:6-13; 2 Timóteo 2:22',
   interpretar:[
    {q:'Por que a formiga é exemplo?',
-    ops:['Trabalha e se prepara sem ninguém mandar','Porque é forte','Porque é bonita'],
+    ops:['Trabalha e se prepara sem ninguém mandar','É forte e carrega sozinha todo o peso','Vive muito e nunca adoece no inverno'],
     com:'Não tendo superior... prepara no verão o seu pão (Pv 6:7-8).', refs:'Pv 6:6-11'},
    {q:'O que a lista de Provérbios 6:16-19 mostra?',
     com:'Que Deus odeia o orgulho, a mentira, a violência e a divisão entre irmãos, pecados do corpo e do coração (Pv 6:16-19).', refs:'Pv 6:16-19'},
    {q:'Qual foi o erro do jovem de Provérbios 7?',
-    ops:['Andar onde não devia e ouvir palavras sedutoras','Trabalhar demais','Ouvir o pai'],
+    ops:['Andar onde não devia e ouvir palavras sedutoras','Sair de casa sem levar dinheiro nem amigos','Não acreditar na mulher que o chamou'],
     com:'Passava pela rua junto à sua esquina e seguia o caminho da sua casa (Pv 7:8).', refs:'Pv 7:6-23'}
   ],
   comparar:{t:'fugir do mal', passagens:[
@@ -306,12 +306,12 @@ CAPS.push({...SALOMAO, id:'pv-05', title:'Provérbios 8: a sabedoria que estava 
   leitura:'Gênesis 1:1-10; Provérbios 8; João 1:1-18; 1 Coríntios 1:24,30; Colossenses 1:15-20; 2:3; Hebreus 1:1-3',
   interpretar:[
    {q:'Por que a sabedoria é "melhor que rubins"?',
-    ops:['Porque dá vida, justiça e o favor de Deus','Porque brilha mais','Porque é rara'],
+    ops:['Porque dá vida, justiça e o favor de Deus','Porque pode ser trocada por ouro e por terras','Porque é rara e só os reis a encontram'],
     com:'Porque melhor é a sabedoria do que os rubins (Pv 8:11).', refs:'Pv 8:10-21'},
    {q:'O que Provérbios 8:22-31 diz sobre a Sabedoria?',
     com:'Que ela estava com Deus antes da criação, ao seu lado quando ele fez o mundo, e se alegrava com os homens (Pv 8:22-31).', refs:'Pv 8:22-31'},
    {q:'Como o Novo Testamento liga isso a Jesus?',
-    ops:['Mostra Cristo como o Verbo eterno, por quem tudo foi criado, e a sabedoria de Deus','Não liga','Diz que Jesus foi criado depois'],
+    ops:['Mostra Cristo como o Verbo eterno, por quem tudo foi criado, e a sabedoria de Deus','Mostra Cristo como o maior aluno de Salomão, que estudou os provérbios desde a infância','Mostra que Jesus só recebeu a sabedoria de Deus no dia em que foi batizado por João'],
     com:'No princípio, era o Verbo... todas as coisas foram feitas por ele (Jo 1:1-3; 1Co 1:24).', refs:'Jo 1:1-3; 1Co 1:24,30; Cl 1:15-17'}
   ],
   comparar:{t:'antes da criação', passagens:[
@@ -369,12 +369,12 @@ CAPS.push({...SALOMAO, id:'pv-06', title:'Provérbios 9: a casa da sabedoria e a
   leitura:'Provérbios 9; Isaías 55:1-3; Mateus 7:13-14; 22:1-10; João 6:32-40',
   interpretar:[
    {q:'O que a casa e o banquete da Sabedoria representam?',
-    ops:['A vida plena que a sabedoria de Deus oferece','Uma festa comum','O palácio de Salomão'],
+    ops:['A vida plena que a sabedoria de Deus oferece','O palácio de Salomão, onde os sábios se reuniam','A festa que os ricos ofereciam aos reis vizinhos'],
     com:'Vinde, comei do meu pão... deixai os insensatos e vivei (Pv 9:5-6).', refs:'Pv 9:1-6'},
    {q:'Como se reconhece o sábio?',
     com:'Pela forma como recebe a correção: ama quem o repreende e cresce em sabedoria (Pv 9:8-9).', refs:'Pv 9:7-9'},
    {q:'Qual é o engano da mulher louca?',
-    ops:['Promete prazer escondido, mas leva à morte','Oferece comida saudável','Fala a verdade'],
+    ops:['Promete prazer escondido, mas leva à morte','Promete sabedoria, mas ensina coisas difíceis','Promete riqueza, mas cobra um preço alto'],
     com:'As águas roubadas são doces... e não sabe ele que ali estão os mortos (Pv 9:17-18).', refs:'Pv 9:13-18'}
   ],
   comparar:{t:'o convite', passagens:[
@@ -436,12 +436,12 @@ CAPS.push({...SALOMAO, id:'pv-07', title:'Provérbios 10–12: os provérbios de
   leitura:'Provérbios 10–12; Lucas 6:38; Atos 20:35; Efésios 4:29-32; Tiago 3:1-12; 1 Pedro 4:8',
   interpretar:[
    {q:'Como os provérbios dos capítulos 10–12 são construídos?',
-    ops:['Em duas linhas que comparam dois caminhos','Como histórias longas','Como listas de leis'],
+    ops:['Em duas linhas que comparam dois caminhos','Em longas histórias que terminam com uma lição','Em perguntas de um filho e respostas do pai'],
     com:'O filho sábio alegra a seu pai, mas o filho louco é a tristeza de sua mãe (Pv 10:1).', refs:'Pv 10:1-12'},
    {q:'O que o amor faz com as ofensas?',
     com:'Cobre, isto é, perdoa e não espalha, ao contrário do ódio que provoca brigas (Pv 10:12; 1Pe 4:8).', refs:'Pv 10:12; 17:9; 1Pe 4:8'},
    {q:'O que acontece com quem é generoso?',
-    ops:['Também é abençoado e regado','Fica pobre','Perde os amigos'],
+    ops:['Também é abençoado e regado','Fica pobre e sem amigos','Recebe a honra dos reis'],
     com:'A alma generosa engordará, e o que regar também será regado (Pv 11:25).', refs:'Pv 11:24-25'}
   ],
   comparar:{t:'o amor que cobre', passagens:[
@@ -499,12 +499,12 @@ CAPS.push({...SALOMAO, id:'pv-08', title:'Provérbios 13–15: a língua, o trab
   leitura:'Juízes 8:1-3; Provérbios 13–15; 1 Coríntios 15:33; 1 Timóteo 6:6-10; Tiago 1:19-20; 3:17-18',
   interpretar:[
    {q:'Por que as companhias são tão importantes?',
-    ops:['Porque moldam o que nos tornamos','Porque dão dinheiro','Porque são obrigatórias'],
+    ops:['Porque moldam o que nos tornamos','Porque são elas que pagam as nossas dívidas','Porque é pecado viver sozinho'],
     com:'O que anda com os sábios ficará sábio, mas o companheiro dos tolos será afligido (Pv 13:20).', refs:'Pv 13:20; 1Co 15:33'},
    {q:'O que Provérbios 14:12 ensina sobre as nossas escolhas?',
     com:'Que não basta parecer certo aos nossos olhos; é preciso conferir com Deus, porque o fim pode ser a morte (Pv 14:12).', refs:'Pv 14:12; 16:25'},
    {q:'Como acalmar uma discussão, segundo Provérbios 15:1?',
-    ops:['Com uma resposta branda','Gritando mais alto','Indo embora sempre'],
+    ops:['Com uma resposta branda','Com um longo silêncio','Com um bom argumento'],
     com:'A resposta branda desvia o furor (Pv 15:1).', refs:'Pv 15:1,18'}
   ],
   comparar:{t:'palavras que acalmam', passagens:[

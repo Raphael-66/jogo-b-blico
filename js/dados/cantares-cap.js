@@ -50,12 +50,12 @@ CAPS.push({...SALOMAO, id:'ct-01', title:'Cantares 1–2: o seu estandarte sobre
   leitura:'Gênesis 2:18-25; 1 Reis 4:32; Cantares 1–2; Efésios 5:25-33; Hebreus 13:4; 1 João 4:19',
   interpretar:[
    {q:'Do que trata o Cântico dos Cânticos?',
-    ops:['Do amor fiel entre esposo e esposa, dom de Deus','De guerras de Salomão','De leis do templo'],
+    ops:['Do amor fiel entre esposo e esposa, dom de Deus','Da amizade entre dois reis, contada em forma de poesia','Da festa da colheita, celebrada todo ano em Jerusalém'],
     com:'Melhor é o teu amor do que o vinho (Ct 1:2).', refs:'Ct 1:1-4; Gn 2:23-24'},
    {q:'Por que a esposa pede que não se desperte o amor antes do tempo?',
     com:'Porque o amor tem o seu tempo certo e deve ser guardado com paciência e pureza (Ct 2:7; 3:5; 8:4).', refs:'Ct 2:7'},
    {q:'O que representam as raposinhas que estragam as vinhas?',
-    ops:['Pequenos problemas que destroem o amor se não forem cuidados','Animais de estimação','Inimigos de guerra'],
+    ops:['Pequenos problemas que destroem o amor se não forem cuidados','Animais que os caçadores vendiam aos reis para enfeitar os jardins','Pessoas pobres que entravam na vinha para comer as uvas maduras'],
     com:'Apanhai-nos as raposas, as raposinhas, que fazem mal às vinhas (Ct 2:15).', refs:'Ct 2:15'}
   ],
   comparar:{t:'o amor que pertence', passagens:[
@@ -113,12 +113,12 @@ CAPS.push({...SALOMAO, id:'ct-02', title:'Cantares 3–4: o noivo vem do deserto
   leitura:'Juízes 14:10-12; Cantares 3–4; Mateus 25:1-13; João 20:11-18; Efésios 5:25-27; Apocalipse 19:6-9',
   interpretar:[
    {q:'Como a esposa busca o amado em Ct 3?',
-    ops:['Com insistência, até achá-lo, e não o larga mais','Com preguiça','Esperando que ele venha sozinho'],
+    ops:['Com insistência, até achá-lo, e não o larga mais','Com pressa, até cansar, e volta para casa sem ele no fim','Com cartas, até que ele responde e marca um encontro'],
     com:'Achei aquele a quem ama a minha alma; agarrei-me a ele e não o larguei (Ct 3:4).', refs:'Ct 3:1-4'},
    {q:'O que é o cortejo que sobe do deserto?',
     com:'O cortejo de casamento do rei Salomão, no dia da alegria do seu coração (Ct 3:6-11).', refs:'Ct 3:6-11'},
    {q:'O que significa a esposa ser um "jardim fechado"?',
-    ops:['Que ela se guarda fielmente para o seu esposo','Que ela não sai de casa','Que ela tem um jardim'],
+    ops:['Que ela se guarda fielmente para o seu esposo','Que ela não deixa ninguém entrar na sua casa, nem o esposo','Que ela é triste e vive longe da vista de todas as pessoas'],
     com:'Jardim fechado és tu, irmã minha, esposa minha (Ct 4:12).', refs:'Ct 4:12-16'}
   ],
   comparar:{t:'sem mancha', passagens:[
@@ -176,12 +176,12 @@ CAPS.push({...SALOMAO, id:'ct-03', title:'Cantares 5–6: o meu amado é meu, e 
   leitura:'Salmo 45; Cantares 5–6; Oseias 2:14-20; Lucas 15:11-24; 1 Pedro 2:6-7; Apocalipse 2:4-5; 3:20',
   interpretar:[
    {q:'O que a demora da esposa em abrir a porta representa?',
-    ops:['A frieza que faz perder a comunhão com o amado','A prudência','A pobreza'],
+    ops:['A frieza que faz perder a comunhão com o amado','A prudência de quem protege a casa contra os ladrões','O cansaço de quem trabalhou o dia todo na vinha'],
     com:'Eu abri ao meu amado, mas já o meu amado se tinha retirado (Ct 5:6).', refs:'Ct 5:2-6; Ap 3:20'},
    {q:'O que acontece quando a esposa fala do amado às filhas de Jerusalém?',
     com:'O amor dela reacende, e as filhas querem procurá-lo também (Ct 5:9 – 6:1).', refs:'Ct 5:9 – 6:1'},
    {q:'Como termina essa crise no amor?',
-    ops:['Com reencontro e a certeza de pertencer um ao outro','Com separação','Com briga'],
+    ops:['Com reencontro e a certeza de pertencer um ao outro','Com separação e a decisão de nunca mais se ver','Com o amado preso pelos guardas da cidade'],
     com:'Eu sou do meu amado, e o meu amado é meu (Ct 6:3).', refs:'Ct 6:1-4'}
   ],
   comparar:{t:'a voz que bate', passagens:[
@@ -238,12 +238,12 @@ CAPS.push({...SALOMAO, id:'ct-04', title:'Cantares 7–8: o amor é forte como a
   leitura:'Cantares 7–8; Oseias 2:14-20; João 15:9-13; Romanos 8:31-39; 1 Coríntios 13; Efésios 1:13-14',
   interpretar:[
    {q:'Como o refrão do amor muda ao longo do livro?',
-    ops:['De "ele é meu" para descansar em "ele me tem afeição"','Ele não muda','Some no fim'],
+    ops:['De "ele é meu" para descansar em "ele me tem afeição"','De "ele me tem afeição" para reclamar que "ele já não é meu"','De "eu o procuro" para desistir dizendo que "ele não me quis"'],
     com:'Eu sou do meu amado, e ele me tem afeição (Ct 7:10).', refs:'Ct 2:16; 6:3; 7:10'},
    {q:'O que significa pedir para ser "como selo sobre o coração"?',
     com:'Pertencer ao amado por inteiro, como a marca pessoal que ele leva sempre consigo (Ct 8:6).', refs:'Ct 8:6'},
    {q:'O que Ct 8:6-7 diz sobre o amor verdadeiro?',
-    ops:['É forte como a morte e nada o apaga','Acaba com o tempo','Pode ser comprado'],
+    ops:['É forte como a morte e nada o apaga','É frágil como a flor e logo murcha','É caro como o ouro e poucos o têm'],
     com:'O amor é forte como a morte... as muitas águas não podem apagar este amor (Ct 8:6-7).', refs:'Ct 8:6-7'}
   ],
   comparar:{t:'o amor que nada apaga', passagens:[

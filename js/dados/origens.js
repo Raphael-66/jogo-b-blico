@@ -57,7 +57,7 @@ CAPS.push({...ERA, id:'criacao', title:'No princípio', ref:'Gn 1:1 – 2:3',
   leitura:'Gênesis 1:1 – 2:3; Salmo 33:6-9; Salmo 104; João 1:1-5; Colossenses 1:15-17; Hebreus 11:3',
   interpretar:[
    {q:'Segundo João 1:1-3 e Colossenses 1:16, por meio de quem todas as coisas foram criadas?',
-    ops:['Por meio do Verbo, o Filho de Deus','Pelos anjos','Pelas forças da natureza'],
+    ops:['Por meio do Verbo, o Filho de Deus','Por meio dos anjos, os mensageiros de Deus','Por meio da matéria que já existia antes'],
     com:'Todas as coisas foram feitas por ele, e sem ele nada do que foi feito se fez (Jo 1:3). Nele foram criadas todas as coisas (Cl 1:16). Gênesis 1 é a obra do Deus triúno: o Pai fala, o Espírito se move sobre as águas (Gn 1:2), e o Filho é a Palavra criadora.', refs:'Gn 1:1-3; Jo 1:1-3; Cl 1:15-17'},
    {q:'Os povos vizinhos adoravam o sol, a lua e os animais. O que Gênesis 1 ensina a esse respeito?',
     com:'Tudo o que os povos adoravam aparece em Gênesis 1 como criatura: o sol e a lua são "luminares" que servem, os grandes animais do mar são obra de Deus. Só o Criador é digno de adoração. Paulo descreve o pecado humano assim: honraram e serviram mais a criatura do que o Criador (Rm 1:25).', refs:'Gn 1:14-21; Dt 4:19; Rm 1:20-25'},
@@ -129,12 +129,12 @@ CAPS.push({...ERA, id:'jo-criacao', title:'Onde estavas tu? Deus fala a Jó', re
   leitura:'Jó 1–2; 37–42; Salmo 104; Romanos 11:33-36',
   interpretar:[
    {q:'Por que Deus respondeu a Jó falando da criação, e não do sofrimento dele?',
-    ops:['Para mostrar quem ele é, e que Jó podia confiar nele sem entender tudo','Porque Deus não se importava com o sofrimento de Jó','Porque Jó estava certo em tudo o que disse'],
+    ops:['Para mostrar quem ele é, e que Jó podia confiar nele sem entender tudo','Para acusar Jó de um pecado que ele tinha escondido dos três amigos','Para explicar a Jó, ponto por ponto, a conversa que teve com Satanás'],
     com:'Deus mostrou a Jó a sua sabedoria e o seu poder sobre tudo o que existe. Se Jó não entendia nem o mar, nem as estrelas, nem o leviatã, como poderia julgar os caminhos de Deus? A resposta não foi uma explicação, mas o próprio Deus.', refs:'Jó 38:2-4; 40:2-8; 42:2-3'},
    {q:'Jó pediu um "árbitro" entre ele e Deus (Jó 9:33) e disse "eu sei que o meu Redentor vive" (Jó 19:25). Como isso aponta para Cristo?',
     com:'Jó sentia que precisava de alguém que pusesse a mão sobre os dois, Deus e o homem. Cristo é esse Mediador (1Tm 2:5): Deus e homem, que sofreu sem culpa e vive para sempre. A esperança de Jó, de ver a Deus na sua carne (Jó 19:26), se cumpre na ressurreição em Cristo.', refs:'Jó 9:32-35; 19:25-27; 1Tm 2:5'},
    {q:'Como Jó reagiu quando viu a Deus (Jó 42:5-6)?',
-    ops:['Arrependeu-se no pó e na cinza','Exigiu uma explicação','Voltou a acusar os amigos'],
+    ops:['Arrependeu-se no pó e na cinza','Pediu uma explicação dos seus males','Calou-se e se afastou dos seus amigos'],
     com:'Com o ouvir dos meus ouvidos ouvi, mas agora te veem os meus olhos. Por isso, me abomino e me arrependo no pó e na cinza (Jó 42:5-6). Ver a glória de Deus coloca o homem no seu lugar. E foi depois disso que Deus restaurou a Jó.', refs:'Jó 42:1-12'}
   ],
   comparar:{t:'o Criador que governa o mar', passagens:[
@@ -196,7 +196,7 @@ CAPS.push({...ERA, id:'eden', title:'O jardim do Éden', ref:'Gn 2:4-25',
   leitura:'Gênesis 2:4-25; Mateus 19:3-6; 1 Coríntios 15:45-49; Efésios 5:25-32; Apocalipse 22:1-5',
   interpretar:[
    {q:'Antes de dar a única proibição, o que Deus deu ao homem (Gn 2:16)?',
-    ops:['Liberdade para comer de toda árvore do jardim','Uma lista de muitas regras','Nada: só a proibição'],
+    ops:['Liberdade para comer de toda árvore do jardim','O direito de escolher uma só árvore do jardim','A ordem de jejuar até conhecer bem o jardim'],
     com:'De toda árvore do jardim comerás livremente (Gn 2:16). A ordem de Deus começa com generosidade. O pecado depois vai inverter isso: a serpente faz parecer que Deus proibiu tudo (Gn 3:1).', refs:'Gn 2:16-17; 3:1'},
    {q:'Por que Paulo chama Cristo de "último Adão" (1Co 15:45)?',
     com:'Adão era a cabeça da humanidade: o que ele fez afetou todos. Cristo é a nova cabeça: por um homem entrou o pecado; por um homem vem a justiça e a vida (Rm 5:12-19). O primeiro Adão recebeu o fôlego da vida; o último Adão dá a vida, porque é espírito vivificante (1Co 15:45).', refs:'Rm 5:12-19; 1Co 15:21-22,45-49'},
@@ -269,7 +269,7 @@ CAPS.push({...ERA, id:'queda', title:'A queda e a primeira promessa', ref:'Gn 3'
   leitura:'Gênesis 3; Romanos 5:12-21; Gálatas 4:4-5; Hebreus 2:14-15; Apocalipse 12:9; 22:1-5',
   interpretar:[
    {q:'Qual foi a primeira estratégia da serpente?',
-    ops:['Pôr em dúvida a palavra de Deus','Oferecer ouro','Ameaçar a mulher'],
+    ops:['Pôr em dúvida a palavra de Deus','Ameaçar a mulher com a morte','Negar que Deus tinha criado tudo'],
     com:'É assim que Deus disse? (Gn 3:1). Depois veio a negação: certamente não morrereis (Gn 3:4). A tentação ataca a confiança na palavra e na bondade de Deus. Por isso Jesus respondeu ao tentador com a Escritura: está escrito (Mt 4:4).', refs:'Gn 3:1-5; Mt 4:1-11'},
    {q:'Por que Gênesis 3:15 é chamado de "primeiro evangelho"?',
     com:'Porque é o primeiro anúncio de que Deus venceria o mal por meio de um homem nascido de mulher. A serpente feriria o calcanhar dele (o sofrimento da cruz), mas ele feriria a cabeça dela (a vitória definitiva). Hebreus diz que pela morte Cristo aniquilou o que tinha o império da morte, o diabo (Hb 2:14).', refs:'Gn 3:15; Gl 4:4; Hb 2:14-15'},
@@ -344,7 +344,7 @@ CAPS.push({...ERA, id:'caim-abel', title:'Caim e Abel', ref:'Gn 4:1 – 5:24',
    {q:'Deus falou com Caim antes do crime (Gn 4:6-7). O que isso mostra sobre Deus?',
     com:'Deus avisou Caim: o pecado jaz à porta, mas tu o dominarás. Mesmo diante de um coração irado, Deus chamou ao arrependimento e mostrou o caminho de ser aceito. Caim rejeitou o aviso. Deus é paciente e não quer que ninguém se perca (2Pe 3:9).', refs:'Gn 4:6-7; 2Pe 3:9'},
    {q:'Por que Hebreus diz que o sangue de Cristo fala melhor do que o de Abel?',
-    ops:['O sangue de Abel pedia juízo; o de Cristo fala de perdão','O sangue de Abel não falava nada','Porque Cristo era mais velho'],
+    ops:['O sangue de Abel pedia juízo; o de Cristo fala de perdão','O sangue de Abel foi esquecido; o de Cristo é lembrado','O sangue de Abel salvou Caim; o de Cristo salva Israel'],
     com:'O sangue de Abel clamava da terra contra o assassino (Gn 4:10). O sangue de Cristo, a quem os homens também mataram, clama pelo perdão dos que nele creem. Chegamos ao sangue da aspersão, que fala melhor do que o de Abel (Hb 12:24).', refs:'Gn 4:10; Hb 12:24'}
   ],
   comparar:{t:'sangue e aceitação', passagens:[
@@ -413,7 +413,7 @@ CAPS.push({...ERA, id:'diluvio', title:'Noé e o dilúvio', ref:'Gn 6–9',
    {q:'Por que Jesus compara a sua vinda aos dias de Noé (Mt 24:37-39)?',
     com:'Nos dias de Noé, as pessoas comiam, bebiam e casavam, e não perceberam até que veio o dilúvio. A vida seguia normal enquanto o juízo se aproximava. Jesus avisa: vigiai. A arca estava aberta e a pregação de Noé era convite (2Pe 2:5); hoje a porta da graça está aberta em Cristo.', refs:'Mt 24:37-44; 2Pe 2:5; 3:9'},
    {q:'Segundo 1 Pedro 3:20-21, de que a arca e as águas são figura?',
-    ops:['Do batismo, ligado à ressurreição de Jesus Cristo','Do templo de Jerusalém','Das pragas do Egito'],
+    ops:['Do batismo, ligado à ressurreição de Jesus Cristo','Da travessia do Jordão no tempo de Josué, filho de Num','Da pesca maravilhosa no mar da Galileia'],
     com:'Pedro diz que na arca poucas almas se salvaram pela água, e que isso é figura do batismo, não como purificação da carne, mas como indagação de uma boa consciência para com Deus, pela ressurreição de Jesus Cristo. O que salva é estar unido a Cristo, que passou pela morte e ressuscitou.', refs:'1Pe 3:18-22'}
   ],
   comparar:{t:'graça no meio do juízo', passagens:[
@@ -472,12 +472,12 @@ CAPS.push({...ERA, id:'babel', title:'A torre de Babel', ref:'Gn 10–11:26',
   leitura:'Gênesis 10:1 – 11:26; 12:1-3; Atos 2:1-11; Filipenses 2:5-11; Apocalipse 7:9-10',
   interpretar:[
    {q:'Compare Gênesis 11:4 com 12:2. Qual é a diferença?',
-    ops:['Em Babel, os homens querem fazer um nome para si; a Abrão, Deus promete engrandecer o nome dele','Não há diferença','Em Babel, Deus promete um nome; Abrão o recusa'],
+    ops:['Em Babel, os homens querem fazer um nome para si; a Abrão, Deus promete engrandecer o nome dele','Em Babel, os homens obedecem à ordem de encher a terra; a Abrão, Deus manda parar e edificar uma cidade','Em Babel, Deus promete um nome aos homens; a Abrão, ele pede que construa a sua própria fama'],
     com:'Os construtores disseram: façamo-nos um nome (Gn 11:4). Logo depois Deus diz a Abrão: engrandecerei o teu nome (Gn 12:2). O que o orgulho tenta conquistar, a graça dá. E Cristo, que se humilhou até a cruz, recebeu o nome que é sobre todo o nome (Fp 2:9).', refs:'Gn 11:4; 12:2; Fp 2:5-11'},
    {q:'Por que Deus confundiu as línguas em Babel?',
     com:'Os homens tinham decidido ficar juntos e não se espalhar (Gn 11:4), contra a ordem de encher a terra (Gn 9:1), e unidos em orgulho contra Deus. A confusão foi juízo e também proteção: impediu que o mal crescesse sem limite (Gn 11:6). Deus espalha para depois reunir em Cristo.', refs:'Gn 9:1; 11:4-8'},
    {q:'Segundo Atos 2, o que aconteceu com as línguas no Pentecostes?',
-    ops:['Cada um ouvia as grandezas de Deus na sua própria língua','Todos passaram a falar uma só língua de novo','Ninguém entendia nada'],
+    ops:['Cada um ouvia as grandezas de Deus na sua própria língua','Todos passaram a falar uma única língua, como antes de Babel','Só os apóstolos entendiam o que estava sendo falado ali'],
     com:'Em Babel, as línguas dividiram os povos. No Pentecostes, o Espírito fez cada povo ouvir as grandezas de Deus na sua própria língua (At 2:11). Deus não apagou as línguas: reuniu os povos em torno de Cristo. No fim, gente de todas as línguas louva o Cordeiro (Ap 7:9).', refs:'At 2:1-11; Ap 7:9-10'}
   ],
   comparar:{t:'subir ao céu ou o céu descer', passagens:[

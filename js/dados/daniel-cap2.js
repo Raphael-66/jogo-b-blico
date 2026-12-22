@@ -48,12 +48,12 @@ CAPS.push({...EXILIO, id:'dn-06', title:'Daniel 6: Daniel na cova dos leões', r
   leitura:'1 Reis 8:46-50; Salmo 55:16-17; Daniel 6; Atos 4:18-20; 2 Timóteo 4:16-18; Hebreus 11:32-34',
   interpretar:[
    {q:'Por que os inimigos usaram a lei de Deus contra Daniel?',
-    ops:['Porque não acharam nenhuma outra falha nele','Porque Daniel era injusto','Porque o rei pediu'],
+    ops:['Porque não acharam nenhuma outra falha nele','Porque Daniel tinha deixado de guardar a lei','Porque o rei queria conhecer melhor aquela lei'],
     com:'Nunca acharemos ocasião alguma contra este Daniel, se não a procurarmos contra ele na lei do seu Deus (Dn 6:5).', refs:'Dn 6:4-5'},
    {q:'O que a atitude de Daniel diante do decreto ensina?',
     com:'Que ele manteve o seu costume de orar com fidelidade, sem se esconder nem provocar, confiando em Deus (Dn 6:10).', refs:'Dn 6:10'},
    {q:'Como Daniel explicou o livramento?',
-    ops:['Deus enviou o seu anjo e fechou a boca dos leões','Os leões estavam doentes','O rei os alimentou antes'],
+    ops:['Deus enviou o seu anjo e fechou a boca dos leões','Os leões já tinham comido e estavam dormindo','Ele acendeu um fogo e os leões ficaram longe'],
     com:'O meu Deus enviou o seu anjo e fechou a boca dos leões (Dn 6:22).', refs:'Dn 6:19-23'}
   ],
   comparar:{t:'livres dos leões', passagens:[
@@ -110,12 +110,12 @@ CAPS.push({...EXILIO, id:'dn-07', title:'Daniel 7: os quatro animais e o Filho d
   leitura:'Daniel 2:31-45; 7; Mateus 24:29-31; 26:57-66; Atos 7:54-56; Apocalipse 1:7,12-18',
   interpretar:[
    {q:'O que os quatro animais representam?',
-    ops:['Quatro reinos humanos','Quatro anjos','Quatro estações'],
+    ops:['Quatro reinos humanos','Quatro profetas de Israel','Quatro anjos maus'],
     com:'Estes grandes animais, que são quatro, são quatro reis, que se levantarão da terra (Dn 7:17).', refs:'Dn 7:17'},
    {q:'O que o tribunal do Ancião de Dias mostra?',
     com:'Que, acima dos reinos violentos, Deus está no trono e julga a história (Dn 7:9-12).', refs:'Dn 7:9-12'},
    {q:'Quem é "um como o Filho do Homem"?',
-    ops:['Jesus, que usou esse título para si','Um rei da Pérsia','O próprio Daniel'],
+    ops:['Jesus, que usou esse título para si','Daniel, que recebeu esse título do anjo','Ciro, que libertou o povo do exílio'],
     com:'Vereis o Filho do Homem... vindo sobre as nuvens do céu (Mt 26:64).', refs:'Dn 7:13-14; Mt 26:64'}
   ],
   comparar:{t:'vindo nas nuvens', passagens:[
@@ -171,12 +171,12 @@ CAPS.push({...EXILIO, id:'dn-08', title:'Daniel 8: o carneiro e o bode', ref:'Dn
   leitura:'Daniel 8; 11:2-4; Lucas 1:11-20,26-33; João 10:22-23; 2 Tessalonicenses 2:3-8',
   interpretar:[
    {q:'Quem representam o carneiro e o bode?',
-    ops:['A Média-Pérsia e a Grécia','O Egito e a Assíria','Israel e Judá'],
+    ops:['A Média-Pérsia e a Grécia','O Egito e a Assíria','A Babilônia e o reino de Judá'],
     com:'Aquele carneiro... são os reis da Média e da Pérsia. Mas o bode peludo é o rei da Grécia (Dn 8:20-21).', refs:'Dn 8:20-22'},
    {q:'O que o chifre pequeno fez contra o povo de Deus?',
     com:'Engrandeceu-se contra o Príncipe do exército, tirou o sacrifício contínuo e profanou o santuário (Dn 8:9-12).', refs:'Dn 8:9-14,23-25'},
    {q:'Como esse rei cruel seria derrotado?',
-    ops:['Seria quebrado sem mão humana, por Deus','Pelo exército de Israel','Ele nunca seria derrotado'],
+    ops:['Seria quebrado sem mão humana, por Deus','Seria vencido por Daniel e seus amigos','Seria preso pelo rei da Pérsia'],
     com:'Será quebrado sem esforço de mão (Dn 8:25).', refs:'Dn 8:25'}
   ],
   comparar:{t:'quebrado sem mãos', passagens:[
@@ -233,12 +233,12 @@ CAPS.push({...EXILIO, id:'dn-09', title:'Daniel 9: as setenta semanas', ref:'Dn 
   leitura:'Jeremias 29:10-14; Daniel 9; Neemias 1:4-11; Isaías 53:7-8; Gálatas 4:4-5; Hebreus 9:24-28',
   interpretar:[
    {q:'O que levou Daniel a orar?',
-    ops:['A leitura da promessa dos setenta anos em Jeremias','Um sonho do rei','Uma ameaça de morte'],
+    ops:['A leitura da promessa dos setenta anos em Jeremias','A notícia de que Jerusalém tinha sido reconstruída','Uma ordem do rei para que todos orassem a ele'],
     com:'Entendi pelos livros que o número dos anos... era de setenta anos. E dirigi o meu rosto ao Senhor (Dn 9:2-3).', refs:'Dn 9:1-3'},
    {q:'Por que a oração de Daniel é um modelo de confissão?',
     com:'Porque ele se incluiu no pecado do povo, reconheceu a justiça de Deus e pediu com base só na misericórdia de Deus (Dn 9:5-19).', refs:'Dn 9:4-19'},
    {q:'O que as setenta semanas trariam, segundo Dn 9:24?',
-    ops:['Fim do pecado, expiação e justiça eterna','Um novo império','Mais setenta anos de exílio'],
+    ops:['Fim do pecado, expiação e justiça eterna','Riqueza para Judá, um novo rei e a queda de Roma','Volta ao Egito, novas leis e o fim das festas'],
     com:'Para dar fim aos pecados, e para expiar a iniquidade, e trazer a justiça eterna (Dn 9:24).', refs:'Dn 9:24-27'}
   ],
   comparar:{t:'o Ungido cortado', passagens:[
@@ -295,12 +295,12 @@ CAPS.push({...RET, id:'dn-10', title:'Daniel 10–12: a visão final de Daniel',
   leitura:'Isaías 26:19; Daniel 10–12; João 5:24-29; 1 Coríntios 15:50-58; Efésios 6:10-12; Apocalipse 1:12-18',
   interpretar:[
    {q:'O que Dn 10:12-13 revela sobre a oração?',
-    ops:['Que há uma batalha espiritual por trás dos acontecimentos','Que Deus não ouviu Daniel','Que a oração não adianta'],
+    ops:['Que há uma batalha espiritual por trás dos acontecimentos','Que Deus demora porque está ocupado com outros pedidos','Que só as orações de três semanas são ouvidas por Deus'],
     com:'Desde o primeiro dia... foram ouvidas as tuas palavras... mas o príncipe do reino da Pérsia me resistiu (Dn 10:12-13).', refs:'Dn 10:12-14; Ef 6:12'},
    {q:'O que o povo que conhece a Deus faz em tempos de perseguição?',
     com:'Permanece forte, faz proezas e os sábios ensinam a muitos, mesmo sofrendo (Dn 11:32-35).', refs:'Dn 11:32-35'},
    {q:'Que esperança Daniel 12 dá?',
-    ops:['A ressurreição dos mortos e a vida eterna','Que o templo nunca cairá','Que não haverá mais reis'],
+    ops:['A ressurreição dos mortos e a vida eterna','A volta dos exilados e a construção do templo','O fim de todas as guerras no tempo de Ciro'],
     com:'Muitos dos que dormem no pó da terra ressuscitarão, uns para a vida eterna (Dn 12:2).', refs:'Dn 12:1-3,13'}
   ],
   comparar:{t:'a ressurreição', passagens:[

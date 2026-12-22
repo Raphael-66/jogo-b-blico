@@ -51,12 +51,12 @@ CAPS.push({...RET, id:'et-06', title:'Ester 6: a noite sem sono do rei', ref:'Et
   leitura:'Ester 6; Salmo 121; Provérbios 16:18; 29:23; Mateus 6:1-4; Lucas 14:7-11; Tiago 4:6-10',
   interpretar:[
    {q:'Por que a noite sem sono é tão importante?',
-    ops:['Levou o rei a descobrir o favor de Mardoqueu bem na hora certa','Porque o rei ficou doente','Porque Ester visitou o rei'],
+    ops:['Levou o rei a descobrir o favor de Mardoqueu bem na hora certa','Fez o rei decidir castigar Mardoqueu antes que o sol nascesse','Deixou o rei cansado, e ele não foi ao banquete de Ester'],
     com:'Naquela mesma noite, fugiu ao rei o sono... e achou-se escrito (Et 6:1-2).', refs:'Et 6:1-3'},
    {q:'O que a cena da honra ensina sobre o orgulho?',
     com:'Hamã só pensava em si e teve de honrar o homem que queria matar: quem se exalta é humilhado (Et 6:6-11; Lc 14:11).', refs:'Et 6:6-12; Lc 14:11'},
    {q:'O que Zeres percebeu?',
-    ops:['Que ninguém prevalece contra a descendência dos judeus','Que Mardoqueu era fraco','Que o rei estava doente'],
+    ops:['Que ninguém prevalece contra a descendência dos judeus','Que Hamã venceria se fosse mais paciente com os judeus','Que Mardoqueu tinha enganado o rei com uma mentira'],
     com:'Não prevalecerás contra ele; antes, certamente cairás perante ele (Et 6:13).', refs:'Et 6:13; Gn 12:3'}
   ],
   comparar:{t:'humilhado e exaltado', passagens:[
@@ -115,12 +115,12 @@ CAPS.push({...RET, id:'et-07', title:'Ester 7: Hamã na forca', ref:'Et 7',
   leitura:'Ester 7; Salmo 7:9-17; 9:15-16; Provérbios 26:27; Romanos 12:17-21; Hebreus 2:10-15',
   interpretar:[
    {q:'O que mostra a coragem de Ester no banquete?',
-    ops:['Revelou que era judia e se colocou junto com o seu povo condenado','Pediu riquezas','Ficou calada'],
+    ops:['Revelou que era judia e se colocou junto com o seu povo condenado','Fugiu do palácio na mesma noite para avisar todo o povo judeu','Pediu a vida só para si e deixou o resto nas mãos do rei'],
     com:'Dê-se-me a minha vida como minha petição, e o meu povo como meu requerimento (Et 7:3).', refs:'Et 7:3-4'},
    {q:'Por que a morte de Hamã é chamada de justiça "invertida"?',
     com:'Ele morreu exatamente na forca que preparou para o justo; a armadilha voltou sobre ele (Et 7:10; Sl 7:15-16).', refs:'Et 7:9-10; Sl 7:15-16'},
    {q:'Quem lembrou o rei da forca?',
-    ops:['Harbona, um dos eunucos','Ester','Mardoqueu'],
+    ops:['Harbona, um dos eunucos','Zeres, a mulher de Hamã','O próprio Mardoqueu'],
     com:'Disse Harbona... a forca... está junto à casa de Hamã (Et 7:9).', refs:'Et 7:9'}
   ],
   comparar:{t:'a cova que cavou', passagens:[
@@ -179,12 +179,12 @@ CAPS.push({...RET, id:'et-08', title:'Ester 8: o decreto contrário', ref:'Et 8'
   leitura:'Ester 8; Daniel 6:8-15; Isaías 56:6-7; Romanos 8:1-4; Colossenses 2:13-15',
   interpretar:[
    {q:'Por que a morte de Hamã não resolveu tudo?',
-    ops:['O decreto de morte ainda estava em vigor','Porque Hamã tinha filhos no trono','Porque o rei se arrependeu'],
+    ops:['O decreto de morte ainda estava em vigor','Os filhos de Hamã tomaram o lugar dele no palácio','O rei tinha se arrependido da sua morte'],
     com:'Suplicou que revogasse a maldade de Hamã... e o intento que ele tinha intentado contra os judeus (Et 8:3).', refs:'Et 8:3-6'},
    {q:'Como se resolveu uma lei que não podia ser revogada?',
     com:'Com um novo decreto, selado com o mesmo anel, que dava aos judeus o direito de defender a vida (Et 8:8-11).', refs:'Et 8:7-14'},
    {q:'Que sinal mostra a vitória já antes do dia 13 de adar?',
-    ops:['Luz, alegria, honra, e muitos se unindo aos judeus','Uma guerra imediata','O rei deixando o trono'],
+    ops:['Luz, alegria, honra, e muitos se unindo aos judeus','Tristeza, jejum, cinza, e muitos fugindo da cidade de Susã','Silêncio, medo, e muitos escondendo que eram judeus'],
     com:'E para os judeus houve luz, e alegria, e gozo, e honra... muitos se fizeram judeus (Et 8:16-17).', refs:'Et 8:15-17'}
   ],
   comparar:{t:'a lei de vida', passagens:[
@@ -241,12 +241,12 @@ CAPS.push({...RET, id:'et-09', title:'Ester 9–10: Purim', ref:'Et 9–10',
   leitura:'Ester 9–10; Salmo 30:11-12; Isaías 61:1-3; João 16:20-22; Romanos 8:28-39',
   interpretar:[
    {q:'O que significa "sucedeu o contrário"?',
-    ops:['Deus virou a situação: o dia da destruição virou dia de vitória','Os inimigos venceram','Ninguém lembrou da data'],
+    ops:['Deus virou a situação: o dia da destruição virou dia de vitória','Os judeus mudaram de ideia: em vez de lutar, fugiram para Jerusalém','O rei trocou as datas do calendário para confundir os inimigos'],
     com:'Sucedeu o contrário, porque os judeus foram os que se assenhorearam dos que os aborreciam (Et 9:1).', refs:'Et 9:1'},
    {q:'Por que o texto repete que não tomaram despojos?',
     com:'Para mostrar que se defenderam pela vida, não por ganância, ao contrário de Saul com Amaleque (Et 9:10,15-16; 1Sm 15:19).', refs:'Et 9:10,15-16; 1Sm 15:19'},
    {q:'Como se celebra Purim?',
-    ops:['Com banquetes, porções aos amigos e presentes aos pobres','Com jejum o ano todo','Com sacrifícios no templo'],
+    ops:['Com banquetes, porções aos amigos e presentes aos pobres','Com jejum, cinzas e a leitura da lei no templo','Com sete dias em tendas feitas de ramos de árvores'],
     com:'Dias de banquetes e de alegria, e de mandarem porções... e dádivas aos pobres (Et 9:22).', refs:'Et 9:19-22'}
   ],
   comparar:{t:'a tristeza que vira alegria', passagens:[

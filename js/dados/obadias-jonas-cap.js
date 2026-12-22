@@ -52,12 +52,12 @@ CAPS.push({...EXI, id:'ob-01', title:'Obadias: o orgulho de Edom', ref:'Ob 1',
   leitura:'Gênesis 25:21-34; Salmo 137:7; Obadias 1; Provérbios 16:18; 24:17-18; Tiago 4:6',
   interpretar:[
    {q:'Por que Edom se sentia seguro?',
-    ops:['Porque morava nas rochas altas e confiava na sua sabedoria','Porque tinha um grande exército','Porque adorava ao Senhor'],
+    ops:['Porque morava nas rochas altas e confiava na sua sabedoria','Porque tinha o maior exército da região e o apoio do rei do Egito','Porque era irmão de Israel e achava que Deus nunca o castigaria'],
     com:'Como o que habita nas fendas das rochas... que diz no seu coração: Quem me derribará em terra? (Ob 1:3).', refs:'Ob 1:3-9'},
    {q:'Qual foi o pecado de Edom contra Judá?',
     com:'Ficar ao lado dos inimigos, alegrar-se, saquear e entregar os fugitivos quando Jerusalém caiu (Ob 1:10-14).', refs:'Ob 1:10-14'},
    {q:'Como termina Obadias?',
-    ops:['Com livramento em Sião e o reino sendo do Senhor','Com a vitória de Edom','Com a destruição de Sião'],
+    ops:['Com livramento em Sião e o reino sendo do Senhor','Com a vitória de Edom e o povo fugindo de Sião','Com a volta de Esaú para a casa de Jacó'],
     com:'E o reino será do Senhor (Ob 1:21).', refs:'Ob 1:17-21'}
   ],
   comparar:{t:'o orgulho que cai', passagens:[
@@ -114,12 +114,12 @@ CAPS.push({...REIS, id:'jn-01', title:'Jonas 1: Jonas foge de diante do Senhor',
   leitura:'2 Reis 14:23-27; Salmo 139:7-12; Jonas 1; Mateus 12:38-41; Marcos 4:35-41',
   interpretar:[
    {q:'Por que Jonas fugiu?',
-    ops:['Porque não queria que Deus tivesse misericórdia de Nínive','Porque tinha medo do mar','Porque estava doente'],
+    ops:['Porque não queria que Deus tivesse misericórdia de Nínive','Porque tinha medo do mar e da longa viagem por terra','Porque os marinheiros lhe ofereceram trabalho no navio'],
     com:'Ele mesmo explica depois: sabia que Deus é piedoso e misericordioso (Jn 4:2).', refs:'Jn 1:3; 4:2'},
    {q:'Que contraste há entre Jonas e os marinheiros?',
     com:'Os pagãos oravam, tentavam salvar Jonas e acabaram temendo ao Senhor; o profeta dormia e fugia de Deus (Jn 1:5-16).', refs:'Jn 1:5-16'},
    {q:'O grande peixe foi castigo ou salvação?',
-    ops:['Salvação preparada por Deus','Castigo final','Acaso'],
+    ops:['Salvação preparada por Deus','Castigo: Deus o deixou para morrer','Nem um nem outro: foi por acaso'],
     com:'Preparou, pois, o Senhor um grande peixe, para que tragasse a Jonas (Jn 1:17).', refs:'Jn 1:17'}
   ],
   comparar:{t:'Jonas e Jesus no mar', passagens:[
@@ -175,12 +175,12 @@ CAPS.push({...REIS, id:'jn-02', title:'Jonas 2: do ventre do peixe', ref:'Jn 2',
   leitura:'Salmos 3:8; 18:4-6; 40:1-3; 42:7; Jonas 2; Efésios 2:4-9',
   interpretar:[
    {q:'Por que Jonas fala da salvação no passado, ainda dentro do peixe?',
-    ops:['Porque entendeu que o peixe era o livramento de Deus da morte no mar','Porque já estava em terra','Porque estava confuso'],
+    ops:['Porque entendeu que o peixe era o livramento de Deus da morte no mar','Porque escreveu a oração muitos anos depois e esqueceu onde estava na ocasião','Porque achava que já estava morto e que ninguém mais ouviria a sua voz'],
     com:'Clamei ao Senhor, e ele me respondeu (Jn 2:2).', refs:'Jn 2:2-6'},
    {q:'O que a oração de Jonas mostra sobre o conhecimento dele das Escrituras?',
     com:'Ela é cheia de frases dos Salmos: a Palavra guardada no coração veio à tona na crise (Jn 2:2-9).', refs:'Jn 2; Sl 18; 42'},
    {q:'Qual é a frase central da oração?',
-    ops:['Do Senhor vem a salvação','Eu sou forte','O mar é grande'],
+    ops:['Do Senhor vem a salvação','Nunca mais voltarei ao mar','Leva-me de volta para Jope'],
     com:'Do Senhor vem a salvação (Jn 2:9).', refs:'Jn 2:9'}
   ],
   comparar:{t:'do Senhor vem a salvação', passagens:[
@@ -236,12 +236,12 @@ CAPS.push({...REIS, id:'jn-03', title:'Jonas 3: Nínive se arrepende', ref:'Jn 3
   leitura:'Jeremias 18:7-10; Jonas 3; Mateus 12:38-41; Lucas 15:1-10; 2 Pedro 3:9',
   interpretar:[
    {q:'O que a segunda palavra a Jonas mostra sobre Deus?',
-    ops:['Que Deus dá segundas chances a quem falhou','Que Deus desistiu de Jonas','Que Jonas era perfeito'],
+    ops:['Que Deus dá segundas chances a quem falhou','Que Deus esquece o que mandou na primeira vez','Que Deus não tinha outro profeta para enviar'],
     com:'E veio a palavra do Senhor segunda vez a Jonas (Jn 3:1).', refs:'Jn 3:1-3'},
    {q:'Como foi o arrependimento de Nínive?',
     com:'Creram em Deus, jejuaram, vestiram pano de saco do maior ao menor, e deixaram a violência (Jn 3:5-8).', refs:'Jn 3:5-9'},
    {q:'Por que Deus não destruiu Nínive?',
-    ops:['Porque viu que eles se converteram do mau caminho','Porque Jonas pediu','Porque Nínive era forte'],
+    ops:['Porque viu que eles se converteram do mau caminho','Porque Jonas pediu por eles com jejum e com lágrimas','Porque o rei mandou presentes ao templo de Jerusalém'],
     com:'E Deus viu as obras deles, como se converteram do seu mau caminho (Jn 3:10).', refs:'Jn 3:10; Jr 18:7-8'}
   ],
   comparar:{t:'arrependimento que Deus vê', passagens:[
@@ -297,12 +297,12 @@ CAPS.push({...REIS, id:'jn-04', title:'Jonas 4: a planta e a compaixão de Deus'
   leitura:'Êxodo 34:6-7; Jonas 4; Mateus 5:43-48; Lucas 15:11-32; 1 Timóteo 2:1-6',
   interpretar:[
    {q:'Por que Jonas tinha fugido, segundo ele mesmo?',
-    ops:['Porque sabia que Deus é misericordioso e perdoaria Nínive','Porque tinha medo dos ninivitas','Porque não sabia o caminho'],
+    ops:['Porque sabia que Deus é misericordioso e perdoaria Nínive','Porque sabia que os ninivitas eram cruéis e temia ser morto por eles','Porque achava que não falava bem e que ninguém o ouviria ali'],
     com:'Pois sabia que és Deus piedoso e misericordioso (Jn 4:2).', refs:'Jn 4:1-3'},
    {q:'O que a planta revelou sobre o coração de Jonas?',
     com:'Que ele se importava mais com o próprio conforto do que com a vida de milhares de pessoas (Jn 4:6-10).', refs:'Jn 4:5-10'},
    {q:'Por que o livro termina com uma pergunta?',
-    ops:['Para que o leitor responda se compartilha a compaixão de Deus','Porque o texto se perdeu','Porque Jonas morreu'],
+    ops:['Para que o leitor responda se compartilha a compaixão de Deus','Para que o leitor adivinhe quantos animais havia em Nínive','Porque o final do livro se perdeu, e ninguém sabe a resposta'],
     com:'E não hei de eu ter compaixão da grande cidade de Nínive? (Jn 4:11).', refs:'Jn 4:11'}
   ],
   comparar:{t:'o irmão que não quis festejar', passagens:[

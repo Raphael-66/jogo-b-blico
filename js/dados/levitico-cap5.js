@@ -56,12 +56,12 @@ CAPS.push({...ERA, id:'lv-21', title:'Levítico 25: o resgatador, a terra e o ir
   leitura:'Levítico 25:23-55; Rute 4:1-10; Jó 19:25-27; Marcos 10:45; Hebreus 2:11-17',
   interpretar:[
    {q:'Por que a terra não podia ser vendida para sempre?',
-    ops:['Porque a terra era de Deus, e Israel era peregrino nela','Porque ninguém queria comprar','Porque era terra ruim'],
+    ops:['Porque a terra era de Deus, e Israel era peregrino nela','Porque a terra era do rei, e ele a repartia todo ano entre as tribos','Porque não havia quem tivesse dinheiro para comprá-la'],
     com:'A terra é minha; vós sois estrangeiros e peregrinos comigo (Lv 25:23). Cada família tinha a sua herança de Deus, e ela devia voltar a ela.', refs:'Lv 25:23; Sl 24:1; Hb 11:13'},
    {q:'Quem era o "resgatador" e qual era o seu papel?',
     com:'O parente mais próximo, que comprava de volta a terra ou a liberdade do irmão empobrecido (Lv 25:25,48-49). Boaz foi o resgatador de Rute e Noemi (Rt 4:9-10).', refs:'Lv 25:25,47-49; Rt 3:9-12; 4:1-10'},
    {q:'Como Jesus é o nosso resgatador?',
-    ops:['Ele se fez nosso irmão, homem como nós, e pagou o preço do resgate','Ele nos deu terra em Canaã','Ele nos pagou um salário'],
+    ops:['Ele se fez nosso irmão, homem como nós, e pagou o preço do resgate','Ele nos ensinou a pagar aos poucos a nossa própria dívida com Deus','Ele convenceu o Pai a esquecer o pecado sem que fosse pago preço algum'],
     com:'Convinha que em tudo fosse semelhante aos irmãos (Hb 2:17). Ele deu a sua vida em resgate de muitos (Mc 10:45). Só um parente podia resgatar; por isso Deus se fez homem.', refs:'Mc 10:45; Gl 4:4-5; Hb 2:11-17'}
   ],
   comparar:{t:'o resgatador', passagens:[
@@ -127,12 +127,12 @@ CAPS.push({...ERA, id:'lv-22', title:'Levítico 26: andarei no meio de vós', re
   leitura:'Levítico 26; Deuteronômio 30:1-10; Neemias 1:5-11; Daniel 9:4-19; 2 Coríntios 6:16-18',
   interpretar:[
    {q:'Qual é o centro das bênçãos de Levítico 26?',
-    ops:['A presença de Deus no meio do povo','A riqueza material','A vitória militar'],
+    ops:['A presença de Deus no meio do povo','A riqueza do povo no meio das nações','A força do exército contra os vizinhos'],
     com:'Porei o meu tabernáculo no meio de vós... andarei no meio de vós (Lv 26:11-12). Chuva e paz eram boas, mas a maior bênção era o próprio Deus.', refs:'Lv 26:11-12; Sl 16:11; Ap 21:3'},
    {q:'Para que serviam as disciplinas crescentes?',
     com:'Para trazer o povo de volta. A cada etapa, Deus dava uma nova chance antes de algo mais duro (Lv 26:18,21,23). Hebreus diz que o Senhor corrige a quem ama (Hb 12:6).', refs:'Lv 26:14-39; Am 4:6-12; Hb 12:5-11'},
    {q:'Como o capítulo termina?',
-    ops:['Com Deus se lembrando da aliança e não rejeitando o povo','Com a destruição total de Israel','Com Moisés pedindo para morrer'],
+    ops:['Com Deus se lembrando da aliança e não rejeitando o povo','Com Deus escolhendo outro povo para ocupar o lugar de Israel','Com o povo cumprindo toda a lei e vivendo sem inimigos'],
     com:'Lembrar-me-ei do meu concerto com Jacó... Isaque... Abraão (Lv 26:42), e não os rejeitarei (Lv 26:44). A fidelidade de Deus é maior que a infidelidade do povo (2Tm 2:13).', refs:'Lv 26:40-45; 2Tm 2:13'}
   ],
   comparar:{t:'Deus no meio do povo', passagens:[
@@ -195,12 +195,12 @@ CAPS.push({...ERA, id:'lv-23', title:'Levítico 27: votos, primogênitos e dízi
   leitura:'Levítico 27; Gênesis 28:20-22; Eclesiastes 5:4-5; Malaquias 3:8-10; 2 Coríntios 9:6-8',
   interpretar:[
    {q:'O que a Bíblia ensina sobre votos?',
-    ops:['Ninguém é obrigado a fazer, mas quem faz deve cumprir','Todos devem fazer votos','Votos podem ser quebrados à vontade'],
+    ops:['Ninguém é obrigado a fazer, mas quem faz deve cumprir','Todos são obrigados a fazer, mas ninguém precisa cumprir','Quem faz pode desistir quando quiser, sem dever nada'],
     com:'Quando fizeres algum voto a Deus, não tardes em cumpri-lo... melhor é que não votes do que votes e não cumpras (Ec 5:4-5). Prometer a Deus é coisa séria.', refs:'Lv 27:2; Dt 23:21-23; Ec 5:4-5'},
    {q:'Por que o que era totalmente consagrado não podia ser resgatado?',
     com:'Porque passava definitivamente para Deus: coisa santíssima (Lv 27:28). Ananias e Safira fingiram consagrar tudo e retiveram parte (At 5:1-4). O problema não foi dar pouco, mas mentir a Deus.', refs:'Lv 27:28; At 5:1-11'},
    {q:'Como Levítico 27 termina o livro?',
-    ops:['Lembrando que tudo foram mandamentos dados no Sinai','Com uma festa','Com a morte de Arão'],
+    ops:['Lembrando que tudo foram mandamentos dados no Sinai','Contando a morte de Moisés no alto do monte Nebo','Anunciando a entrada do povo na terra de Canaã'],
     com:'Estes são os mandamentos que o Senhor ordenou a Moisés... no monte Sinai (Lv 27:34). O livro inteiro é palavra de Deus ao seu povo, para que vivesse santo diante dele.', refs:'Lv 1:1; 27:34'}
   ],
   comparar:{t:'dar a Deus', passagens:[

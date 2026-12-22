@@ -50,12 +50,12 @@ CAPS.push({...RETORNO, id:'c1-01', title:'1 Crônicas 1–9: de Adão aos que vo
   leitura:'1 Crônicas 1–9 (leitura por partes: 1:1-4; 3:1-19; 4:9-10; 9:1-3); Esdras 1:1-4; Mateus 1:1-17; Lucas 3:23-38',
   interpretar:[
    {q:'Por que Crônicas começa com Adão?',
-    ops:['Para mostrar que a história de Israel faz parte do plano de Deus para a humanidade','Porque Adão era rei','Porque faltavam outros nomes'],
+    ops:['Para mostrar que a história de Israel faz parte do plano de Deus para a humanidade','Para provar que todos os povos da terra descendem de Israel e devem servir a Judá','Para completar o livro de Gênesis, que não fala da família de Adão nem de Sete'],
     com:'Adão, Sete, Enos (1Cr 1:1). Lucas leva a genealogia de Jesus até Adão, filho de Deus (Lc 3:38).', refs:'1Cr 1:1; Lc 3:38'},
    {q:'O que a oração de Jabez ensina?',
     com:'Que ninguém fica preso ao próprio nome ou passado: ele invocou a Deus, pediu bênção e proteção, e Deus atendeu (1Cr 4:9-10).', refs:'1Cr 4:9-10'},
    {q:'Por que as genealogias importavam para quem voltou do exílio?',
-    ops:['Mostravam que continuavam sendo o povo de Deus, com a linhagem de Davi viva','Serviam para cobrar impostos','Eram exigência da Pérsia'],
+    ops:['Mostravam que continuavam sendo o povo de Deus, com a linhagem de Davi viva','Mostravam quem era mais rico e podia pagar pela reconstrução da cidade','Mostravam quais famílias deviam ficar para sempre na terra da Babilônia'],
     com:'Todo o Israel foi contado por genealogias... os primeiros que voltaram (1Cr 9:1-2).', refs:'1Cr 3:17-19; 9:1-2'}
   ],
   comparar:{t:'as genealogias', passagens:[
@@ -115,12 +115,12 @@ CAPS.push({...REINO, id:'c1-02', title:'1 Crônicas 10–12: os valentes de Davi
   leitura:'1 Samuel 31; 2 Samuel 5:1-10; 23:8-39; 1 Crônicas 10–12; Ezequiel 34:23-24; João 10:11-16',
   interpretar:[
    {q:'Por que Crônicas fala tão pouco de Saul?',
-    ops:['Para ir logo ao rei escolhido por Deus e mostrar a causa da queda','Porque Saul não existiu','Porque Samuel já contou tudo e Crônicas não podia repetir'],
+    ops:['Para ir logo ao rei escolhido por Deus e mostrar a causa da queda','Para esconder do povo que Israel já tinha tido um rei antes de Davi','Porque os registros sobre Saul se perderam no incêndio do templo'],
     com:'Não buscou ao Senhor; pelo que o matou e transferiu o reino a Davi (1Cr 10:14).', refs:'1Cr 10:13-14'},
    {q:'O que "todo o Israel" em Hebrom ensinava ao povo que voltou do exílio?',
     com:'Que o povo de Deus é um só e se une em volta do rei que Deus escolheu (1Cr 11:1-3; 12:38).', refs:'1Cr 11:1-3; 12:38-40'},
    {q:'O que os homens de Issacar tinham de especial?',
-    ops:['Entendiam os tempos e sabiam o que Israel devia fazer','Eram os mais fortes','Eram sacerdotes'],
+    ops:['Entendiam os tempos e sabiam o que Israel devia fazer','Lutavam melhor que todos e nunca perderam uma batalha','Sabiam ler as estrelas e previam o futuro dos reis'],
     com:'Destros na ciência dos tempos, para saberem o que Israel devia fazer (1Cr 12:32).', refs:'1Cr 12:32'}
   ],
   comparar:{t:'o povo com o seu rei', passagens:[
@@ -178,12 +178,12 @@ CAPS.push({...REINO, id:'c1-03', title:'1 Crônicas 13–16: a arca e o salmo de
   leitura:'Números 4:15; 2 Samuel 6; 1 Crônicas 13–16; Salmos 96; 105; 106; Efésios 5:18-20; Hebreus 13:15',
   interpretar:[
    {q:'O que Davi aprendeu com a morte de Uzá?',
-    ops:['Que Deus deve ser buscado segundo a ordenança, não do nosso jeito','Que a arca não podia ir a Jerusalém','Que Deus não queria música'],
+    ops:['Que Deus deve ser buscado segundo a ordenança, não do nosso jeito','Que Deus não queria a arca em Jerusalém e preferia a casa de Obede-Edom','Que a boa intenção basta, mesmo quando a ordem de Deus é esquecida'],
     com:'Porquanto não o buscamos segundo a ordenança (1Cr 15:13).', refs:'1Cr 13:9-12; 15:2,13-15'},
    {q:'Por que Crônicas dá tanto espaço aos cantores?',
     com:'Porque o louvor organizado diante de Deus era o centro da vida do povo, e o povo do segundo templo precisava recomeçar por aí (1Cr 15:16-24; 16:4-6).', refs:'1Cr 15:16-24; 16:4-6,37-42'},
    {q:'Para quem o salmo de Davi manda anunciar os feitos de Deus?',
-    ops:['Entre todos os povos','Só para os levitas','Só para Judá'],
+    ops:['Entre todos os povos','Só entre os levitas de Israel','Só entre os reis da casa de Davi'],
     com:'Fazei notórios os seus feitos entre os povos... anunciai entre as nações a sua glória (1Cr 16:8,24).', refs:'1Cr 16:8,23-31'}
   ],
   comparar:{t:'a benignidade que dura para sempre', passagens:[
@@ -241,12 +241,12 @@ CAPS.push({...REINO, id:'c1-04', title:'1 Crônicas 17: uma casa para sempre', r
   leitura:'2 Samuel 7; 1 Crônicas 17; 22:7-10; 28:5-7; Salmo 89:3-4,26-37; Lucas 1:30-33; Hebreus 1:5',
   interpretar:[
    {q:'Por que Deus não deixou Davi construir o templo?',
-    ops:['Davi derramara muito sangue; a casa seria obra do filho, homem de paz','Davi não tinha dinheiro','A arca não podia sair da tenda'],
+    ops:['Davi derramara muito sangue; a casa seria obra do filho, homem de paz','Davi já estava muito velho; a casa seria obra dos levitas, homens de paz','Davi pecara com Bate-Seba; a casa seria obra de Natã, homem de Deus'],
     com:'Tu derramaste sangue em abundância... o filho que te nascer será homem de repouso (1Cr 22:8-9).', refs:'1Cr 17:4; 22:8-10'},
    {q:'Que diferença Crônicas faz ao dizer "no meu reino"?',
     com:'Mostra que o trono de Davi pertence a Deus; o rei verdadeiro reina no reino de Deus para sempre (1Cr 17:14; 29:23).', refs:'2Sm 7:16; 1Cr 17:14; 29:23'},
    {q:'Como Davi respondeu à promessa?',
-    ops:['Com humildade e oração, pedindo que Deus cumprisse a palavra','Com orgulho','Com medo'],
+    ops:['Com humildade e oração, pedindo que Deus cumprisse a palavra','Com tristeza e silêncio, porque queria ele mesmo construir a casa','Com uma grande festa, sem dizer nada a Deus sobre a promessa'],
     com:'Quem sou eu, Senhor Deus...? (1Cr 17:16-27).', refs:'1Cr 17:16-27'}
   ],
   comparar:{t:'o trono para sempre', passagens:[
@@ -305,12 +305,12 @@ CAPS.push({...REINO, id:'c1-05', title:'1 Crônicas 18–21: as guerras, o censo
   leitura:'Gênesis 22:1-14; 2 Samuel 8–10; 24; 1 Crônicas 18–21; 22:1; 2 Crônicas 3:1; Tiago 1:13-15; 1 Pedro 5:8-9',
   interpretar:[
    {q:'O que Davi fez com os despojos das guerras?',
-    ops:['Consagrou ao Senhor para o templo','Guardou para si','Devolveu às nações'],
+    ops:['Consagrou ao Senhor para o templo','Repartiu tudo entre os seus soldados','Guardou para o seu palácio'],
     com:'Também estes consagrou o rei Davi ao Senhor (1Cr 18:11).', refs:'1Cr 18:8-11'},
    {q:'Como entender que Satanás incitou Davi?',
     com:'Deus permitiu a tentação, mas Davi foi responsável e confessou: pequei gravemente (1Cr 21:1,8; Tg 1:13-14).', refs:'2Sm 24:1; 1Cr 21:1-8; Tg 1:13-14'},
    {q:'Por que a eira de Ornã é tão importante?',
-    ops:['Ali Deus aceitou o sacrifício, parou o juízo e ali seria o templo','Era a maior eira de Israel','Era terra de Saul'],
+    ops:['Ali Deus aceitou o sacrifício, parou o juízo e ali seria o templo','Ali Abraão comprou a sepultura de Sara, e ali Davi quis ser enterrado','Ali os jebuseus guardavam o seu ouro, e ali ficaria o palácio do rei'],
     com:'Esta será a Casa do Senhor Deus, e este será o altar do holocausto para Israel (1Cr 22:1).', refs:'1Cr 21:26 – 22:1; 2Cr 3:1'}
   ],
   comparar:{t:'o fogo que aceita o sacrifício', passagens:[
@@ -368,12 +368,12 @@ CAPS.push({...REINO, id:'c1-06', title:'1 Crônicas 22: Davi prepara o templo', 
   leitura:'Deuteronômio 31:7-8; Josué 1:6-9; 1 Crônicas 22; 28:2-10; Isaías 9:6-7; 1 Coríntios 3:6-15; 15:58',
   interpretar:[
    {q:'O que Davi fez, já que não podia construir?',
-    ops:['Preparou tudo em abundância','Esperou sem fazer nada','Brigou com Deus'],
+    ops:['Preparou tudo em abundância','Mandou parar toda a obra','Construiu um templo em Hebrom'],
     com:'Henry: Davi não podia construir, mas faria o que pudesse; preparou em abundância antes de morrer (1Cr 22:5).', refs:'1Cr 22:2-5,14'},
    {q:'Por que um homem de paz devia construir o templo?',
     com:'Porque a casa de Deus é lugar de paz e descanso, e o rei que a construiria era sinal do reino de paz de Deus (1Cr 22:8-10).', refs:'1Cr 22:8-10; Is 9:6-7'},
    {q:'De onde viria a força de Salomão?',
-    ops:['De guardar a lei do Senhor e confiar que Deus estava com ele','Do exército','Do ouro de Davi'],
+    ops:['De guardar a lei do Senhor e confiar que Deus estava com ele','Da amizade com os reis vizinhos e do ouro que Davi tinha juntado','Do exército que o seu pai deixou e dos conselhos de Joabe e Abiatar'],
     com:'Então, prosperarás, se tiveres cuidado de fazer os estatutos... esforça-te (1Cr 22:12-13).', refs:'1Cr 22:11-13,16'}
   ],
   comparar:{t:'esforça-te e tem bom ânimo', passagens:[
@@ -435,12 +435,12 @@ CAPS.push({...REINO, id:'c1-07', title:'1 Crônicas 23–27: levitas, cantores e
   leitura:'Números 4:1-3; 1 Crônicas 23–27; Salmo 92; Lucas 1:5-25; Romanos 12:4-8; 1 Coríntios 12:4-27; 1 Pedro 2:5,9',
   interpretar:[
    {q:'Por que Davi reorganizou os levitas?',
-    ops:['Com a arca em Jerusalém, eles ganharam o serviço do templo e do louvor','Porque eram muitos e ele quis dispensá-los','Para formar um exército'],
+    ops:['Com a arca em Jerusalém, eles ganharam o serviço do templo e do louvor','Muitos tinham morrido na guerra, e faltava gente para carregar a tenda sagrada','O povo reclamava do dízimo, e Davi quis diminuir o número de levitas'],
     com:'Não terão necessidade de levar mais o tabernáculo... seu ofício era... louvarem (1Cr 23:26-30).', refs:'1Cr 23:25-32'},
    {q:'Que ligação há entre os turnos de Davi e o Novo Testamento?',
     com:'Zacarias servia no turno de Abias, organizado por Davi, quando recebeu o anúncio de João Batista (1Cr 24:10; Lc 1:5-13).', refs:'1Cr 24:10; Lc 1:5-13'},
    {q:'O que significa "profetizar com harpas"?',
-    ops:['Anunciar as obras de Deus pelo louvor','Adivinhar o futuro com música','Tocar só para o rei'],
+    ops:['Anunciar as obras de Deus pelo louvor','Adivinhar o futuro com a ajuda da música','Tocar músicas sem letra até dormir'],
     com:'Para profetizarem com harpas... para louvar e celebrar ao Senhor (1Cr 25:1-3).', refs:'1Cr 25:1-8'}
   ],
   comparar:{t:'o sacerdócio', passagens:[
@@ -499,12 +499,12 @@ CAPS.push({...REINO, id:'c1-08', title:'1 Crônicas 28–29: Tua é, Senhor, a m
   leitura:'Êxodo 25:8-9; 36:2-7; 1 Crônicas 28–29; Salmo 24:1; Mateus 6:9-13; Romanos 11:33-36; 2 Coríntios 9:6-8',
   interpretar:[
    {q:'Qual foi o centro do conselho de Davi a Salomão?',
-    ops:['Conhecer e servir a Deus de coração perfeito e alma voluntária','Ser o rei mais rico','Vencer todas as guerras'],
+    ops:['Conhecer e servir a Deus de coração perfeito e alma voluntária','Terminar depressa a obra do templo para ficar mais famoso que o pai','Vencer os inimigos que sobraram e aumentar os limites do seu reino'],
     com:'Conhece o Deus de teu pai e serve-o com um coração perfeito... se o buscares, será achado de ti (1Cr 28:9).', refs:'1Cr 28:9-10,20'},
    {q:'O que fez o povo ofertar com alegria?',
     com:'O exemplo do rei, que deu primeiro do seu tesouro, e a consciência de que davam ao Senhor (1Cr 29:3-9). Henry: Davi deu um bom exemplo.', refs:'1Cr 29:1-9'},
    {q:'O que Davi entendeu sobre as ofertas?',
-    ops:['Que tudo vem de Deus e só devolvemos o que é dele','Que Deus precisava do ouro','Que o povo ficou mais rico que Deus'],
+    ops:['Que tudo vem de Deus e só devolvemos o que é dele','Que Deus fica em dívida com aqueles que dão muito para a sua casa','Que as ofertas dos chefes valem mais que as ofertas do povo'],
     com:'Tudo vem de ti, e da tua mão to damos (1Cr 29:14).', refs:'1Cr 29:11-16; Sl 24:1'}
   ],
   comparar:{t:'teu é o reino', passagens:[

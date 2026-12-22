@@ -80,12 +80,12 @@ CAPS.push({...ERA, id:'moises-nasce', num:23, title:'A opressão e o nascimento 
   leitura:'Êxodo 1–2; Atos 7:17-29; Hebreus 11:23-27',
   interpretar:[
    {q:'Êxodo 1:7 diz que os filhos de Israel frutificaram, aumentaram e encheram a terra. Que promessa estava se cumprindo?',
-    ops:['A promessa de uma descendência numerosa a Abraão','A promessa de um rei para Israel','A promessa de voltar logo a Canaã'],
+    ops:['A promessa de uma descendência numerosa a Abraão','A promessa de um trono eterno na casa de Davi','A promessa de um profeta maior que Moisés'],
     com:'Deus tinha dito a Abraão que a sua semente seria como as estrelas (Gn 15:5), e a Jacó: farei de ti ali uma grande nação (Gn 46:3). A família de setenta almas virou um povo. A opressão começa justamente porque a promessa estava se cumprindo.', refs:'Gn 15:5; 46:3; Êx 1:7'},
    {q:'Faraó manda lançar os meninos no rio, e Deus guarda o libertador nesse mesmo rio e o faz crescer na casa de Faraó. O que isso mostra sobre os planos de Deus diante dos poderosos?',
     com:'A ordem foi lançar os meninos no rio (Êx 1:22); o menino posto nos juncos é salvo e criado no palácio, com salário pago pela filha de Faraó (Êx 2:9-10). O Salmo 2:4 diz que aquele que habita nos céus se rirá dos que tramam contra o Senhor. Deus usa até a casa do opressor para preparar a libertação.', refs:'Êx 1:22; 2:5-10; Sl 2:4'},
    {q:'Segundo Atos 7:25, o que Moisés pensava quando matou o egípcio?',
-    ops:['Que os irmãos entenderiam que Deus os libertaria pela sua mão','Que assim seria feito rei do Egito','Que Faraó tinha mandado'],
+    ops:['Que os irmãos entenderiam que Deus os libertaria pela sua mão','Que Faraó o perdoaria por ele ser filho da princesa do Egito','Que os irmãos o fariam rei de Israel naquele mesmo dia'],
     com:'Estêvão diz que Moisés cuidava que os irmãos entenderiam, mas eles não entenderam (At 7:25). Moisés tinha a direção certa e o caminho errado: tentou libertar pela própria força e acabou fugindo. Quarenta anos depois, Deus o mandaria de volta, do jeito de Deus.', refs:'Êx 2:11-15; At 7:23-30'}
   ],
   comparar:{t:'duas arcas', passagens:[
@@ -163,12 +163,12 @@ CAPS.push({...ERA, id:'sarca', num:24, title:'A sarça ardente: EU SOU', ref:'Ê
   leitura:'Êxodo 3–4; João 8:56-59; Marcos 12:26-27',
   interpretar:[
    {q:'Em Êxodo 3:7-8, que verbos Deus usa para dizer o que fez e vai fazer?',
-    ops:['Tenho visto, ouvi, conheci e desci para livrar','Esqueci, castiguei e abandonei','Mandarei um anjo e esperarei'],
+    ops:['Tenho visto, ouvi, conheci e desci para livrar','Tenho esperado, duvidei, pensei e resolvi mandar','Tenho castigado, esqueci, perdoei e vou esperar'],
     com:'Deus vê a aflição, ouve o clamor, conhece as dores e desce para livrar. É a resposta ao clamor de Êxodo 2:23-25. O Deus de Israel não é distante: ele se envolve com o sofrimento do seu povo.', refs:'Êx 2:23-25; 3:7-8'},
    {q:'Moisés pergunta: quem sou eu? E Deus responde: eu serei contigo (Êx 3:11-12). Por que Deus não responde falando das qualidades de Moisés?',
     com:'A missão não depende de quem Moisés é, mas de quem está com ele. Deus muda o foco de Moisés para si mesmo. É a mesma promessa que Jesus faz ao enviar os discípulos: eis que eu estou convosco todos os dias (Mt 28:20).', refs:'Êx 3:11-12; Mt 28:20'},
    {q:'Como Jesus usou Êxodo 3:6, "Eu sou o Deus de Abraão...", numa discussão com os saduceus?',
-    ops:['Para provar a ressurreição: Deus não é Deus de mortos, mas de vivos','Para provar que Moisés escreveu o Pentateuco','Para dizer que Abraão era maior que Moisés'],
+    ops:['Para provar a ressurreição: Deus não é Deus de mortos, mas de vivos','Para mostrar que só os patriarcas vivem, e que os outros mortos dormem para sempre','Para ensinar que Moisés era maior que Abraão, Isaque e Jacó juntos'],
     com:'Em Marcos 12:26-27, Jesus lembra que Deus disse "eu sou", e não "eu era", o Deus de Abraão, Isaque e Jacó, séculos depois da morte deles. Deus não é Deus de mortos, mas de vivos. A aliança garante a vida além da morte.', refs:'Mc 12:26-27'}
   ],
   comparar:{t:'EU SOU', passagens:[
@@ -239,12 +239,12 @@ CAPS.push({...ERA, id:'pragas', num:25, title:'As pragas', ref:'Êx 5–11',
   leitura:'Êxodo 5–11; Romanos 9:14-18',
   interpretar:[
    {q:'Faraó perguntou: quem é o Senhor? (Êx 5:2). O que as pragas responderam?',
-    ops:['Que o Senhor é Deus sobre o Egito e sobre toda a terra','Que o Senhor era um deus só de Israel','Que os magos tinham o mesmo poder'],
+    ops:['Que o Senhor é Deus sobre o Egito e sobre toda a terra','Que o Senhor era o deus dos hebreus, e só mandava em Gósen','Que o Senhor era mais um entre os muitos deuses do Egito'],
     com:'A frase "sabereis que eu sou o Senhor" se repete ao longo das pragas (Êx 7:5,17; 8:22; 9:29; 10:2). Faraó disse que não conhecia o Senhor; ao fim, o Egito e Israel o conheceriam. Os próprios magos reconheceram: isto é o dedo de Deus (Êx 8:19).', refs:'Êx 5:2; 7:5,17; 8:19; 9:29'},
    {q:'Depois do primeiro pedido, a situação piorou: menos palha e o mesmo trabalho (Êx 5). Moisés reclamou com Deus. Como Deus respondeu?',
     com:'Deus não repreende Moisés: responde com o seu nome e as suas promessas. Eu sou o Senhor; tirarei, livrarei, resgatarei, tomarei por meu povo (Êx 6:6-7). Quando o caminho de Deus parece piorar as coisas, a resposta não é uma explicação, mas a revelação de quem ele é.', refs:'Êx 5:22 – 6:8'},
    {q:'O texto diz que Faraó agravou o coração e também que o Senhor o endureceu. Como Paulo usa essa história?',
-    ops:['Para mostrar que Deus é soberano até sobre quem o resiste','Para dizer que Faraó não tinha culpa','Para dizer que Deus muda de ideia'],
+    ops:['Para mostrar que Deus é soberano até sobre quem o resiste','Para mostrar que Faraó não teve culpa do que fez no Egito','Para mostrar que Deus muda de ideia diante da força'],
     com:'Em Romanos 9:17-18, Paulo cita Êxodo 9:16: Deus levantou Faraó para mostrar o seu poder e para que o seu nome fosse anunciado em toda a terra. Faraó escolheu resistir e é responsável; Deus governa até essa resistência para os seus propósitos.', refs:'Êx 9:16; Rm 9:17-18'}
   ],
   comparar:{t:'as falas de Faraó', passagens:[
@@ -314,7 +314,7 @@ CAPS.push({...ERA, id:'pascoa', num:26, title:'A Páscoa', ref:'Êx 12–13',
   leitura:'Êxodo 12–13; Lucas 22:7-20; 1 Coríntios 5:7',
   interpretar:[
    {q:'O que livrava uma casa do juízo naquela noite?',
-    ops:['O sangue do cordeiro na porta','Ser uma família israelita','Ter obedecido a Moisés antes'],
+    ops:['O sangue do cordeiro na porta','A oração feita pelo pai de família','A nacionalidade dos moradores'],
     com:'Deus disse: vendo eu sangue, passarei por cima de vós (Êx 12:13). Não era a nacionalidade nem o mérito: o sinal era o sangue. Até estrangeiros podiam celebrar a páscoa se entrassem na aliança (Êx 12:48). O juízo passava por cima por causa da morte de um substituto.', refs:'Êx 12:13,23,48'},
    {q:'A Páscoa devia ser celebrada todos os anos e explicada às crianças (Êx 12:24-27). Por que Deus quis que a salvação fosse lembrada com uma refeição e com as perguntas dos filhos?',
     com:'A libertação não é só uma ideia: é um fato a ser lembrado e contado de geração em geração. A pergunta dos filhos abre a conversa, e os pais testemunham o que Deus fez. Jesus deu à igreja a mesma forma: uma refeição memorial, a ceia, para anunciar a morte do Senhor até que ele venha (1Co 11:26).', refs:'Êx 12:24-27; 1Co 11:23-26'},
@@ -396,12 +396,12 @@ CAPS.push({...ERA, id:'mar-vermelho', num:27, title:'O mar Vermelho', ref:'Êx 1
   leitura:'Êxodo 13:17 – 15:21; 1 Coríntios 10:1-6; Apocalipse 15:2-4',
   interpretar:[
    {q:'Por que Deus não levou o povo pelo caminho mais curto, o da terra dos filisteus?',
-    ops:['Para que o povo não se arrependesse ao ver a guerra e voltasse ao Egito','Porque o caminho estava inundado','Porque Faraó tinha bloqueado a estrada'],
+    ops:['Para que o povo não se arrependesse ao ver a guerra e voltasse ao Egito','Para que o povo pudesse passar por Edom e comprar ali comida e água','Porque os filisteus eram aliados de Israel e pediriam pagamento pela passagem'],
     com:'Êxodo 13:17: para que porventura o povo não se arrependa, vendo a guerra, e se torne ao Egito. Deus conhece a fraqueza do seu povo e escolhe o caminho mais longo por cuidado, mesmo que pareça levar a um beco sem saída.', refs:'Êx 13:17-18'},
    {q:'Moisés diz "estai quietos e vede" (Êx 14:13), e logo Deus diz "dize que marchem" (Êx 14:15). Como essas duas ordens se encaixam?',
     com:'Ficar quieto é não tentar salvar a si mesmo: o Senhor é quem peleja. Marchar é obedecer e entrar pelo caminho que Deus abre. A fé não é passividade nem esforço próprio: é confiar no que só Deus pode fazer e andar pelo caminho que ele abre.', refs:'Êx 14:13-16'},
    {q:'Como Paulo descreve a travessia do mar em 1 Coríntios 10:1-2?',
-    ops:['Todos foram batizados em Moisés, na nuvem e no mar','Todos provaram a sua coragem diante de Faraó','O mar foi um castigo para Israel'],
+    ops:['Todos foram batizados em Moisés, na nuvem e no mar','Todos foram circuncidados em Josué, antes do Jordão','Todos foram lavados por Arão, à porta do tabernáculo'],
     com:'Paulo vê a travessia como figura do batismo: o povo passou pelas águas, unido ao seu mediador, e saiu do domínio de Faraó. Mas ele adverte no mesmo capítulo: Deus não se agradou da maior parte deles (1Co 10:5). O sinal precisa vir junto com a fé.', refs:'1Co 10:1-6'}
   ],
   comparar:{t:'águas e salvação', passagens:[

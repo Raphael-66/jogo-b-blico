@@ -62,7 +62,7 @@ CAPS.push({...ERA, id:'ex-01', title:'Êxodo 1: quanto mais os afligiam, mais se
   leitura:'Gênesis 15:13-14; 46:1-7,27; Êxodo 1; Atos 7:17-19; Atos 5:27-32',
   interpretar:[
    {q:'Êxodo 1:7 diz que os filhos de Israel frutificaram e se multiplicaram. Que palavras de Gênesis isso lembra?',
-    ops:['A bênção da criação e a promessa a Abraão','A maldição de Caim','A torre de Babel'],
+    ops:['A bênção da criação e a promessa a Abraão','A sentença de Babel e a dispersão dos povos','A aliança do arco e a promessa a Noé'],
     com:'Frutificai e multiplicai-vos (Gn 1:28); multiplicarei a tua semente (Gn 22:17). Êxodo começa mostrando que Deus estava cumprindo a promessa, mesmo num país estrangeiro e em tempo de silêncio.', refs:'Gn 1:28; 15:5; 22:17; Êx 1:7'},
    {q:'Por que Faraó teve medo de um povo de escravos?',
     com:'Porque o povo crescia, e ele temia que se juntasse aos inimigos e saísse da terra (Êx 1:10). O mundo sempre teme o que não controla. Mas o seu plano fez o contrário: quanto mais os afligiam, mais cresciam (Êx 1:12). Ninguém consegue parar o que Deus abençoou.', refs:'Êx 1:8-12; Sl 105:24-25'},
@@ -136,7 +136,7 @@ CAPS.push({...ERA, id:'ex-02', title:'Êxodo 2: o menino salvo das águas', ref:
    {q:'O que a atitude dos pais de Moisés ensina sobre a fé?',
     com:'Eles fizeram tudo o que podiam (esconderam, construíram a arca, puseram a irmã para vigiar) e confiaram o resto a Deus. Henry resume: o dever é nosso, os acontecimentos são de Deus. A fé não é preguiça; é obedecer e confiar.', refs:'Êx 2:2-4; Hb 11:23; Tg 2:17'},
    {q:'Como Deus recompensou a mãe de Moisés?',
-    ops:['Ela pôde criar o próprio filho, e ainda recebeu salário','Ela virou princesa do Egito','Ela nunca mais viu o filho'],
+    ops:['Ela pôde criar o próprio filho, e ainda recebeu salário','Ela ganhou uma casa em Gósen, longe do filho','Ela foi feita princesa na corte de Faraó'],
     com:'Leva este menino e cria-mo; eu te darei teu salário (Êx 2:9). A mãe entregou o filho ao rio e Deus o devolveu aos seus braços. Foi ela quem ensinou ao menino quem ele era: um hebreu, do povo de Deus (Hb 11:24-25).', refs:'Êx 2:7-10; Hb 11:24-26'}
   ],
   comparar:{t:'salvos das águas', passagens:[
@@ -202,12 +202,12 @@ CAPS.push({...ERA, id:'ex-03', title:'Êxodo 2: Moisés foge para Midiã', ref:'
   leitura:'Êxodo 2:11-25; Atos 7:23-30; Hebreus 11:24-27; Salmo 105:8-10',
   interpretar:[
    {q:'Segundo Atos 7:25, o que Moisés pensava quando matou o egípcio?',
-    ops:['Que os irmãos entenderiam que Deus os libertaria por meio dele','Que ninguém jamais saberia','Que Faraó o aprovaria'],
+    ops:['Que os irmãos entenderiam que Deus os libertaria por meio dele','Que Faraó lhe daria razão ao saber da crueldade dos feitores','Que ninguém ficaria sabendo do que ele tinha feito ali'],
     com:'Ele cuidava que seus irmãos entenderiam que Deus lhes havia de dar a liberdade pela sua mão; mas eles não entenderam (At 7:25). Moisés tinha o chamado, mas agiu antes do tempo e pela própria força. Deus ainda o preparou quarenta anos no deserto.', refs:'Êx 2:11-15; At 7:23-30'},
    {q:'O que Moisés aprendeu nos quarenta anos em Midiã?',
     com:'Aprendeu a ser pastor, a esperar e a depender de Deus no deserto, o mesmo deserto por onde guiaria Israel. O homem poderoso em palavras e obras (At 7:22) voltaria dizendo: quem sou eu? (Êx 3:11). O deserto foi a escola de Deus para ele.', refs:'Êx 2:16-22; 3:1,11; At 7:22,30'},
    {q:'O que significa Deus "lembrar-se" do concerto (Êx 2:24)?',
-    ops:['Que ele vai agir por causa da promessa que fez','Que ele tinha esquecido e só agora lembrou','Que ele vai mudar a promessa'],
+    ops:['Que ele vai agir por causa da promessa que fez','Que ele tinha esquecido o povo por alguns séculos','Que ele mudou a promessa que tinha feito aos pais'],
     com:'Lembrar, na Bíblia, é agir com base numa promessa (Gn 8:1; Lc 1:72). Deus tinha dito a Abraão que o povo seria afligido quatrocentos anos e depois sairia com grande fazenda (Gn 15:13-14). Agora chegava a hora.', refs:'Gn 15:13-14; Êx 2:24-25; Lc 1:72-73'}
   ],
   comparar:{t:'o libertador rejeitado', passagens:[
@@ -277,7 +277,7 @@ CAPS.push({...ERA, id:'ex-04', title:'Êxodo 3: a sarça ardente, EU SOU O QUE S
   leitura:'Êxodo 3; 6:2-8; Mateus 22:31-32; João 8:56-59; Atos 7:30-35',
   interpretar:[
    {q:'Por que a terra onde Moisés estava era santa?',
-    ops:['Por causa da presença de Deus ali','Porque era um templo antigo','Porque ninguém tinha pisado lá'],
+    ops:['Por causa da presença de Deus ali','Por causa de um templo antigo naquele monte','Por causa dos sacrifícios feitos por Jetro'],
     com:'O lugar em que tu estás é terra santa (Êx 3:5). Não havia templo; havia Deus. A santidade vem da presença de Deus. Moisés tirou as sandálias e cobriu o rosto: reverência diante do Deus santo (Êx 3:6).', refs:'Êx 3:5-6; Js 5:15; Is 6:1-5'},
    {q:'Moisés perguntou "quem sou eu?". Por que a resposta de Deus foi "eu serei contigo"?',
     com:'Porque a questão não era quem Moisés era, mas quem estaria com ele. Henry diz que todas as objeções são respondidas em "certamente eu serei contigo; isso basta". A força do enviado é a presença de quem envia (Mt 28:20).', refs:'Êx 3:11-12; Js 1:5; Mt 28:18-20'},
@@ -352,12 +352,12 @@ CAPS.push({...ERA, id:'ex-05', title:'Êxodo 4: os sinais e as desculpas de Mois
   leitura:'Êxodo 3:11 – 4:17; Jeremias 1:4-9; Mateus 10:16-20; 1 Coríntios 1:26 – 2:5; 2 Coríntios 3:4-6',
   interpretar:[
    {q:'Por que Deus perguntou "que é isso na tua mão?"',
-    ops:['Para mostrar que usaria o que Moisés já tinha','Porque não sabia o que era','Para pedir a vara emprestada'],
+    ops:['Para mostrar que usaria o que Moisés já tinha','Para mandar Moisés jogar fora a sua arma','Para saber se Moisés ainda era pastor'],
     com:'Deus começou com o cajado de pastor, a coisa mais comum da vida de Moisés. Daqui em diante seria "a vara de Deus" (Êx 4:20). Deus usa o que entregamos a ele: cinco pães e dois peixes (Jo 6:9), uma aguilhada (Jz 3:31), uma funda (1Sm 17:40).', refs:'Êx 4:2,17,20; Jo 6:9'},
    {q:'Qual a diferença entre a humildade de "quem sou eu?" e o pedido "envia outro"?',
     com:'"Quem sou eu?" pode ser humildade sincera, e Deus respondeu com paciência (Êx 3:12). Mas "envia pela mão daquele a quem tu hás de enviar" foi recusa, e a ira de Deus se acendeu (Êx 4:13-14). Henry diz que havia em Moisés covardia e incredulidade. A humildade verdadeira diz: eis-me aqui, envia-me (Is 6:8).', refs:'Êx 3:11-12; 4:10-14; Is 6:8'},
    {q:'O que Deus respondeu à objeção "sou pesado de boca"?',
-    ops:['Quem fez a boca do homem? Eu serei com a tua boca','Treina até falar bem','Então fica em Midiã'],
+    ops:['Quem fez a boca do homem? Eu serei com a tua boca','Tens razão, e por isso mandarei outro no teu lugar','Pratica durante quarenta dias e a tua língua se soltará'],
     com:'Quem fez a boca do homem?... Não sou eu, o Senhor? Vai, pois, agora, e eu serei com a tua boca (Êx 4:11-12). O Criador da boca é capaz de usá-la. Paulo também não pregou com palavras persuasivas, mas em demonstração do Espírito (1Co 2:4).', refs:'Êx 4:10-12; 1Co 2:1-5; 2Co 12:9'}
   ],
   comparar:{t:'eu porei as minhas palavras', passagens:[

@@ -60,12 +60,12 @@ CAPS.push({...ERA, id:'ofertas', title:'As cinco ofertas', ref:'Lv 1–7',
   leitura:'Levítico 1–7; Efésios 5:2; Hebreus 10:1-18; 13:10-16',
   interpretar:[
    {q:'O que o gesto de pôr a mão sobre a cabeça do animal mostrava (Lv 1:4)?',
-    ops:['Que o animal tomava o lugar do ofertante','Que o animal pertencia ao sacerdote','Que o animal estava doente'],
+    ops:['Que o animal tomava o lugar do ofertante','Que o animal passava a ser do sacerdote','Que o ofertante escolheu o melhor animal'],
     com:'O ofertante se identificava com o animal: ele seria aceito a favor dele, para a sua expiação (Lv 1:4). É a substituição. Pela fé o pecador põe a mão sobre Cristo e é aceito nele: para louvor da glória da sua graça, pela qual nos fez agradáveis a si no Amado (Ef 1:6).', refs:'Lv 1:3-4; 16:21; Ef 1:6'},
    {q:'Por que Deus deu cinco ofertas diferentes, e não uma só?',
     com:'Porque nenhuma figura sozinha mostra tudo o que Cristo fez. O holocausto mostra a sua entrega total ao Pai; os manjares, a sua vida perfeita; a pacífica, a comunhão que ele nos dá; a oferta pelo pecado, que ele foi feito pecado por nós; a pela culpa, que pagou a dívida e mais. Mackintosh diz que Deus começa pelo que Cristo é para ele, e nós começamos pela nossa culpa.', refs:'Lv 1–6; 2Co 5:21; Ef 2:14; 5:2'},
    {q:'Segundo Hebreus 10:11-14, qual é a diferença entre os sacrifícios de Levítico e o de Cristo?',
-    ops:['Os de Levítico se repetiam e não tiravam pecados; o de Cristo foi um só e aperfeiçoou para sempre','Não há diferença','Os de Levítico eram melhores, porque eram muitos'],
+    ops:['Os de Levítico se repetiam e não tiravam pecados; o de Cristo foi um só e aperfeiçoou para sempre','Os de Levítico foram inventados por Moisés; o de Cristo foi ordenado por Deus aos sacerdotes do templo','Os de Levítico valiam só para reis e sacerdotes; o de Cristo se repete todos os anos em favor do povo'],
     com:'Todo sacerdote aparece cada dia, oferecendo muitas vezes os mesmos sacrifícios, que nunca podem tirar pecados; mas este, havendo oferecido um único sacrifício pelos pecados, está assentado para sempre à destra de Deus (Hb 10:11-12). Com uma só oblação aperfeiçoou para sempre (Hb 10:14).', refs:'Hb 10:1-18'}
   ],
   comparar:{t:'a oferta aceita', passagens:[
@@ -129,12 +129,12 @@ CAPS.push({...ERA, id:'santos', title:'Sede santos: sacerdotes e povo', ref:'Lv 
   leitura:'Levítico 8–11; 19; 1 Pedro 1:13-19; 2:4-10; Mateus 22:34-40',
   interpretar:[
    {q:'Segundo 1 Pedro 2:9, quem são hoje o "sacerdócio real"?',
-    ops:['Todos os que creem em Cristo','Só os pastores','Ninguém mais'],
+    ops:['Todos os que creem em Cristo','Somente os descendentes de Levi','Somente os líderes da igreja'],
     com:'Vós sois a geração eleita, o sacerdócio real, a nação santa (1Pe 2:9). Todo crente, lavado pelo sangue de Cristo, tem acesso a Deus para oferecer sacrifícios espirituais: louvor, oração, boas obras (Hb 13:15-16). O sacerdócio de Arão apontava para isso.', refs:'Êx 19:6; 1Pe 2:5,9; Ap 1:5-6'},
    {q:'O que o fogo estranho de Nadabe e Abiú ensina sobre o culto?',
     com:'Que Deus não é cultuado do jeito que achamos bom, mas do jeito que ele mandou. Serei santificado naqueles que se cheguem a mim (Lv 10:3). Hoje, chegamos a Deus pelo único caminho que ele abriu: Cristo (Jo 14:6). O culto agradável é com reverência e piedade (Hb 12:28).', refs:'Lv 10:1-3; Jo 4:23-24; 14:6; Hb 12:28-29'},
    {q:'Jesus disse que Levítico 19:18 é o segundo grande mandamento. Quem é o "próximo" na parábola do bom samaritano?',
-    ops:['Quem precisa de ajuda no caminho, seja quem for','Só os parentes','Só quem é do mesmo povo'],
+    ops:['Quem precisa de ajuda no caminho, seja quem for','Quem mora na mesma rua e professa a mesma fé','Quem já nos fez algum bem e merece ser ajudado'],
     com:'Um intérprete da lei perguntou: quem é o meu próximo? Jesus contou a parábola do samaritano e terminou: vai e faze da mesma maneira (Lc 10:29-37). A santidade de Levítico 19 incluía até o estrangeiro (Lv 19:33-34).', refs:'Lv 19:18,33-34; Lc 10:25-37'}
   ],
   comparar:{t:'santidade', passagens:[
@@ -199,7 +199,7 @@ CAPS.push({...ERA, id:'festas', title:'As festas do Senhor', ref:'Lv 23; 25',
    {q:'Como as festas da primavera (Páscoa, primícias, Pentecostes) se cumpriram?',
     com:'Jesus morreu na Páscoa, o Cordeiro de Deus. Ressuscitou no dia seguinte ao sábado, as primícias dos que dormem (1Co 15:20). Cinquenta dias depois, no Pentecostes, o Espírito desceu (At 2). A ordem do calendário de Levítico 23 se cumpriu ao pé da letra. Muitos intérpretes veem nas festas do outono o que ainda está por vir.', refs:'Lv 23:5-21; Jo 19:14; 1Co 15:20; At 2:1-4'},
    {q:'Em Lucas 4:18-21, que texto Jesus leu e disse que se cumpria nele?',
-    ops:['Isaías 61, que fala de apregoar liberdade aos cativos','Os Dez Mandamentos','A genealogia de Gênesis 5'],
+    ops:['Isaías 61, que fala de apregoar liberdade aos cativos','Êxodo 20, que traz os dez mandamentos dados a Moisés','Salmo 23, que fala do Senhor como pastor das ovelhas'],
     com:'O Espírito do Senhor é sobre mim... para apregoar liberdade aos cativos... e anunciar o ano aceitável do Senhor (Lc 4:18-19). Isaías usa a linguagem do jubileu (Lv 25:10). Jesus diz: hoje se cumpriu esta Escritura. Ele é o jubileu de Deus: a liberdade dos que estavam presos ao pecado.', refs:'Lv 25:10; Is 61:1-2; Lc 4:16-21'}
   ],
   comparar:{t:'primícias', passagens:[
@@ -262,12 +262,12 @@ CAPS.push({...ERA, id:'acampamento', title:'O acampamento e a bênção', ref:'N
   leitura:'Números 1–2; 6:22-27; 9:15 – 10:36; Salmo 67; Romanos 8:14; 2 Coríntios 4:6',
   interpretar:[
    {q:'Por que o tabernáculo ficava no centro do acampamento?',
-    ops:['Porque a presença de Deus era o centro da vida do povo','Porque era o lugar mais protegido contra ladrões','Por acaso'],
+    ops:['Porque a presença de Deus era o centro da vida do povo','Porque ali o terreno era mais plano e mais fácil de vigiar','Porque Moisés queria morar perto de todas as tribos'],
     com:'Cada tribo acampava defronte da tenda da congregação (Nm 2:2). Tudo girava em torno da presença de Deus. A igreja também é edificada ao redor de Cristo, a pedra angular, para morada de Deus no Espírito (Ef 2:20-22).', refs:'Nm 2:2,17; Ef 2:20-22'},
    {q:'O que significa o Senhor "fazer resplandecer o seu rosto" sobre alguém (Nm 6:25)?',
     com:'É o favor e a atenção amorosa de Deus, como um pai que olha com alegria para o filho. O contrário é Deus esconder o rosto (Sl 13:1). Em Cristo, o rosto de Deus brilha sobre nós: vemos a glória de Deus na face de Jesus Cristo (2Co 4:6), e não há mais condenação para os que estão nele (Rm 8:1).', refs:'Nm 6:24-26; Sl 67:1; 80:3; 2Co 4:6'},
    {q:'O que Números 9:23 ensina sobre a direção de Deus?',
-    ops:['O povo partia e parava segundo o dito do Senhor','O povo escolhia o caminho e Deus aprovava','A nuvem era só um fenômeno do tempo'],
+    ops:['O povo partia e parava segundo o dito do Senhor','O povo votava, e a maioria decidia o caminho','Moisés olhava as estrelas e marcava a partida'],
     com:'Segundo o dito do Senhor se alojavam, e segundo o dito do Senhor partiam (Nm 9:23). O povo não tinha o mapa, tinha o Guia. Para o crente, a direção vem da Palavra e do Espírito: lâmpada para os meus pés é a tua palavra (Sl 119:105).', refs:'Nm 9:15-23; Sl 119:105; Rm 8:14'}
   ],
   comparar:{t:'o rosto de Deus', passagens:[
@@ -330,12 +330,12 @@ CAPS.push({...ERA, id:'core', title:'Corá e a vara que floresceu', ref:'Nm 16�
   leitura:'Números 16–17; Hebreus 5:1-10; 7:23-28; Judas 11',
   interpretar:[
    {q:'Qual era o verdadeiro problema de Corá?',
-    ops:['Queria para si o sacerdócio que Deus deu a Arão','Achava que o povo não era santo','Queria voltar ao Egito sozinho'],
+    ops:['Queria para si o sacerdócio que Deus deu a Arão','Queria voltar ao Egito para buscar a sua família','Achava que Moisés trabalhava pouco pelo povo'],
     com:'Moisés disse: ainda também procurais o sacerdócio? (Nm 16:10). Corá era levita e já servia no tabernáculo, mas não aceitou o lugar que Deus lhe deu. A rebelião contra o líder escolhido por Deus era rebelião contra o próprio Senhor (Nm 16:11).', refs:'Nm 16:8-11; Hb 5:4'},
    {q:'Por que Arão "entre os mortos e os vivos" é uma figura de Cristo?',
     com:'O povo murmurava contra Arão, e mesmo assim ele correu para salvá-lo, pondo-se entre o juízo e o povo (Nm 16:47-48). Cristo se pôs entre nós e o juízo de Deus, na cruz, intercedendo pelos que o crucificavam (Lc 23:34). E vive sempre para interceder pelos que por ele se chegam a Deus (Hb 7:25).', refs:'Nm 16:41-50; Lc 23:34; Hb 7:25'},
    {q:'O que a vara que floresceu mostrava?',
-    ops:['Que Deus escolheu Arão, dando vida ao que estava morto','Que Arão era o melhor jardineiro','Que todas as tribos eram iguais'],
+    ops:['Que Deus escolheu Arão, dando vida ao que estava morto','Que Arão era o único que sabia cuidar das plantas no deserto','Que todas as tribos podiam ter os seus próprios sacerdotes'],
     com:'Só a vara de Arão, seca como as outras, floresceu e deu fruto (Nm 17:8). Deus confirmou quem ele escolheu dando vida ao que estava morto. O sacerdócio de Cristo foi confirmado pela ressurreição: sacerdote segundo a virtude da vida incorruptível (Hb 7:16).', refs:'Nm 17:5-10; Hb 7:16; Rm 1:4'}
   ],
   comparar:{t:'o sacerdote escolhido', passagens:[
@@ -397,12 +397,12 @@ CAPS.push({...ERA, id:'meriba', title:'A novilha vermelha e Meribá', ref:'Nm 19
   leitura:'Números 19–20; Êxodo 17:1-7; Salmo 106:32-33; Hebreus 9:11-14,24-28; 1 Coríntios 10:1-4',
   interpretar:[
    {q:'Por que o pecado de Moisés em Meribá foi grave, se ele só bateu na rocha?',
-    ops:['Porque desobedeceu e não santificou o Senhor diante do povo','Porque estragou a vara','Porque demorou para bater'],
+    ops:['Porque desobedeceu e não santificou o Senhor diante do povo','Porque quebrou a vara de Deus e não pôde mais usá-la','Porque gastou a água que era só dos sacerdotes do Senhor'],
     com:'O Senhor disse: porquanto não me crestes a mim, para me santificar diante dos filhos de Israel (Nm 20:12). Moisés falou com ira, tomou para si a glória ("tiraremos água") e feriu a rocha em vez de falar. O Salmo 106:33 diz que falou imprudentemente com os seus lábios. Quanto maior a responsabilidade, mais sério o exemplo.', refs:'Nm 20:10-12; Sl 106:32-33'},
    {q:'Por que Hebreus 9:13-14 compara a cinza da novilha com o sangue de Cristo?',
     com:'A cinza purificava quem se contaminava com a morte no caminho. O sangue de Cristo purifica a consciência das obras mortas, para servir ao Deus vivo (Hb 9:14). A purificação já está provida: o sacrifício foi feito uma vez, e a sua eficácia está sempre à mão para o crente que confessa (1Jo 1:9).', refs:'Nm 19:9-12; Hb 9:13-14; 1Jo 1:7-9'},
    {q:'Se a rocha era Cristo (1Co 10:4), o que ensina a diferença entre "ferir" (Êx 17) e "falar" (Nm 20)?',
-    ops:['Cristo foi ferido uma vez; agora basta falar com ele em fé','Cristo precisa ser ferido toda vez que pecamos','Não há diferença nenhuma'],
+    ops:['Cristo foi ferido uma vez; agora basta falar com ele em fé','Cristo precisa ser ferido de novo a cada pecado; falar com ele não basta','Cristo foi ferido por engano; Moisés deveria ter falado também em Êxodo 17'],
     com:'A rocha foi ferida uma vez em Horebe. Na segunda vez, bastava falar. Cristo, oferecendo-se uma vez, tirou os pecados de muitos (Hb 9:28), e não precisa sofrer de novo. A água da vida flui para quem pede com fé (Jo 4:10).', refs:'Êx 17:6; Nm 20:8; Hb 9:24-28; Jo 4:10'}
   ],
   comparar:{t:'a rocha', passagens:[
@@ -468,12 +468,12 @@ CAPS.push({...ERA, id:'balaao', title:'Balaão e a estrela de Jacó', ref:'Nm 22
   leitura:'Números 22–25; 31:16; Deuteronômio 23:5; Mateus 2:1-12; 2 Pedro 2:15-16; Apocalipse 22:16',
   interpretar:[
    {q:'Por que nenhuma maldição pôde cair sobre Israel?',
-    ops:['Porque Deus tinha abençoado e não volta atrás','Porque Balaão gostava de Israel','Porque os altares estavam no lugar errado'],
+    ops:['Porque Deus tinha abençoado e não volta atrás','Porque Balaão não sabia as palavras certas da maldição','Porque Israel estava longe demais para ser atingido'],
     com:'Deus não é homem, para que minta... porventura diria ele e não o faria? (Nm 23:19). Eis que recebi mandado de abençoar; pois ele tem abençoado, e eu não o posso revogar (Nm 23:20). Deuteronômio 23:5 diz: o Senhor, teu Deus, te mudou a maldição em bênção, porquanto te amava.', refs:'Nm 23:19-20; Dt 23:5; Rm 8:31'},
    {q:'Balaão falou palavras verdadeiras de Deus, mas o Novo Testamento o condena. Por quê?',
     com:'Porque o coração dele estava no dinheiro: amou o prêmio da injustiça (2Pe 2:15). Ele não pôde amaldiçoar, mas ensinou Balaque a fazer Israel pecar (Nm 31:16; Ap 2:14). Dons e palavras certas não substituem um coração convertido. Jesus avisou que muitos dirão: Senhor, não profetizamos em teu nome? (Mt 7:22-23).', refs:'Nm 31:16; 2Pe 2:15-16; Ap 2:14; Mt 7:21-23'},
    {q:'Segundo Mateus 2:2 e Apocalipse 22:16, quem é a estrela de Jacó?',
-    ops:['Jesus, o Rei nascido em Belém','O rei Balaque','Uma estrela comum do céu'],
+    ops:['Jesus, o Rei nascido em Belém','Davi, o rei nascido em Belém','Balaão, o profeta que veio do oriente'],
     com:'Os magos vieram do Oriente perguntando pelo rei dos judeus: vimos a sua estrela (Mt 2:2). E Jesus diz: eu sou a raiz e a geração de Davi, a resplandecente estrela da manhã (Ap 22:16). Balaão viu de longe o que os magos encontraram numa casa em Belém.', refs:'Nm 24:17; Mt 2:1-11; Ap 22:16'}
   ],
   comparar:{t:'a estrela e o cetro', passagens:[
@@ -533,12 +533,12 @@ CAPS.push({...ERA, id:'deut-caminho', title:'Lembra-te de todo o caminho', ref:'
   leitura:'Deuteronômio 1–4; 7–8; Mateus 4:1-11; Hebreus 12:5-11; Efésios 1:3-6',
   interpretar:[
    {q:'Por que Deuteronômio repete tanto a palavra "lembra-te"?',
-    ops:['Porque o povo esquecia o que Deus tinha feito, e lembrar sustenta a fé','Porque Moisés estava velho','Porque não havia livros'],
+    ops:['Porque o povo esquecia o que Deus tinha feito, e lembrar sustenta a fé','Porque Moisés já estava velho e repetia as mesmas histórias sem perceber','Porque o povo não sabia ler e precisava decorar o nome de cada lugar'],
     com:'Lembrar-te-ás de todo o caminho (Dt 8:2); guarda-te, que te não esqueças do Senhor (Dt 8:11). O perigo de Israel na terra não seria a falta, mas a fartura que faz esquecer (Dt 8:12-14). Lembrar as obras de Deus guarda o coração. A Ceia do Senhor também é memória (1Co 11:24-25).', refs:'Dt 8:2,11-18; 1Co 11:24-25'},
    {q:'Por que Jesus respondeu às três tentações do deserto com versículos de Deuteronômio?',
     com:'Jesus foi levado ao deserto quarenta dias, como Israel quarenta anos. Onde Israel caiu, ele venceu, usando a palavra que Moisés pregou: Dt 8:3, Dt 6:16 e Dt 6:13 (Mt 4:4,7,10). Ele é o verdadeiro Israel, o Filho obediente, que vence por nós.', refs:'Dt 6:13,16; 8:3; Mt 4:1-11'},
    {q:'Segundo Deuteronômio 7:7-8, qual é a causa do amor de Deus pelo seu povo?',
-    ops:['O próprio amor de Deus e o juramento aos pais','A grandeza do povo','A obediência perfeita do povo'],
+    ops:['O próprio amor de Deus e o juramento aos pais','O tamanho de Israel, maior que as outras nações','A obediência perfeita que Israel tinha mostrado'],
     com:'Não porque a vossa multidão era mais... mas porque o Senhor vos amava (Dt 7:7-8). Deus ama porque ama. Em Cristo é igual: Deus prova o seu amor em que Cristo morreu por nós, sendo nós ainda pecadores (Rm 5:8).', refs:'Dt 7:6-9; Rm 5:8; 1Jo 4:10'}
   ],
   comparar:{t:'o deserto e o Filho', passagens:[
@@ -602,12 +602,12 @@ CAPS.push({...ERA, id:'deut-rocha', title:'A Rocha: bênçãos e o cântico de M
   leitura:'Deuteronômio 27–33; Gálatas 3:10-14; Romanos 10:5-13; 1 Coríntios 10:1-4',
   interpretar:[
    {q:'Segundo Gálatas 3:10, quem está debaixo da maldição de Deuteronômio 27:26?',
-    ops:['Todos os que dependem das obras da lei, porque ninguém a cumpre inteira','Só os estrangeiros','Ninguém'],
+    ops:['Todos os que dependem das obras da lei, porque ninguém a cumpre inteira','Somente os judeus que moravam fora de Jerusalém e não iam às festas','Somente os que adoravam imagens de escultura feitas em segredo'],
     com:'Todos aqueles, pois, que são das obras da lei estão debaixo da maldição; porque escrito está: Maldito todo aquele que não permanecer em todas as coisas que estão escritas no livro da lei (Gl 3:10). A lei mostra que ninguém pode ser justificado por ela, e leva a Cristo.', refs:'Dt 27:26; Gl 3:10-11; Rm 3:19-20'},
    {q:'Como Cristo tira a maldição da lei de sobre nós (Gl 3:13)?',
     com:'Fazendo-se maldição por nós. Deuteronômio 21:23 diz que o pendurado no madeiro é maldito; Jesus foi pendurado na cruz e levou a maldição que era nossa. Por isso a bênção de Abraão chega aos gentios em Cristo, e recebemos pela fé a promessa do Espírito (Gl 3:14).', refs:'Dt 21:23; Gl 3:13-14; 2Co 5:21'},
    {q:'Por que o cântico de Moisés chama Deus de "Rocha" (Dt 32:4)?',
-    ops:['Porque ele é firme, fiel e refúgio seguro','Porque Deus é duro e frio','Por causa das montanhas do Sinai'],
+    ops:['Porque ele é firme, fiel e refúgio seguro','Porque ele apareceu a Moisés dentro de uma caverna do monte','Porque ele é duro com todos os que o procuram'],
     com:'A Rocha é estável, protege e não muda: cuja obra é perfeita... Deus é a verdade (Dt 32:4). Os ídolos não são como a nossa Rocha (Dt 32:31). Jesus termina o sermão do monte falando de edificar a casa sobre a rocha (Mt 7:24-25), e Paulo diz que a pedra era Cristo (1Co 10:4).', refs:'Dt 32:4,15,18,31; Mt 7:24-25; 1Co 10:4'}
   ],
   comparar:{t:'a maldição levada', passagens:[

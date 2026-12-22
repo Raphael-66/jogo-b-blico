@@ -51,12 +51,12 @@ CAPS.push({...RET, id:'ne-06', title:'Neemias 7: os que voltaram', ref:'Ne 7',
   leitura:'Esdras 2; Neemias 7; 11:1-2; Lucas 16:10-12; 1 Coríntios 4:1-2; Filipenses 4:3',
   interpretar:[
    {q:'Que qualidade Neemias buscava num líder?',
-    ops:['Fidelidade e temor de Deus','Riqueza','Popularidade'],
+    ops:['Fidelidade e temor de Deus','Riqueza e fama na cidade','Idade e força para a guerra'],
     com:'Era homem fiel e temente a Deus, mais do que muitos (Ne 7:2).', refs:'Ne 7:2'},
    {q:'Por que uma cidade com muro e sem povo era um problema?',
     com:'Porque não se defendia nem vivia como centro do povo de Deus; faltavam moradores e casas (Ne 7:4).', refs:'Ne 7:4; 11:1-2'},
    {q:'O que a lista repetida ensina?',
-    ops:['Que a identidade do povo vinha de Deus tê-los trazido do cativeiro','Que Neemias copiou por engano','Que só os ricos importavam'],
+    ops:['Que a identidade do povo vinha de Deus tê-los trazido do cativeiro','Que só os que estavam naquela lista poderiam ser salvos por Deus','Que o povo gostava de contar quantas famílias tinham ficado ricas'],
     com:'Estes são os filhos da província que subiram do cativeiro (Ne 7:6).', refs:'Ne 7:6; Ed 2:1'}
   ],
   comparar:{t:'nomes registrados', passagens:[
@@ -115,12 +115,12 @@ CAPS.push({...RET, id:'ne-07', title:'Neemias 8: a alegria do Senhor é a vossa 
   leitura:'Levítico 23:23-43; Deuteronômio 31:10-13; Neemias 8; Lucas 24:13-32; Atos 8:26-35; Filipenses 4:4',
   interpretar:[
    {q:'Que atitude o povo teve diante da Palavra?',
-    ops:['Pediram a leitura, ouviram atentos por horas e se levantaram','Ficaram entediados','Foram obrigados'],
+    ops:['Pediram a leitura, ouviram atentos por horas e se levantaram','Pediram que Esdras lesse só os trechos mais curtos e fáceis','Ouviram por alguns minutos e voltaram para o trabalho'],
     com:'Os ouvidos de todo o povo estavam atentos ao livro da Lei (Ne 8:3).', refs:'Ne 8:1-6'},
    {q:'Por que "explicar o sentido" era necessário?',
     com:'Para que o povo, que talvez não entendesse bem o hebraico, compreendesse e obedecesse a Palavra (Ne 8:7-8).', refs:'Ne 8:7-8'},
    {q:'Por que Neemias mandou o povo parar de chorar?',
-    ops:['Era um dia santo de festa, e a alegria do Senhor seria a força deles','Porque o choro incomodava','Porque não havia pecado'],
+    ops:['Era um dia santo de festa, e a alegria do Senhor seria a força deles','O choro atrapalhava a leitura, e ninguém conseguia ouvir direito a voz de Esdras','O povo não tinha pecado em nada, e por isso não havia motivo para tristeza'],
     com:'Este dia é consagrado ao nosso Senhor... a alegria do Senhor é a vossa força (Ne 8:10).', refs:'Ne 8:9-12'}
   ],
   comparar:{t:'a Palavra explicada', passagens:[
@@ -178,12 +178,12 @@ CAPS.push({...RET, id:'ne-08', title:'Neemias 9: a grande oração de confissão
   leitura:'Êxodo 34:6-7; Neemias 9; Salmo 103; Salmo 106; Atos 7:2-53; 2 Timóteo 2:13; 1 João 1:9',
   interpretar:[
    {q:'Por que a confissão veio depois da festa?',
-    ops:['Primeiro conheceram a alegria do Senhor, depois confessaram com profundidade','Porque esqueceram de confessar antes','Porque o rei mandou'],
+    ops:['Primeiro conheceram a alegria do Senhor, depois confessaram com profundidade','Primeiro precisavam terminar o muro, e só depois teriam tempo de orar','Neemias se esqueceu de marcar a data certa do dia da Expiação'],
     com:'O dia de festa (Ne 8) e depois o dia de jejum e confissão (Ne 9:1-3).', refs:'Ne 8:9-12; 9:1-3'},
    {q:'Que contraste aparece em toda a oração?',
     com:'Deus sempre fiel e generoso, o povo sempre rebelde; e, mesmo assim, Deus não os desampara (Ne 9:16-31).', refs:'Ne 9:16-31'},
    {q:'De onde vem a descrição "Deus perdoador, clemente e misericordioso"?',
-    ops:['Do nome que Deus revelou a Moisés em Êxodo 34','De um hino persa','De Neemias'],
+    ops:['Do nome que Deus revelou a Moisés em Êxodo 34','Do cântico que Davi compôs no dia em que levou a arca','De uma oração que Esdras aprendeu na Babilônia'],
     com:'Senhor, Deus misericordioso e piedoso, tardio em irar-se e grande em beneficência (Êx 34:6; Ne 9:17).', refs:'Êx 34:6; Ne 9:17'}
   ],
   comparar:{t:'o nome de Deus', passagens:[
@@ -241,12 +241,12 @@ CAPS.push({...RET, id:'ne-09', title:'Neemias 10–12: a aliança firmada e a de
   leitura:'Neemias 10–12; Esdras 3:10-13; Salmo 48; 2 Coríntios 9:6-8; Hebreus 10:23-25; Mateus 5:14-16',
   interpretar:[
    {q:'Qual era o centro da aliança de Neemias 10?',
-    ops:['Não desamparar a Casa de Deus, com promessas concretas','Construir um palácio','Voltar à Babilônia'],
+    ops:['Não desamparar a Casa de Deus, com promessas concretas','Não voltar a morar na Babilônia, sob pena de morte','Não deixar que outro povo entrasse na cidade'],
     com:'Assim, não desampararemos a Casa do nosso Deus (Ne 10:39).', refs:'Ne 10:28-39'},
    {q:'Por que ir morar em Jerusalém era um sacrifício?',
     com:'A cidade era perigosa e pobre; deixar o campo custava segurança e sustento. Por isso os voluntários foram abençoados (Ne 11:1-2).', refs:'Ne 7:4; 11:1-2'},
    {q:'O que os dois coros sobre o muro mostravam?',
-    ops:['Que o muro era obra de Deus e motivo de louvor','Que o muro era fraco','Que havia dois povos'],
+    ops:['Que o muro era obra de Deus e motivo de louvor','Que o muro era tão largo quanto os da Babilônia','Que os levitas queriam vigiar a cidade do alto'],
     com:'Deus os alegrara com grande alegria; e a alegria de Jerusalém se ouviu até de longe (Ne 12:43).', refs:'Ne 12:31-43'}
   ],
   comparar:{t:'a alegria ouvida', passagens:[
@@ -304,12 +304,12 @@ CAPS.push({...RET, id:'ne-10', title:'Neemias 13: Neemias e as últimas reformas
   leitura:'1 Reis 11:1-8; Neemias 10:28-39; 13; Jeremias 17:21-27; Malaquias 2–3; João 2:13-17; Hebreus 8:7-13',
   interpretar:[
    {q:'O que mostra a gravidade do caso de Tobias?',
-    ops:['O sumo sacerdote deu ao inimigo um quarto onde ficavam as ofertas','Tobias pagou aluguel','Tobias se converteu'],
+    ops:['O sumo sacerdote deu ao inimigo um quarto onde ficavam as ofertas','Ele entrou no templo com soldados e matou os levitas que serviam ali','O povo inteiro o escolheu como governador no lugar de Neemias'],
     com:'Preparou-lhe uma câmara grande, onde dantes se depositavam as ofertas (Ne 13:5).', refs:'Ne 13:4-9'},
    {q:'Por que o povo voltou a quebrar a aliança tão rápido?',
     com:'Porque muros, listas e promessas escritas não mudam o coração; o povo precisava de uma aliança nova, escrita no coração (Ne 13; Jr 31:31-33).', refs:'Ne 10:28-39; 13; Jr 31:31-33'},
    {q:'Por que Neemias citou Salomão?',
-    ops:['Até o rei sábio e amado foi desviado pelas mulheres idólatras','Porque Salomão construiu o muro','Porque Salomão guardava o sábado'],
+    ops:['Até o rei sábio e amado foi desviado pelas mulheres idólatras','O rei sábio tinha mandado que todos casassem com estrangeiras','O rei sábio nunca se casou, para servir melhor ao Senhor'],
     com:'As mulheres estranhas o fizeram pecar (Ne 13:26).', refs:'Ne 13:26; 1Rs 11:4'}
   ],
   comparar:{t:'purificar a casa', passagens:[

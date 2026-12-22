@@ -51,12 +51,12 @@ CAPS.push({...RET, id:'sl-36', title:'Salmos 104–107: a criação, o êxodo e 
   leitura:'Gênesis 1; Salmos 104–107; Mateus 8:5-13,23-27; Colossenses 1:15-20; Atos 7:2-53',
   interpretar:[
    {q:'O que o Salmo 104 ensina sobre a criação?',
-    ops:['Que Deus a fez com sabedoria e continua a sustentá-la','Que ela surgiu sozinha','Que Deus a abandonou'],
+    ops:['Que Deus a fez com sabedoria e continua a sustentá-la','Que Deus a fez e depois a deixou seguir sozinha','Que a natureza é divina e deve ser adorada'],
     com:'Todas as coisas fizeste com sabedoria... envias o teu Espírito, e são criados (Sl 104:24,30).', refs:'Sl 104:24-30'},
    {q:'Por que os Salmos 105 e 106 contam a mesma história de dois jeitos?',
     com:'Para mostrar a fidelidade de Deus e a infidelidade do povo; a salvação dependeu da misericórdia de Deus (Sl 105:8; 106:44-45).', refs:'Sl 105:8-11; 106:6-8,43-46'},
    {q:'O que os quatro grupos do Salmo 107 têm em comum?',
-    ops:['Clamaram ao Senhor na angústia e foram salvos','Eram ricos','Moravam no templo'],
+    ops:['Clamaram ao Senhor na angústia e foram salvos','Pagaram os seus votos antes de pedir socorro','Eram reis que perderam o trono na guerra'],
     com:'Então, clamaram ao Senhor na sua angústia, e ele os livrou (Sl 107:6,13,19,28).', refs:'Sl 107:4-32'}
   ],
   comparar:{t:'a palavra que sara', passagens:[
@@ -112,12 +112,12 @@ CAPS.push({...REINO, id:'sl-37', title:'Salmos 108–110: disse o Senhor ao meu 
   leitura:'Gênesis 14:17-20; Salmos 108–110; Mateus 22:41-46; Atos 2:32-36; Hebreus 1:3,13; 5:5-10; 7:1-28',
   interpretar:[
    {q:'Como Davi reage à traição no Salmo 109?',
-    ops:['Ora e entrega o caso a Deus','Planeja vingança pessoal','Desiste da fé'],
+    ops:['Ora e entrega o caso a Deus','Reúne soldados e prende o traidor','Finge que nada aconteceu'],
     com:'Em recompensa do meu amor, são meus adversários; mas eu faço oração (Sl 109:4).', refs:'Sl 109:4,21-27'},
    {q:'Quem é o "meu Senhor" de Salmo 110:1?',
     com:'O Messias, que é Filho de Davi e também Senhor de Davi; Jesus aplicou o verso a si (Mt 22:41-46).', refs:'Sl 110:1; Mt 22:41-46; At 2:34-36'},
    {q:'O que é especial no sacerdote "segundo a ordem de Melquisedeque"?',
-    ops:['É rei e sacerdote ao mesmo tempo, e para sempre','É levita','É profeta'],
+    ops:['É rei e sacerdote ao mesmo tempo, e para sempre','É da tribo de Levi, como Arão, e serve só até os cinquenta anos','É escolhido pelo povo todo ano e pode ter mais de uma esposa'],
     com:'Tu és um sacerdote eterno, segundo a ordem de Melquisedeque (Sl 110:4; Hb 7:1-3).', refs:'Sl 110:4; Hb 7'}
   ],
   comparar:{t:'à direita de Deus', passagens:[
@@ -175,12 +175,12 @@ CAPS.push({...RET, id:'sl-38', title:'Salmos 111–118: aleluia! O Hallel da Pá
   leitura:'Salmos 111–118; Mateus 21:1-11,42; 26:26-30; Atos 4:8-12; Romanos 15:8-11; 1 Pedro 2:4-8',
   interpretar:[
    {q:'Quando o Hallel (Sl 113–118) era cantado?',
-    ops:['Nas grandes festas, especialmente na Páscoa','Só em funerais','Nunca'],
+    ops:['Nas grandes festas, especialmente na Páscoa','Nos funerais dos reis da casa de Davi','Só na coroação de um novo rei em Judá'],
     com:'Tendo cantado o hino, saíram para o monte das Oliveiras (Mt 26:30).', refs:'Sl 113–118; Mt 26:30'},
    {q:'O que significa "não a nós, Senhor"?',
     com:'Que toda glória pertence a Deus, por causa da sua benignidade e verdade, e não aos nossos méritos (Sl 115:1).', refs:'Sl 115:1-8'},
    {q:'Quem é a pedra rejeitada do Salmo 118?',
-    ops:['Jesus, rejeitado pelos líderes e feito pedra principal','Davi','O templo'],
+    ops:['Jesus, rejeitado pelos líderes e feito pedra principal','Davi, rejeitado pelos irmãos e depois feito rei em Hebrom','Pedro, rejeitado pelos outros e feito líder da igreja'],
     com:'Ele é a pedra que foi rejeitada por vós, os edificadores (At 4:11; Mt 21:42).', refs:'Sl 118:22; Mt 21:42; At 4:11'}
   ],
   comparar:{t:'a pedra', passagens:[
@@ -238,12 +238,12 @@ CAPS.push({...RET, id:'sl-39', title:'Salmo 119:1-88: escondi a tua palavra no m
   leitura:'Deuteronômio 8:2-3; Salmo 119:1-88; Mateus 4:1-11; Lucas 24:44-45; Colossenses 3:16; 2 Timóteo 3:14-17',
   interpretar:[
    {q:'Como é organizado o Salmo 119?',
-    ops:['Em 22 estrofes, uma para cada letra do alfabeto hebraico','Em 10 mandamentos','Sem nenhuma ordem'],
+    ops:['Em 22 estrofes, uma para cada letra do alfabeto hebraico','Em 12 partes, uma para cada tribo que entrou na terra prometida','Em 40 orações, uma para cada ano que Israel passou no deserto'],
     com:'Cada estrofe de oito versos começa com a mesma letra hebraica.', refs:'Sl 119'},
    {q:'Para que esconder a Palavra no coração?',
     com:'Para não pecar contra Deus: a Palavra guardada protege nas horas de tentação, como Jesus mostrou no deserto (Sl 119:11; Mt 4:4).', refs:'Sl 119:9-11; Mt 4:1-11'},
    {q:'O que a aflição ensinou ao salmista?',
-    ops:['A voltar e guardar a Palavra de Deus','A desistir','A confiar no ouro'],
+    ops:['A voltar e guardar a Palavra de Deus','A não confiar em mais ninguém','A deixar de lado a lei nos dias difíceis'],
     com:'Antes de ser afligido, andava errado; mas agora guardo a tua palavra (Sl 119:67).', refs:'Sl 119:67,71,75'}
   ],
   comparar:{t:'a Palavra no coração', passagens:[
@@ -301,12 +301,12 @@ CAPS.push({...RET, id:'sl-40', title:'Salmo 119:89-176: lâmpada para os meus p�
   leitura:'Neemias 8:1-8; Salmo 119:89-176; Isaías 40:6-8; Mateus 24:35; Lucas 15:3-7; 2 Pedro 1:19-21',
   interpretar:[
    {q:'O que significa a Palavra permanecer "no céu"?',
-    ops:['Que é firme e não muda, como Deus','Que é só para os anjos','Que não chega à terra'],
+    ops:['Que é firme e não muda, como Deus','Que ninguém na terra pode ler','Que só será conhecida depois da morte'],
     com:'Para sempre, ó Senhor, a tua palavra permanece no céu (Sl 119:89).', refs:'Sl 119:89-91; Mt 24:35'},
    {q:'Por que a imagem da lâmpada é tão adequada?',
     com:'Porque a lamparina antiga iluminava o próximo passo no escuro; a Palavra guia a caminhada dia a dia (Sl 119:105).', refs:'Sl 119:105,130'},
    {q:'Por que o salmo termina com "busca o teu servo"?',
-    ops:['Porque quem ama a Palavra reconhece que precisa ser buscado por Deus','Porque desistiu da Palavra','Porque perdeu um animal'],
+    ops:['Porque quem ama a Palavra reconhece que precisa ser buscado por Deus','Porque o salmista se escondeu de Deus e não queria mais ser achado por ele','Porque o salmo ficou sem o final, que se perdeu durante o exílio'],
     com:'Ando errante como ovelha desgarrada; busca o teu servo (Sl 119:176).', refs:'Sl 119:176; Lc 15:4-7'}
   ],
   comparar:{t:'a luz', passagens:[
@@ -364,12 +364,12 @@ CAPS.push({...RET, id:'sl-41', title:'Salmos 120–134: os cânticos dos degraus
   leitura:'Deuteronômio 16:16; Salmos 120–126; 128–134; Lucas 2:41-42; João 17:20-23; Gálatas 6:7-9',
   interpretar:[
    {q:'Por que estes salmos se chamam "cânticos dos degraus"?',
-    ops:['Eram cantados pelos peregrinos subindo a Jerusalém','Eram cantados numa escada do palácio','Tinham degraus musicais'],
+    ops:['Eram cantados pelos peregrinos subindo a Jerusalém','Eram cantados pelos levitas ao subir na torre do palácio','Tinham as notas escritas em forma de uma escada'],
     com:'Alegrei-me quando me disseram: Vamos à Casa do Senhor (Sl 122:1).', refs:'Sl 120–134 (títulos); Dt 16:16'},
    {q:'O que o Salmo 121 ensina sobre a proteção de Deus?',
     com:'Que o Criador guarda o seu povo dia e noite, sem cochilar, na saída e na chegada (Sl 121:3-8).', refs:'Sl 121'},
    {q:'Por que o Salmo 130 diz "contigo está o perdão, para que sejas temido"?',
-    ops:['Porque o perdão leva a uma reverência amorosa por Deus','Porque Deus quer assustar','Porque não há perdão'],
+    ops:['Porque o perdão leva a uma reverência amorosa por Deus','Porque o perdão só vem depois de muito medo e de muitos castigos','Porque quem é perdoado deve ter medo de errar outra vez'],
     com:'Mas contigo está o perdão, para que sejas temido (Sl 130:4).', refs:'Sl 130:3-4'}
   ],
   comparar:{t:'o guarda que não dorme', passagens:[
@@ -425,12 +425,12 @@ CAPS.push({...SALOMAO, id:'sl-42', title:'Salmo 127: se o Senhor não edificar a
   leitura:'2 Samuel 7:11-13; 12:24-25; 1 Reis 6–9; Salmos 127–128; Mateus 6:25-34; 7:24-27; João 15:5',
   interpretar:[
    {q:'Por que é marcante Salomão escrever o Salmo 127?',
-    ops:['Porque foi o maior construtor de Israel e mesmo assim dependia de Deus','Porque não construiu nada','Porque era sacerdote'],
+    ops:['Porque foi o maior construtor de Israel e mesmo assim dependia de Deus','Porque Salomão não sabia escrever e pediu a Davi que fizesse o salmo por ele','Porque Salomão nunca terminou nenhuma das obras que começou em Jerusalém'],
     com:'Se o Senhor não edificar a casa, em vão trabalham os que a edificam (Sl 127:1).', refs:'Sl 127:1; 1Rs 6–9'},
    {q:'O que o Salmo 127:2 ensina sobre o trabalho?',
     com:'Que trabalhar com ansiedade, sem confiar em Deus, é inútil; ele dá descanso aos seus amados (Sl 127:2; Mt 6:31-33).', refs:'Sl 127:2; Mt 6:25-34'},
    {q:'Como o salmo vê os filhos?',
-    ops:['Como herança e presente de Deus','Como peso','Como mão de obra'],
+    ops:['Como herança e presente de Deus','Como um peso para os pobres','Como mais braços para a guerra'],
     com:'Eis que os filhos são herança do Senhor (Sl 127:3).', refs:'Sl 127:3-5'}
   ],
   comparar:{t:'construir com Deus', passagens:[

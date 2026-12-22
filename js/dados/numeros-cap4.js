@@ -57,12 +57,12 @@ CAPS.push({...ERA, id:'nm-17', title:'Números 18: eu sou a tua parte', ref:'Nm 
   leitura:'Números 18; Salmo 16; Salmo 73:25-26; 1 Coríntios 9:13-14; 1 Pedro 2:9',
   interpretar:[
    {q:'Como Números 18 responde ao medo de Números 17:12?',
-    ops:['Deus põe guardas no santuário para proteger o povo','Deus fecha o santuário','Deus manda o povo embora'],
+    ops:['Deus põe guardas no santuário para proteger o povo','Deus manda o povo ficar para sempre longe do santuário','Deus tira Arão e entrega o santuário aos anciãos'],
     com:'O povo dizia: eis que perecemos. Deus respondeu dando sacerdotes e levitas para guardar o santuário, para que não houvesse mais furor (Nm 18:5).', refs:'Nm 17:12-13; 18:1-7'},
    {q:'O que significa "eu sou a tua parte"?',
     com:'Que a riqueza dos sacerdotes não era terra, mas o próprio Deus (Nm 18:20). Os salmistas fizeram disso a sua oração (Sl 16:5; 73:26).', refs:'Nm 18:20; Sl 16:5; 73:26'},
    {q:'Por que os levitas também davam o dízimo?',
-    ops:['Porque todos devem dar a Deus, inclusive quem vive de ofertas','Para ficar mais ricos','Porque eram obrigados pelo rei'],
+    ops:['Porque todos devem dar a Deus, inclusive quem vive de ofertas','Porque os levitas eram mais ricos que as outras tribos do povo','Porque o dízimo deles sustentava a família de Moisés'],
     com:'Do melhor do que recebiam, separavam a parte do Senhor (Nm 18:26-29). Dar é adoração, não só obrigação de quem tem terra.', refs:'Nm 18:26-32; 2Co 9:7'}
   ],
   comparar:{t:'a porção', passagens:[
@@ -124,12 +124,12 @@ CAPS.push({...ERA, id:'nm-18', title:'Números 19: a novilha vermelha e a água 
   leitura:'Números 19; Salmo 51:1-10; Ezequiel 36:25-27; Hebreus 9:11-14; Hebreus 13:11-13',
   interpretar:[
    {q:'Por que tocar num morto contaminava?',
-    ops:['Porque a morte é fruto do pecado e o oposto do Deus vivo','Por causa de doenças apenas','Porque os mortos eram maus'],
+    ops:['Porque a morte é fruto do pecado e o oposto do Deus vivo','Porque os mortos ficavam vagando em volta das tendas do povo','Porque o cheiro do morto afastava os animais do sacrifício'],
     com:'A morte entrou pelo pecado (Rm 5:12). No acampamento do Deus vivo, o contato com a morte precisava de purificação (Nm 19:13,20).', refs:'Nm 19:11-13; Rm 5:12; 6:23'},
    {q:'O que havia de especial na cinza?',
     com:'Uma só novilha, queimada inteira, gerava cinza para purificar muitos, por muito tempo (Nm 19:9). Era um sacrifício feito uma vez e aplicado sempre que preciso.', refs:'Nm 19:9-10,17; Hb 10:12-14'},
    {q:'Como Hebreus usa a novilha vermelha?',
-    ops:['Mostra que o sangue de Cristo purifica a consciência das obras mortas','Diz que devemos repetir o rito','Não fala dela'],
+    ops:['Mostra que o sangue de Cristo purifica a consciência das obras mortas','Mostra que os cristãos devem continuar guardando as cinzas da novilha','Mostra que nenhum sacrifício tem ligação com a obra de Cristo na cruz'],
     com:'Se a cinza purificava o corpo, quanto mais o sangue de Cristo purifica a consciência (Hb 9:13-14).', refs:'Hb 9:13-14'}
   ],
   comparar:{t:'purificados', passagens:[
@@ -189,12 +189,12 @@ CAPS.push({...ERA, id:'nm-19', title:'Números 20: a rocha ferida e a morte de A
   leitura:'Êxodo 17:1-7; Números 20; Salmo 106:32-33; 1 Coríntios 10:1-4; Hebreus 7:23-28',
   interpretar:[
    {q:'Qual a diferença entre Refidim e Meribá de Cades?',
-    ops:['Em Refidim Deus mandou ferir; em Cades, falar','Não havia diferença','Em Cades não saiu água'],
+    ops:['Em Refidim Deus mandou ferir; em Cades, falar','Em Refidim o povo teve sede; em Cades, teve fome','Em Refidim a rocha era grande; em Cades, pequena'],
     com:'Ferirás a rocha (Êx 17:6); falai à rocha (Nm 20:8). A rocha já tinha sido ferida uma vez; agora bastava falar.', refs:'Êx 17:6; Nm 20:8; 1Co 10:4'},
    {q:'Por que o castigo de Moisés foi tão sério?',
     com:'Ele desobedeceu à ordem clara, falou com ira e tomou para si a glória ("tiraremos") diante de todo o povo (Nm 20:10-12). O líder mostra ao povo quem Deus é; naquele dia Moisés mostrou mal.', refs:'Nm 20:10-12; Sl 106:33; Tg 3:1'},
    {q:'O que a morte de Arão mostra sobre o sacerdócio?',
-    ops:['Que os sacerdotes morriam e precisavam ser substituídos','Que o sacerdócio acabou','Que Eleazar era melhor que Arão'],
+    ops:['Que os sacerdotes morriam e precisavam ser substituídos','Que os sacerdotes viviam mais que o resto do povo','Que o sacerdócio acabou no dia em que ele morreu'],
     com:'As vestes passaram de Arão a Eleazar (Nm 20:26-28). Hebreus diz que os sacerdotes eram muitos porque a morte os impedia de continuar; Cristo vive para sempre (Hb 7:23-25).', refs:'Nm 20:25-29; Hb 7:23-25'}
   ],
   comparar:{t:'a rocha', passagens:[
@@ -257,7 +257,7 @@ CAPS.push({...ERA, id:'nm-20', title:'Números 21: a serpente de bronze', ref:'N
   leitura:'Números 21:4-9; 2 Reis 18:4; Isaías 45:22; João 3:14-16; Gálatas 3:13',
   interpretar:[
    {q:'Por que Deus não tirou as serpentes de uma vez?',
-    ops:['Para dar um remédio que exigia fé: olhar','Porque não podia','Porque o povo não confessou'],
+    ops:['Para dar um remédio que exigia fé: olhar','Para que Moisés aprendesse a caçar cobras','Para mostrar que o povo não seria perdoado'],
     com:'O povo pediu que as serpentes fossem tiradas (Nm 21:7). Deus deu outra coisa: um meio de vida para quem olhasse (Nm 21:8). A salvação veio pela fé na palavra dele.', refs:'Nm 21:7-9; Is 45:22'},
    {q:'Por que a cura tinha a forma de uma serpente?',
     com:'A forma da maldição levantada à vista de todos. Cristo, sem pecado, foi feito pecado por nós (2Co 5:21) e se fez maldição na cruz (Gl 3:13), para que olhando para ele tenhamos vida.', refs:'Nm 21:8-9; 2Co 5:21; Gl 3:13'},
@@ -325,12 +325,12 @@ CAPS.push({...ERA, id:'nm-21', title:'Números 21: o poço, Seom e Ogue', ref:'N
   leitura:'Números 21:10-35; Deuteronômio 3:1-11; Salmo 136; Josué 2:8-11; Romanos 8:31-37',
   interpretar:[
    {q:'O que mudou no poço de Beer?',
-    ops:['Deus deu água e o povo cantou, sem murmurar','O povo cavou sem Deus','Não houve água'],
+    ops:['Deus deu água e o povo cantou, sem murmurar','O povo cavou sozinho, sem que Deus tivesse falado','Moisés feriu a rocha outra vez, com a mesma vara'],
     com:'Ajunta o povo, e lhe darei água (Nm 21:16); sobe, ó poço (Nm 21:17). Depois de tantas queixas, uma canção.', refs:'Nm 21:16-18'},
    {q:'Por que Israel tratou Seom diferente de Edom?',
     com:'Deus mandou não guerrear contra Edom, Moabe e Amom, parentes de Israel (Dt 2:4-19). Os amorreus estavam sob juízo pela maldade acumulada (Gn 15:16). E Seom mesmo atacou primeiro (Nm 21:23).', refs:'Gn 15:16; Nm 21:21-24; Dt 2:4-37'},
    {q:'O que "não o temas" diante de Ogue mostra?',
-    ops:['Que a nova geração aprendia a confiar onde os pais tremeram','Que Ogue era pequeno','Que Moisés era guerreiro'],
+    ops:['Que a nova geração aprendia a confiar onde os pais tremeram','Que Ogue era pequeno e fraco, e os espias tinham mentido sobre ele','Que a nova geração era mais numerosa do que os seus pais tinham sido'],
     com:'Ogue era gigante (Dt 3:11). Os pais se viram como gafanhotos (Nm 13:33); os filhos ouviram "não temas" e venceram (Nm 21:34-35).', refs:'Nm 13:33; 21:34-35; Dt 3:11'}
   ],
   comparar:{t:'não temas', passagens:[

@@ -51,12 +51,12 @@ CAPS.push({...ERA, id:'rs-09', title:'1 Reis 12: Roboão e a divisão do reino',
   leitura:'1 Reis 11:26-40; 12:1-24; 2 Crônicas 10–11; Provérbios 15:1,22; Mateus 11:28-30; Marcos 10:42-45',
   interpretar:[
    {q:'Por que Roboão perdeu as dez tribos?',
-    ops:['Desprezou o conselho dos anciãos e respondeu com dureza','O povo odiava Davi','Jeroboão o venceu em batalha'],
+    ops:['Desprezou o conselho dos anciãos e respondeu com dureza','Seguiu o conselho dos anciãos e baixou demais os impostos do povo','Foi vencido na guerra por um exército enviado pelo rei do Egito'],
     com:'Deixou o conselho que os anciãos lhe tinham dado (1Rs 12:8,13).', refs:'1Rs 12:6-14'},
    {q:'Como a divisão era, ao mesmo tempo, culpa de Roboão e obra de Deus?',
     com:'Roboão escolheu mal, e o texto diz que a mudança vinha do Senhor, para cumprir a palavra de Aías (1Rs 12:15). Deus usa até as escolhas erradas para cumprir o que disse, sem tirar a responsabilidade do homem.', refs:'1Rs 11:31; 12:15,24; Pv 21:1'},
    {q:'Por que Deus proibiu a guerra?',
-    ops:['Porque eram irmãos e a divisão era obra dele','Porque Judá era fraco','Porque Jeroboão pediu paz'],
+    ops:['Porque eram irmãos e a divisão era obra dele','Porque Judá tinha poucos soldados e certamente perderia','Porque Jeroboão tinha pedido perdão ao rei de Judá'],
     com:'Não pelejareis contra vossos irmãos... porque eu é que fiz esta obra (1Rs 12:24).', refs:'1Rs 12:21-24'}
   ],
   comparar:{t:'o jugo', passagens:[
@@ -116,12 +116,12 @@ CAPS.push({...ERA, id:'rs-10', title:'1 Reis 12–14: Jeroboão e os bezerros de
   leitura:'Êxodo 32:1-8; 1 Reis 11:37-38; 12:25 – 14:20; 2 Reis 23:15-18; João 4:21-24; 1 João 5:21',
   interpretar:[
    {q:'Qual foi a raiz do pecado de Jeroboão?',
-    ops:['Medo e falta de confiança na promessa de Deus','Falta de dinheiro','Ordem do Egito'],
+    ops:['Medo e falta de confiança na promessa de Deus','Desejo de imitar o culto que viu em Jerusalém quando era jovem','Falta de dinheiro para manter dois exércitos'],
     com:'Disse Jeroboão no seu coração... (1Rs 12:26). Henry: ele desconfiou da providência de Deus.', refs:'1Rs 11:38; 12:26-28'},
    {q:'O que a história do homem de Deus ensina?',
     com:'A palavra contra o altar se cumpriu, e a desobediência do próprio mensageiro também foi julgada. Quem leva a palavra de Deus precisa obedecê-la (1Rs 13:21-22).', refs:'1Rs 13:1-5,18-24'},
    {q:'Por que o disfarce não funcionou?',
-    ops:['Deus avisou Aías antes que ela chegasse','Aías enxergava bem','Ela falou o próprio nome'],
+    ops:['Deus avisou Aías antes que ela chegasse','A mulher esqueceu de levar os presentes','Aías reconheceu a voz dela logo na entrada'],
     com:'O Senhor disse a Aías: eis que a mulher de Jeroboão vem... e fingirá ser outra (1Rs 14:5).', refs:'1Rs 14:4-6; Hb 4:13'}
   ],
   comparar:{t:'os bezerros de ouro', passagens:[
@@ -183,12 +183,12 @@ CAPS.push({...ERA, id:'rs-11', title:'1 Reis 14–16: de Roboão a Acabe', ref:'
   leitura:'Josué 6:26; 1 Reis 14:21 – 16:34; 2 Crônicas 12; 14–16; Mateus 6:24; 10:37',
   interpretar:[
    {q:'O que os escudos de bronze simbolizam?',
-    ops:['Glória perdida, aparência mantida','Um novo começo','Vitória sobre o Egito'],
+    ops:['Glória perdida, aparência mantida','Vitória sobre o rei do Egito','Coragem dos novos guardas'],
     com:'Os de ouro foram levados por causa do pecado; os de bronze mantinham a cerimônia (1Rs 14:25-28).', refs:'1Rs 14:22-28'},
    {q:'O que diferencia Asa dos outros reis?',
     com:'Fez o que era reto como Davi, tirou os ídolos e não poupou nem a avó; o seu coração foi inteiro para com o Senhor (1Rs 15:11-14).', refs:'1Rs 15:11-14'},
    {q:'Por que Acabe foi pior do que todos?',
-    ops:['Levou o culto a Baal para o centro do reino','Perdeu uma guerra','Não construiu cidades'],
+    ops:['Levou o culto a Baal para o centro do reino','Destruiu o templo de Jerusalém e levou todo o seu ouro','Vendeu o seu povo como escravo aos reis da Síria'],
     com:'Serviu a Baal... e levantou um altar a Baal em Samaria (1Rs 16:31-33).', refs:'1Rs 16:30-33; 21:25'}
   ],
   comparar:{t:'o coração inteiro', passagens:[
@@ -246,12 +246,12 @@ CAPS.push({...ERA, id:'rs-12', title:'1 Reis 17: Elias e a viúva de Sarepta', r
   leitura:'Deuteronômio 11:13-17; 1 Reis 17; Lucas 4:24-27; 7:11-16; Tiago 5:16-18',
   interpretar:[
    {q:'Por que a seca era uma mensagem contra Baal?',
-    ops:['Baal era tido como o deus da chuva','Porque Acabe gostava de chuva','Porque Elias odiava a lavoura'],
+    ops:['Baal era tido como o deus da chuva','Baal era o deus dos mortos e das guerras','Baal morava no deserto, longe das águas'],
     com:'Nem orvalho nem chuva haverá, senão segundo a minha palavra (1Rs 17:1): quem manda na chuva é o Senhor.', refs:'Dt 11:16-17; 1Rs 17:1'},
    {q:'Por que Deus mandou Elias a uma viúva estrangeira?',
     com:'Para mostrar a sua graça além de Israel, na própria terra de Jezabel; Jesus usou isso para falar da salvação dos gentios (Lc 4:25-26).', refs:'1Rs 17:8-9; Lc 4:25-26'},
    {q:'O que a ressurreição do menino confirmou?',
-    ops:['Que a palavra do Senhor na boca de Elias era verdade','Que a viúva era israelita','Que a seca tinha acabado'],
+    ops:['Que a palavra do Senhor na boca de Elias era verdade','Que o menino estava apenas dormindo e ninguém tinha percebido isso','Que a viúva tinha sido perdoada por ter dado pão ao profeta'],
     com:'Nisto conheço agora que tu és homem de Deus (1Rs 17:24).', refs:'1Rs 17:22-24'}
   ],
   comparar:{t:'o Deus da viúva', passagens:[
@@ -310,12 +310,12 @@ CAPS.push({...ERA, id:'rs-13', title:'1 Reis 18: Elias no Carmelo', ref:'1Rs 18'
   leitura:'Josué 24:14-15; 1 Reis 18; Salmo 115:3-8; Mateus 6:24; Tiago 5:16-18',
   interpretar:[
    {q:'Qual era o problema do povo de Israel?',
-    ops:['Estava dividido entre o Senhor e Baal','Não tinha sacrifícios','Não conhecia Elias'],
+    ops:['Estava dividido entre o Senhor e Baal','Tinha esquecido o nome de todos os seus deuses','Obedecia a Elias, mas não gostava do rei'],
     com:'Até quando coxeareis entre dois pensamentos? E o povo nada lhe respondeu (1Rs 18:21).', refs:'1Rs 18:21'},
    {q:'O que o silêncio de Baal mostrou?',
     com:'Que o ídolo não ouve nem responde: nem havia voz, nem quem respondesse (1Rs 18:26,29; Sl 115:5-8).', refs:'1Rs 18:26-29; Sl 115:4-8'},
    {q:'Qual foi o centro da oração de Elias?',
-    ops:['Que o povo conhecesse que o Senhor é Deus e voltasse para ele','Que Elias ficasse famoso','Que Acabe morresse'],
+    ops:['Que o povo conhecesse que o Senhor é Deus e voltasse para ele','Que Deus mandasse fogo para provar que Elias era um profeta melhor que os outros','Que o povo entendesse que Baal e o Senhor eram o mesmo Deus com dois nomes'],
     com:'Para que este povo conheça que tu, Senhor, és Deus e que tu fizeste tornar o seu coração para trás (1Rs 18:37).', refs:'1Rs 18:36-37'}
   ],
   comparar:{t:'o fogo que desce', passagens:[
@@ -374,12 +374,12 @@ CAPS.push({...ERA, id:'rs-14', title:'1 Reis 19: Elias no Horebe', ref:'1Rs 19',
   leitura:'Êxodo 19:16-19; 1 Reis 19; Salmo 103:13-14; Mateus 11:28-30; Lucas 9:57-62; Romanos 11:1-5',
   interpretar:[
    {q:'Por que Elias desanimou depois de uma vitória tão grande?',
-    ops:['Estava exausto e achava que estava sozinho','Perdeu a fé em Deus para sempre','Queria ser rei'],
+    ops:['Estava exausto e achava que estava sozinho','Tinha perdido a prova diante dos profetas de Baal','Não queria mais ser reconhecido como profeta'],
     com:'Já basta... (1Rs 19:4); só eu fiquei (1Rs 19:10).', refs:'1Rs 19:3-4,10'},
    {q:'O que a voz mansa ensina sobre como Deus age?',
     com:'Deus pode se manifestar com fogo, mas muitas vezes fala e trabalha em silêncio. Henry: a voz suave tocou Elias mais do que os terrores.', refs:'1Rs 19:11-13'},
    {q:'Como Deus restaurou Elias?',
-    ops:['Com comida, descanso, presença, verdade e uma nova missão','Tirando-o do ministério','Com um castigo'],
+    ops:['Com comida, descanso, presença, verdade e uma nova missão','Com uma forte repreensão, um castigo e quarenta dias sem comer','Com um novo exército para lutar contra Jezabel e os seus profetas'],
     com:'Levanta-te e come... que fazes aqui?... Vai... unge (1Rs 19:5-16).', refs:'1Rs 19:5-18'}
   ],
   comparar:{t:'os quarenta dias', passagens:[
@@ -438,12 +438,12 @@ CAPS.push({...ERA, id:'rs-15', title:'1 Reis 20: Ben-Hadade cerca Samaria', ref:
   leitura:'1 Reis 20; Salmo 24:1; 121; Provérbios 27:1; Romanos 2:4; Tiago 4:13-16',
   interpretar:[
    {q:'Por que Deus deu vitória a um rei tão mau?',
-    ops:['Para mostrar que ele é o Senhor e chamar Acabe ao arrependimento','Porque Acabe era bom','Porque Elias pediu'],
+    ops:['Para mostrar que ele é o Senhor e chamar Acabe ao arrependimento','Para premiar Acabe por ter ouvido todos os profetas do Senhor no seu reino','Para castigar Elias por ter fugido de Jezabel para o monte Horebe'],
     com:'Para que saibais que eu sou o Senhor (1Rs 20:13,28). A benignidade de Deus leva ao arrependimento (Rm 2:4).', refs:'1Rs 20:13,28; Rm 2:4'},
    {q:'O que estava errado na ideia dos sírios?',
     com:'Achavam que o Deus de Israel tinha poder só nos montes; o Senhor é Deus de toda a terra (1Rs 20:23,28; Sl 24:1).', refs:'1Rs 20:23-28'},
    {q:'Qual foi o erro de Acabe no fim?',
-    ops:['Fez aliança com o inimigo de Deus sem consultá-lo','Perdeu a batalha','Mandou matar o profeta'],
+    ops:['Fez aliança com o inimigo de Deus sem consultá-lo','Matou o rei da Síria depois de ter prometido poupar a sua vida','Recusou-se a lutar porque tinha poucos soldados naquele dia'],
     com:'É meu irmão... e fez aliança com ele (1Rs 20:32-34).', refs:'1Rs 20:31-43'}
   ],
   comparar:{t:'o Deus de toda a terra', passagens:[
@@ -502,12 +502,12 @@ CAPS.push({...ERA, id:'rs-16', title:'1 Reis 21: a vinha de Nabote', ref:'1Rs 21
   leitura:'Êxodo 20:13-17; Levítico 25:23; 1 Reis 21; 2 Reis 9:21-37; Marcos 14:55-64; Tiago 4:1-10',
   interpretar:[
    {q:'Por onde começou o pecado de Acabe?',
-    ops:['Pela cobiça da vinha do próximo','Por uma guerra','Por um sonho'],
+    ops:['Pela cobiça da vinha do próximo','Pelo ódio antigo a Nabote','Pelo medo de perder o trono'],
     com:'Não cobiçarás a casa do teu próximo (Êx 20:17). A cobiça abriu caminho para a mentira e o assassinato.', refs:'Êx 20:17; 1Rs 21:1-4'},
    {q:'Como Jezabel usou a lei contra o justo?',
     com:'Com jejum, duas testemunhas e acusação de blasfêmia, tudo de fachada, para matar um inocente (1Rs 21:9-13).', refs:'Dt 17:6; 1Rs 21:8-14'},
    {q:'O que a reação de Deus à humilhação de Acabe ensina?',
-    ops:['Que Deus é misericordioso até com um rei muito mau que se humilha','Que o pecado não tinha importância','Que Elias errou'],
+    ops:['Que Deus é misericordioso até com um rei muito mau que se humilha','Que Deus só ouve quem nunca fez nada de errado durante toda a vida','Que basta vestir pano de saco para que não haja mais nenhuma consequência'],
     com:'Não viste que Acabe se humilha perante mim? Não trarei este mal nos seus dias (1Rs 21:29).', refs:'1Rs 21:27-29; Tg 4:6'}
   ],
   comparar:{t:'o justo condenado por mentira', passagens:[
@@ -567,12 +567,12 @@ CAPS.push({...ERA, id:'rs-17', title:'1 Reis 22: Micaías e a morte de Acabe', r
   leitura:'1 Reis 22; 2 Crônicas 18; Jeremias 23:16-22; Mateus 9:35-38; João 10:11-16; 2 Timóteo 4:1-5',
   interpretar:[
    {q:'Por que Acabe preferia os 400 profetas?',
-    ops:['Diziam o que ele queria ouvir','Eram mais sábios','Eram de Judá'],
+    ops:['Diziam o que ele queria ouvir','Conheciam melhor a lei de Moisés','Eram mais velhos que Micaías'],
     com:'Eu o aborreço, porque nunca profetiza de mim bem, mas só mal (1Rs 22:8).', refs:'1Rs 22:6-8; 2Tm 4:3-4'},
    {q:'O que torna Micaías um profeta verdadeiro?',
     com:'Falou só o que Deus disse, mesmo sozinho contra 400, mesmo apanhando e indo preso (1Rs 22:14,24-28).', refs:'1Rs 22:13-28; Jr 23:21-22'},
    {q:'O que o disfarce de Acabe mostra?',
-    ops:['Que ninguém escapa da palavra de Deus com truques','Que Acabe era corajoso','Que Josafá era o alvo'],
+    ops:['Que ninguém escapa da palavra de Deus com truques','Que ele queria proteger Josafá dos soldados sírios','Que um bom disfarce pode salvar a vida de um rei'],
     com:'Um homem entesou o arco à aventura e feriu o rei (1Rs 22:34); os cães lamberam o sangue, conforme a palavra (1Rs 22:38).', refs:'1Rs 21:19; 22:30-38'}
   ],
   comparar:{t:'ovelhas sem pastor', passagens:[
@@ -633,12 +633,12 @@ CAPS.push({...ERA, id:'rs-revisao', title:'Revisão: 1 Reis, de Salomão a Acabe
   leitura:'1 Reis 3:5-14; 8:22-30,56-61; 11:1-13; 12:1-20; 18:20-39; 19:9-18; Mateus 12:42; Hebreus 1:1-3',
   interpretar:[
    {q:'Qual é a lição principal de 1 Reis?',
-    ops:['A bênção depende de um coração inteiro para com Deus','O ouro garante o reino','Profetas não importam'],
+    ops:['A bênção depende de um coração inteiro para com Deus','O reino mais forte é o que tem mais ouro e soldados','O povo só precisava de um templo maior e mais belo'],
     com:'Se andares perante mim com inteireza de coração... (1Rs 9:4); o coração de Salomão não era perfeito (1Rs 11:4).', refs:'1Rs 9:4-9; 11:4'},
    {q:'Como Deus mostrou fidelidade no meio da infidelidade?',
     com:'Manteve a lâmpada de Davi em Jerusalém, mandou profetas como Elias e Micaías e cumpriu cada palavra (1Rs 11:36; 15:4; 8:56).', refs:'1Rs 8:56; 11:36; 15:4'},
    {q:'Para quem o livro aponta?',
-    ops:['Para o Rei e Profeta maior que Salomão e Elias: Jesus','Para Jeroboão','Para Ben-Hadade'],
+    ops:['Para o Rei e Profeta maior que Salomão e Elias: Jesus','Para um novo reino de Israel, separado do reino de Judá','Para Eliseu, que faria menos milagres que Elias'],
     com:'Eis que está aqui quem é mais do que Salomão (Mt 12:42); Moisés e Elias falavam com Jesus da sua partida (Lc 9:30-31).', refs:'Mt 12:42; Lc 9:30-31'}
   ],
   comparar:{t:'o Rei maior', passagens:[

@@ -113,12 +113,12 @@ CAPS.push({...JUDA, id:'is-14', title:'Isaías 28–29: a pedra angular preciosa
   leitura:'Salmo 118:22-23; Isaías 28–29; Mateus 15:1-9; 21:42; Romanos 9:30-33; 1 Pedro 2:4-8',
   interpretar:[
    {q:'Qual era o "concerto com a morte"?',
-    ops:['A falsa segurança em alianças humanas','Um pacto com Deus','Um tratado de paz verdadeiro'],
+    ops:['A falsa segurança em alianças humanas','A doença que matou muita gente na cidade','A lei que punia os assassinos'],
     com:'Fizemos concerto com a morte (Is 28:15); essa segurança seria varrida (Is 28:18).', refs:'Is 28:14-18'},
    {q:'O que é a pedra posta em Sião?',
     com:'Um fundamento provado e firme oferecido por Deus; quem crê nele não é abalado. O Novo Testamento diz que é Cristo (Is 28:16; 1Pe 2:6).', refs:'Is 28:16; 1Pe 2:6'},
    {q:'O que Jesus disse citando Is 29:13?',
-    ops:['Que os fariseus honravam a Deus com a boca, mas não com o coração','Que os fariseus eram fiéis','Que não é preciso adorar'],
+    ops:['Que os fariseus honravam a Deus com a boca, mas não com o coração','Que os discípulos deviam falar menos e jejuar mais do que os fariseus','Que ninguém mais precisava honrar a Deus com palavras e cânticos'],
     com:'Este povo honra-me com os seus lábios, mas o seu coração está longe de mim (Mt 15:8).', refs:'Is 29:13; Mt 15:7-9'}
   ],
   comparar:{t:'a pedra de esquina', passagens:[
@@ -176,12 +176,12 @@ CAPS.push({...JUDA, id:'is-15', title:'Isaías 30–31: em sossego e confiança 
   leitura:'Êxodo 14:13-14; Salmo 46; Isaías 30–31; Jeremias 17:5-8; Mateus 11:28-30; 23:37',
   interpretar:[
    {q:'Por que ir ao Egito era um pecado?',
-    ops:['Porque buscavam força em Faraó sem consultar a Deus','Porque o Egito era longe','Porque era caro'],
+    ops:['Porque buscavam força em Faraó sem consultar a Deus','Porque a lei proibia qualquer viagem para fora da terra de Canaã','Porque os cavalos do Egito eram fracos e caros demais para Judá'],
     com:'Descem ao Egito e não perguntam à minha boca (Is 30:2).', refs:'Is 30:1-7'},
    {q:'O que significa "no sossego e na confiança estaria a vossa força"?',
     com:'Que a verdadeira força vem de voltar para Deus e descansar nele, não de correr atrás de soluções humanas (Is 30:15).', refs:'Is 30:15-17'},
    {q:'Como Deus responde mesmo à recusa do povo?',
-    ops:['Espera para ter misericórdia e guia pelo caminho','Abandona para sempre','Fica indiferente'],
+    ops:['Espera para ter misericórdia e guia pelo caminho','Fica calado e entrega o povo para sempre aos seus inimigos','Obriga o povo a obedecer, tirando dele a escolha'],
     com:'O Senhor esperará, para ter misericórdia de vós (Is 30:18).', refs:'Is 30:18-21'}
   ],
   comparar:{t:'confiar em Deus ou no homem', passagens:[
@@ -237,7 +237,7 @@ CAPS.push({...JUDA, id:'is-16', title:'Isaías 32–33: um rei reinará com just
   leitura:'Salmo 15; Isaías 32–33; Joel 2:28-32; João 1:14-18; Atos 2:14-21; Apocalipse 22:1-5',
   interpretar:[
    {q:'Com que imagens o rei justo é descrito?',
-    ops:['Abrigo, refúgio, ribeiros e sombra de rocha','Leão e espada','Fogo e trovão'],
+    ops:['Abrigo, refúgio, ribeiros e sombra de rocha','Espada, trono, coroa e carros de guerra','Leão, fogo, tempestade e montanha alta'],
     com:'Como um esconderijo contra o vento... como a sombra de uma grande rocha em terra sedenta (Is 32:2).', refs:'Is 32:1-2'},
    {q:'O que o derramar do Espírito produz em Is 32?',
     com:'Transforma o deserto em campo fértil e faz a justiça produzir paz, repouso e segurança (Is 32:15-17).', refs:'Is 32:15-17'},
@@ -299,12 +299,12 @@ CAPS.push({...JUDA, id:'is-17', title:'Isaías 34–35: o deserto florescerá co
   leitura:'Obadias 1:10-15; Isaías 34–35; Mateus 11:2-6; Lucas 7:18-23; Hebreus 12:12-13',
   interpretar:[
    {q:'Por que Edom é citado em Is 34?',
-    ops:['Porque era o inimigo antigo de Israel, símbolo das nações rebeldes','Porque era aliado','Porque era o Egito'],
+    ops:['Porque era o inimigo antigo de Israel, símbolo das nações rebeldes','Porque era a cidade onde Isaías nasceu e onde foi perseguido pelo rei','Porque era o único povo que tinha ajudado Israel nos tempos do exílio'],
     com:'Será o dia da vingança do Senhor, ano de retribuições pela luta de Sião (Is 34:8).', refs:'Is 34:5-8'},
    {q:'Por que devemos fortalecer as mãos fracas?',
     com:'Porque Deus vem salvar; essa esperança dá ânimo aos fracos e aflitos (Is 35:3-4).', refs:'Is 35:3-4'},
    {q:'Como Jesus usou Is 35:5-6?',
-    ops:['Para mostrar a João Batista que era o Cristo','Para negar que era o Cristo','Não usou'],
+    ops:['Para mostrar a João Batista que era o Cristo','Para pedir a João que continuasse batizando o povo','Para ensinar os discípulos a curar os doentes'],
     com:'Os cegos veem, e os coxos andam... (Mt 11:5).', refs:'Mt 11:2-6'}
   ],
   comparar:{t:'os sinais da salvação', passagens:[
@@ -362,12 +362,12 @@ CAPS.push({...JUDA, id:'is-18', title:'Isaías 36–37: Senaqueribe e a oração
   leitura:'2 Reis 18:13 – 19:37; Isaías 7:1-9; 36–37; Romanos 8:31-39; Filipenses 4:6-7; 1 Pedro 5:6-7',
   interpretar:[
    {q:'Por que é significativo que Rabsaqué parou junto ao aqueduto do tanque superior?',
-    ops:['Porque foi ali que Acaz recusou confiar em Deus anos antes','Porque era o palácio','Porque era o templo'],
+    ops:['Porque foi ali que Acaz recusou confiar em Deus anos antes','Porque ali ficava a sepultura dos reis, lugar sagrado para Judá','Porque era o único lugar da cidade que não tinha muros de pedra'],
     com:'Parou junto ao aqueduto do tanque superior (Is 36:2; compare Is 7:3).', refs:'Is 7:3; 36:2'},
    {q:'Como foi a oração de Ezequias?',
     com:'Ele estendeu a carta diante de Deus, exaltou o Criador e pediu livramento para que todas as nações soubessem que só ele é o Senhor (Is 37:14-20).', refs:'Is 37:14-20'},
    {q:'Por amor de quem Deus defendeu Jerusalém?',
-    ops:['Por amor de si mesmo e do seu servo Davi','Por causa do exército de Judá','Por causa do Egito'],
+    ops:['Por amor de si mesmo e do seu servo Davi','Por amor de Ezequias e dos sacrifícios que ele ofereceu','Por amor do templo e do ouro que havia dentro dele'],
     com:'Eu defenderei esta cidade... por amor de mim e por amor do meu servo Davi (Is 37:35).', refs:'Is 37:35'}
   ],
   comparar:{t:'Acaz e Ezequias', passagens:[
@@ -424,12 +424,12 @@ CAPS.push({...JUDA, id:'is-19', title:'Isaías 38–39: o cântico de Ezequias c
   leitura:'2 Reis 20; 2 Crônicas 32:24-33; Salmo 103:8-14; Isaías 38–39; Miqueias 7:18-20; Tiago 5:13-16',
   interpretar:[
    {q:'Como Deus respondeu ao choro de Ezequias?',
-    ops:['Ouviu, viu as lágrimas e acrescentou quinze anos','Ignorou','Mandou que se preparasse para morrer'],
+    ops:['Ouviu, viu as lágrimas e acrescentou quinze anos','Negou o pedido, mas lhe prometeu um filho no lugar da vida','Curou-o na hora, sem dizer quanto tempo ainda viveria'],
     com:'Ouvi a tua oração e vi as tuas lágrimas; eis que acrescentarei aos teus dias quinze anos (Is 38:5).', refs:'Is 38:1-8'},
    {q:'O que quer dizer "lançaste para trás das tuas costas todos os meus pecados"?',
     com:'Que Deus perdoou completamente e não olha mais para aqueles pecados (Is 38:17; Mq 7:19).', refs:'Is 38:17'},
    {q:'Por que mostrar os tesouros aos babilônios foi um erro?',
-    ops:['Porque Ezequias agiu com orgulho e confiou na aliança e na riqueza','Porque os tesouros eram falsos','Porque era proibido receber visitas'],
+    ops:['Porque Ezequias agiu com orgulho e confiou na aliança e na riqueza','Porque os tesouros eram do templo, e só os sacerdotes podiam mostrá-los','Porque os babilônios roubaram tudo naquela mesma noite e fugiram'],
     com:'Nada houve em sua casa... que Ezequias lhes não mostrasse (Is 39:2; 2Cr 32:25).', refs:'Is 39:1-7; 2Cr 32:25,31'}
   ],
   comparar:{t:'pecados esquecidos', passagens:[

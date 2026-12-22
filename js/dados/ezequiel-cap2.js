@@ -48,12 +48,12 @@ CAPS.push({...EXILIO, id:'ez-08', title:'Ezequiel 19–21: a espada do Senhor', 
   leitura:'Gênesis 49:8-10; 2 Reis 23:31 – 24:17; Ezequiel 19–21; Lucas 1:30-33; Apocalipse 5:5',
   interpretar:[
    {q:'O que a leoa e os filhotes representam em Ez 19?',
-    ops:['A casa real de Judá e os seus últimos reis','Animais reais do deserto','Os babilônios'],
+    ops:['A casa real de Judá e os seus últimos reis','A Babilônia e os reis que ela tinha vencido na guerra','A tribo de Efraim e as cidades que ela perdeu'],
     com:'Levanta uma lamentação sobre os príncipes de Israel (Ez 19:1).', refs:'Ez 19:1-9'},
    {q:'Por que Deus repete "por amor do meu nome"?',
     com:'Porque, apesar da rebeldia constante, ele poupou Israel para que o seu nome não fosse desonrado diante das nações (Ez 20:9,14,22).', refs:'Ez 20:5-26'},
    {q:'O que Ez 21:27 promete?',
-    ops:['Que a coroa ficaria guardada até o seu dono legítimo','Que Zedequias reinaria para sempre','Que não haveria mais reis'],
+    ops:['Que a coroa ficaria guardada até o seu dono legítimo','Que a coroa seria dada ao rei da Babilônia para sempre','Que Zedequias voltaria a reinar em Jerusalém'],
     com:'Até que venha aquele a quem pertence de direito, e lho darei (Ez 21:27).', refs:'Ez 21:25-27; Gn 49:10'}
   ],
   comparar:{t:'o rei legítimo', passagens:[
@@ -109,12 +109,12 @@ CAPS.push({...EXILIO, id:'ez-09', title:'Ezequiel 22–24: a morte da esposa de 
   leitura:'Êxodo 32:7-14; Salmo 106:23; Ezequiel 22–24; 1 Timóteo 2:1-6; Hebreus 7:23-27',
   interpretar:[
    {q:'O que significa estar "na brecha"?',
-    ops:['Interceder diante de Deus pelo povo, como quem tapa um buraco no muro','Ser soldado na guerra','Construir muros de pedra'],
+    ops:['Interceder diante de Deus pelo povo, como quem tapa um buraco no muro','Fugir por uma abertura do muro quando o exército inimigo já entrou na cidade','Trabalhar como pedreiro na reconstrução dos muros de Jerusalém'],
     com:'Um homem que estivesse tapando o muro e estivesse na brecha perante mim (Ez 22:30).', refs:'Ez 22:30; Sl 106:23'},
    {q:'Como Ezequiel soube do início do cerco?',
     com:'Deus lhe revelou no mesmo dia, mesmo estando longe, na Babilônia (Ez 24:1-2).', refs:'Ez 24:1-2; 2Rs 25:1'},
    {q:'O que a morte da esposa de Ezequiel ensinava ao povo?',
-    ops:['Que perderiam o templo, o desejo dos seus olhos','Que Ezequiel estava sendo castigado','Que não deviam se casar'],
+    ops:['Que perderiam o templo, o desejo dos seus olhos','Que os casamentos no exílio não agradavam a Deus','Que o profeta tinha pecado em segredo contra o Senhor'],
     com:'Eis que eu profanarei o meu santuário... o desejo dos vossos olhos (Ez 24:21).', refs:'Ez 24:15-24'}
   ],
   comparar:{t:'o intercessor', passagens:[
@@ -170,12 +170,12 @@ CAPS.push({...EXILIO, id:'ez-10', title:'Ezequiel 25–32: contra as nações e 
   leitura:'Gênesis 3:1-5; Isaías 14:12-15; Ezequiel 25–29; Atos 12:20-23; Tiago 4:6-10',
   interpretar:[
    {q:'Por que as nações vizinhas seriam julgadas?',
-    ops:['Porque zombaram e se alegraram com a queda de Jerusalém','Porque eram pequenas','Porque ajudaram os exilados'],
+    ops:['Porque zombaram e se alegraram com a queda de Jerusalém','Porque se recusaram a pagar tributo ao rei de Judá','Porque ajudaram os judeus a fugir dos babilônios'],
     com:'Porquanto disseste: Ah! Ah! sobre o meu santuário (Ez 25:3).', refs:'Ez 25'},
    {q:'Qual foi o pecado principal do rei de Tiro?',
     com:'O orgulho de se considerar um deus por causa da sua riqueza e sabedoria (Ez 28:2-6).', refs:'Ez 28:1-10'},
    {q:'O que o Faraó dizia que mostrava o seu orgulho?',
-    ops:['O meu rio é meu, e eu o fiz para mim','Eu sirvo ao Senhor','Eu sou pobre'],
+    ops:['O meu rio é meu, e eu o fiz para mim','O meu trono é teu, e eu te servirei para sempre','O meu ouro é pouco, e eu preciso de aliados'],
     com:'Que disseste: O meu rio é meu, e eu o fiz para mim (Ez 29:3).', refs:'Ez 29:1-9'}
   ],
   comparar:{t:'o orgulho que cai', passagens:[
@@ -231,12 +231,12 @@ CAPS.push({...EXILIO, id:'ez-11', title:'Ezequiel 33: o atalaia e a notícia da 
   leitura:'Ezequiel 3:16-21; 33; Mateus 7:24-27; Atos 3:19; Tiago 1:22-25; 2 Pedro 3:9',
   interpretar:[
    {q:'Como Deus responde ao povo que diz "como viveremos?"',
-    ops:['Jura que não quer a morte do ímpio e chama à conversão','Diz que não há esperança','Fica em silêncio'],
+    ops:['Jura que não quer a morte do ímpio e chama à conversão','Diz que não há mais nada a fazer e que todos morrerão no exílio','Manda que esperem calados até que uma nova geração cresça'],
     com:'Vivo eu... não tenho prazer na morte do ímpio... Convertei-vos (Ez 33:11).', refs:'Ez 33:10-11'},
    {q:'O que muda no livro a partir da notícia da queda?',
     com:'A boca de Ezequiel se abre, e a mensagem passa a ser principalmente de esperança e restauração (Ez 33:21-22; 34–48).', refs:'Ez 33:21-22'},
    {q:'Qual era o problema dos ouvintes de Ezequiel?',
-    ops:['Gostavam de ouvir, mas não praticavam','Não iam ouvir','Odiavam a voz dele'],
+    ops:['Gostavam de ouvir, mas não praticavam','Não entendiam a língua em que ele falava','Dormiam enquanto ele falava ao povo'],
     com:'Ouvem as tuas palavras, mas não as põem por obra (Ez 33:32).', refs:'Ez 33:30-33'}
   ],
   comparar:{t:'ouvir e praticar', passagens:[
@@ -358,7 +358,7 @@ CAPS.push({...EXILIO, id:'ez-13', title:'Ezequiel 35–36: um coração novo e u
    {q:'Quais são as três promessas de Ez 36:25-27?',
     com:'Lavar com água pura, dar um coração novo e um espírito novo, e pôr o próprio Espírito de Deus dentro do povo (Ez 36:25-27).', refs:'Ez 36:25-27'},
    {q:'Como Jesus usou essa promessa com Nicodemos?',
-    ops:['Falou de nascer da água e do Espírito','Falou de construir um templo','Falou de comer pão'],
+    ops:['Falou de nascer da água e do Espírito','Falou de subir ao templo sete vezes','Falou de guardar melhor o sábado'],
     com:'Aquele que não nascer da água e do Espírito não pode entrar no Reino de Deus (Jo 3:5).', refs:'Jo 3:3-8'}
   ],
   comparar:{t:'o coração novo', passagens:[
@@ -416,12 +416,12 @@ CAPS.push({...EXILIO, id:'ez-14', title:'Ezequiel 37: o vale de ossos secos', re
   leitura:'Gênesis 2:7; Ezequiel 37; João 20:19-23; Romanos 8:9-11; Efésios 2:1-6; Apocalipse 21:3',
   interpretar:[
    {q:'O que os ossos secos representavam?',
-    ops:['O povo de Israel no exílio, sem esperança','Soldados babilônios','Os mortos de uma guerra recente apenas'],
+    ops:['O povo de Israel no exílio, sem esperança','Os soldados babilônios mortos na batalha contra Judá','Os reis de Judá enterrados no vale de Hinom'],
     com:'Estes ossos são toda a casa de Israel. Eis que dizem: Os nossos ossos se secaram, e pereceu a nossa esperança (Ez 37:11).', refs:'Ez 37:11-14'},
    {q:'Quais foram as duas etapas da ressurreição dos ossos?',
     com:'Primeiro a palavra juntou os ossos e deu corpo; depois o Espírito soprou e deu vida (Ez 37:7-10).', refs:'Ez 37:7-10'},
    {q:'O que significam as duas varas unidas?',
-    ops:['Que Judá e Israel seriam um só povo sob um só rei','Que haveria guerra','Que Ezequiel era carpinteiro'],
+    ops:['Que Judá e Israel seriam um só povo sob um só rei','Que Judá venceria Israel e tomaria todas as suas terras','Que haveria sempre dois reinos, com dois reis e dois templos'],
     com:'E farei deles uma só nação... e um mesmo rei será rei de todos eles (Ez 37:22).', refs:'Ez 37:15-24'}
   ],
   comparar:{t:'o sopro de vida', passagens:[

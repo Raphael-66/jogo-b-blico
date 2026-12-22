@@ -51,12 +51,12 @@ CAPS.push({...ERA, id:'s2-07', title:'2 Samuel 10–11: Davi e Bate-Seba', ref:'
   leitura:'2 Samuel 10–11; Jó 31:1; Provérbios 6:27-29; Tiago 1:13-15; 1 Coríntios 10:12-13; Hebreus 4:13',
   interpretar:[
    {q:'Onde começou a queda de Davi?',
-    ops:['Em ficar em casa quando devia estar no seu dever','No dia em que nasceu','Na batalha contra Amom'],
+    ops:['Em ficar em casa quando devia estar no seu dever','Em ir para a guerra sem consultar o Senhor','Em tomar o trono antes de Saul morrer'],
     com:'Davi, porém, ficou em Jerusalém (2Sm 11:1). A ociosidade abriu a porta (Henry).', refs:'2Sm 11:1-2'},
    {q:'Como um pecado levou a outro?',
     com:'Olhar, desejar, tomar, encobrir, mentir e matar (2Sm 11:2-17). A concupiscência dá à luz o pecado, e o pecado, a morte (Tg 1:15).', refs:'2Sm 11:2-17; Tg 1:14-15'},
    {q:'O que a fidelidade de Urias revela?',
-    ops:['Que o estrangeiro foi mais fiel a Deus e ao rei do que o próprio rei','Que Urias desconfiava','Que Urias era covarde'],
+    ops:['Que o estrangeiro foi mais fiel a Deus e ao rei do que o próprio rei','Que o soldado já sabia do plano de Davi e aceitou morrer para proteger o rei','Que os estrangeiros não entendiam as ordens do rei e por isso desobedeciam'],
     com:'A arca, e Israel, e Judá ficam em tendas... e hei de eu entrar na minha casa? (2Sm 11:11).', refs:'2Sm 11:8-13; 23:39'}
   ],
   comparar:{t:'a tentação', passagens:[
@@ -116,12 +116,12 @@ CAPS.push({...ERA, id:'s2-08', title:'2 Samuel 12: Natã, tu és este homem', re
   leitura:'2 Samuel 12; Salmo 32; 51; Mateus 1:6; 7:1-5; 1 João 1:8-9',
   interpretar:[
    {q:'Por que a parábola funcionou?',
-    ops:['Davi julgou o pecado com clareza antes de ver que era o dele','Davi gostava de ovelhas','Natã ameaçou o rei'],
+    ops:['Davi julgou o pecado com clareza antes de ver que era o dele','Natã contou a história de um caso real que Davi já tinha julgado antes','Davi reconheceu logo que o homem rico era ele e tentou se defender'],
     com:'Digno de morte é o homem que fez isso (2Sm 12:5)... Tu és este homem (2Sm 12:7).', refs:'2Sm 12:1-7; Mt 7:3-5'},
    {q:'O que torna a confissão de Davi verdadeira?',
     com:'Ele não se desculpou nem culpou ninguém; reconheceu que pecou contra o Senhor (2Sm 12:13). O Salmo 51 mostra o coração quebrantado.', refs:'2Sm 12:13; Sl 51:3-4,17'},
    {q:'O perdão de Deus tirou todas as consequências?',
-    ops:['Não: Davi foi perdoado, mas o pecado trouxe dor à sua casa','Sim, todas','Não houve perdão'],
+    ops:['Não: Davi foi perdoado, mas o pecado trouxe dor à sua casa','Sim: depois do perdão nada de ruim aconteceu mais na sua casa','Não: Davi não foi perdoado, e por isso perdeu o trono para sempre'],
     com:'O Senhor traspassou o teu pecado... todavia o filho morrerá; a espada não se apartará da tua casa (2Sm 12:10,13-14).', refs:'2Sm 12:10-14; Gl 6:7'}
   ],
   comparar:{t:'confissão', passagens:[
@@ -178,12 +178,12 @@ CAPS.push({...ERA, id:'s2-09', title:'2 Samuel 13–14: Amnom, Tamar e Absalão'
   leitura:'2 Samuel 12:10-12; 13–14; Salmo 34:18; Lucas 15:11-32; 2 Coríntios 5:17-21; Efésios 6:4',
   interpretar:[
    {q:'Qual foi a falha de Davi como pai e rei?',
-    ops:['Ficou irado, mas não fez justiça nem cuidou da filha','Foi severo demais','Exilou Tamar'],
+    ops:['Ficou irado, mas não fez justiça nem cuidou da filha','Castigou os dois filhos com a morte sem ouvir ninguém da casa','Não soube de nada até que Absalão voltou de Gesur'],
     com:'Muito se acendeu em ira (2Sm 13:21), mas o texto não diz que agiu. Como Eli, não conteve o filho (1Sm 3:13).', refs:'1Sm 3:13; 2Sm 13:21'},
    {q:'Como este capítulo cumpre a palavra de Natã?',
     com:'A espada não se apartará da tua casa (2Sm 12:10): violência e morte entre os filhos de Davi (2Sm 13).', refs:'2Sm 12:10-11; 13'},
    {q:'Por que a frase da mulher de Tecoa é preciosa?',
-    ops:['Mostra que Deus busca trazer de volta quem está longe','Mostra que Absalão era inocente','Mostra que Joabe era bom'],
+    ops:['Mostra que Deus busca trazer de volta quem está longe','Mostra que Deus esquece para sempre quem foi mandado embora','Mostra que ela conhecia bem as leis do reino de Davi'],
     com:'Deus projeta meios para que o desterrado não fique de todo desterrado dele (2Sm 14:14).', refs:'2Sm 14:14; Lc 15:20; 2Co 5:19'}
   ],
   comparar:{t:'o filho que volta', passagens:[
@@ -243,12 +243,12 @@ CAPS.push({...ERA, id:'s2-10', title:'2 Samuel 15–17: a rebelião de Absalão;
   leitura:'2 Samuel 15–17; Salmo 3; 55:12-14; Lucas 22:39-48; 1 Pedro 2:21-23',
   interpretar:[
    {q:'Por que Davi não lutou por Jerusalém?',
-    ops:['Para poupar a cidade e porque se submetia à disciplina de Deus','Porque não tinha soldados','Porque queria que Absalão reinasse'],
+    ops:['Para poupar a cidade e porque se submetia à disciplina de Deus','Porque os seus soldados tinham se recusado a pegar em armas contra Absalão','Porque queria atrair Absalão para o deserto e matá-lo ali em segredo'],
     com:'Davi decidiu deixar Jerusalém como um penitente que se submete à vara (Henry; 2Sm 15:14,25-26).', refs:'2Sm 12:10-11; 15:14,25-26'},
    {q:'Por que Davi não deixou matar Simei?',
     com:'Recebeu a maldição como permitida por Deus e confiou que Deus olharia a sua aflição (2Sm 16:10-12).', refs:'2Sm 16:9-12; Rm 12:19'},
    {q:'Como Deus agiu no meio da crise?',
-    ops:['Frustrou o conselho de Aitofel por meio de Husai','Fez Absalão desistir','Mandou um anjo'],
+    ops:['Frustrou o conselho de Aitofel por meio de Husai','Mandou um anjo destruir o exército de Absalão à noite','Fez Absalão se arrepender e devolver o trono'],
     com:'O Senhor o ordenara, para aniquilar o bom conselho de Aitofel (2Sm 17:14). Davi orara por isso (2Sm 15:31).', refs:'2Sm 15:31; 17:14'}
   ],
   comparar:{t:'o rei rejeitado no monte das Oliveiras', passagens:[
@@ -306,12 +306,12 @@ CAPS.push({...ERA, id:'s2-11', title:'2 Samuel 18–19: Absalão, meu filho', re
   leitura:'2 Samuel 18–19; Deuteronômio 21:22-23; Salmo 3; Romanos 5:6-11; Gálatas 3:13',
   interpretar:[
    {q:'Por que o choro de Davi é tão forte?',
-    ops:['Amava o filho rebelde e sentia a própria culpa','Perdeu a coroa','Odiava Joabe'],
+    ops:['Amava o filho rebelde e sentia a própria culpa','Perdeu ao mesmo tempo o trono e o seu melhor soldado','Percebeu que não teria mais herdeiros para o reino'],
     com:'Quem me dera que eu morrera por ti (2Sm 18:33). A espada anunciada caíra sobre a sua casa (2Sm 12:10).', refs:'2Sm 12:10; 18:33'},
    {q:'Por que Joabe repreendeu Davi?',
     com:'Porque o luto do rei estava envergonhando o povo que o salvara (2Sm 19:5-7). O amor pelo filho não podia apagar o dever com o povo.', refs:'2Sm 19:1-8'},
    {q:'Como Davi voltou ao trono?',
-    ops:['Perdoando Simei, honrando Mefibosete e Barzilai','Vingando-se de todos','Sem passar pelo Jordão'],
+    ops:['Perdoando Simei, honrando Mefibosete e Barzilai','Castigando Simei e tomando as terras de Mefibosete','Vencendo pela força as tribos que ficaram com Seba'],
     com:'Hoje não morrerá ninguém em Israel (2Sm 19:22). Davi voltou com misericórdia.', refs:'2Sm 19:18-39'}
   ],
   comparar:{t:'morrer pelo filho', passagens:[
@@ -368,12 +368,12 @@ CAPS.push({...ERA, id:'s2-12', title:'2 Samuel 20–21: Seba, a fome e os gibeon
   leitura:'Josué 9; 2 Samuel 20–21; Eclesiastes 5:4-5; 9:13-18; Mateus 5:33-37; Tiago 3:13-18',
   interpretar:[
    {q:'O que a mulher sábia de Abel mostra?',
-    ops:['Que uma palavra sábia pode evitar a destruição de muitos','Que Joabe era bom','Que as mulheres governavam Israel'],
+    ops:['Que uma palavra sábia pode evitar a destruição de muitos','Que as cidades pequenas devem sempre se render sem conversar','Que Joabe não aceitava falar com ninguém durante uma guerra'],
     com:'Ela falou com sabedoria e salvou a cidade (2Sm 20:16-22). Melhor é a sabedoria do que as armas de guerra (Ec 9:18).', refs:'2Sm 20:16-22; Ec 9:18'},
    {q:'Por que Deus pediu contas de um juramento antigo?',
     com:'Porque o juramento tinha sido feito em nome do Senhor (Js 9:19), e Saul o quebrou. Deus leva a sério a palavra dada.', refs:'Js 9:15-20; 2Sm 21:1-2'},
    {q:'O que moveu Davi a sepultar Saul e Jônatas com honra?',
-    ops:['A vigília fiel de Rispa','Uma ordem de Natã','A volta da chuva'],
+    ops:['A vigília fiel de Rispa','O pedido dos gibeonitas','O medo de uma nova seca'],
     com:'Foi anunciado a Davi o que fez Rispa... então, foi Davi e tomou os ossos de Saul e de Jônatas (2Sm 21:11-12).', refs:'2Sm 21:10-14'}
   ],
   comparar:{t:'a palavra dada', passagens:[
@@ -431,12 +431,12 @@ CAPS.push({...ERA, id:'s2-13', title:'2 Samuel 22–23: o cântico de Davi e as 
   leitura:'2 Samuel 22–23; Salmo 18; Isaías 11:1-5; Mateus 22:41-46; João 8:12',
   interpretar:[
    {q:'O que o cântico de Davi mostra sobre a sua vida?',
-    ops:['Que Deus foi o seu refúgio em todas as fases','Que Davi venceu sozinho','Que Davi nunca sofreu'],
+    ops:['Que Deus foi o seu refúgio em todas as fases','Que ele venceu pela sua própria força em cada batalha','Que Deus só o ajudou quando ele já era rei'],
     com:'O Senhor é o meu rochedo... me livrou de todos os meus inimigos (2Sm 22:1-4).', refs:'2Sm 22:1-7,29-37'},
    {q:'Por que as últimas palavras apontam para além de Davi?',
     com:'Davi descreve um rei perfeito, justo e temente a Deus (2Sm 23:3-4), que ele mesmo não foi, e confia no concerto eterno (2Sm 23:5). É o Messias.', refs:'2Sm 23:1-5; Is 11:1-5'},
    {q:'Por que Davi derramou a água?',
-    ops:['Porque custara o risco de vidas e só Deus era digno dela','Porque estava suja','Porque não tinha sede'],
+    ops:['Porque custara o risco de vidas e só Deus era digno dela','Porque estava estragada e ele temia que os seus homens ficassem doentes','Porque os filisteus a tinham envenenado para matar o rei de Israel'],
     com:'Beberia eu o sangue dos homens que foram com risco da sua vida? (2Sm 23:17).', refs:'2Sm 23:15-17'}
   ],
   comparar:{t:'a luz da manhã', passagens:[
@@ -496,12 +496,12 @@ CAPS.push({...ERA, id:'s2-14', title:'2 Samuel 24: o censo e a eira de Araúna',
   leitura:'Gênesis 22:1-14; 2 Samuel 24; 1 Crônicas 21; 2 Crônicas 3:1; João 10:11; 1 Coríntios 6:19-20',
   interpretar:[
    {q:'Qual era o pecado no censo?',
-    ops:['Orgulho e confiança na força do número, não no Senhor','Contar era sempre proibido','Joabe errou a conta'],
+    ops:['Orgulho e confiança na força do número, não no Senhor','Gastar com a contagem o dinheiro que era das ofertas do templo','Contar também as mulheres e as crianças, o que a lei proibia'],
     com:'Henry: o orgulho do coração de Davi foi o seu pecado. Uns confiam em carros, nós no nome do Senhor (Sl 20:7).', refs:'2Sm 24:1-10; Sl 20:7'},
    {q:'Por que Davi preferiu cair nas mãos de Deus?',
     com:'Porque muitas são as suas misericórdias (2Sm 24:14). Mesmo no juízo, Deus disse "basta" (2Sm 24:16).', refs:'2Sm 24:14-16; Lm 3:22-23'},
    {q:'Por que a eira de Araúna é tão importante?',
-    ops:['Ali o castigo parou com um sacrifício, e ali seria o templo','Era a maior eira de Israel','Era o túmulo de Saul'],
+    ops:['Ali o castigo parou com um sacrifício, e ali seria o templo','Ali Davi foi coroado rei, e ali seria construído o palácio de Salomão','Ali Isaque foi enterrado, e ali o povo se reunia todos os anos'],
     com:'Ali, no monte Moriá, Salomão edificou o templo (2Cr 3:1).', refs:'Gn 22:2; 2Sm 24:16-25; 2Cr 3:1'}
   ],
   comparar:{t:'o monte do sacrifício', passagens:[
@@ -562,12 +562,12 @@ CAPS.push({...ERA, id:'s2-revisao', title:'Revisão: 2 Samuel, o reino de Davi',
   leitura:'2 Samuel 7:8-29; 12:1-14; 22:1-7; 23:1-7; Salmo 51; Lucas 1:30-33; Atos 13:22-37; Apocalipse 22:16',
   interpretar:[
    {q:'Qual é o centro de 2 Samuel?',
-    ops:['A aliança de Deus com Davi: um trono para sempre','A guerra contra Amom','A morte de Absalão'],
+    ops:['A aliança de Deus com Davi: um trono para sempre','As guerras de Davi com os filisteus e a tomada de Jerusalém','A revolta de Absalão e a volta do rei ao palácio'],
     com:'A tua casa e o teu reino serão firmados para sempre (2Sm 7:16).', refs:'2Sm 7:12-16'},
    {q:'Por que a Bíblia mostra o pecado de Davi com tantos detalhes?',
     com:'Para mostrar que até o melhor rei precisava de perdão e que a esperança não estava em Davi, mas na promessa de Deus (2Sm 12:13; 23:5).', refs:'2Sm 11–12; 23:5'},
    {q:'Para quem apontam as últimas palavras de Davi?',
-    ops:['Para o Rei justo, o Messias','Para Joabe','Para Absalão'],
+    ops:['Para o Rei justo, o Messias','Para Salomão, o seu herdeiro','Para Joabe, o seu general'],
     com:'Haverá um justo que domine sobre os homens... como a luz da manhã (2Sm 23:3-4).', refs:'2Sm 23:1-5; Mt 22:43-45'}
   ],
   comparar:{t:'o Filho de Davi', passagens:[

@@ -49,7 +49,7 @@ CAPS.push({...REIS, id:'is-07', title:'Isaías 9:1-7: um menino nos nasceu', ref
   leitura:'Juízes 7:15-25; 2 Samuel 7:12-16; Isaías 9:1-7; Mateus 4:12-17; Lucas 1:26-33; 2:8-14',
   interpretar:[
    {q:'Por que a Galileia é importante nessa profecia?',
-    ops:['Porque foi a terra mais humilhada e ali brilharia a luz','Porque era a capital','Porque ficava no Egito'],
+    ops:['Porque foi a terra mais humilhada e ali brilharia a luz','Porque era a terra mais rica e ali ficaria o palácio do Messias','Porque foi ali que Davi nasceu e venceu o gigante Golias'],
     com:'A Galileia dos gentios. O povo que andava em trevas viu uma grande luz (Is 9:1-2).', refs:'Is 9:1-2; Mt 4:13-16'},
    {q:'O que os nomes do menino mostram sobre ele?',
     com:'Que ele é mais que humano: sábio como ninguém, Deus Forte, cuidador eterno e trazedor de paz (Is 9:6).', refs:'Is 9:6; 10:21'},
@@ -111,12 +111,12 @@ CAPS.push({...REIS, id:'is-08', title:'Isaías 9:8 – 10:34: a Assíria, vara d
   leitura:'2 Reis 17:1-23; Isaías 9:8 – 10:34; Amós 4:6-12; Romanos 9:27-29; 11:1-6',
   interpretar:[
    {q:'O que o refrão "ainda está estendida a sua mão" mostra?',
-    ops:['Que a disciplina continuava porque o povo não se arrependia','Que Deus estava cansado','Que tudo estava bem'],
+    ops:['Que a disciplina continuava porque o povo não se arrependia','Que Deus queria ajudar o povo, mas já não tinha forças para fazer isso','Que Deus tinha terminado o juízo e oferecia agora a paz'],
     com:'Com tudo isto não se apartou a sua ira, mas ainda está estendida a sua mão (Is 9:12).', refs:'Is 9:12-13'},
    {q:'Por que a Assíria também seria julgada?',
     com:'Porque, sendo só um instrumento de Deus, ela se encheu de orgulho e quis destruir por conta própria (Is 10:7-15).', refs:'Is 10:5-19'},
    {q:'Quem voltaria ao Deus forte?',
-    ops:['Um resto de Jacó','Toda a Assíria','Ninguém'],
+    ops:['Um resto de Jacó','O exército da Assíria','Todos, sem exceção alguma'],
     com:'Os restantes se voltarão, os restantes de Jacó, para o Deus forte (Is 10:21).', refs:'Is 10:20-22'}
   ],
   comparar:{t:'o resto', passagens:[
@@ -174,12 +174,12 @@ CAPS.push({...REIS, id:'is-09', title:'Isaías 11–12: o rebento do tronco de J
   leitura:'Êxodo 15:1-2; Isaías 11–12; Habacuque 2:14; Lucas 4:16-21; João 7:37-39; Romanos 15:8-13',
   interpretar:[
    {q:'O que é o "tronco de Jessé"?',
-    ops:['A família de Davi, reduzida a um toco cortado','Uma árvore do templo','Um rio'],
+    ops:['A família de Davi, reduzida a um toco cortado','A cruz de madeira em que o Messias seria morto pelos romanos','A árvore que ficava na entrada da cidade de Belém'],
     com:'Brotará um rebento do tronco de Jessé (Is 11:1); Jessé era o pai de Davi.', refs:'Is 11:1; 1Sm 16:1'},
    {q:'Como será o reino do rebento?',
     com:'De justiça para os pobres e de paz tão completa que até os animais viverão juntos, porque a terra conhecerá o Senhor (Is 11:3-9).', refs:'Is 11:3-9'},
    {q:'O que o cântico de Is 12 lembra?',
-    ops:['O cântico de Moisés depois do mar Vermelho','Um lamento','Uma lei'],
+    ops:['O cântico de Moisés depois do mar Vermelho','O lamento de Davi pela morte de Saul e Jônatas','O cântico dos anjos no nascimento de Jesus'],
     com:'O Senhor Jeová é a minha força e o meu cântico (Is 12:2; Êx 15:2).', refs:'Is 12:2; Êx 15:2'}
   ],
   comparar:{t:'o rebento', passagens:[
@@ -237,12 +237,12 @@ CAPS.push({...JUDA, id:'is-10', title:'Isaías 13–14: a Babilônia e o rei que
   leitura:'Gênesis 3:1-6; Isaías 13–14; Daniel 5:22-31; Lucas 10:17-20; Filipenses 2:5-11; Apocalipse 18:1-10',
   interpretar:[
    {q:'Por que Isaías fala contra as nações em Is 13–23?',
-    ops:['Porque Deus governa e julga todas as nações','Porque odiava os estrangeiros','Porque queria viajar'],
+    ops:['Porque Deus governa e julga todas as nações','Porque Isaías tinha viajado e conhecido todas elas','Porque Deus queria que Israel dominasse todas elas'],
     com:'Peso da Babilônia, que viu Isaías (Is 13:1).', refs:'Is 13:1; 14:26'},
    {q:'Qual foi o pecado do rei da Babilônia?',
     com:'O orgulho de querer subir ao céu e ser semelhante ao Altíssimo (Is 14:13-14).', refs:'Is 14:12-15'},
    {q:'O que Is 14:27 diz sobre os planos de Deus?',
-    ops:['Ninguém pode invalidá-los','Podem falhar','Dependem dos reis'],
+    ops:['Ninguém pode invalidá-los','Mudam conforme os atos dos reis','São segredos que ninguém conhece'],
     com:'O Senhor dos Exércitos o determinou; quem o invalidará? (Is 14:27).', refs:'Is 14:24-27'}
   ],
   comparar:{t:'subir e descer', passagens:[
@@ -299,12 +299,12 @@ CAPS.push({...JUDA, id:'is-11', title:'Isaías 15–18: Moabe, Damasco e a Etió
   leitura:'Rute 1:16-17; Isaías 15–18; Ezequiel 33:11; Atos 8:26-39; 1 Timóteo 2:1-6',
   interpretar:[
    {q:'O que a reação de Isaías ao juízo de Moabe ensina?',
-    ops:['Que o povo de Deus não deve se alegrar com a ruína dos outros','Que Moabe era bom','Que o juízo era injusto'],
+    ops:['Que o povo de Deus não deve se alegrar com a ruína dos outros','Que os profetas não deviam falar sobre os povos que eram inimigos','Que Isaías tinha parentes em Moabe e queria proteger a todos eles'],
     com:'O meu coração clama por causa de Moabe (Is 15:5).', refs:'Is 15:5; 16:9-11'},
    {q:'Qual foi a causa da queda de Damasco e Efraim?',
     com:'Esqueceram o Deus da sua salvação e confiaram em alianças e ídolos (Is 17:10).', refs:'Is 17:7-11'},
    {q:'Como termina o oráculo sobre a Etiópia?',
-    ops:['Com um presente levado ao Senhor em Sião','Com a destruição total','Com uma guerra contra Judá'],
+    ops:['Com um presente levado ao Senhor em Sião','Com a destruição completa daquele povo e da sua terra','Com um exército etíope cercando Jerusalém por mar'],
     com:'Será levado um presente ao Senhor dos Exércitos... ao monte Sião (Is 18:7).', refs:'Is 18:7'}
   ],
   comparar:{t:'os povos que vêm', passagens:[
@@ -361,12 +361,12 @@ CAPS.push({...JUDA, id:'is-12', title:'Isaías 19–23: o Egito, a Babilônia e 
   leitura:'Isaías 19–23; Atos 2:5-11; Efésios 2:11-22; Apocalipse 3:7-8; 18:1-10',
   interpretar:[
    {q:'O que é surpreendente em Is 19:23-25?',
-    ops:['Que Egito e Assíria, inimigos de Israel, seriam chamados povo de Deus','Que o Egito seria destruído para sempre','Que Israel iria morar no Egito'],
+    ops:['Que Egito e Assíria, inimigos de Israel, seriam chamados povo de Deus','Que Egito e Assíria destruiriam Israel e ocupariam a terra toda para sempre','Que Israel deixaria de existir e o Egito ficaria com as promessas'],
     com:'Bendito seja o Egito, meu povo, e a Assíria, obra de minhas mãos (Is 19:25).', refs:'Is 19:19-25'},
    {q:'Por que Sebna perdeu o cargo?',
     com:'Porque cuidava da própria glória, construindo um túmulo de luxo, enquanto a cidade corria perigo (Is 22:15-19).', refs:'Is 22:15-19'},
    {q:'O que significa a chave posta no ombro de Eliaquim?',
-    ops:['Autoridade para abrir e fechar na casa de Davi','Que ele era porteiro','Que ele perdeu a casa'],
+    ops:['Autoridade para abrir e fechar na casa de Davi','O peso do castigo que Eliaquim ia sofrer no exílio','A tarefa de construir as novas portas do templo'],
     com:'Ele abrirá, e ninguém fechará; fechará, e ninguém abrirá (Is 22:22).', refs:'Is 22:20-22'}
   ],
   comparar:{t:'a chave de Davi', passagens:[

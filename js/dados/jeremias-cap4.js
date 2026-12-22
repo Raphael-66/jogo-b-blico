@@ -51,12 +51,12 @@ CAPS.push({...JUDA, id:'jr-19', title:'Jeremias 30–31: a nova aliança', ref:'
   leitura:'Êxodo 24:3-8; Jeremias 30–31; Ezequiel 36:24-28; Mateus 2:16-18; Lucas 22:14-20; Hebreus 8:6-13',
   interpretar:[
    {q:'Por que Deus traria o povo de volta?',
-    ops:['Por causa do seu amor eterno','Porque o povo mereceu','Por acaso'],
+    ops:['Por causa do seu amor eterno','Por causa das boas obras deles','Por causa da força de Ciro'],
     com:'Com amor eterno te amei; também com amável benignidade te atraí (Jr 31:3).', refs:'Jr 31:1-4'},
    {q:'Qual é a diferença entre a aliança antiga e a nova?',
     com:'A antiga foi escrita em pedra e quebrada; a nova é escrita no coração, traz conhecimento de Deus a todos e perdão completo (Jr 31:31-34).', refs:'Jr 31:31-34'},
    {q:'Onde o Novo Testamento cita a nova aliança?',
-    ops:['Na última ceia e em Hebreus 8','Em nenhum lugar','Só em Apocalipse'],
+    ops:['Na última ceia e em Hebreus 8','Na conversa com Nicodemos e em Tiago 2','No sermão do monte e em Apocalipse 21'],
     com:'Este cálice é o Novo Testamento no meu sangue (Lc 22:20; Hb 8:8-12).', refs:'Lc 22:20; Hb 8:6-13'}
   ],
   comparar:{t:'a nova aliança', passagens:[
@@ -113,12 +113,12 @@ CAPS.push({...JUDA, id:'jr-20', title:'Jeremias 32: Jeremias compra um campo', r
   leitura:'Gênesis 18:9-14; Levítico 25:23-25; Jeremias 32; Lucas 1:30-37; Hebreus 11:1-3,13-16',
   interpretar:[
    {q:'Por que comprar um campo durante o cerco parecia loucura?',
-    ops:['Porque a terra estava para cair nas mãos dos babilônios','Porque o campo era pequeno','Porque Jeremias era pobre'],
+    ops:['Porque a terra estava para cair nas mãos dos babilônios','Porque o campo era de outra família e a lei proibia essa compra','Porque Jeremias não tinha dinheiro e precisou pedir emprestado'],
     com:'O exército do rei de Babilônia cercava Jerusalém (Jr 32:2).', refs:'Jr 32:1-8'},
    {q:'O que a compra do campo significava?',
     com:'Que Deus traria o povo de volta e a vida normal retornaria: ainda se comprarão campos nesta terra (Jr 32:15).', refs:'Jr 32:13-15,42-44'},
    {q:'Como a oração de Jeremias começa?',
-    ops:['Com a grandeza de Deus, Criador do céu e da terra','Com reclamações','Com um pedido de riqueza'],
+    ops:['Com a grandeza de Deus, Criador do céu e da terra','Com uma queixa contra os babilônios e o rei de Judá','Com um pedido para sair logo da prisão da guarda'],
     com:'Tu fizeste os céus e a terra com o teu grande poder... nada há que te seja maravilhoso demais (Jr 32:17).', refs:'Jr 32:16-25'}
   ],
   comparar:{t:'nada é difícil para Deus', passagens:[
@@ -175,12 +175,12 @@ CAPS.push({...JUDA, id:'jr-21', title:'Jeremias 33: clama a mim, e responder-te-
   leitura:'2 Samuel 7:12-16; Jeremias 23:5-6; 33; Esdras 3:10-11; Lucas 1:30-33; Efésios 3:20-21',
   interpretar:[
    {q:'Em que situação Deus disse "clama a mim"?',
-    ops:['Com Jeremias preso e Jerusalém cercada','Num tempo de festa','No palácio do rei'],
+    ops:['Com Jeremias preso e Jerusalém cercada','Com Jeremias livre e a cidade em festa','Com Jeremias no Egito, junto com Baruque'],
     com:'Estando ele ainda encarcerado no pátio da guarda (Jr 33:1).', refs:'Jr 33:1-3'},
    {q:'O que a volta da "voz do esposo e da esposa" significava?',
     com:'Que a vida normal, a alegria e o louvor voltariam a Jerusalém depois do juízo (Jr 33:10-11).', refs:'Jr 33:10-13; 7:34'},
    {q:'Por que a aliança com Davi é comparada ao dia e à noite?',
-    ops:['Porque é tão firme quanto a ordem da criação','Porque dura só um dia','Porque é escura'],
+    ops:['Porque é tão firme quanto a ordem da criação','Porque só valeria durante o dia e acabaria à noite','Porque Davi escreveu salmos de dia e de noite'],
     com:'Se puderdes invalidar o meu concerto do dia... também se poderá invalidar o meu concerto com Davi (Jr 33:20-21).', refs:'Jr 33:19-26'}
   ],
   comparar:{t:'o Renovo de Davi', passagens:[
@@ -236,12 +236,12 @@ CAPS.push({...JUDA, id:'jr-22', title:'Jeremias 34–35: a palavra quebrada e os
   leitura:'Êxodo 21:2; Deuteronômio 15:12-15; 2 Reis 10:15-23; Jeremias 34–35; Mateus 5:33-37; João 8:31-36',
   interpretar:[
    {q:'Qual foi o pecado do povo em Jr 34?',
-    ops:['Quebrar a promessa de libertar os servos','Libertar os servos','Fugir da cidade'],
+    ops:['Quebrar a promessa de libertar os servos','Recusar-se a lutar contra os babilônios','Comprar servos de outras nações vizinhas'],
     com:'Depois se arrependeram e fizeram voltar os servos que haviam despedido (Jr 34:11).', refs:'Jr 34:8-16'},
    {q:'Por que Deus usou os recabitas como exemplo?',
     com:'Porque eles obedeciam fielmente a um antepassado humano, enquanto Judá desobedecia a Deus, que falava todos os dias (Jr 35:12-16).', refs:'Jr 35:12-16'},
    {q:'O que Deus prometeu aos recabitas?',
-    ops:['Que nunca lhes faltaria descendente para servir diante dele','Riqueza','Um palácio'],
+    ops:['Que nunca lhes faltaria descendente para servir diante dele','Que ganhariam as terras e as vinhas dos que foram ao exílio','Que seriam os novos sacerdotes no templo de Jerusalém'],
     com:'Nunca faltará varão a Jonadabe... que assista perante a minha face (Jr 35:19).', refs:'Jr 35:18-19'}
   ],
   comparar:{t:'cumprir a palavra', passagens:[
@@ -298,12 +298,12 @@ CAPS.push({...JUDA, id:'jr-23', title:'Jeremias 36: o rolo queimado', ref:'Jr 36
   leitura:'2 Reis 22:8-13; Jeremias 36; Isaías 40:6-8; Mateus 24:35; 2 Timóteo 2:8-9; 2 Pedro 1:19-21',
   interpretar:[
    {q:'Qual era o objetivo de escrever o rolo?',
-    ops:['Que o povo se arrependesse e fosse perdoado','Que o rei ficasse com medo','Que Baruque ficasse famoso'],
+    ops:['Que o povo se arrependesse e fosse perdoado','Que o rei tivesse uma cópia nova da lei','Que Baruque ficasse conhecido no palácio'],
     com:'Para que se convertam cada qual do seu mau caminho, e perdoarei a sua maldade (Jr 36:3).', refs:'Jr 36:2-3'},
    {q:'Qual é a diferença entre Jeoaquim e o seu pai Josias?',
     com:'Josias rasgou as vestes e se humilhou ao ouvir a lei; Jeoaquim cortou e queimou a Palavra sem temor (2Rs 22:11; Jr 36:24).', refs:'2Rs 22:11; Jr 36:22-24'},
    {q:'O que aconteceu depois que o rolo foi queimado?',
-    ops:['Deus mandou escrever outro, com ainda mais palavras','A profecia se perdeu','Jeremias desistiu'],
+    ops:['Deus mandou escrever outro, com ainda mais palavras','Jeremias desistiu de escrever e passou a falar só em segredo','Deus disse que aquelas palavras já não valiam mais para Judá'],
     com:'Toma ainda outro rolo... e ainda se lhes acrescentaram muitas palavras semelhantes (Jr 36:28,32).', refs:'Jr 36:27-32'}
   ],
   comparar:{t:'a palavra que permanece', passagens:[
@@ -359,12 +359,12 @@ CAPS.push({...JUDA, id:'jr-24', title:'Jeremias 37–38: Jeremias na cisterna; E
   leitura:'Gênesis 37:23-28; Salmo 40:1-3; Jeremias 37–38; 39:15-18; Atos 8:26-39; Hebreus 13:1-3',
   interpretar:[
    {q:'Qual era a fraqueza de Zedequias?',
-    ops:['Ouvia Jeremias em segredo, mas tinha medo de obedecer','Era cruel com todos','Não queria saber de Deus'],
+    ops:['Ouvia Jeremias em segredo, mas tinha medo de obedecer','Desprezava Jeremias em público e se recusava a ouvi-lo','Era jovem demais e não entendia o que Jeremias falava'],
     com:'Perguntou em segredo na sua casa: Há alguma palavra do Senhor? (Jr 37:17); eis que ele está nas vossas mãos (Jr 38:5).', refs:'Jr 37:17; 38:5,19'},
    {q:'Por que os príncipes queriam matar Jeremias?',
     com:'Porque ele dizia que quem se rendesse aos babilônios viveria, e isso enfraquecia os soldados (Jr 38:2-4).', refs:'Jr 38:1-4'},
    {q:'O que é marcante na atitude de Ebede-Meleque?',
-    ops:['Um estrangeiro teve coragem e compaixão que faltavam aos líderes','Ele era rei','Ele fugiu'],
+    ops:['Um estrangeiro teve coragem e compaixão que faltavam aos líderes','Um parente de Jeremias pagou aos guardas para que o soltassem do poço','Um soldado babilônio entrou na cidade e o levou para longe dali'],
     com:'Estes homens fizeram mal em tudo quanto fizeram a Jeremias (Jr 38:9).', refs:'Jr 38:7-13; 39:15-18'}
   ],
   comparar:{t:'tirado do lodo', passagens:[
@@ -420,7 +420,7 @@ CAPS.push({...JUDA, id:'jr-25', title:'Jeremias 39: a queda de Jerusalém, segun
   leitura:'2 Reis 25:1-12; Jeremias 38:14-23; 39; Ezequiel 12:13; Lucas 19:41-44; Romanos 10:9-13',
   interpretar:[
    {q:'Como a queda de Jerusalém confirma Jeremias?',
-    ops:['Aconteceu exatamente como ele anunciou por anos','Foi diferente do que ele disse','Ele não tinha falado nada'],
+    ops:['Aconteceu exatamente como ele anunciou por anos','Aconteceu de surpresa, sem que ninguém avisasse','Foi menor do que o profeta tinha anunciado'],
     com:'Na mão do rei de Babilônia serás entregue (Jr 37:17); e o atou com cadeias para o levar a Babilônia (Jr 39:7).', refs:'Jr 37:17; 38:17-18; 39:1-7'},
    {q:'O que a libertação de Jeremias mostra?',
     com:'Que Deus guardou o seu profeta, até pelas mãos do rei inimigo, como tinha prometido (Jr 1:19; 39:11-14).', refs:'Jr 1:19; 39:11-14'},

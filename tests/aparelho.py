@@ -35,8 +35,12 @@ with sync_playwright() as p:
     pg.goto(html); t_load = pg.evaluate("performance.now()")
     pg.wait_for_selector('#bNew', state='visible'); t_vis = pg.evaluate("performance.now()")
     pg.evaluate("localStorage.clear()")
-    t0 = pg.evaluate("performance.now()"); pg.tap('#bNew'); pg.wait_for_selector('#menu.on'); pg.tap('#eras .capcard.prox'); pg.wait_for_function("document.querySelector('#estudo.on') && document.querySelectorAll('#estBody .ln').length > 3")
-    t_jogo = pg.evaluate("performance.now()") - t0
+    # do toque até a tela pintada, medido dentro da página (o tap do Playwright espera as animações pararem e somava ~1 s que a pessoa não espera)
+    TOQUE = """s => new Promise(r => { const t = performance.now(); document.querySelector(s).click();
+      requestAnimationFrame(() => { const c = new MessageChannel(); c.port1.onmessage = () => r(performance.now() - t); c.port2.postMessage(0); }); })"""
+    t_menu = pg.evaluate(TOQUE, '#bNew'); pg.wait_for_selector('#menu.on'); pg.wait_for_timeout(1500)
+    t_est = pg.evaluate(TOQUE, '#eras .capcard.prox'); assert pg.evaluate("!!document.querySelector('#estudo.on') && document.querySelectorAll('#estBody .ln').length > 0"), 'estudo sem texto na primeira pintura'
+    pg.wait_for_selector('#eFim', state='attached'); t_jogo = t_menu + t_est
     # 2. quadros por segundo durante a animação da cena e de um minijogo
     def quadros(ms):
         return pg.evaluate("""(ms) => new Promise(res => { const d = []; let last = performance.now(); const end = last + ms;
@@ -48,7 +52,7 @@ with sync_playwright() as p:
     cdp.send('Emulation.setCPUThrottlingRate', {'rate': 1})
     print(json.dumps({'cpu': '6x mais lenta', 'tela_pronta_ms': round(t_vis), 'toque_ate_texto_ms': round(t_jogo), 'troca_capitulo_ms': round(t_troca),
                       'quadros_cena': q_cena, 'quadros_jose': q_jose}, ensure_ascii=False))
-    if t_jogo > 1500: falhas.append(f'primeiro toque até o texto: {t_jogo:.0f} ms')
+    if t_jogo > 900: falhas.append(f'primeiro toque até o texto: {t_jogo:.0f} ms')
     if q_cena['p95'] > 34 or q_jose['p95'] > 34: falhas.append(f'quadros lentos: p95 {q_cena["p95"]:.0f}/{q_jose["p95"]:.0f} ms')
     # 3. contraste em todas as telas
     piores = []; medidos = []

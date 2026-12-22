@@ -52,12 +52,12 @@ CAPS.push({...ERA, id:'jz-19', title:'Juízes 17: Mica e o ídolo de prata, um s
   leitura:'Êxodo 20:1-6; Deuteronômio 12:1-14; Juízes 17; Provérbios 14:12; João 4:19-24',
   interpretar:[
    {q:'Qual foi o erro da mãe de Mica?',
-    ops:['Usar o nome do Senhor para fazer o que ele proibiu','Devolver a prata','Abençoar o filho'],
+    ops:['Usar o nome do Senhor para fazer o que ele proibiu','Dar ao filho um dinheiro que era de outra pessoa','Esquecer de levar a sua oferta à casa do Senhor'],
     com:'Dedicou a prata "ao Senhor" para fazer imagens (Jz 17:3), contra o segundo mandamento (Êx 20:4).', refs:'Êx 20:4-5; Jz 17:3-4'},
    {q:'O que significa "cada qual fazia o que parecia reto aos seus olhos"?',
     com:'Que o povo deixou de ter Deus como Rei e a sua palavra como regra. Cada um decidia o que era certo (Jz 17:6; Dt 12:8).', refs:'Dt 12:8; Jz 17:6; 21:25'},
    {q:'Por que Mica achou que Deus o abençoaria?',
-    ops:['Porque tinha um levita "oficial", como se a religião comprasse bênção','Porque obedecia à lei','Porque tinha ido a Siló'],
+    ops:['Porque tinha um levita "oficial", como se a religião comprasse bênção','Porque era o homem mais rico de Efraim e ajudava os pobres da região','Porque tinha recebido um sonho em que Deus lhe prometia muitos filhos'],
     com:'Agora sei que o Senhor me fará bem, porquanto tenho um levita (Jz 17:13). Forma sem obediência.', refs:'Jz 17:13; Is 29:13'}
   ],
   comparar:{t:'aos próprios olhos', passagens:[
@@ -117,12 +117,12 @@ CAPS.push({...ERA, id:'jz-20', title:'Juízes 18: Dã toma o levita e o ídolo',
   leitura:'Josué 19:40-48; Juízes 18; Salmo 115:1-8; Isaías 44:9-20; Mateus 6:19-21',
   interpretar:[
    {q:'Por que Dã foi buscar outra terra?',
-    ops:['Porque não confiou em Deus para tomar a terra que recebeu','Porque Deus mandou','Porque Laís era sua por sorte'],
+    ops:['Porque não confiou em Deus para tomar a terra que recebeu','Porque a sua terra foi inundada pelas águas do mar','Porque Josué se esqueceu de dar a Dã a sua herança'],
     com:'Os amorreus apertaram Dã nos montes (Jz 1:34). Em vez de lutar com fé, buscaram um alvo fácil (Jz 18:1,7).', refs:'Js 19:47; Jz 1:34; 18:1,7'},
    {q:'O que move o levita neste capítulo?',
     com:'Interesse: aceitou dez peças de Mica e depois uma tribo inteira dos danitas, e se alegrou (Jz 17:10; 18:19-20). Ministério virou carreira.', refs:'Jz 17:10; 18:19-20; 1Pe 5:2'},
    {q:'O que a perda de Mica ensina sobre ídolos?',
-    ops:['Que um ídolo não protege nem a si mesmo','Que é preciso vigiar melhor os ídolos','Que Mica devia fazer outro'],
+    ops:['Que um ídolo não protege nem a si mesmo','Que um ídolo protege só a casa do dono','Que um ídolo vale pelo seu preço em prata'],
     com:'Os meus deuses, que eu fiz, me tomastes (Jz 18:24). Têm boca e não falam (Sl 115:5).', refs:'Jz 18:24; Sl 115:4-8'}
   ],
   comparar:{t:'deuses que se roubam', passagens:[
@@ -181,12 +181,12 @@ CAPS.push({...ERA, id:'jz-21', title:'Juízes 19: o levita e a concubina em Gibe
   leitura:'Gênesis 19:1-11; Juízes 19; Oseias 9:9; Efésios 5:25-29; Hebreus 13:1-3',
   interpretar:[
    {q:'Qual é a grande ironia do capítulo?',
-    ops:['O levita fugiu dos estrangeiros e encontrou a maldade em Israel','O levita era estrangeiro','Gibeá era cananeia'],
+    ops:['O levita fugiu dos estrangeiros e encontrou a maldade em Israel','O levita saiu para buscar paz e acabou virando rei em Gibeá','Os estrangeiros de Jebus é que o acolheram com festa e pão'],
     com:'Não numa cidade estranha, mas em Gibeá (Jz 19:12). Israel tinha ficado igual a Sodoma.', refs:'Jz 19:12-15,22'},
    {q:'Por que a Bíblia conta uma história tão escura?',
     com:'Para mostrar até onde vai um povo quando cada um faz o que parece reto aos seus olhos (Jz 19:1; 21:25), e para que o leitor "considere" e não trate o pecado com leveza (Jz 19:30).', refs:'Jz 19:1,30; 21:25; Rm 15:4'},
    {q:'Como o levita falhou?',
-    ops:['Entregou a mulher para se proteger, em vez de protegê-la','Ficou em Jebus','Não tinha jumentos'],
+    ops:['Entregou a mulher para se proteger, em vez de protegê-la','Não quis voltar para casa, mesmo com o sogro insistindo muito','Escolheu dormir na praça, em vez de pagar uma boa hospedaria'],
     com:'Ele a entregou e depois dormiu (Jz 19:25-27). O oposto de Cristo, que se entregou pela sua esposa (Ef 5:25).', refs:'Jz 19:25-28; Ef 5:25'}
   ],
   comparar:{t:'Sodoma e Gibeá', passagens:[
@@ -245,12 +245,12 @@ CAPS.push({...ERA, id:'jz-22', title:'Juízes 20: Israel contra Benjamim', ref:'
   leitura:'Deuteronômio 13:12-18; Juízes 20; 1 Coríntios 5:9-13; Gálatas 6:1-2; Romanos 11:1-5',
   interpretar:[
    {q:'Qual foi o pecado de Benjamim, além do crime de Gibeá?',
-    ops:['Pôr a lealdade à tribo acima da justiça de Deus','Ter canhotos no exército','Morar perto de Jebus'],
+    ops:['Pôr a lealdade à tribo acima da justiça de Deus','Recusar-se a pagar o tributo às outras tribos','Fugir da batalha antes de o combate começar'],
     com:'Os filhos de Benjamim não quiseram ouvir a voz de seus irmãos (Jz 20:13).', refs:'Dt 17:7; Jz 20:12-14'},
    {q:'Por que Israel perdeu duas vezes, se estava do lado certo?',
     com:'Porque foi à guerra confiando na própria justiça. Só depois de chorar, jejuar e oferecer sacrifícios recebeu a promessa (Jz 20:26-28). Estar certo não dispensa humildade.', refs:'Jz 20:18-28'},
    {q:'Qual é o tom do fim do capítulo?',
-    ops:['Tristeza: a vitória custou uma tribo irmã','Festa','Indiferença'],
+    ops:['Tristeza: a vitória custou uma tribo irmã','Alegria: a tribo de Benjamim pediu perdão','Alívio: ninguém morreu no combate'],
     com:'Fineias chama Benjamim de "meu irmão" (Jz 20:28), e o capítulo seguinte começa em lamento (Jz 21:2-3).', refs:'Jz 20:28; 21:2-3'}
   ],
   comparar:{t:'tirar o mal', passagens:[
@@ -308,12 +308,12 @@ CAPS.push({...ERA, id:'jz-23', title:'Juízes 21: mulheres para Benjamim; cada u
   leitura:'Juízes 21; Rute 4:13-22; Isaías 9:6-7; Jeremias 23:5-6; Mateus 6:9-10; Apocalipse 19:11-16',
   interpretar:[
    {q:'Como Israel tentou resolver o problema de Benjamim?',
-    ops:['Com mais violência e jeitinho, sem consultar o Senhor','Com oração e obediência','Pedindo um rei'],
+    ops:['Com mais violência e jeitinho, sem consultar o Senhor','Com jejum e com uma ordem clara do Senhor sobre as mulheres','Com a ajuda dos moabitas, que deram esposas aos que sobraram'],
     com:'Destruíram Jabes-Gileade e permitiram o rapto em Siló (Jz 21:10-23). Guardaram a letra do voto e quebraram o espírito da lei.', refs:'Jz 21:8-23'},
    {q:'Por que o livro termina com "não havia rei"?',
     com:'Para mostrar a causa de tudo: o povo rejeitou o Senhor como Rei e cada um virou a sua própria lei (Jz 21:25). O livro aponta para a necessidade de um rei segundo o coração de Deus.', refs:'Jz 8:23; 17:6; 21:25; 1Sm 13:14'},
    {q:'O que vem logo depois de Juízes na Bíblia?',
-    ops:['Rute, que termina com Davi, de Belém','Êxodo','Malaquias'],
+    ops:['Rute, que termina com Davi, de Belém','Reis, que começa com Salomão, de Jerusalém','Josué, que termina com a morte de Moisés'],
     com:'Rute acontece "nos dias em que os juízes julgavam" (Rt 1:1) e termina com a genealogia de Davi (Rt 4:22).', refs:'Rt 1:1; 4:17-22'}
   ],
   comparar:{t:'o Rei que faltava', passagens:[

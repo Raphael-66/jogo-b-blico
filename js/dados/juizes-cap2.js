@@ -52,12 +52,12 @@ CAPS.push({...ERA, id:'jz-07', title:'Juízes 6:25-40: o altar de Baal e o velo 
   leitura:'Êxodo 34:12-14; Juízes 6:25-40; 1 Reis 18:21-39; Marcos 9:23-24; Atos 1:8',
   interpretar:[
    {q:'Por que derrubar o altar antes de lutar contra Midiã?',
-    ops:['Porque a raiz da opressão era a idolatria do povo','Para treinar o exército','Para ganhar fama'],
+    ops:['Porque a raiz da opressão era a idolatria do povo','Porque as pedras do altar serviriam para fazer armas','Porque os midianitas adoravam naquele mesmo altar'],
     com:'A opressão veio porque fizeram o mal aos olhos do Senhor (Jz 6:1). A reforma começa na própria casa (Jz 6:25).', refs:'Jz 6:1,10,25-26'},
    {q:'O que a resposta de Joás revela?',
     com:'Que um ídolo não se defende. Se Baal é deus, contenda por si (Jz 6:31). Elias faria o mesmo desafio no Carmelo (1Rs 18:27).', refs:'Jz 6:31; 1Rs 18:27'},
    {q:'O velo é um modelo para buscar a vontade de Deus?',
-    ops:['Não: Deus já tinha falado; o velo mostra a paciência dele com a fé fraca','Sim, sempre','Sim, mas só três vezes'],
+    ops:['Não: Deus já tinha falado; o velo mostra a paciência dele com a fé fraca','Sim: todo cristão deve pedir um sinal antes de decidir qualquer coisa','Sim: Deus só fala com clareza por meio de sinais como o orvalho e a lã'],
     com:'Gideão sabia o que Deus dissera: como disseste (Jz 6:36-37). O sinal foi bondade de Deus, não regra.', refs:'Jz 6:14-16,36-40'}
   ],
   comparar:{t:'o Espírito reveste', passagens:[
@@ -115,12 +115,12 @@ CAPS.push({...ERA, id:'jz-08', title:'Juízes 7:1-8: os trezentos, o povo é dem
   leitura:'Deuteronômio 8:17-18; 20:8; Juízes 7:1-8; 1 Samuel 14:6; 1 Coríntios 1:26-31',
   interpretar:[
    {q:'Qual era o perigo de vencer com trinta e dois mil?',
-    ops:['Israel atribuir a vitória a si mesmo','Faltar comida','Midiã fugir antes'],
+    ops:['Israel atribuir a vitória a si mesmo','Faltar comida e água para tantos soldados','Os midianitas fugirem antes da batalha'],
     com:'A fim de que Israel se não glorie contra mim (Jz 7:2). O orgulho é inimigo pior que Midiã.', refs:'Jz 7:2; Dt 8:17'},
    {q:'O que a prova da água significa?',
     com:'O texto não diz que os trezentos eram melhores soldados. Era o critério de Deus para deixar um grupo pequeno, e assim a vitória seria claramente dele (Jz 7:4-7).', refs:'Jz 7:4-7'},
    {q:'O que Jônatas disse que ecoa esta história?',
-    ops:['Para o Senhor nenhum impedimento há de livrar com muitos ou com poucos','Quanto mais, melhor','Só os fortes vencem'],
+    ops:['Para o Senhor nenhum impedimento há de livrar com muitos ou com poucos','Melhor é obedecer do que sacrificar, e atender é melhor do que a gordura','Os que com lágrimas semeiam com alegria colherão os seus frutos'],
     com:'Para o Senhor nenhum impedimento há de livrar com muitos ou com poucos (1Sm 14:6).', refs:'1Sm 14:6; Jz 7:7'}
   ],
   comparar:{t:'a glória é de Deus', passagens:[
@@ -179,12 +179,12 @@ CAPS.push({...ERA, id:'jz-09', title:'Juízes 7:9-25: cântaros e tochas, espada
   leitura:'Juízes 7:9-25; Isaías 9:2-6; 2 Coríntios 4:6-10; Efésios 6:17',
   interpretar:[
    {q:'Por que Deus mandou Gideão ouvir o sonho?',
-    ops:['Para fortalecer a fé de um homem com medo','Para espionar as armas','Para fazer as pazes'],
+    ops:['Para fortalecer a fé de um homem com medo','Para que ele aprendesse a interpretar sonhos','Para saber quantos soldados havia no arraial'],
     com:'Se ainda temes descer... e ouvirás o que dizem; e então tuas mãos se esforçarão (Jz 7:10-11).', refs:'Jz 7:9-11'},
    {q:'Por que a vitória com cântaros e tochas é tão estranha?',
     com:'Os trezentos nem atacaram: ficaram no lugar, e o Senhor virou a espada dos inimigos uns contra os outros (Jz 7:21-22). Nenhuma estratégia humana explica.', refs:'Jz 7:16-22'},
    {q:'O que os cântaros quebrados ilustram para o cristão?',
-    ops:['A luz de Deus brilhando através de vasos frágeis','Que devemos quebrar coisas','Que a força está nas armas'],
+    ops:['A luz de Deus brilhando através de vasos frágeis','O pecado que quebra a vida e apaga toda a luz','A força humana que se impõe pelo barulho'],
     com:'Temos esse tesouro em vasos de barro, para que a excelência do poder seja de Deus (2Co 4:7).', refs:'2Co 4:6-7'}
   ],
   comparar:{t:'o dia dos midianitas', passagens:[
@@ -243,12 +243,12 @@ CAPS.push({...ERA, id:'jz-10', title:'Juízes 8: Sucote, Penuel e o éfode de Gi
   leitura:'Juízes 8; Provérbios 15:1; 1 Samuel 8:4-7; 1 Coríntios 10:12; Gálatas 6:9',
   interpretar:[
    {q:'O que a resposta de Gideão a Efraim ensina?',
-    ops:['Que a humildade apaga a briga entre irmãos','Que é preciso vencer toda discussão','Que Efraim tinha razão em tudo'],
+    ops:['Que a humildade apaga a briga entre irmãos','Que o líder deve sempre castigar quem reclama','Que Efraim era a tribo mais fiel de Israel'],
     com:'Então, a sua ira se abrandou para com ele (Jz 8:3). A resposta branda desvia o furor (Pv 15:1).', refs:'Jz 8:1-3; Pv 15:1'},
    {q:'Por que "o Senhor sobre vós dominará" é tão importante?',
     com:'Porque reconhece que o rei de Israel era Deus (Jz 8:23). Mais tarde, pedir rei seria rejeitar a Deus (1Sm 8:7).', refs:'Jz 8:23; 1Sm 8:7'},
    {q:'Qual foi o erro de Gideão no fim?',
-    ops:['Fazer um éfode que virou objeto de idolatria','Recusar a coroa','Perseguir Midiã'],
+    ops:['Fazer um éfode que virou objeto de idolatria','Aceitar a coroa e reinar sobre todo o povo','Perder a última batalha contra os reis de Midiã'],
     com:'Todo o Israel se prostituiu ali após ele; e foi por tropeço a Gideão (Jz 8:27).', refs:'Jz 8:24-27'}
   ],
   comparar:{t:'depois da vitória', passagens:[
@@ -310,12 +310,12 @@ CAPS.push({...ERA, id:'jz-11', title:'Juízes 9: Abimeleque e a fábula das árv
   leitura:'Juízes 8:29 – 9:57; Mateus 7:15-20; 20:25-28; Gálatas 6:7-8',
   interpretar:[
    {q:'O que a fábula de Jotão diz sobre Abimeleque?',
-    ops:['Que ele era um espinheiro inútil que só traria fogo','Que ele era uma árvore frutífera','Que ele seria um bom rei'],
+    ops:['Que ele era um espinheiro inútil que só traria fogo','Que ele era uma videira boa que todos rejeitaram','Que ele era o cedro mais alto e forte do Líbano'],
     com:'As árvores frutíferas recusaram; só o espinheiro aceitou, e ameaçou com fogo (Jz 9:8-15).', refs:'Jz 9:8-15'},
    {q:'Como a fábula se cumpriu?',
     com:'Saiu fogo do espinheiro: Abimeleque queimou Siquém (Jz 9:49). Depois saiu fogo de Siquém contra ele: morreu em Tebes (Jz 9:53).', refs:'Jz 9:20,49,53-57'},
    {q:'O que o fim de Abimeleque mostra sobre Deus?',
-    ops:['Que Deus faz o mal voltar sobre quem o pratica','Que Deus não vê','Que a força sempre vence'],
+    ops:['Que Deus faz o mal voltar sobre quem o pratica','Que Deus se esquece dos crimes depois de três anos','Que Deus castiga também quem não fez nada de mal'],
     com:'Deus fez tornar sobre Abimeleque o mal que fizera (Jz 9:56).', refs:'Jz 9:23-24,56-57'}
   ],
   comparar:{t:'liderança', passagens:[
@@ -375,12 +375,12 @@ CAPS.push({...ERA, id:'jz-12', title:'Juízes 10:6 – 11:28: Israel clama; Jeft
   leitura:'Números 21:21-35; Juízes 10:6 – 11:28; Salmo 118:22-23; Isaías 63:9; Mateus 21:42',
   interpretar:[
    {q:'O que diferencia este arrependimento do choro de Boquim?',
-    ops:['Desta vez tiraram os ídolos e serviram ao Senhor','Desta vez choraram mais','Desta vez ofereceram sacrifícios'],
+    ops:['Desta vez tiraram os ídolos e serviram ao Senhor','Desta vez choraram mais alto e por mais tempo','Desta vez pediram um rei como o das nações'],
     com:'E tiraram os deuses alheios do meio de si e serviram ao Senhor (Jz 10:16). Arrependimento é mudar de senhor.', refs:'Jz 2:4-5; 10:16'},
    {q:'O que significa "se angustiou a sua alma"?',
     com:'Deus não é frio diante do sofrimento do seu povo, mesmo quando é consequência do pecado deles. Em toda a angústia deles ele foi angustiado (Is 63:9).', refs:'Jz 10:16; Is 63:9'},
    {q:'Que padrão bíblico aparece na história de Jefté?',
-    ops:['O rejeitado pelos irmãos se torna o libertador','O mais velho sempre lidera','O rico sempre vence'],
+    ops:['O rejeitado pelos irmãos se torna o libertador','O filho mais velho recebe sempre a melhor parte','O homem rico é escolhido para salvar os pobres'],
     com:'Como José, rejeitado pelos irmãos e depois o salvador deles (Gn 45:5-7), e como Cristo, a pedra rejeitada (Mt 21:42).', refs:'Gn 37; 45:5-7; Jz 11:1-11; Mt 21:42'}
   ],
   comparar:{t:'o rejeitado que salva', passagens:[
